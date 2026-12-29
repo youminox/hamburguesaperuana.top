@@ -1,0 +1,234 @@
+{
+  "id": 94,
+  "slug": "cuantas-veces-moler-carne-hamburguesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Cuántas Veces Moler la Carne para Hamburguesa y Qué Disco Usar",
+  "metaDescription": "Guía técnica completa sobre cuantas veces moler la carne para hamburguesas: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "cuantas veces moler la carne para hamburguesas",
+  "secondaryKeywords": [
+    "cuantas veces moler la carne para hamburguesas guia",
+    "cuantas veces moler la carne para hamburguesas peru",
+    "cuantas veces moler la carne para hamburguesas consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo cuantas veces moler la carne para hamburguesas con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para smash burgers y hamburguesas clásicas a la plancha basta moler la carne una sola vez con disco mediano de 4,5 a 5 mm, logrando hebras sueltas que conservan jugosidad y crean bordes crujientes. La doble molienda solo se recomienda en formato progresivo (primero disco grueso de 8 mm y luego 4,5 mm) cuando mezclas cortes muy distintos en casa y mantienes la carne por debajo de 2 °C.",
+  "comparisonTable": {
+    "caption": "Efecto del número de moliendas y el diámetro del disco en la textura",
+    "headers": [
+      "Esquema de molienda",
+      "Disco recomendado",
+      "Textura resultante",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "1 pasada mediana",
+        "4,5 – 5 mm",
+        "Hebras definidas y mordida tierna",
+        "Smash burgers (70–90 g) y clásicas"
+      ],
+      [
+        "1 pasada gruesa",
+        "7 – 8 mm",
+        "Grano rústico tipo steakhouse",
+        "Burgers gruesas (180–220 g) a la parrilla"
+      ],
+      [
+        "2 pasadas progresivas",
+        "8 mm + 4,5 mm",
+        "Mezcla uniforme de magro y grasa",
+        "Blends caseros de 3 cortes distintos"
+      ],
+      [
+        "2 pasadas finas (Error)",
+        "3 mm repetido",
+        "Pasta compacta tipo salchicha",
+        "No recomendado para burgers"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Estándar doméstico",
+      "bestFor": "Molienda única en 4,8 mm o doble pase progresivo 8 + 4,8 mm sin calentar la grasa",
+      "category": "Picadora de tornillo sin fin",
+      "materialSpec": "Motor de 2000 W de bloqueo y discos de 3 / 4,8 / 8 mm",
+      "originSpec": "Ingeniería alemana",
+      "priceRange": "135 € – 175 € / $190 – $240",
+      "keySpecs": [
+        "Caudal de 3,5 kg/min para evitar fricción prolongada",
+        "Discos de acero inoxidable de 4,8 mm y 8 mm incluidos",
+        "Función reverse antibloqueo para tendones"
+      ],
+      "pros": [
+        "Entrega hilos sueltos con separación limpia entre carne y grasa",
+        "Incluye el disco ideal de smash (4,8 mm) y el de desbaste (8 mm)",
+        "No empasta el blend cuando los cubos entran bien fríos"
+      ],
+      "cons": [
+        "El cabezal metálico requiere lavado manual",
+        "Nivel sonoro intenso durante la molienda"
+      ],
+      "analysis": "Pedir en carnicería que pasen la carne «dos veces» suele terminar en una pasta densa porque repiten el mismo disco fino de 3 o 4 mm a temperatura ambiente. Con la Bosch ProPower MFW67440 controlas el calibre y el frío: haces una sola pasada por 4,8 mm en cortes parejos o un primer pase por 8 mm seguido de frío y cierre en 4,8 mm.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control térmico",
+      "bestFor": "Comprobar que la carne esté bajo 2 °C antes de moler y verificar cocción",
+      "category": "Termómetro digital de sonda",
+      "materialSpec": "Sonda de acero de 10,9 cm impermeable IP65",
+      "originSpec": "EE. UU.",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura rápida en 3 a 4 segundos",
+        "Pantalla retroiluminada auto-rotatoria"
+      ],
+      "pros": [
+        "Sirve para controlar cubos fríos y centro de burgers gruesas",
+        "Lavable bajo el grifo tras tocar carne cruda"
+      ],
+      "cons": [
+        "En smash muy finas requiere lectura diagonal",
+        "Usa pila AAA"
+      ],
+      "analysis": "Si los cubos de asado de tira y grasa superan los 5 °C al entrar al sinfín, el sebo se funde y cubre la carne como pasta (smearing). El ThermoPro TP19H verifica en segundos que carne y piezas estén entre -1 °C y 2 °C antes de moler.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-numero-pasadas",
+      "heading": "Qué ocurre con las fibras y la grasa en cada molienda",
+      "level": 2,
+      "paragraphs": [
+        "Moler carne para hamburguesa busca cortar el músculo en pequeños fragmentos donde el magro y la grasa convivan con microbolsas de aire. Al cocinarse, esos huecos atrapan vapor y grasa fundida, generando mordida jugosa.",
+        "Cada pasada extra por la cuchilla rompe más membranas y libera miosina, proteína que actúa como pegamento. Dos o tres pasadas por disco estrecho emulgan la grasa y producen textura elástica de salchicha."
+      ],
+      "bullets": [
+        "1 pasada (4,5–5 mm): estructura suelta y menor pérdida de jugos.",
+        "2 pasadas progresivas (8 + 4,5 mm): homogeniza blends de 3 cortes distintos.",
+        "2+ pasadas en 3 mm: textura gomosa y dorado irregular."
+      ]
+    },
+    {
+      "id": "regla-oro-un-pase-vs-dos-pases",
+      "heading": "Cuándo basta 1 pasada y cuándo usar doble pase progresivo",
+      "level": 2,
+      "paragraphs": [
+        "Si mueles un corte único bien veteado —como aguja o asado de tira deshuesado—, una sola pasada en disco de 4,5 a 5 mm es superior para smash burgers y plancha.",
+        "La doble molienda solo aporta ventaja al combinar tres cortes dispares (por ejemplo aguja, pecho y asado de tira): pasas los cubos alternados por 8 mm para mezclar sin amasar, enfrías 10 minutos y afinas en 4,5 mm."
+      ],
+      "callout": {
+        "label": "Consejo en carnicerías de Perú",
+        "text": "Pide explícitamente «una sola pasada en disco mediano» alternando los cortes en la tolva en lugar de repasar toda la carne dos veces."
+      }
+    },
+    {
+      "id": "que-disco-usar-segun-hamburguesa",
+      "heading": "Qué diámetro de disco elegir: 3 mm, 4,5 mm u 8 mm",
+      "level": 2,
+      "paragraphs": [
+        "El disco fino de 3 mm sirve para patés o rellenos de empanada, no para burgers. El punto dulce universal es 4,5 a 5 mm: mantiene hebras aireadas que soportan el aplastado smash sin desmoronarse. El de 8 mm se reserva para primer pase o medallones gruesos de parrilla."
+      ],
+      "table": {
+        "caption": "Calibres de disco y peso de bola recomendado",
+        "headers": [
+          "Estilo",
+          "Disco final",
+          "Pasadas",
+          "Peso por bola"
+        ],
+        "rows": [
+          [
+            "Smash burger doble",
+            "4,5 – 4,8 mm",
+            "1 (o 8 + 4,8 mm)",
+            "70 – 90 g"
+          ],
+          [
+            "Plancha mediana",
+            "5 mm",
+            "1 pasada",
+            "120 – 150 g"
+          ],
+          [
+            "Parrilla gruesa",
+            "7 – 8 mm",
+            "1 pasada",
+            "180 – 220 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control-termico-y-amasado-cero",
+      "heading": "Temperatura bajo 2 °C y cero amasado posterior",
+      "level": 2,
+      "paragraphs": [
+        "Lleva los cubos de 2 cm, el sinfín, la cuchilla y el disco al congelador 25 minutos antes de moler hasta rozar los 0 °C. Recibe la carne molida sin apretarla: amasarla con las manos o salarla por dentro activa la miosina y compacta la burger.",
+        "Sala únicamente por fuera justo antes de sellar sobre una plancha firme como la Lodge LDP3."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-moler",
+      "heading": "Errores frecuentes que arruinan el molido",
+      "level": 2,
+      "paragraphs": [
+        "Triturar carne en procesador de alimentos con aspas rotatorias desgarra las fibras y calienta el sebo en segundos. Asimismo, apretar poco la tuerca frontal de la picadora impide que la cuchilla cizalle contra el disco, aplastando la carne por extrusión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo para dominar el molido casero",
+    "paragraphs": [
+      "Con una picadora de tornillo sin fin con discos de 4,8 y 8 mm como la Bosch ProPower MFW67440, un termómetro ThermoPro TP19H para vigilar la cadena de frío y una plancha de hierro Lodge LDP3, consigues en casa hebras aireadas y costra crujiente imposibles de igualar con carne molida en bandeja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor moler la carne una o dos veces para hamburguesas?",
+      "answer": "Una sola vez en disco mediano de 4,5 a 5 mm suele dar mejor jugosidad y textura suelta. Solo conviene moler dos veces en formato progresivo (8 mm y luego 4,5 mm en frío) al mezclar varios cortes."
+    },
+    {
+      "question": "¿Qué disco se usa para smash burgers?",
+      "answer": "Entre 4,5 mm y 5 mm. Permite que las hebras se aplasten con bordes de encaje crujientes sin desarmarse al voltear con espátula."
+    },
+    {
+      "question": "¿Conviene pedir en carnicería dos pasadas por disco fino?",
+      "answer": "No. Dos pasadas por disco de 3 mm calientan la grasa y liberan demasiada proteína ligante, dejando la hamburguesa dura y compacta."
+    },
+    {
+      "question": "¿Se puede usar procesador de alimentos en lugar de picadora?",
+      "answer": "Solo como emergencia con pulsos muy cortos sobre carne semicongelada, pero siempre da menor uniformidad y más empastado que una picadora de tornillo sin fin."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 384,
+  "slug": "receta-salsa-queso-cheddar-liquida-real",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Salsa de Queso Cheddar Real que Nunca se Corta",
+  "metaDescription": "Prepara receta salsa de queso cheddar liquida con pesos en gramos y técnica paso a paso: Dos métodos: roux sedoso y citrato de sodio para bañar papas y burgers. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta salsa de queso cheddar liquida",
+  "secondaryKeywords": [
+    "como hacer salsa de queso cheddar liquida",
+    "receta salsa de queso cheddar liquida casera",
+    "receta salsa de queso cheddar liquida paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta salsa de queso cheddar liquida: Dos métodos: roux sedoso y citrato de sodio para bañar papas y burgers",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 8,
+    "cookMinutes": 10,
+    "servings": 6,
+    "difficulty": "Media",
+    "ingredients": [
+      "250 g de queso Cheddar maduro o rojo en bloque recién rallado (sin antiapelmazantes)",
+      "240 g de leche evaporada o entera (para roux) o 200 g de leche/cerveza (para citrato)",
+      "20 g de mantequilla sin sal (solo método roux)",
+      "18 g de harina de trigo sin preparar (solo método roux)",
+      "8 g de citrato de sodio alimentario (solo método modernista)",
+      "4 g de mostaza Dijon o 5 g de pasta de ají amarillo",
+      "2 g de sal fina y 1 g de pimienta blanca"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta salsa de queso cheddar liquida que nunca se corte, ralla 250 g de Cheddar en bloque sin almidones añadidos y fúndelo entre 65 °C y 72 °C usando un roux suave con leche evaporada (20 g mantequilla, 18 g harina, 240 g leche) o 8 g de citrato de sodio disueltos en 200 g de líquido caliente.",
+  "comparisonTable": {
+    "caption": "Comparativa de los dos métodos para salsa de queso Cheddar líquida real",
+    "headers": [
+      "Criterio",
+      "Método 1: Roux + leche evaporada",
+      "Método 2: Citrato de sodio"
+    ],
+    "rows": [
+      [
+        "Base",
+        "20 g mantequilla, 18 g harina, 240 g leche",
+        "200 g leche o cerveza, 8 g citrato de sodio"
+      ],
+      [
+        "Rango térmico",
+        "68 °C – 74 °C sin hervir",
+        "65 °C – 72 °C estable"
+      ],
+      [
+        "Perfil de sabor",
+        "Cremoso y ligeramente lácteo",
+        "100 % sabor puro a Cheddar intenso"
+      ],
+      [
+        "Recalentado",
+        "Pide 15 g de leche al entibiar",
+        "Vuelve a fluidez exacta al calentar"
+      ],
+      [
+        "Uso ideal",
+        "Bañar smash burgers y sándwiches",
+        "Papas cargadas, nachos y barras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Control anticorte",
+      "bestFor": "Mantener el fundido entre 65 °C y 72 °C para que el Cheddar no se separe",
+      "priceRange": "€18 – €26 / $16 – $22",
+      "keySpecs": [
+        "Lectura en 3 a 4 segundos de -50 °C a 300 °C",
+        "Cuerpo resistente al agua IP65",
+        "Pantalla retroiluminada con rotación automática"
+      ],
+      "pros": [
+        "Evita cruzar los 75 °C que rompen las proteínas del Cheddar maduro",
+        "Permite recalentar sobrantes sin hervir ni granular la crema",
+        "Mide también discos smash a 65 °C internos"
+      ],
+      "cons": [
+        "No queda fijo dentro de la olla con alarma",
+        "Requiere limpiar la sonda entre queso y carne"
+      ],
+      "analysis": "El motivo principal por el que una salsa de queso Cheddar casera se vuelve arenosa o suelta grasa amarilla es el exceso de temperatura. Cuando el Cheddar maduro rebasa los 75 °C – 80 °C, la caseína se contrae y expulsa agua y aceite. Comprobar la temperatura de la base líquida con el ThermoPro TP19H antes de incorporar el queso rallado garantiza trabajar dentro de la ventana segura de 65 °C a 72 °C, consiguiendo un brillo de espejo uniforme tanto en el método clásico de roux como con citrato de sodio.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-corta-el-cheddar",
+      "heading": "Por qué se corta o queda granulosa la salsa de queso Cheddar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos intentos de preparar una receta salsa de queso cheddar liquida terminan en una pasta espesa rodeada de aceite separado por dos causas concretas: comprar queso ya rallado en bolsa y hervir la mezcla.",
+        "El queso rallado industrial lleva celulosa o fécula para evitar grumos en el paquete, lo que bloquea un fundido liso. Además, cuanto más maduro es el Cheddar, menos agua conserva y más fácil se rompe si pasa de 75 °C."
+      ],
+      "bullets": [
+        "Compra bloque entero de Cheddar rojo o blanco y rállalo justo antes de cocinar.",
+        "Prefiere leche evaporada en el método clásico: sus proteínas estabilizan la emulsión.",
+        "Retira la olla del fuego antes de añadir el queso y controla con el ThermoPro TP19H."
+      ]
+    },
+    {
+      "id": "metodo-1-roux-sedoso",
+      "heading": "Método 1 paso a paso: Roux sedoso con leche evaporada",
+      "level": 2,
+      "paragraphs": [
+        "Este camino tradicional no exige ingredientes especiales y entrega una salsa brillante ideal para cubrir hamburguesas prensadas con la Cuisinart CSBP-100.",
+        "Derrite 20 g de mantequilla a fuego medio-bajo, suma 18 g de harina y remueve 90 segundos sin dorar. Vierte poco a poco los 240 g de leche evaporada o entera tibia batiendo con varilla hasta espesar ligeramente."
+      ],
+      "bullets": [
+        "Paso 1: Apaga el fuego y deja bajar la base hasta 72 °C.",
+        "Paso 2: Agrega los 250 g de Cheddar rallado en tres tandas removiendo hasta fundir.",
+        "Paso 3: Condimenta con 4 g de mostaza Dijon, sal al gusto y pimienta blanca.",
+        "Paso 4: Ajusta fluidez añadiendo 15 g a 25 g de leche tibia si hace falta."
+      ],
+      "callout": {
+        "label": "Umbral crítico de fundido",
+        "text": "Jamás hiervas la salsa tras sumar el queso. Entre 65 °C y 72 °C funde sedoso sin romper su estructura."
+      }
+    },
+    {
+      "id": "metodo-2-citrato-de-sodio",
+      "heading": "Método 2 paso a paso: Citrato de sodio estilo burger bar",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas cómo hacer salsa de queso cheddar liquida con sabor puro a queso sin harina, el citrato de sodio (sal derivada del ácido cítrico) emulsiona queso curado con solo leche o cerveza.",
+        "Calienta 200 g de leche entera o cerveza Pilsner a 75 °C y disuelve 8 g de citrato de sodio batiendo 20 segundos. Baja a llama mínima."
+      ],
+      "bullets": [
+        "Paso 1: Disuelve por completo los 8 g de citrato en el líquido caliente.",
+        "Paso 2: Incorpora los 250 g de Cheddar rallado y tritura 15 segundos con batidora de inmersión.",
+        "Paso 3: Sirve de inmediato entre 60 °C y 68 °C sobre carne o papas."
+      ]
+    },
+    {
+      "id": "como-servir-y-recalentar",
+      "heading": "Cómo bañar burgers, papas y recalentar sobrantes sin cortes",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta salsa de queso cheddar liquida casera rinde unos 480 g, suficiente para 6 smash burgers bañadas o 4 raciones generosas de papas fritas amarillas o huayro.",
+        "Para recalentar sobrantes guardados en frío (hasta 4 días a 4 °C), hazlo a baño María o fuego mínimo con 15 g de leche removiendo hasta llegar a 65 °C en el ThermoPro TP19H."
+      ]
+    },
+    {
+      "id": "toque-peruano-en-salsa-cheddar",
+      "heading": "Toques peruanos y soporte crujiente en plancha",
+      "level": 2,
+      "paragraphs": [
+        "Sustituye la mostaza por 8 g de pasta de ají amarillo licuado para dar un matiz dorado vibrante que combina de maravilla con tocino o chorizo huachano.",
+        "Sella tus discos 80/20 en la sartén Lodge L10SK3 a 225 °C para tener costra firme que no se ablande bajo el baño de queso caliente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para salsa de Cheddar y burgers",
+    "paragraphs": [
+      "El termómetro ThermoPro TP19H marca la diferencia entre una emulsión brillante a 70 °C y un queso cortado a 82 °C.",
+      "Mientras tanto, la sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100 producen hamburguesas con bordes crujientes listos para recibir este queso líquido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde se compra el citrato de sodio y es seguro?",
+      "answer": "Es el aditivo E331 derivado de cítricos usado para fundir quesos comerciales. Se consigue en tiendas de cocina moderna, repostería o internet."
+    },
+    {
+      "question": "¿Puedo usar queso americano en vez de citrato de sodio?",
+      "answer": "Sí: mezclar 60 g de queso cheddar americano en láminas con 190 g de Cheddar maduro aporta sales fundentes que estabilizan la salsa con solo leche tibia."
+    },
+    {
+      "question": "¿Por qué no sirve el queso Cheddar ya rallado en bolsa?",
+      "answer": "Contiene celulosa o almidón antiapelmazante que impide un fundido homogéneo y deja sensación terrosa."
+    },
+    {
+      "question": "¿Cuánto dura esta salsa de queso Cheddar en la refrigeradora?",
+      "answer": "Hasta 4 días en recipiente hermético entre 2 °C y 4 °C. Recalienta despacio a 65 °C con una cucharada de leche."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

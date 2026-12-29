@@ -1,0 +1,202 @@
+{
+  "id": 288,
+  "slug": "tiempos-hamburguesas-air-fryer-congeladas-caseras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Tabla de Tiempos para Hamburguesas Caseras y Congeladas en Air Fryer",
+  "metaDescription": "Guía técnica completa sobre tiempo hamburguesas en freidora de aire: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "tiempo hamburguesas en freidora de aire",
+  "secondaryKeywords": [
+    "tiempo hamburguesas en freidora de aire guia",
+    "tiempo hamburguesas en freidora de aire peru",
+    "tiempo hamburguesas en freidora de aire consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo tiempo hamburguesas en freidora de aire con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tiempo para hamburguesas en freidora de aire a 190 °C o 200 °C depende del grosor y de si parten frescas o congeladas: una casera fresca de 150 g tarda entre 10 y 12 minutos volteándola a la mitad, mientras que una hamburguesa congelada comercial de 100 g necesita de 11 a 14 minutos a 195 °C hasta alcanzar 71 °C en el centro sin perder jugosidad.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de tiempos y temperaturas para hamburguesas en freidora de aire (precalentada 3 min)",
+    "headers": [
+      "Tipo de hamburguesa y peso",
+      "Temperatura recomendada",
+      "Tiempo total y volteo",
+      "Temperatura interna objetivo"
+    ],
+    "rows": [
+      [
+        "Casera fresca delgada (100 g / 1,2 cm)",
+        "200 °C",
+        "8 – 9 min (voltear al min 5)",
+        "71 °C (bien cocida jugosa)"
+      ],
+      [
+        "Casera fresca gruesa (150 – 170 g / 2 cm)",
+        "190 °C",
+        "11 – 13 min (voltear al min 6)",
+        "68 °C – 71 °C"
+      ],
+      [
+        "Congelada comercial delgada (85 – 100 g)",
+        "195 °C",
+        "11 – 13 min (voltear al min 6)",
+        "71 °C – 74 °C"
+      ],
+      [
+        "Congelada artesanal gruesa (150 g)",
+        "185 °C",
+        "14 – 16 min (voltear al min 8)",
+        "71 °C"
+      ],
+      [
+        "Hamburguesa de pollo molido (120 g)",
+        "190 °C",
+        "12 – 14 min (voltear al min 7)",
+        "74 °C obligatorios"
+      ],
+      [
+        "Vegana / lentejas o soya (110 g)",
+        "185 °C",
+        "9 – 11 min (rociar aceite, min 5)",
+        "70 °C (exterior crocante)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Precisión térmica",
+      "bestFor": "Verificar los 71 °C exactos en freidora de aire sin cortar el medallón ni resecarlo",
+      "category": "Termómetro de cocina",
+      "materialSpec": "Sonda de acero inoxidable con cuerpo impermeable IP65",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura ultrarrápida en 2 a 3 segundos con precisión de ±0,5 °C",
+        "Pantalla retroiluminada giratoria automática para zurdos y diestros",
+        "Sonda fina de punta escalonada que no fuga jugos al pinchar",
+        "Imán trasero y bloqueo de lectura para medir fuera de la cesta"
+      ],
+      "pros": [
+        "Evita sobrecocer la carne por miedo a dejarla cruda en el centro",
+        "Resistente al agua bajo el grifo para limpieza rápida entre tandas",
+        "Calibración confiable tanto para res como para pollo o cerdo"
+      ],
+      "cons": [
+        "No debe quedar dentro de la air fryer durante el ciclo cerrado",
+        "Usa pila AAA incluida que conviene revisar cada año"
+      ],
+      "analysis": "El mayor problema de cocinar hamburguesas en freidora de aire es que cada marca mueve distinto caudal de aire caliente: una cesta compacta de 4 litros calienta mucho más rápido que una bandeja doble de 9 litros. Si confías únicamente en un minutero fijo de 14 minutos, un medallón 80/20 puede pasar de 68 °C jugosos a 82 °C secos e insípidos en menos de ciento veinte segundos. El termómetro ThermoPro TP19H elimina por completo las adivinanzas en dos o tres segundos de lectura real. Solo abres la cesta dos minutos antes de terminar el ciclo, insertas la sonda fina de lado hacia el núcleo geométrico del medallón y compruebas el registro exacto: 71 °C para carne molida comercial o 74 °C si cocinas pollo. Además, su cuerpo impermeable IP65 soporta lavados frecuentes bajo el grifo tras trabajar con grasa de res y su pantalla giratoria retroiluminada permite leer la cifra desde cualquier ángulo.",
+      "queryES": "ThermoPro TP19H termometro digital lectura instantanea",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-cocina-la-air-fryer-una-hamburguesa",
+      "heading": "Cómo afecta la convección forzada a la jugosidad y al dorado",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una plancha metálica que transfiere calor por contacto, la freidora de aire funciona como un horno de convección ultracompacto: el aire a 190–200 °C rodea todo el medallón y drena parte de la grasa hacia la rejilla.",
+        "Ese flujo entrega cocciones limpias pero menor reacción de Maillard que el hierro sólido; por eso conviene precalentar 3 minutos la cesta y no amontonar más de dos discos por tanda."
+      ],
+      "bullets": [
+        "Deja siempre 1,5 cm libres alrededor de cada disco para que circule el aire.",
+        "Usa un blend 80/20 molido en casa o de carnicería; el 90/10 se reseca rápido.",
+        "Si el medallón es ancho, presiona suavemente el centro con el pulgar antes de cocer."
+      ]
+    },
+    {
+      "id": "tiempos-hamburguesas-caseras-vs-congeladas",
+      "heading": "Caseras frescas vs. congeladas: ajustes exactos minuto a minuto",
+      "level": 2,
+      "paragraphs": [
+        "Las caseras frescas de 150 g responden mejor a 190 °C durante 11 a 13 minutos, volteando en el minuto 6; bajar a 160 °C hace que suden agua antes de dorar.",
+        "Para hamburguesas congeladas comerciales (85–100 g), llévalas directo del congelador a 195 °C por 11 a 13 minutos totales, volteando al minuto 6 cuando suelten la escarcha."
+      ],
+      "callout": {
+        "label": "Momento exacto del queso",
+        "text": "Apaga la freidora de aire cuando falte 1 minuto o al alcanzar los 70 °C internos, coloca la lonja de queso cheddar o edam y deja la cesta cerrada 60 segundos con el calor residual para evitar que el ventilador levante el queso."
+      }
+    },
+    {
+      "id": "tecnica-blend-y-control-de-merma",
+      "heading": "Elección del blend, prensado previo y control con termómetro",
+      "level": 2,
+      "paragraphs": [
+        "Moler 80% aguja y 20% pecho con una picadora como la Bosch ProPower MFW67440 deja hebras sueltas que retienen mejor la humedad que los discos prensados industriales.",
+        "Forma piezas de 11 cm de diámetro y confirma 71 °C en el centro con el ThermoPro TP19H antes de servir, dejando reposar 2 minutos sobre rejilla."
+      ],
+      "bullets": [
+        "Salpimienta justo al entrar a la cesta; salar con horas de antelación endurece la proteína.",
+        "Coloca papel pergamino perforado solo si no bloquea el flujo de aire bajo la carne.",
+        "Descarta o limpia la grasa acumulada en la cubeta entre tandas para evitar humo."
+      ]
+    },
+    {
+      "id": "air-fryer-vs-plancha-de-hierro",
+      "heading": "Air fryer o plancha de hierro fundido: cuándo usar cada una",
+      "level": 2,
+      "paragraphs": [
+        "La air fryer gana por rapidez, cero salpicaduras y comodidad para una o dos burgers entre semana o para dorar papas rústicas en paralelo.",
+        "Sin embargo, para smash burgers con borde de encaje real nada sustituye la conducción térmica de una plancha Lodge LDP3 a 240 °C; una gran táctica es reservar el hierro para la carne y la cesta para las papas."
+      ]
+    },
+    {
+      "id": "errores-comunes-en-freidora-de-aire",
+      "heading": "Cinco errores frecuentes que arruinan tus hamburguesas en air fryer",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es pegar los medallones borde con borde, atrapando vapor que cuece la carne en lugar de dorarla, o elegir carne 95/5 que se seca en pocos minutos.",
+        "Tampoco metas el pan desde el inicio ni dejes el queso con el ventilador encendido: tuesta el pan solo 60 segundos al final y funde el queso con la cesta apagada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios clave para clavar hamburguesas en casa",
+    "paragraphs": [
+      "Un termómetro de lectura rápida como el ThermoPro TP19H marca la frontera entre una burger jugosa a 71 °C y un disco seco pasado de cocción, especialmente al cambiar entre marcas congeladas y recetas caseras.",
+      "Si además te animas a dar el salto hacia smash burgers en sartén o moler tus propios cortes peruanos 80/20, combinar la plancha Lodge LDP3 con la picadora Bosch ProPower MFW67440 multiplica tus opciones sin depender de envases industriales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tarda una hamburguesa congelada en freidora de aire?",
+      "answer": "Una hamburguesa congelada estándar de 85 a 100 gramos tarda entre 11 y 13 minutos a 195 °C en freidora precalentada, volteándola en el minuto 6. Si es una pieza artesanal congelada de 150 gramos, sube el tiempo a 14–16 minutos a 185 °C hasta marcar 71 °C internos."
+    },
+    {
+      "question": "¿Hay que descongelar las hamburguesas antes de meterlas en la air fryer?",
+      "answer": "No es necesario para medallones delgados o comerciales; cocinarlas directo del congelador mantiene mejor su forma y evita que suelten agua antes de dorar. Solo añade 3 a 4 minutos al tiempo respecto a una pieza fresca del mismo peso."
+    },
+    {
+      "question": "¿A qué temperatura se hacen las hamburguesas caseras para que queden jugosas?",
+      "answer": "El rango óptimo es de 190 °C para discos gruesos de 150–170 gramos y de 200 °C para medallones finos de 100 gramos. Esa potencia sella rápido el exterior antes de secar el centro."
+    },
+    {
+      "question": "¿Se puede derretir el queso dentro de la freidora de aire?",
+      "answer": "Sí, pero debes hacerlo con la freidora apagada o en el último minuto con el ventilador detenido. Así el calor residual funde el cheddar o edam en 60 segundos sin que el flujo de aire lo vuele contra la resistencia."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

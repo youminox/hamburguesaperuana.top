@@ -1,0 +1,208 @@
+{
+  "id": 60,
+  "slug": "receta-pan-brioche-hamburguesa-tangzhong",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Pan Brioche para Hamburguesa Esponjoso (Método Tangzhong)",
+  "metaDescription": "Prepara receta pan brioche hamburguesa con pesos en gramos y técnica paso a paso: Fórmula panadera con roux japonés para un pan nube que no se rompe. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta pan brioche hamburguesa",
+  "secondaryKeywords": [
+    "como hacer pan brioche hamburguesa",
+    "receta pan brioche hamburguesa casera",
+    "receta pan brioche hamburguesa paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta pan brioche hamburguesa: Fórmula panadera con roux japonés para un pan nube que no se rompe",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 45,
+    "cookMinutes": 18,
+    "servings": 8,
+    "difficulty": "Media",
+    "pattyWeight": "8 piezas de 85 g cada panecillo",
+    "ingredients": [
+      "Tangzhong (roux): 25 g de harina panadera + 125 ml de leche entera",
+      "Masa principal: 360 g de harina panadera de fuerza (12 % – 13 % proteína)",
+      "65 ml de leche entera tibia (35 °C)",
+      "7 g de levadura seca instantánea (o 21 g de levadura fresca)",
+      "45 g de azúcar blanca granulada",
+      "8 g de sal fina marina",
+      "2 huevos medianos fríos (110 g en total) + 1 yema extra (18 g) para barnizar",
+      "60 g de mantequilla sin sal fría cortada en cubos pequeños",
+      "15 ml de leche para mezclar con la yema del barniz + ajonjolí opcional"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1225,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La receta pan brioche hamburguesa con método Tangzhong gelatiniza 25 g de harina en 125 ml de leche a 65 °C antes de integrarlo a 360 g de harina de fuerza, 2 huevos, 45 g de azúcar y 60 g de mantequilla. Este pre-cocido retiene humedad interna durante días, produciendo bollos de 85 g con miga algodonosa que soporta carnes jugosas y salsas sin quebrarse.",
+  "comparisonTable": {
+    "caption": "Fórmula panadera en porcentajes, pesos y temperaturas de control",
+    "headers": [
+      "Etapa técnica",
+      "Ingrediente / Pieza",
+      "Temperatura clave",
+      "Tiempo y punto exacto"
+    ],
+    "rows": [
+      [
+        "Roux Tangzhong",
+        "25 g harina + 125 ml leche",
+        "65 °C fuego medio-bajo",
+        "3 – 4 min batiendo hasta formar pasta brillante espesa"
+      ],
+      [
+        "Amasado e incorporación",
+        "Masa + 60 g mantequilla",
+        "24 °C – 26 °C en masa",
+        "12 – 15 min hasta lograr prueba de membrana elástica"
+      ],
+      [
+        "Primera fermentación",
+        "Bola de ~690 g tapada",
+        "26 °C – 28 °C ambiente",
+        "60 – 75 min hasta duplicar su volumen inicial"
+      ],
+      [
+        "Segunda fermentación",
+        "8 bollos boleaditos de 85 g",
+        "27 °C cubiertos sin corriente",
+        "45 – 55 min hasta que marquen lento al presionar"
+      ],
+      [
+        "Horneado y tostado",
+        "8 panes barnizados",
+        "190 °C horno / 170 °C sartén",
+        "16 – 18 min (92 °C internos) + 45 s tostado con mantequilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Impermeable de Lectura Instantánea",
+      "badge": "Precisión panadera",
+      "bestFor": "Clavar los 65 °C del Tangzhong y verificar los 92 °C internos del brioche horneado",
+      "category": "Termómetro de cocina digital",
+      "materialSpec": "Sonda de acero inoxidable ultrafina con pantalla giratoria retroiluminada",
+      "originSpec": "Diseño de grado culinario IP65",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos con precisión de ±0,5 °C",
+        "Rango completo de -50 °C a 300 °C para pan, roux y carnes",
+        "Imán trasero y cuerpo resistente al agua IP65"
+      ],
+      "pros": [
+        "Evita quemar o cortar el Tangzhong por exceso de calor",
+        "Confirma miga totalmente cocida sin secar el pan en el horno",
+        "Sirve después para medir 65 °C – 71 °C en tus smash burgers"
+      ],
+      "cons": [
+        "Requiere pila AAA incluida",
+        "No debe quedar dentro del horno durante la cocción"
+      ],
+      "analysis": "Dominar cómo hacer pan brioche hamburguesa con técnica japonesa depende casi por completo de la precisión térmica en dos momentos críticos: la gelatinización del almidón en el Tangzhong a 65 °C y el final del horneado a 92 °C internos. Si el roux sube por encima de los 75 °C pierde capacidad de retención de agua y se agruma; si sacas el brioche del horno antes de tiempo, la miga húmeda se colapsa al enfriarse. El ThermoPro TP19H ofrece lecturas en menos de tres segundos con una precisión de ±0,5 °C gracias a su sonda cónica fina de acero inoxidable, que perfora el lateral inferior del pan sin dejar agujero visible. Además, su pantalla retroiluminada con rotación automática facilita leer la temperatura tanto en hornilla con poca luz como junto a la puerta del horno, y su cuerpo impermeable IP65 se limpia bajo el grifo en segundos, convirtiéndolo en la misma herramienta fiable para medir 65 °C – 71 °C en tus smash burgers.",
+      "queryES": "ThermoPro TP19H termometro cocina digital lectura instantanea",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-metodo-tangzhong",
+      "heading": "Por qué el método Tangzhong transforma el pan brioche de hamburguesa",
+      "level": 2,
+      "paragraphs": [
+        "Un brioche común suele endurecerse rápido o romperse frente a yema líquida y salsas. Esta receta pan brioche hamburguesa pre-gelatiniza un 6,5 % de la harina cociéndola con leche a 65 °C.",
+        "Al hincharse el almidón antes del amasado, la red de gluten retiene mucha más humedad ligada, logrando bollos ligeros tipo nube que rebotan al tacto."
+      ],
+      "bullets": [
+        "Conserva ternura real hasta 72 horas en bolsa hermética.",
+        "Miga fina y elástica que aguanta mordidas jugosas sin deshacerse.",
+        "Se tuesta en mantequilla formando capa sellada dorada en 45 segundos."
+      ]
+    },
+    {
+      "id": "paso-1-preparacion-del-roux-japones",
+      "heading": "Paso 1: Preparación del Tangzhong a 65 °C exactos",
+      "level": 2,
+      "paragraphs": [
+        "Disuelve en frío 25 g de harina panadera en 125 ml de leche entera con varillas hasta eliminar grumos.",
+        "Cocina a fuego medio-bajo 3 a 4 minutos removiendo sin parar. Cuando deje surcos en el fondo y el ThermoPro TP19H marque 65 °C, retira, cubre a piel y deja enfriar a 25 °C."
+      ],
+      "callout": {
+        "label": "Regla de temperatura",
+        "text": "No añadas el Tangzhong caliente a la levadura; por encima de 42 °C debilita la fermentación."
+      }
+    },
+    {
+      "id": "paso-2-amasado-y-mantequilla-fria",
+      "heading": "Paso 2: Amasado en dos fases e incorporación de la mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 360 g de harina de fuerza, 45 g de azúcar, 8 g de sal, 7 g de levadura, 65 ml de leche tibia, 2 huevos fríos y el Tangzhong templado. Amasa 6 minutos hasta integrar.",
+        "Suma 60 g de mantequilla fría en cubos poco a poco amasando 8 a 10 minutos más hasta superar la prueba de membrana traslúcida sin rasgarse."
+      ]
+    },
+    {
+      "id": "paso-3-fermentacion-boleado-y-horneado",
+      "heading": "Paso 3: Fermentación, boleado con tensión y horneado hasta 92 °C",
+      "level": 2,
+      "paragraphs": [
+        "Fermenta tapado 60 a 75 minutos hasta doblar tamaño. Divide en 8 piezas de 85 g, boléalas con tensión y acomoda espaciadas en bandeja.",
+        "Tras un segundo levado de 45 a 55 minutos, pincela con yema y leche. Hornea a 190 °C por 16 a 18 minutos hasta medir 91 °C – 93 °C con el ThermoPro TP19H."
+      ]
+    },
+    {
+      "id": "paso-4-enfriado-y-tostado-para-smash",
+      "heading": "Paso 4: Enfriado completo y sellado con mantequilla para tus burgers",
+      "level": 2,
+      "paragraphs": [
+        "Enfría mínimo 45 minutos sobre rejilla antes de cortar con cuchillo de sierra para no apelmazar la miga.",
+        "Para servir tu smash burger aplastada con la Cuisinart CSBP-100, unta mantequilla y tuesta el pan 45 segundos en la Lodge L10SK3 a 170 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "El trío técnico para llevar tu brioche casero al nivel de hamburguesería",
+    "paragraphs": [
+      "Quien domina la receta pan brioche hamburguesa paso a paso descubre que el pan y el sellado trabajan juntos. El ThermoPro TP19H elimina las adivinanzas tanto al cocinar el Tangzhong a 65 °C como al sacar los bollos del horno a 92 °C internos.",
+      "Al momento del servicio, la sartén de hierro Lodge L10SK3 entrega el calor parejo ideal para tostar los panes en mantequilla y sellar carnes aplastadas con la prensa Cuisinart CSBP-100 sin empapar la base."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta receta pan brioche hamburguesa casera sin batidora eléctrica?",
+      "answer": "Sí. Tras mezclar los ingredientes iniciales, deja reposar la masa 15 minutos tapada (autólisis) para relajar el gluten; luego amasa a mano 6 minutos, incorpora la mantequilla de a pocos y trabaja mediante plegados sobre la mesada con descansos de 3 minutos."
+    },
+    {
+      "question": "¿Qué harina conviene usar para que los bollos suban altos y no se achiquen?",
+      "answer": "Elige harina panadera o de fuerza con un 12 % a 13 % de proteínas (aprox. 12 g de proteína cada 100 g en la tabla nutricional). Una harina floja de repostería no resiste el peso de la mantequilla y el huevo."
+    },
+    {
+      "question": "¿Cómo conservar o congelar los panes brioche después de hornear?",
+      "answer": "Guárdalos completamente fríos en bolsa hermética hasta 3 días a temperatura ambiente o congélalos hasta 2 meses. Descongela 30 minutos fuera del frío antes de tostarlos en mantequilla."
+    },
+    {
+      "question": "¿Por qué se arrugó mi pan brioche al salir del horno?",
+      "answer": "Suele ocurrir por sobrefermentación antes del horneado o por retirarlo del horno antes de llegar a 91 °C internos, cuando el almidón aún no ha fijado la estructura de la miga."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

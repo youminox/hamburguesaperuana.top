@@ -1,0 +1,246 @@
+{
+  "id": 283,
+  "slug": "receta-big-mac-casera-salsa-especial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Big Mac Casera con Tres Panes y Salsa Especial Auténtica",
+  "metaDescription": "Prepara receta big mac casera con pesos en gramos y técnica paso a paso: Montaje de tres pisos, cebolla picada rehidratada y salsa sin kétchup. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta big mac casera",
+  "secondaryKeywords": [
+    "como hacer big mac casera",
+    "receta big mac casera casera",
+    "receta big mac casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta big mac casera: Montaje de tres pisos, cebolla picada rehidratada y salsa sin kétchup",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "100 g totales (2 discos de 50 g) por hamburguesa",
+    "ingredients": [
+      "200 g de carne molida 80/20 en 4 bolas de 50 g",
+      "2 panes con ajonjolí + 1 pan extra para discos club centrales",
+      "60 g de lechuga iceberg en tiras muy finas",
+      "30 g de pepinillos agridulces en rodajas",
+      "12 g de cebolla blanca deshidratada hidratada en 30 ml de agua tibia",
+      "2 láminas (34 g) de queso americano cheddar procesado",
+      "90 g de mayonesa densa + 22 g de relish dulce escurrido",
+      "14 g de mostaza amarilla + 5 g de vinagre blanco + 2 g de pimentón dulce",
+      "1,5 g de ajo en polvo + 1,5 g de cebolla en polvo + 3 g de sal y pimienta"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de Big Mac casera auténtica necesitas dos discos finos de carne 80/20 de 50 g cada uno sellados a 230 °C, montaje de tres pisos con pan central tostado, cebolla picada rehidratada, lechuga iceberg fina, queso americano abajo y salsa especial sin kétchup a base de mayonesa, relish dulce, mostaza amarilla, vinagre blanco y pimentón.",
+  "comparisonTable": {
+    "caption": "Gramajes exactos, temperaturas y rol de cada componente por ración",
+    "headers": [
+      "Componente",
+      "Cantidad",
+      "Temperatura / técnica",
+      "Detalle de autenticidad"
+    ],
+    "rows": [
+      [
+        "Carne res 80/20",
+        "100 g (2 x 50 g)",
+        "230 °C en hierro fundido",
+        "Discos prensados de 10 cm en 10 s"
+      ],
+      [
+        "Salsa especial",
+        "40 g (20 g por piso)",
+        "Reposo 30 min en frío",
+        "Color dado por pimentón, sin kétchup"
+      ],
+      [
+        "Pan tres pisos",
+        "Base + club + corona",
+        "170 °C tostado seco",
+        "Tostar ambas caras del pan central"
+      ],
+      [
+        "Cebolla picada",
+        "15 g rehidratada",
+        "15 min en agua tibia",
+        "Dulzor suave y mordida crujiente"
+      ],
+      [
+        "Queso americano",
+        "1 lámina (17 g)",
+        "20 s calor residual",
+        "En la clásica va solo en piso inferior"
+      ],
+      [
+        "Lechuga y pepinillo",
+        "30 g + 3 rodajas",
+        "Bien fría y seca",
+        "Hebras cortas de lechuga iceberg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 30,5 cm",
+      "badge": "Sellado en 60 s",
+      "bestFor": "Prensar dos discos de 50 g a alta temperatura y tostar los tres panes",
+      "priceRange": "38 € – 52 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro útil de 30,5 cm con base plana amplia de 26 cm",
+        "Hierro fundido grueso precurado con aceite vegetal natural",
+        "Apta para cocina a gas, inducción, vitrocerámica y horno"
+      ],
+      "pros": [
+        "Alcanza 235 °C estables para dorar discos finos en menos de un minuto",
+        "Retiene el calor al aplastar la carne fría recién sacada de nevera",
+        "Resiste raspado con espátula metálica para recuperar toda la costra"
+      ],
+      "cons": [
+        "Pesa 3,6 kg; requiere buen agarre al moverla",
+        "Paredes altas que piden prensa compacta de 16 cm"
+      ],
+      "analysis": "Los medallones de una Big Mac pesan apenas 50 gramos, por lo que pierden temperatura y se resecan rápido en sartenes delgadas antiadherentes. La Lodge L10SK3 almacena energía térmica suficiente para dorar dos bolas prensadas al instante, formando costra fina antes de que pase un minuto. Además, sus 30,5 cm ofrecen espacio cómodo para tostar la base, el pan club central y la corona antes de sellar la carne.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El mito del kétchup: fórmula real de la salsa especial",
+      "paragraphs": [
+        "Muchas versiones caseras fallan al añadir kétchup. La salsa auténtica no lleva tomate; obtiene su color asalmonado del pimentón dulce unido a mayonesa densa, relish de pepinillos dulces, mostaza amarilla y vinagre blanco.",
+        "Mezcla 90 g de mayonesa con 22 g de relish escurrido, 14 g de mostaza amarilla, 5 g de vinagre blanco, 2 g de pimentón dulce, 1,5 g de ajo en polvo y 1,5 g de cebolla en polvo. Refrigera 30 minutos."
+      ],
+      "bullets": [
+        "Elige mayonesa neutra espesa; evita recetas muy alimonadas que cambian el perfil.",
+        "Si no hallas relish en Perú, pica pepinillos dulces a 2 mm y agrega 4 g de azúcar blanca."
+      ],
+      "callout": {
+        "label": "Tip de sabor",
+        "text": "Preparar la salsa dos horas antes hidrata las especias secas y redondea la acidez del vinagre."
+      }
+    },
+    {
+      "heading": "Cebolla rehidratada y pan club central sin humedad",
+      "paragraphs": [
+        "El aroma clásico viene de la cebolla blanca picada rehidratada. Hidrata 12 g de cebolla seca en escamas finas dentro de 30 ml de agua tibia durante 15 minutos y escurre bien. Como alternativa fresca, pica cebolla blanca en brunoise de 2 mm y enjuágala 30 segundos en agua helada.",
+        "Para el disco club intermedio, toma un pan extra con ajonjolí, rebana su base de 1,5 cm y recorta la corteza oscura inferior con cuchillo de sierra. Tuesta base, corona y ambas caras del disco central en la sartén seca por 40 segundos."
+      ],
+      "bullets": [
+        "Tostar las dos caras del pan central impide que la salsa especial lo deshaga.",
+        "Centrifuga o seca muy bien la lechuga iceberg antes de picarla en tiras cortas."
+      ]
+    },
+    {
+      "heading": "Sellado rápido de los discos de 50 g",
+      "paragraphs": [
+        "Forma cuatro bolas sueltas de 50 g con carne 80/20 (aguja y asado de tira). Precalienta la Lodge L10SK3 a 230 °C.",
+        "Coloca dos bolas, cubre con papel manteca y aplasta con la prensa Cuisinart CSBP-100 durante 10 s hasta lograr discos de 10 cm. Sazona, cocina 45 s, raspa, voltea y funde queso americano solo en dos discos por 20 s."
+      ],
+      "table": {
+        "headers": [
+          "Capa",
+          "Piso inferior",
+          "Piso superior",
+          "Tiempo"
+        ],
+        "rows": [
+          [
+            "Pan",
+            "Base tostada",
+            "Club tostado ambos lados",
+            "40 s previo"
+          ],
+          [
+            "Salsa y cebolla",
+            "20 g salsa + 7 g cebolla",
+            "20 g salsa + 8 g cebolla",
+            "10 s"
+          ],
+          [
+            "Vegetales",
+            "15 g lechuga fina",
+            "15 g lechuga + 3 pepinillos",
+            "10 s"
+          ],
+          [
+            "Carne y queso",
+            "Disco 50 g + 1 queso",
+            "Disco 50 g + corona",
+            "10 s"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Montaje exacto en tres pisos sin derrames",
+      "paragraphs": [
+        "Trabaja en cadena para conservar el calor. Sobre la base unta 20 g de salsa especial, espolvorea la mitad de cebolla hidratada, añade 15 g de lechuga picada y apoya el medallón con su lámina de queso fundido.",
+        "Coloca el pan club central, repite 20 g de salsa, el resto de cebolla, 15 g de lechuga y tres rodajas de pepinillo. Termina con el segundo medallón caliente y cierra con la tapa de ajonjolí."
+      ],
+      "callout": {
+        "label": "Control térmico",
+        "text": "Si adaptas discos más gruesos de 75 g, comprueba con el ThermoPro TP19H que superen los 68 °C sin pasarse de 74 °C."
+      }
+    },
+    {
+      "heading": "Errores comunes y cómo evitarlos",
+      "paragraphs": [
+        "El error más frecuente es usar discos de 120 g en una hamburguesa de tres panes: queda demasiado alta para morder. Respeta los 45–50 g compensados con costra dorada.",
+        "Tampoco sustituyas la lechuga iceberg por hojas blandas ni uses quesos duros sin fundente."
+      ],
+      "bullets": [
+        "Envuelve la hamburguesa terminada 1 minuto en papel manteca para integrar calor y suavidad.",
+        "Sirve de inmediato antes de que la lechuga pierda frescura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para clavar esta receta en casa",
+    "paragraphs": [
+      "Reproducir discos finos de 50 gramos requiere retención térmica alta y prensado plano. Una sartén Lodge L10SK3 sostiene el calor sin hervir la carne, mientras el kit Cuisinart CSBP-100 aplasta y raspa la costra sin romper discos delgados.",
+      "Apóyate en un termómetro rápido como el ThermoPro TP19H cuando pruebes tandas de mayor grosor para estandarizar tus tiempos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué la salsa de Big Mac casera no lleva kétchup?",
+      "answer": "La fórmula original usa mayonesa, relish dulce, mostaza amarilla, vinagre blanco, ajo, cebolla en polvo y pimentón dulce. El pimentón da el color rosado cálido sin el dulzor marcado del tomate."
+    },
+    {
+      "question": "¿Cómo consigo el pan del medio si compro panes normales?",
+      "answer": "Usa la base de un pan adicional: recorta con cuchillo de sierra la corteza marrón inferior para dejar un disco blanco parejo de 1,5 cm y tuéstalo por ambas caras."
+    },
+    {
+      "question": "¿Qué corte peruano funciona mejor para discos de 50 gramos?",
+      "answer": "Pide 70% aguja o paleta y 30% asado de tira molidos una sola vez. Esa proporción 80/20 forma costra crocante en segundos sin secarse."
+    },
+    {
+      "question": "¿Puedo preparar la salsa y la cebolla con anticipación?",
+      "answer": "Sí, la salsa mejora tras 2 a 24 horas en refrigerador en frasco cerrado y la cebolla hidratada dura escurrida hasta 48 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

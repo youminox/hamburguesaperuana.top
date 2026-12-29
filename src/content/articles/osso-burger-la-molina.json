@@ -1,0 +1,208 @@
+{
+  "id": 165,
+  "slug": "osso-burger-la-molina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Osso Carnicería & Burgers La Molina: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Osso Carnicería & Burgers La Molina en La Molina, Lima: prueba su Osso Bacon Cheddar artesanal, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "osso carnicería & burgers la molina carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas la molina, lima",
+    "osso carnicería & burgers la molina mejores hamburguesas",
+    "como llegar osso carnicería & burgers la molina"
+  ],
+  "searchIntentSummary": "Guía verificada de Osso Carnicería & Burgers La Molina (La Molina, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Osso Bacon Cheddar artesanal en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Osso Carnicería & Burgers",
+    "city": "Lima",
+    "district": "La Molina",
+    "address": "Calle Tahití 175, La Molina, Lima (sede matriz histórica; operaciones vigentes en San Isidro y barras Osso Burger)",
+    "lat": -12.0837,
+    "lng": -76.9248,
+    "priceRange": "S/ 28 – S/ 65",
+    "signatureBurger": "Osso Bacon Cheddar",
+    "styleTag": "Carnicería Dry-Aged & Burger Artesanal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Osso Carnicería & Burgers nació en Calle Tahití 175, La Molina, Lima, convirtiéndose en templo limeño de carnes maduradas dry-aged y hamburguesas artesanales como su famosa Osso Bacon Cheddar y sus sliders clásicos (S/ 45.00). Dado que la sede original de La Molina ha registrado cierres y cambios operativos, conviene confirmar disponibilidad o visitar su sede principal en San Isidro (Av. Santo Toribio 173) y barras Osso Burger.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) del universo Osso y guarniciones",
+    "headers": [
+      "Plato / Hamburguesa",
+      "Ingredientes principales",
+      "Formato",
+      "Precio ref. (S/)"
+    ],
+    "rows": [
+      [
+        "Osso Bacon Cheddar",
+        "Blend madurado, tocino ahumado artesanal, cheddar y salsa Osso",
+        "Burger / barra rápida",
+        "S/ 32.00 – S/ 42.00"
+      ],
+      [
+        "Sliders Clásicos Osso",
+        "Carne Angus madurada, Gruyère, tocino y salsa animal",
+        "Entrada trío en restaurante",
+        "S/ 45.00"
+      ],
+      [
+        "Osso Burger Doble",
+        "Doble disco de res, doble cheddar y pepinillos",
+        "Formato fast-casual",
+        "S/ 36.00 – S/ 48.00"
+      ],
+      [
+        "Papas fritas amarillas",
+        "Papa amarilla peruana crocante",
+        "Guarnición compartida",
+        "S/ 23.00"
+      ],
+      [
+        "Papas trufadas Masdam",
+        "Papas amarillas con queso Masdam y aceite de trufa",
+        "Guarnición signature",
+        "S/ 28.00"
+      ],
+      [
+        "Morcilla a la parrilla",
+        "Charcutería artesanal de casa",
+        "Entrada",
+        "S/ 28.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido (42,5 × 24 cm)",
+      "badge": "Sellado en casa",
+      "bestFor": "Sellar medallones de carnicería mientras doras tocino y panes",
+      "priceRange": "48 € – 65 € / $39 – $52",
+      "keySpecs": [
+        "Cara lisa para costra continua y cara acanalada de parrilla",
+        "Medidas de 42,5 × 24,1 cm sobre dos hornillas y 4,25 kg de masa"
+      ],
+      "pros": [
+        "Permite dorar tocino artesanal a un lado y sellar la carne al otro",
+        "Mantiene calor constante con discos gruesos fríos"
+      ],
+      "cons": [
+        "Tarda unos 8 minutos en precalentar por su peso"
+      ],
+      "analysis": "Para imitar la mordida cárnica de Osso hace falta inercia térmica real. La Lodge LDP3 abarca dos quemadores y sella hamburguesas de 170 g a 230 °C con costra pareja mientras tuestas el pan brioche en la grasa del tocino.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary M18290 Hell's Handle Espátula Profesional",
+      "badge": "Manipulación precisa",
+      "bestFor": "Levantar hamburguesas gruesas con doble queso sin doblar la pala",
+      "priceRange": "28 € – 38 € / $22 – $30",
+      "keySpecs": [
+        "Hoja cuadrada de 15 × 12,7 cm en acero japonés",
+        "Mango térmico resistente hasta 232 °C con certificación NSF"
+      ],
+      "pros": [
+        "Rigidez absoluta en discos de 180 g con tocino",
+        "Despega la costra Maillard al primer empuje"
+      ],
+      "cons": [
+        "Incompatible con sartenes de teflón"
+      ],
+      "analysis": "Frente a palas domésticas flexibles que ceden bajo medallones cargados de cheddar y tocino grueso, la Mercer M18290 aporta control total sobre hierro fundido.",
+      "queryES": "Mercer Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Historia y estado actual de Osso en La Molina y sus sedes en Lima",
+      "paragraphs": [
+        "Osso Carnicería & Burgers marcó un antes y un después desde Calle Tahití 175, La Molina, donde Renzo Garibaldi unió carnicería dry-aged y mesas ocultas para tratar la hamburguesa con rigor de parrilla de autor.",
+        "Ten presente al planificar tu ruta que el local original de Calle Tahití 175 figura cerrado permanentemente en directorios recientes; actualmente la experiencia principal opera en San Isidro (Av. Santo Toribio 173) junto a módulos Osso Burger en puntos como Real Plaza Salaverry."
+      ],
+      "bullets": [
+        "Origen histórico: Calle Tahití 175, La Molina Vieja.",
+        "Sede principal vigente: Av. Santo Toribio 173, San Isidro.",
+        "Formato ágil Osso Burger: barras urbanas desde S/ 28.00 – S/ 48.00."
+      ]
+    },
+    {
+      "heading": "Qué pedir: Osso Bacon Cheddar y sliders con queso Gruyère",
+      "paragraphs": [
+        "A diferencia de las smash ultradelgadas, el sello Osso prioriza discos gruesos con recortes de carne madurada (pecho, asado de tira y lomo) que aportan sabor profundo a nuez y mantequilla.",
+        "Su emblema es la Osso Bacon Cheddar artesanal, con tocino ahumado grueso curado en casa y cheddar envolvente; en el restaurante completo brillan también los Sliders Clásicos (S/ 45.00) con Gruyère y las papas amarillas trufadas con queso Masdam (S/ 28.00)."
+      ]
+    },
+    {
+      "heading": "Ubicación, acceso y ticket medio en soles",
+      "paragraphs": [
+        "La dirección de Calle Tahití 175 se ubica en La Molina Vieja cerca del Óvalo La Fontana; para visitar el restaurante principal en San Isidro el acceso más directo parte desde Av. Javier Prado Oeste o Vía Expresa. En barras Osso Burger gastas entre S/ 35.00 y S/ 55.00, mientras una comida completa con entradas en San Isidro oscila entre S/ 85.00 y S/ 140.00."
+      ],
+      "callout": {
+        "label": "Tip antes de ir",
+        "text": "Verifica horarios vigentes y disponibilidad en los canales oficiales de Osso antes de desplazarte a La Molina, pues su carta principal se concentra hoy en San Isidro."
+      }
+    },
+    {
+      "heading": "Cómo replicar la Osso Bacon Cheddar artesanal en casa",
+      "paragraphs": [
+        "Pide molido grueso único (6–8 mm) con 50 % asado de tira, 30 % pecho y 20 % tapa o bife ancho con grasa amarilla —y añade un 25 % de recortes madurados si los consigues—. Forma discos sueltos de 170 g usando el aro Cuisinart CSBP-100 sin comprimir demasiado.",
+        "En una plancha Lodge LDP3 a 230 °C dora primero el tocino artesanal y tuesta el pan brioche en parte de su grasa. Sella los discos 3 minutos por lado hasta 60–63 °C internos, funde cheddar maduro bajo tapa y remata con mayonesa, pepinillos picados y mostaza Dijon."
+      ],
+      "bullets": [
+        "Proporción 80/20 de molido grueso único.",
+        "Término medio (60–63 °C) para lucir la jugosidad del blend."
+      ]
+    },
+    {
+      "heading": "Osso frente a las hamburgueserías smash de Miraflores",
+      "paragraphs": [
+        "Mientras propuestas como Burger Boy o Blast apuestan por bordes crujientes rápidos y salsas urbanas, Osso traslada el ADN de carnicería artesanal y brasa al sándwich, siendo ideal cuando buscas sabor cárnico puro y papas amarillas peruanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para recrear el estilo carnicería",
+    "paragraphs": [
+      "Una plancha reversible Lodge LDP3 aporta el calor estable necesario para dorar tocino y hamburguesas de 170 g a la vez, apoyada por una espátula rígida Mercer M18290 y el molde Cuisinart CSBP-100 para discos uniformes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sigue atendiendo Osso en Calle Tahití 175, La Molina?",
+      "answer": "Registros locales recientes señalan el cierre de la sede original de La Molina. La actividad principal continúa en Av. Santo Toribio 173 (San Isidro) y módulos Osso Burger como Real Plaza Salaverry."
+    },
+    {
+      "question": "¿Cuánto cuesta una hamburguesa en Osso?",
+      "answer": "Entre S/ 32.00 y S/ 48.00 según formato y si es slider o burger doble, subiendo a S/ 50.00–S/ 80.00 con papas amarillas o trufadas y bebida."
+    },
+    {
+      "question": "¿Qué cortes peruanos replican mejor su blend?",
+      "answer": "Mitad asado de tira con grasa infiltrada y mitad pecho o aguja molidos una sola vez con disco grueso."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

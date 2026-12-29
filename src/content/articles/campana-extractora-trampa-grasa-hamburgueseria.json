@@ -1,0 +1,233 @@
+{
+  "id": 177,
+  "slug": "campana-extractora-trampa-grasa-hamburgueseria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Campana Extractora y Trampa de Grasa para Local de Hamburguesas",
+  "metaDescription": "Guía técnica completa sobre campana extractora y trampa de grasa cocina hamburguesas: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "campana extractora y trampa de grasa cocina hamburguesas",
+  "secondaryKeywords": [
+    "campana extractora y trampa de grasa cocina hamburguesas guia",
+    "campana extractora y trampa de grasa cocina hamburguesas peru",
+    "campana extractora y trampa de grasa cocina hamburguesas consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo campana extractora y trampa de grasa cocina hamburguesas con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1268,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una cocina de hamburguesas comercial necesitas una campana extractora de acero inoxidable AISI 304 con filtros inerciales tipo baffle, velocidad de captura de 0,40 a 0,50 m/s y caudal entre 2,200 y 3,800 m³/h según el ancho de plancha y freidora. Además, la normativa peruana exige una trampa de grasa de 40 a 90 litros conectada al lavadero antes del desagüe general.",
+  "comparisonTable": {
+    "caption": "Dimensionamiento técnico de campana y trampa de grasa por formato de cocina",
+    "headers": [
+      "Formato de cocina",
+      "Línea caliente",
+      "Caudal de extracción",
+      "Trampa de grasa"
+    ],
+    "rows": [
+      [
+        "Cocina casera / pruebas",
+        "Sartén hierro o plancha 50 cm",
+        "650 – 900 m³/h",
+        "Filtro malla + bidón decantador"
+      ],
+      [
+        "Dark kitchen 1 planchero",
+        "Plancha 90 cm + freidora 15 L",
+        "2,200 – 2,800 m³/h",
+        "40 – 60 litros (10 – 15 GPM)"
+      ],
+      [
+        "Local salón 25–40 mesas",
+        "Plancha 120 cm + 2 freidoras",
+        "3,500 – 4,800 m³/h",
+        "75 – 120 litros (20 – 30 GPM)"
+      ],
+      [
+        "Food truck o módulo",
+        "Plancha 75 cm + 1 freidora",
+        "1,800 – 2,400 m³/h",
+        "30 – 45 litros sellada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Impermeable de Lectura Instantánea",
+      "badge": "Control de humo y punto",
+      "bestFor": "Cocineros y dark kitchens que miden temperatura interna y de fritura sin quemar grasa en exceso",
+      "category": "Termómetro digital instantáneo",
+      "materialSpec": "Sonda de acero inoxidable con cuerpo sellado IP65",
+      "originSpec": "Marca ThermoPro",
+      "priceRange": "18 € – 26 € / $16 – $25",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos con precisión de ±0,5 °C",
+        "Pantalla retroiluminada giratoria e imán trasero",
+        "Cuerpo impermeable IP65 lavable bajo el grifo"
+      ],
+      "pros": [
+        "Evita sobrecocinar carnes y reduce el aerosol graso en la campana",
+        "Controla el aceite de fritura entre 175 °C y 190 °C sin humear",
+        "Resiste vapor constante en línea caliente"
+      ],
+      "cons": [
+        "No mide temperatura superficial de plancha",
+        "Usa pila AAA reemplazable"
+      ],
+      "analysis": "Controlar la temperatura en plancha y freidora reduce la carga de humo aceitoso que satura los filtros de tu campana. El ThermoPro TP19H ofrece lectura en dos o tres segundos para retirar carnes a 68 °C y verificar que el aceite no pase de 195 °C, evitando humo acre. Su cuerpo IP65 soporta salpicaduras constantes.",
+      "queryES": "ThermoPro TP19H termometro cocina lectura instantanea",
+      "queryUS": "ThermoPro TP19H waterproof meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-campana-extractora",
+      "heading": "Cómo calcular el caudal real de tu campana para smash burgers",
+      "level": 2,
+      "paragraphs": [
+        "Las smash burgers generan una nube densa de vapor y sebo porque aplastan carne con 20 % a 25 % de grasa sobre acero a 230 °C. Una campana doméstica de 400 m³/h colapsa rápido; en cocina comercial se multiplica el área abierta de la campana por una velocidad de captura de 0,40 a 0,50 m/s.",
+        "Una campana mural de 1,50 m por 0,90 m a 1,95 m del suelo requiere unos 2,400 m³/h efectivos tras descontar pérdidas por codos y ducto, sobresaliendo 15 cm por lado sobre la línea caliente."
+      ],
+      "bullets": [
+        "Material exigido: acero inoxidable AISI 304 o 430 satinado con uniones soldadas.",
+        "Filtros obligatorios: inerciales tipo baffle de acero a 45°, nunca malla fina inflamable.",
+        "Aire de reposición: inyecta entre 75 % y 85 % del caudal extraído para evitar humo estancado."
+      ],
+      "callout": {
+        "label": "Regla de Ducto",
+        "text": "Evita ductos flexibles corrugados y codos cerrados de 90°; instala plancha galvanizada o acero soldado con registros de limpieza cada 3 metros."
+      }
+    },
+    {
+      "id": "motores-y-ruido-urbano",
+      "heading": "Motor centrífugo, chimenea a cuatro vientos y control de olores",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del sistema es el extractor centrífugo tipo caracol con motor fuera del flujo graso o transmisión por poleas. Si colocas un ventilador axial económico dentro del ducto, la grasa caliente cubre los bobinados en pocas semanas y eleva el riesgo de incendio.",
+        "En distritos limeños como Miraflores, Surco, San Isidro o Lince, las ordenanzas exigen elevar el ducto por encima de la azotea vecina más alta con sombrero chino y, en edificios cerrados, añadir caja de carbón activado o lavador de gases para neutralizar olores."
+      ],
+      "bullets": [
+        "Velocidad dentro del ducto vertical: entre 7 y 10 m/s para arrastrar vapor sin acumular aceite.",
+        "Pendiente horizontal mínima del 2 % hacia un tapón de drenaje accesible.",
+        "Silentblocks y lona antivibratoria para evitar quejas vecinales por ruido nocturno."
+      ]
+    },
+    {
+      "id": "trampa-de-grasa-normativa",
+      "heading": "Trampa de grasa: capacidad, ubicación y exigencias de SEDAPAL",
+      "level": 2,
+      "paragraphs": [
+        "En Perú, todo local conectado a la red pública cumple los Valores Máximos Admisibles (VMA) supervisados por SEDAPAL, que limitan aceites y grasas descargados a 100 mg/L. Verter agua caliente del lavado de planchas directo al caño solidifica el sebo en la tubería y provoca multas.",
+        "La trampa de grasa opera por diferencia de densidad y retención hidráulica: el agua jabonosa entra por un deflector que frena el flujo, las grasas flotan entre bafles y el agua clarificada sale por el sifón inferior hacia el colector."
+      ],
+      "table": {
+        "caption": "Plan de mantenimiento preventivo para campana y trampa de grasa",
+        "headers": [
+          "Elemento",
+          "Rutina semanal",
+          "Limpieza profunda",
+          "Método seguro"
+        ],
+        "rows": [
+          [
+            "Filtros baffle",
+            "Lavado diario al cierre",
+            "Desengrase mensual",
+            "Desengrasante alcalino + agua caliente"
+          ],
+          [
+            "Bandeja colectora",
+            "Vaciado por turno",
+            "Revisión semanal",
+            "Espátula plástica + papel a basura"
+          ],
+          [
+            "Ducto y extractor",
+            "Revisión visual de goteo",
+            "Cada 3 a 6 meses",
+            "Empresa certificada con espuma activa"
+          ],
+          [
+            "Trampa 40–90 L",
+            "Retiro superficial 3–7 días",
+            "Vaciado cada 15–30 días",
+            "Retiro manual en bolsa sellada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-instalacion-comunes",
+      "heading": "Errores costosos al instalar extracción y drenaje",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro en locales chicos es conectar agua hirviendo o lavavajillas a una trampa pequeña de 20 litros. El agua a 65 °C vuelve a licuar la nata retenida y la empuja directo hacia la calle, anulando el equipo.",
+        "También es frecuente colgar la campana a más de 2,15 m del piso por comodidad visual. Cada 10 cm extra de altura disparan la pérdida de captura lateral y obligan a subir la potencia del extractor casi un 25 %."
+      ],
+      "bullets": [
+        "Usar filtros de aluminio doméstico: se deforman ante cualquier llamarada.",
+        "Omitir la canaleta perimetral inclinada dentro de la campana para condensación.",
+        "Empotrar la trampa de grasa sin tapa hermética registrable para inspección."
+      ]
+    },
+    {
+      "id": "soluciones-en-casa-sin-obra",
+      "heading": "Cómo controlar grasa y humo al cocinar hamburguesas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si cocinas smash burgers en departamento sin ducto exterior, seca bien las bolas antes de sellarlas, evita aceite de oliva virgen en plancha caliente y usa grasa propia de res o mínima película de canola.",
+        "Nunca laves la sartén con grasa abundante bajo el grifo: raspa los restos hacia papel absorbente y guarda el aceite usado en botella cerrada."
+      ],
+      "callout": {
+        "label": "Tip de Cocina Casera",
+        "text": "Enciende la campana 10 minutos antes de precalentar la plancha y coloca un ventilador en diagonal hacia la ventana abierta para dirigir el flujo."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de cotizar campana y trampa en Perú",
+    "paragraphs": [
+      "Antes de alquilar un local o dark kitchen, confirma si el edificio dispone de ducto exclusivo hasta la azotea o autorización escrita para instalarlo por fachada interior. Levantar un ducto nuevo de cuatro pisos cuesta entre S/ 4,500 y S/ 9,500 adicionales.",
+      "Exige a tu proveedor la memoria de cálculo en m³/h junto con la curva de presión estática del ventilador y el certificado de capacidad en litros y GPM de la trampa de grasa para aprobar sin observaciones ante Defensa Civil (ITSE)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos litros debe tener la trampa de grasa de una hamburguesería pequeña?",
+      "answer": "Para una poza doble y despacho de 60 a 120 hamburguesas por noche, una trampa de 40 a 60 litros (10 a 15 GPM) en acero inoxidable AISI 304 cubre el caudal con retención segura."
+    },
+    {
+      "question": "¿Sirven las campanas sin salida al exterior con filtro de carbón para smash burgers?",
+      "answer": "Solo para pruebas caseras esporádicas. En operación comercial, el aerosol de grasa satura los cartuchos en días y provoca acumulación de humo y rechazo municipal."
+    },
+    {
+      "question": "¿Cada cuánto tiempo se debe limpiar una trampa de grasa comercial?",
+      "answer": "Retira la capa superficial cada 3 a 7 días y realiza vaciado y lavado completo cada 15 a 30 días, registrando cada limpieza en bitácora ante posibles inspecciones VMA."
+    },
+    {
+      "question": "¿A qué altura sobre la plancha debe instalarse la campana extractora?",
+      "answer": "La base de la campana debe quedar entre 1,90 y 2,00 metros del piso terminado (unos 95 a 110 cm sobre la plancha), equilibrando ergonomía y captura eficaz."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

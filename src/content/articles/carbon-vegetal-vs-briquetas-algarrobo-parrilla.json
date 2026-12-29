@@ -1,0 +1,241 @@
+{
+  "id": 266,
+  "slug": "carbon-vegetal-vs-briquetas-algarrobo-parrilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Carbón Vegetal, Briquetas o Algarrobo Peruano para Asar Burgers",
+  "metaDescription": "Guía técnica completa sobre carbon vegetal vs briquetas para hamburguesas: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "carbon vegetal vs briquetas para hamburguesas",
+  "secondaryKeywords": [
+    "carbon vegetal vs briquetas para hamburguesas guia",
+    "carbon vegetal vs briquetas para hamburguesas peru",
+    "carbon vegetal vs briquetas para hamburguesas consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo carbon vegetal vs briquetas para hamburguesas con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la comparativa carbon vegetal vs briquetas para hamburguesas, el carbón vegetal de madera dura como el algarrobo peruano o quebracho gana para sellados rápidos por sus picos superiores a 350 °C y aroma ahumado limpio. Las briquetas destacan en sesiones largas o parrillas con tapa al mantener calor estable hasta 3 horas, aunque generan más ceniza.",
+  "comparisonTable": {
+    "caption": "Comparativa térmica de combustibles para parrilla de hamburguesas",
+    "headers": [
+      "Combustible",
+      "Temp. máxima",
+      "Duración útil",
+      "Ceniza y aroma",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Carbón de algarrobo peruano",
+        "350 °C – 430 °C",
+        "90 – 120 min",
+        "Poca ceniza, aroma dulce seco",
+        "Burgers parrilleras 160–200 g"
+      ],
+      [
+        "Carbón vegetal estándar",
+        "290 °C – 360 °C",
+        "50 – 75 min",
+        "Media, encendido veloz",
+        "Parrillada rápida casera"
+      ],
+      [
+        "Briquetas (coco / madera)",
+        "260 °C – 320 °C",
+        "140 – 210 min",
+        "Alta ceniza, aroma neutro",
+        "Ahumado indirecto o tandas largas"
+      ],
+      [
+        "Mix algarrobo + briquetas",
+        "320 °C – 380 °C",
+        "120 – 150 min",
+        "Equilibrada",
+        "Eventos de varias horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Smash sobre brasa",
+      "bestFor": "Cocinar smash burgers sobre algarrobo sin que caiga grasa al fuego",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie de 42,5 x 24,1 cm apta para parrilla y fuego directo",
+        "Hierro fundido grueso precurado con cara lisa y grill"
+      ],
+      "pros": [
+        "Evita llamaradas negras por goteo de grasa 80/20",
+        "Une aroma de brasa peruana con costra Maillard continua"
+      ],
+      "cons": [
+        "Requiere guantes térmicos para mover sobre fuego",
+        "Pesa más de 4 kg"
+      ],
+      "analysis": "Poner carne smash fina sobre rejilla abierta encima de algarrobo a 400 °C genera llamaradas amargas inmediatas. Colocar la Lodge LDP3 encima de las brasas aprovecha toda la potencia calorífica del carbón peruano sin goteos, logrando bordes crujientes con perfume sutil de parrilla.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto exacto",
+      "bestFor": "Controlar el centro frente al calor radiante variable del carbón",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura rápida en 3–4 s (±0,5 °C) hasta 300 °C",
+        "Cuerpo IP65 con pantalla giratoria retroiluminada"
+      ],
+      "pros": [
+        "Evita secar medallones gruesos por picos de brasa",
+        "Lectura cómoda en parrilladas nocturnas"
+      ],
+      "cons": [
+        "No mide temperatura superficial de la brasa",
+        "No debe quedar dentro de tapa cerrada"
+      ],
+      "analysis": "A diferencia del gas, las brasas cambian de intensidad con cada ráfaga de viento. El ThermoPro TP19H confirma al segundo cuándo un medallón de 180 g alcanza 63 °C o 68 °C internos para retirarlo antes de que pierda jugo.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H instant read meat thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Molienda parrillera",
+      "bestFor": "Preparar blends gruesos 75/25 u 80/20 resistentes al fuego abierto",
+      "priceRange": "155 € – 195 € / $170 – $220",
+      "keySpecs": [
+        "2000 W de bloqueo (3,5 kg/min) con discos de 3, 4,8 y 8 mm",
+        "Función reversa y cuerpo robusto"
+      ],
+      "pros": [
+        "Disco de 8 mm crea granulado abierto jugoso para parrilla",
+        "Control exacto de grasa firme de pecho o asado de tira"
+      ],
+      "cons": [
+        "Exige enfriar cortes antes de moler",
+        "Limpieza manual tras uso"
+      ],
+      "analysis": "La carne molida muy fina de supermercado se seca rápido sobre rejilla caliente. Con el disco de 4,8 u 8 mm de la Bosch ProPower MFW67440 obtienes textura suelta que retiene jugos y absorbe mejor el ahumado del algarrobo.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Carbón vegetal vs briquetas: diferencia térmica en la parrilla",
+      "paragraphs": [
+        "El carbón vegetal procede de madera entera carbonizada y enciende en 12 a 15 minutos con calor radiante alto, ideal para sellar rápido hamburguesas de 160 a 200 g.",
+        "Las briquetas prensan polvo de carbón o cáscara de coco con almidón. Tardan 25–30 minutos en blanquear, pero mantienen una temperatura pareja durante tres horas sin altibajos."
+      ],
+      "bullets": [
+        "Carbón vegetal: respuesta rápida al aire, poca ceniza y sabor amaderado.",
+        "Briquetas naturales: tamaño idéntico y estabilidad ideal en barbacoas con tapa.",
+        "Evita briquetas de encendido rápido con parafina porque dejan olor químico en la grasa."
+      ]
+    },
+    {
+      "heading": "Por qué el carbón de algarrobo peruano manda en parrilla",
+      "paragraphs": [
+        "El algarrobo del norte peruano (Piura y Lambayeque de manejo autorizado) produce un carbón denso de sonido metálico muy superior en poder calorífico al eucalipto liviano.",
+        "Sostiene brasa firme hasta dos horas sin deshacerse en polvo y entrega un aroma dulce limpio que potencia la carne de res y los aderezos anticucheros."
+      ],
+      "callout": {
+        "label": "Cómo elegir buen algarrobo",
+        "text": "Busca trozos grandes, negros y pesados que suenen secos como cerámica al chocar; evita bolsas con mucha carbonilla triturada en el fondo."
+      }
+    },
+    {
+      "heading": "Qué combustible usar según el estilo de hamburguesa",
+      "paragraphs": [
+        "Las hamburguesas gruesas parrilleras piden algarrobo directo para dorar el exterior en cuatro minutos por lado manteniendo el centro rosado.",
+        "Para smash en plancha sobre fuego o reverse sear ahumado con tapa a 130 °C, las briquetas aportan control continuo sin picos bruscos."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de brasas por tipo de burger",
+        "headers": [
+          "Estilo",
+          "Combustible",
+          "Disposición"
+        ],
+        "rows": [
+          [
+            "Parrillera 180 g",
+            "Algarrobo peruano",
+            "Dos zonas (fuego vivo + zona tibia) a 10–12 cm"
+          ],
+          [
+            "Smash en plancha Lodge",
+            "Algarrobo o mix",
+            "Cama pareja bajo plancha para lograr 250 °C"
+          ],
+          [
+            "Ahumada reverse sear",
+            "Briquetas + madera",
+            "Indirecto a 120 °C hasta 55 °C internos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores críticos al encender brasas y controlar llamaradas",
+      "paragraphs": [
+        "Nunca lances hamburguesas con el carbón aún negro echando humo denso o usando alcohol y kerosene. Espera hasta ver ceniza grisácea cubriendo el carbón o el 80 % de cada briqueta blanca.",
+        "Deja siempre un tercio de la parrilla sin brasas debajo para apartar los medallones si el goteo de grasa 80/20 dispara llamas y para fundir el queso suavemente."
+      ]
+    },
+    {
+      "heading": "Estrategia mixta: algarrobo sobre cama de briquetas",
+      "paragraphs": [
+        "En parrilladas largas de más de veinte hamburguesas, depender solo de carbón blando obliga a recargar a mitad del servicio.",
+        "Colocar una base de briquetas naturales y encima trozos medianos de algarrobo combina arranque aromático potente con una brasa duradera que no decae en las últimas tandas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir carbón y accesorios de parrilla",
+    "paragraphs": [
+      "Compra algarrobo formal o briquetas 100 % naturales sin acelerantes y guárdalos en bolsas cerradas lejos de la humedad costera limeña.",
+      "Añade una plancha de hierro fundido para alternar a estilo smash sin llamaradas y un termómetro rápido para clavar el punto sobre fuego abierto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las briquetas cambian el sabor frente al carbón vegetal?",
+      "answer": "Las briquetas naturales de coco o madera dan un sabor muy neutro; el algarrobo aporta un ahumado más cálido y clásico."
+    },
+    {
+      "question": "¿Sirve el carbón de algarrobo en parrillas con tapa?",
+      "answer": "Sí, usando algo menos de carga y regulando la ventilación inferior para no sobrepasar los 280 °C."
+    },
+    {
+      "question": "¿Cuánto carbón necesito para 15 hamburguesas?",
+      "answer": "Unos 2,5 a 3 kilos de algarrobo o alrededor de 2 kilos de briquetas de buena densidad."
+    },
+    {
+      "question": "¿Se puede reutilizar el carbón sobrante?",
+      "answer": "Sí, cerrando por completo las compuertas de una parrilla con tapa para ahogar el oxígeno y mezclándolo luego con carbón nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

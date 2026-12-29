@@ -1,0 +1,278 @@
+{
+  "id": 246,
+  "slug": "receta-hamburguesa-lentejas-hongos-porcon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Lentejas con Hongos Secos de Porcón",
+  "metaDescription": "Prepara receta hamburguesa lentejas hongos porcon con pesos en gramos y técnica paso a paso: Sabor umami profundo gracias a los boletus de Cajamarca hidratados. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa lentejas hongos porcon",
+  "secondaryKeywords": [
+    "como hacer hamburguesa lentejas hongos porcon",
+    "receta hamburguesa lentejas hongos porcon casera",
+    "receta hamburguesa lentejas hongos porcon paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa lentejas hongos porcon: Sabor umami profundo gracias a los boletus de Cajamarca hidratados",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 18,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "4 hamburguesas de 150 g (600 g de masa total)",
+    "ingredients": [
+      "300 g de lentejas marrones cocidas al dente y escurridas",
+      "30 g de hongos secos de Porcón (Cajamarca) deshidratados",
+      "180 ml de agua hirviendo para hidratar los hongos",
+      "100 g de cebolla roja en brunoise fino y 8 g de ajo picado",
+      "60 g de avena molida o pan rallado fino",
+      "45 g de pecanas o nueces tostadas picadas a cuchillo",
+      "20 g de sillao o pasta de ají panca",
+      "1 huevo mediano (50 g) o 15 g de linaza hidratada en 40 ml de agua",
+      "8 g de sal fina, 3 g de pimienta negra y 3 g de comino tostado",
+      "25 ml de aceite vegetal neutro",
+      "4 panes brioche o de papa y 4 láminas de queso andino"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una hamburguesa de lentejas y hongos de Porcón firme, hidrata 30 g de hongos secos en 180 ml de agua caliente, pícalos finos y sofríelos con cebolla hasta secar toda humedad. Mezcla con 300 g de lentejas al dente, 60 g de avena molida, 45 g de pecanas, sillao y huevo; refrigera 20 minutos y sella en hierro a 195 °C hasta lograr 74 °C internos.",
+  "comparisonTable": {
+    "caption": "Balance estructural de la receta de hamburguesa de lentejas y hongos de Porcón (4 porciones)",
+    "headers": [
+      "Componente",
+      "Peso exacto",
+      "Función técnica",
+      "Error a evitar"
+    ],
+    "rows": [
+      [
+        "Lentejas al dente",
+        "300 g",
+        "Base proteica y cuerpo firme",
+        "Recocerlas hasta puré aguado"
+      ],
+      [
+        "Hongos de Porcón",
+        "30 g (secos)",
+        "Carga umami y aroma boscoso",
+        "Añadirlos sin dorar y húmedos"
+      ],
+      [
+        "Avena + pecanas",
+        "60 g + 45 g",
+        "Absorben humedad y dan mordida",
+        "Exceso de harina que reseca"
+      ],
+      [
+        "Huevo (o linaza)",
+        "50 g",
+        "Ligante que coagula al calor",
+        "Voltear antes de sellar base"
+      ],
+      [
+        "Sillao / ají panca",
+        "20 g",
+        "Profundidad tostada sin carne",
+        "Salar sin considerar el sillao"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Sellado anti-rotura",
+      "bestFor": "Formar costra firme en burgers vegetales sin que se desarmen",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido precurado",
+      "originSpec": "EE. UU.",
+      "priceRange": "35 € – 52 € / $25 – $40",
+      "keySpecs": [
+        "Diámetro de 26 cm para 3 discos de 150 g",
+        "Calor parejo ideal para sofrito y sellado",
+        "Apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Crea corteza rápida que sostiene la masa",
+        "Resiste uso intenso de por vida"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y el mango se calienta",
+        "Exige precalentamiento previo uniforme"
+      ],
+      "analysis": "Las burgers vegetales suelen deshacerse en sartenes tibias que las hacen sudar agua. La Lodge L10SK3 mantiene 195–205 °C estables para dorar la superficie en tres minutos y permitir voltear el medallón entero sin fracturas.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido",
+      "queryUS": "Lodge L10SK3 cast iron skillet 10.25"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa Smash de Hierro Fundido",
+      "badge": "Compactación suave",
+      "bestFor": "Asentar discos de 150 g para lograr contacto parejo con la sartén",
+      "category": "Prensa para hamburguesas",
+      "materialSpec": "Hierro fundido con mango aislante",
+      "originSpec": "Importación estándar",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Base plana de 16,5 cm de diámetro",
+        "Peso de 1,3 kg equilibrado",
+        "Útil también para tostar pan brioche"
+      ],
+      "pros": [
+        "Evita que el centro se abombe al dorar",
+        "Acelera la formación de costra uniforme"
+      ],
+      "cons": [
+        "Solo asentar por peso, no aplastar fuerte",
+        "Usar papel manteca si lleva queso"
+      ],
+      "analysis": "Aunque una burger de lentejas no se aplasta como una smash de carne cruda, apoyar suavemente la Cuisinart CSBP-100 durante 8 segundos mejora el contacto con la sartén caliente y multiplica la crocancia exterior.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Ultra Rápido",
+      "badge": "Centro firme a 74 °C",
+      "bestFor": "Confirmar que el corazón con huevo alcance 74 °C seguros",
+      "category": "Termómetro digital instantáneo",
+      "materialSpec": "Sonda acero inoxidable IP65",
+      "originSpec": "Importación estándar",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura en 2 segundos para no perder calor",
+        "Precisión de ±0,5 °C en discos gruesos",
+        "Cuerpo lavable contra salpicaduras"
+      ],
+      "pros": [
+        "Asegura coagulación completa del huevo",
+        "Evita servir centros tibios y pastosos"
+      ],
+      "cons": [
+        "Insertar lateralmente en discos planos",
+        "Limpiar la punta fina tras cada uso"
+      ],
+      "analysis": "En medallones vegetales de 150 g el exterior dora rápido mientras el centro puede seguir blando. El ThermoPro TP19H verifica en dos segundos los 74 °C internos para garantizar textura firme y segura.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto andino de los hongos de Porcón frente al champiñón común",
+      "paragraphs": [
+        "Cosechados en los bosques de pinos de la Cooperativa Atahualpa Jerusalén en Porcón, Cajamarca, por encima de los 3,000 m s. n. m., los hongos secos (*Suillus luteus*) concentran un aroma boscoso profundo y un nivel natural de glutamatos muy superior al del champiñón fresco de supermercado.",
+        "Al deshidratarse al aire andino, sus azúcares y notas tostadas se intensifican notablemente. Una vez rehidratados en agua caliente y salteados hasta dorar por completo en la sartén, aportan la complejidad umami y la mordida carnosa que evita que una hamburguesa de lentejas sepa a menestra plana o pastosa."
+      ],
+      "bullets": [
+        "Rehidrata 15 minutos en agua hirviendo y guarda el caldo para sopas.",
+        "Seca los hongos con papel antes de picar para que doren bien.",
+        "Refuerza el sabor con sillao o pasta de ají panca."
+      ]
+    },
+    {
+      "heading": "Paso 1: Cocción al dente de las lentejas y sofrito concentrado",
+      "paragraphs": [
+        "Cuece las lentejas en agua sin sal durante 16–18 minutos hasta dejarlas tiernas con la piel intacta; escúrrelas 10 minutos y extiéndelas en bandeja para perder vapor.",
+        "En la sartén Lodge L10SK3 con 15 ml de aceite, sofríe cebolla roja y ajo durante 6 minutos; suma los hongos de Porcón picados finos y saltea 4 minutos a fuego vivo hasta secar todo líquido."
+      ],
+      "callout": {
+        "label": "Clave de cohesión",
+        "text": "Deja enfriar por completo lentejas y sofrito antes de sumar huevo y avena; mezclar en caliente genera vapor y rompe el disco al cocinar."
+      }
+    },
+    {
+      "heading": "Paso 2: Armado de la masa, reposo en frío y formado de discos",
+      "paragraphs": [
+        "En un bol amplio, aplasta con tenedor o pisapapas solo el 60 % de los 300 g de lentejas frías dejando el 40 % restante entero para conservar textura masticable. Integra el sofrito frío de hongos de Porcón, pecanas picadas a cuchillo, sillao o ají panca, comino, pimienta negra, avena molida y huevo batido hasta lograr una mezcla cohesiva sin sobretrabajar.",
+        "Refrigera la preparación cubierta entre 20 y 30 minutos para que la avena termine de absorber la humedad libre. Luego divide en 4 porciones exactas de 150 g y compacta discos de 10 cm de diámetro por 2 cm de grosor con las manos ligeramente húmedas."
+      ]
+    },
+    {
+      "heading": "Paso 3: Sellado en hierro fundido y control de temperatura interna",
+      "paragraphs": [
+        "Calienta la sartén a 195–205 °C con 10 ml de aceite neutro. Apoya los discos y asienta con la prensa Cuisinart CSBP-100 por 8 segundos sin aplastarlos en exceso.",
+        "Sella 4 minutos sin mover hasta formar costra, voltea, cubre con queso andino o cheddar y cocina 3,5 minutos más hasta registrar 74 °C en el ThermoPro TP19H."
+      ],
+      "table": {
+        "caption": "Tiempos y temperaturas clave de cocción",
+        "headers": [
+          "Fase",
+          "Temperatura",
+          "Tiempo",
+          "Señal visual"
+        ],
+        "rows": [
+          [
+            "Sofrito cebolla y hongos",
+            "165 – 175 °C",
+            "10 min",
+            "Base seca y hongos dorados"
+          ],
+          [
+            "Primera cara",
+            "195 – 205 °C",
+            "4 min",
+            "Bordes crujientes que despegan"
+          ],
+          [
+            "Segunda cara + queso",
+            "74 °C internos",
+            "3,5 – 4 min",
+            "Queso fundido y centro firme"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Montaje peruano recomendado y variantes para versión vegana",
+      "paragraphs": [
+        "Tuesta pan brioche o de papa en mantequilla. Unta mayonesa de ajo o ají amarillo suave, suma lechuga crocante, el medallón con queso fundido y corona con cebolla caramelizada o láminas de palta con limón.",
+        "Para versión vegana, sustituye el huevo por 15 g de linaza molida hidratada en 40 ml de agua tibia y tuesta el pan con aceite suave."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para que tus burgers vegetales no se desarmen",
+    "paragraphs": [
+      "Las legumbres no forman redes de proteína como la carne roja; dependen de una plancha o sartén pesada que cree costra rápida antes de que el agua interna debilite el disco.",
+      "Una sartén de hierro fundido, una prensa ligera de apoyo y un termómetro rápido para validar los 74 °C internos marcan la diferencia entre una masa frágil y una burger memorable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde compro hongos secos de Porcón o qué sustituto usar fuera de Perú?",
+      "answer": "En Perú se hallan en mercados y tiendas andinas como boletus de Cajamarca; fuera del país sustituye por porcini secos (Boletus edulis)."
+    },
+    {
+      "question": "¿Se pueden congelar las hamburguesas de lentejas ya armadas?",
+      "answer": "Sí, separadas con papel manteca hasta 2 meses. Descongela en refrigeración antes de sellar para llegar parejo a 74 °C."
+    },
+    {
+      "question": "¿Por qué se me rompen las burgers de lentejas al voltear?",
+      "answer": "Por lentejas sobrecocidas, sofrito caliente o intentar girar el disco antes de los primeros 3,5 minutos de sellado firme."
+    },
+    {
+      "question": "¿Puedo usar lentejas cocidas en envase para ahorrar tiempo?",
+      "answer": "Sí, enjuagándolas bien y secándolas 3 minutos en sartén tibia antes de aplastar para evitar exceso de agua."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

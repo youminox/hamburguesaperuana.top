@@ -1,0 +1,251 @@
+{
+  "id": 208,
+  "slug": "receta-hamburguesa-queso-oxapampa-cebolla-pisco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa con Queso de Oxapampa y Cebolla al Pisco",
+  "metaDescription": "Prepara receta hamburguesa queso oxapampa pisco con pesos en gramos y técnica paso a paso: Queso ahumado de Oxapampa fundido con cebolla caramelizada al pisco quebranta. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa queso oxapampa pisco",
+  "secondaryKeywords": [
+    "como hacer hamburguesa queso oxapampa pisco",
+    "receta hamburguesa queso oxapampa pisco casera",
+    "receta hamburguesa queso oxapampa pisco paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa queso oxapampa pisco: Queso ahumado de Oxapampa fundido con cebolla caramelizada al pisco quebranta",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "170 g (2 discos de 85 g) por hamburguesa",
+    "ingredients": [
+      "340 g de carne molida de res 80/20 (60 % aguja o bife ancho y 40 % pecho)",
+      "90 g de queso ahumado artesanal de Oxapampa en láminas de 4 mm",
+      "220 g de cebolla blanca o roja en pluma fina",
+      "45 ml de pisco quebranta puro (3 cucharadas)",
+      "20 g de mantequilla sin sal + 10 ml de aceite neutro",
+      "8 g de azúcar rubia (opcional)",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "40 g de mayonesa con 5 g de mostaza Dijon",
+      "4 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa con queso de Oxapampa y cebolla al pisco debes pochar 220 g de cebolla en pluma a fuego bajo durante 20 minutos, desglasar con 45 ml de pisco quebranta hasta evaporar el alcohol y cubrir dos discos smash de 85 g de carne 80/20 con 45 g de queso ahumado de Oxapampa por porción para que funda cremoso.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de gramajes, temperaturas y tiempos",
+    "headers": [
+      "Elemento",
+      "Gramaje (2 burgers)",
+      "Temperatura",
+      "Tiempo y punto"
+    ],
+    "rows": [
+      [
+        "Cebolla al pisco",
+        "220 g + 45 ml pisco",
+        "135 °C fuego bajo",
+        "20 min pochado + 3 min reducción"
+      ],
+      [
+        "Carne 80/20",
+        "340 g (4 x 85 g)",
+        "235 °C en hierro",
+        "70 s lado 1 + 45 s lado 2 (65 °C)"
+      ],
+      [
+        "Queso Oxapampa",
+        "90 g (45 g c/u)",
+        "Vapor bajo tapa",
+        "25 – 30 s hasta fundir"
+      ],
+      [
+        "Pan brioche",
+        "150 g (2 unidades)",
+        "175 °C mantequilla",
+        "45 s hasta dorar cara interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada (26 cm)",
+      "badge": "Calor uniforme",
+      "bestFor": "Caramelizar cebolla sin quemarla y sellar discos smash con costra profunda",
+      "priceRange": "32 € – 48 € / $20 – $32",
+      "keySpecs": [
+        "Hierro fundido macizo de 26 cm precurado de fábrica",
+        "Alta masa térmica (~2,4 kg) apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Retiene temperatura al aplastar dos bolas frías a la vez",
+        "Sirve para todo el proceso en una sola pieza"
+      ],
+      "cons": [
+        "Peso superior a dos kilos y secado manual obligatorio"
+      ],
+      "analysis": "La Lodge L10SK3 resuelve las dos fases térmicas opuestas de esta receta: calor suave sostenido para pochar la cebolla al pisco sin arrebatarla y golpe firme a 235 °C para crear bordes crujientes en la carne.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de punto",
+      "bestFor": "Clavar 64–66 °C internos sin resecar el blend 80/20",
+      "priceRange": "18 € – 26 € / $16 – $22",
+      "keySpecs": [
+        "Lectura en 2–3 segundos con sonda fina e impermeable IP65",
+        "Pantalla giratoria con imán trasero"
+      ],
+      "pros": [
+        "Evita pasarse de cocción y volver gomoso el queso de Oxapampa"
+      ],
+      "cons": [
+        "En discos finos requiere insertar la sonda en ángulo lateral"
+      ],
+      "analysis": "Con quesos artesanales peruanos, pasarse medio minuto reseca la carne. El ThermoPro TP19H confirma el punto en dos segundos sin cortar el disco.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde 3 en 1 para Hamburguesas",
+      "badge": "Opción medallón grueso",
+      "bestFor": "Formar en frío medallones de 170 g rellenos de queso ahumado",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Prensa moldeadora en frío libre de BPA y apta lavavajillas"
+      ],
+      "pros": [
+        "Encapsula cubos de queso dentro de hamburguesas gruesas"
+      ],
+      "cons": [
+        "No usar nunca sobre plancha caliente"
+      ],
+      "analysis": "Aunque la receta luce más en smash doble de 85 g, la Cuisinart CSBP-100 permite a los fans del medallón grueso rellenar el centro con queso de Oxapampa antes de asar.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 3 in 1 burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué combinan el queso ahumado de Oxapampa y el pisco quebranta",
+      "paragraphs": [
+        "El queso artesanal de Oxapampa (Pasco) aporta acidez láctica limpia y aroma ahumado de madera nativa que realza la res sin taparla. Al ser una pasta semidura más fresca que un cheddar maduro, funde en crema cuando recibe calor suave bajo tapa.",
+        "El pisco quebranta —variedad no aromática— desglasa la cebolla caramelizada sumando notas tostadas secas que cortan la grasa del blend 80/20."
+      ],
+      "bullets": [
+        "Elige queso ahumado de pasta firme elástica, no queso fresco muy salado.",
+        "Usa quebranta puro; los piscos muy florales compiten con el ahumado."
+      ]
+    },
+    {
+      "heading": "Paso 1: Cebolla caramelizada y desglasado al pisco quebranta",
+      "paragraphs": [
+        "Pocha los 220 g de cebolla en pluma en 10 g de mantequilla, 10 ml de aceite y 1 g de sal a fuego bajo unos 20 minutos hasta lograr tono ámbar y textura de mermelada.",
+        "Sube a fuego medio-alto, vierte los 45 ml de pisco quebranta, raspa el fondo y reduce 2 a 3 minutos hasta evaporar todo el alcohol y obtener un glaseado brillante."
+      ],
+      "callout": {
+        "label": "Regla de Seguridad",
+        "text": "Retira la sartén un segundo de la llama al verter el pisco y acércala suavemente para reducir sin flambear de golpe."
+      }
+    },
+    {
+      "heading": "Paso 2: Tostado del pan y sellado smash de los discos 80/20",
+      "paragraphs": [
+        "Tuesta las caras internas del pan brioche con los 10 g de mantequilla restantes durante 45 segundos y unta la base con mayonesa y Dijon.",
+        "Forma cuatro bolas sueltas de 85 g bien frías sin amasar ni salar por dentro. Calienta la sartén a 235 °C, apoya las bolas, salpimienta por encima y aplasta 8 segundos hasta 4 mm de grosor."
+      ]
+    },
+    {
+      "heading": "Paso 3: Fundido del queso de Oxapampa y montaje final",
+      "paragraphs": [
+        "A los 60–70 segundos raspa al ras con espátula rígida y voltea. Coloca las láminas de queso de 4 mm y cubre 25 segundos con tapa (añade dos gotas de agua en un borde para generar vapor ligero) hasta fundir.",
+        "Apila los dos discos sobre el pan inferior, corona con la cebolla tibia al pisco y sirve de inmediato."
+      ],
+      "table": {
+        "caption": "Sustitutos equivalentes si cocinas fuera de Perú",
+        "headers": [
+          "Ingrediente",
+          "Equivalente España / EE. UU.",
+          "Ajuste"
+        ],
+        "rows": [
+          [
+            "Queso Oxapampa",
+            "Scamorza o Gouda ahumado joven",
+            "Láminas finas de 3–4 mm"
+          ],
+          [
+            "Pisco quebranta",
+            "Orujo blanco suave o brandy seco",
+            "Bajar a 35 ml al desglasar"
+          ],
+          [
+            "Aguja + pecho",
+            "Chuck + brisket 80/20",
+            "Un pase en disco de 5 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores frecuentes que estropean el equilibrio",
+      "paragraphs": [
+        "Acelerar la cebolla a fuego alto con demasiada azúcar la quema por fuera dejando corazón amargo. Asimismo, cortar el queso en lonjas gruesas de un centímetro impide que funda antes de sobrecocinar la carne.",
+        "Evita añadir lechuga o tomate frío: aguan la cebolla al pisco y enfrían el queso fundido en segundos."
+      ],
+      "bullets": [
+        "Lamina el queso a temperatura ambiente antes de encender el fuego.",
+        "Evapora por completo el alcohol del pisco antes de retirar del fuego."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para clavarla en casa",
+    "paragraphs": [
+      "Una sartén de hierro fundido como la Lodge L10SK3 asegura costra crujiente sin hervir la carne, mientras que el termómetro ThermoPro TP19H evita que pases del punto jugoso de 65 °C.",
+      "Completa el puesto con una espátula rígida biselada para despegar intacta la caramelización."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué reemplazo el queso de Oxapampa fuera de Perú?",
+      "answer": "Scamorza ahumada o provolone tierno ahumado en láminas finas de 3 a 4 mm ofrecen un fundido y aroma muy cercanos."
+    },
+    {
+      "question": "¿Queda sabor a alcohol crudo en la hamburguesa?",
+      "answer": "No; tras 2–3 minutos de reducción en sartén caliente el alcohol se evapora y solo permanecen las notas frutadas del pisco quebranta."
+    },
+    {
+      "question": "¿Es mejor doble smash o medallón grueso?",
+      "answer": "En doble smash de 85 g logra mejor contraste crujiente frente a la cebolla cremosa, aunque también funciona en medallón de 170 g a 64 °C."
+    },
+    {
+      "question": "¿Puedo adelantar la cebolla caramelizada al pisco?",
+      "answer": "Sí, aguanta hasta 4 días refrigerada en frasco hermético y solo requiere un minuto de sartén para templar antes de montar."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

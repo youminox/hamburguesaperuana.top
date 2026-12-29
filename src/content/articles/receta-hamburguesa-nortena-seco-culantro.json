@@ -1,0 +1,212 @@
+{
+  "id": 91,
+  "slug": "receta-hamburguesa-nortena-seco-culantro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Norteña al Seco de Culantro y Zarza Criolla",
+  "metaDescription": "Prepara receta hamburguesa nortena culantro con pesos en gramos y técnica paso a paso: Reducción de chicha de jora y culantro con zarza fresca de limón sutil. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa nortena culantro",
+  "secondaryKeywords": [
+    "como hacer hamburguesa nortena culantro",
+    "receta hamburguesa nortena culantro casera",
+    "receta hamburguesa nortena culantro paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa nortena culantro: Reducción de chicha de jora y culantro con zarza fresca de limón sutil",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 18,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g) por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 (mitad asado de tira, mitad aguja o pecho)",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "45 g de hojas limpias de culantro fresco",
+      "120 ml de chicha de jora norteña (o cerveza negra artesanal como reemplazo fuera de Perú)",
+      "50 g de cebolla roja picada en brunoise fina para el aderezo del seco",
+      "15 g de pasta de ají amarillo fresco y 8 g de ajo molido",
+      "15 ml de aceite vegetal y 15 g de mantequilla sin sal",
+      "80 g de cebolla roja en pluma fina lavada para la zarza criolla",
+      "25 ml de jugo recién exprimido de limón sutil peruano",
+      "10 g de ají limo rojo sin venas cortado en láminas muy delgadas",
+      "60 g de queso fresco serrano o queso Edam en 4 láminas finas",
+      "5 g de sal fina marina, 2 g de pimienta negra recién molida y 1 g de comino"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1253,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa norteña al seco de culantro sella dos discos smash de carne 80/20 (160 g por persona) en hierro fundido a 225 °C hasta 65 °C internos, báñalos con una reducción espesa de culantro fresco, ají amarillo y chicha de jora, funde queso fresco o Edam encima y corona con zarza criolla crujiente de limón sutil sobre pan brioche tostado.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos por componente norteño",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura de trabajo",
+      "Tiempo y textura objetivo"
+    ],
+    "rows": [
+      [
+        "Blend de res 80/20",
+        "160 g (2 × 80 g)",
+        "225 °C – 235 °C en hierro",
+        "90 s por lado + 30 s con queso (63 °C – 66 °C internos)"
+      ],
+      [
+        "Reducción seco de culantro",
+        "35 g (salsa concentrada)",
+        "105 °C fuego medio-bajo",
+        "8 – 10 min hasta lograr textura de glaseado brillante"
+      ],
+      [
+        "Zarza criolla de limón sutil",
+        "45 g",
+        "En frío (aliñada al final)",
+        "Reposo máximo 3 min para mantener cebolla crocante"
+      ],
+      [
+        "Queso Edam o fresco serrano",
+        "30 g",
+        "Calor residual en sartén",
+        "30 s tapado sobre los discos calientes"
+      ],
+      [
+        "Pan brioche tostado",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 – 60 s hasta crear barrera impermeable dorada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado uniforme",
+      "bestFor": "Conseguir costra Maillard intensa en los discos 80/20 y tostar el brioche sin quemarlo",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro útil de 26 cm apto para dos discos smash a la vez",
+        "Masa gruesa de hierro fundido precurado con aceite vegetal",
+        "Apta para cocina de gas, vitrocerámica, inducción y horno"
+      ],
+      "pros": [
+        "Conserva alta temperatura al aplastar carne fría recién sacada de nevera",
+        "Superficie lisa ideal para despegar costra y desglasar aromas",
+        "Durabilidad indefinida que mejora su capa antiadherente con cada fritura"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, requiere agarre firme con protector de mango",
+        "Debe secarse al fuego y aceitarse ligeramente tras cada lavado"
+      ],
+      "analysis": "Una hamburguesa norteña bien ejecutada exige costra seca y crocante para resistir el glaseado de culantro y chicha de jora sin ablandarse. La sartén Lodge L10SK3 de 26 cm conserva la temperatura por encima de 180 °C gracias a su masa de hierro fundido cuando apoyas dos bolas frías de 80 g. Permite tostar primero los panes brioche en mantequilla, sellar ambos discos con bordes dorados y luego pincelar la reducción tibia sobre el queso fundido dentro de la misma sartén.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-gastronomico-norteno",
+      "heading": "El equilibrio norteño: por qué el seco de culantro funciona en smash burger",
+      "level": 2,
+      "paragraphs": [
+        "En Trujillo, Chiclayo y Piura, el seco une un aderezo de cebolla, ajo, ají amarillo y comino con el perfume del culantro y la acidez fermentada de la chicha de jora.",
+        "Llevarlo a una hamburguesa exige convertir el caldo en una reducción brillante tipo glaseado y equilibrarlo con el frescor cítrico de la zarza criolla."
+      ],
+      "bullets": [
+        "Reducción concentrada: aporta intensidad herbal de seco sin exceso de caldo.",
+        "Carne 80/20 en dos discos de 80 g: multiplica superficie tostada para agarrar la salsa.",
+        "Zarza de limón sutil y ají limo: corta la grasa del queso y refresca cada bocado."
+      ]
+    },
+    {
+      "id": "paso-1-reduccion-seco-y-zarza",
+      "heading": "Paso 1: Reducción de chicha de jora y culantro, más zarza fresca",
+      "level": 2,
+      "paragraphs": [
+        "Licúa 45 g de hojas de culantro con 40 ml de chicha de jora. En una olla con 15 ml de aceite sofríe 50 g de cebolla roja en brunoise por 5 minutos, suma 8 g de ajo, 15 g de pasta de ají amarillo y 1 g de comino.",
+        "Añade el licuado con los 80 ml restantes de chicha y reduce 8–10 minutos a fuego suave hasta espesar. Para la zarza, mezcla 80 g de cebolla en pluma lavada y escurrida con 25 ml de limón sutil, 10 g de ají limo y sal al instante."
+      ],
+      "callout": {
+        "label": "Truco de color y aroma",
+        "text": "Retira los tallos gruesos del culantro y cocina la reducción sin tapar el último minuto; así evitas que el verde pierda brillo y concentras la textura."
+      }
+    },
+    {
+      "id": "paso-2-sellado-smash-y-queso",
+      "heading": "Paso 2: Sellado del blend 80/20 en hierro fundido y punto del queso",
+      "level": 2,
+      "paragraphs": [
+        "Divide 320 g de carne fría en cuatro bolas de 80 g sin amasar. Tuesta los panes brioche en la Lodge L10SK3 con 15 g de mantequilla por 50 segundos y resérvalos.",
+        "Sube a 225 °C, apoya dos bolas, prénsalas 10 segundos con la Cuisinart CSBP-100 usando papel manteca y salpimienta encima. Sella 90 segundos, voltea raspando bien, pon el queso, tapa 30 segundos y mide 63 °C – 66 °C internos con el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Si usas queso fresco serrano en láminas de 4 mm, dóralo 15 segundos directo sobre la sartén antes de apoyarlo en la carne.",
+        "Evita volver a aplastar la carne después de voltearla para no expulsar los jugos internos."
+      ]
+    },
+    {
+      "id": "paso-3-ensamblaje-antihumedad",
+      "heading": "Paso 3: Orden de ensamblaje para mantener el pan brioche crocante",
+      "level": 2,
+      "paragraphs": [
+        "Unta una capa fina de mayonesa o mantequilla en la base del pan tostado para sellar la miga. Coloca el primer disco con queso, una cucharada de reducción tibia de seco, el segundo disco y otra cucharada encima.",
+        "Corona con 45 g de zarza criolla bien escurrida para dar acidez crujiente sin humedecer el brioche."
+      ]
+    },
+    {
+      "id": "variaciones-y-maridaje-norteno",
+      "heading": "Variaciones regionales norteñas y acompañamientos recomendados",
+      "level": 2,
+      "paragraphs": [
+        "Para un toque trujillano festivo añade dos láminas finas de yuca frita crocante o una cucharadita de frejoles negros batidos sobre la base del pan.",
+        "Sirve con bastones de camote amarillo frito y cerveza lager fría o chicha morada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para clavar la receta norteña en casa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 de 26 cm mantiene el calor necesario para lograr costra pareja en dos discos seguidos, mientras la prensa Cuisinart CSBP-100 uniforma su grosor.",
+      "Medir con el ThermoPro TP19H asegura retirar la carne entre 63 °C y 66 °C internos antes de glasearla con el seco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué puedo reemplazar la chicha de jora si cocino fuera de Perú?",
+      "answer": "Sustituye los 120 ml de chicha de jora por 90 ml de cerveza negra o ámbar suave con 30 ml de caldo de res y media cucharadita de vinagre de manzana."
+    },
+    {
+      "question": "¿Por qué la salsa de seco lleva reducción en lugar de caldo líquido?",
+      "answer": "Una reducción espesa se adhiere a la costra y protege el pan brioche tostado, mientras un caldo aguado ablanda la miga al instante."
+    },
+    {
+      "question": "¿Qué queso combina mejor con el seco de culantro en hamburguesa?",
+      "answer": "El queso fresco serrano ligeramente dorado aporta un guiño lácteo muy peruano, aunque el queso Edam o un gouda joven funden con mayor cremosidad sobre el doble disco smash."
+    },
+    {
+      "question": "¿Cómo evitar que la zarza criolla pierda su textura crocante?",
+      "answer": "Lava la cebolla roja en pluma en agua fría con sal o hielo durante cinco minutos, escúrrela muy bien y mézclala con el limón sutil y el ají limo máximo tres minutos antes de servir."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

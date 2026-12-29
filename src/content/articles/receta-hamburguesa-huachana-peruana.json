@@ -1,0 +1,201 @@
+{
+  "id": 46,
+  "slug": "receta-hamburguesa-huachana-peruana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Huachana con Salchicha de Huacho y Huevo",
+  "metaDescription": "Prepara receta hamburguesa huachana con pesos en gramos y técnica paso a paso: Salchicha huachana sofrita con achiote, huevo frito y papas al hilo. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa huachana",
+  "secondaryKeywords": [
+    "como hacer hamburguesa huachana",
+    "receta hamburguesa huachana casera",
+    "receta hamburguesa huachana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa huachana: Salchicha huachana sofrita con achiote, huevo frito y papas al hilo",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta hamburguesa huachana sin amargar el achiote, sofríe 200 g de salchicha huachana desmenuzada a 145 °C durante 4 minutos, sella aparte cuatro discos de res 80/20 de 130 g a 230 °C hasta medir 65 °C internos y funde queso Edam. Arma con huevo frito en el aceite residual, 30 g de papas al hilo y mayonesa de ají amarillo.",
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "520 g de carne molida 80/20 (aguja y pecho, 4 x 130 g)",
+      "200 g de salchicha huachana artesanal sin tripa (50 g c/u)",
+      "4 huevos frescos (55 g c/u) y 120 g de papas al hilo crocantes",
+      "120 g de queso Edam o mantecoso laminado (30 g c/u)",
+      "4 panes brioche tostados con 20 g de mantequilla",
+      "80 g de mayonesa casera + 20 g de pasta de ají amarillo",
+      "60 g de lechuga seca, 100 g de tomate en rodajas, 6 g de sal y 2 g de pimienta"
+    ]
+  },
+  "comparisonTable": {
+    "caption": "Gramajes por unidad y control térmico de la hamburguesa huachana",
+    "headers": [
+      "Componente",
+      "Peso por unidad",
+      "Temperatura clave",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "Medallón de res 80/20",
+        "130 g",
+        "Plancha 230 °C / Centro 65 °C",
+        "Mordida cárnica firme y jugo limpio"
+      ],
+      [
+        "Salchicha huachana sofrita",
+        "50 g",
+        "Fuego suave 145 °C (4 min)",
+        "Libera achiote y especias sin quemarse"
+      ],
+      [
+        "Huevo frito de corral",
+        "55 g",
+        "155 °C en aceite huachano",
+        "Clara dorada y yema cremosa"
+      ],
+      [
+        "Queso Edam + Papas al hilo",
+        "30 g + 30 g",
+        "Fundido 40 s / Crocante frío",
+        "Fija la salchicha y suma textura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Calor controlado",
+      "bestFor": "Alternar sofrito suave de salchicha huachana y sellado fuerte del disco de res",
+      "priceRange": "€28 – €38 / $20 – $30",
+      "keySpecs": [
+        "Base de hierro fundido de 26 cm con calor uniforme",
+        "Acabado pre-curado resistente a especias y aceites pigmentados",
+        "Paredes altas de 5 cm que contienen salpicaduras de achiote"
+      ],
+      "pros": [
+        "Bordes altos que evitan manchar la cocina con aceite rojo de achiote",
+        "Pasa de fuego suave (145 °C) a sellado fuerte (230 °C) sin perder estabilidad",
+        "No retiene olores de comino al lavarse y secarse en caliente"
+      ],
+      "cons": [
+        "Conviene lavarla con agua tibia apenas enfríe para retirar el pigmento",
+        "Peso robusto de 2,4 kg para maniobrar con una mano"
+      ],
+      "analysis": "La salchicha huachana es un embutido delicado de cerdo, naranja agria, comino tostado y abundante achiote. Si la arrojas sobre una sartén fina muy caliente, el achiote se arrebata en menos de un minuto volviéndose amargo y tiñendo el humo de la cocina. En la Lodge L10SK3 puedes controlar el fuego medio-bajo para derretir lentamente su grasa durante cuatro minutos, retirar la salchicha sofrita con espumadera y dejar una cucharada de ese aceite rojo perfumado en el fondo para sellar después los medallones de res y los huevos. Sus paredes altas de 5 cm reducen drásticamente las salpicaduras anaranjadas alrededor de la hornilla, y al ser hierro curado sin teflón resiste tanto el sofrito especiado como el choque térmico posterior a 230 °C para dorar la carne.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-mezclar-huachana-cruda",
+      "heading": "Por qué no mezclar salchicha huachana cruda dentro de la res",
+      "level": 2,
+      "paragraphs": [
+        "Muchas versiones caseras de receta hamburguesa huachana amasan el embutido crudo directamente con la carne molida de res. El exceso de grasa de cerdo y humedad frena la reacción de Maillard, mientras el achiote se quema por fuera antes de cocinar bien el cerdo interior.",
+        "Cocinar cada proteína a su temperatura respeta la textura: la huachana pide sofrito lento a 145 °C y la res necesita choque térmico rápido a 230 °C."
+      ],
+      "bullets": [
+        "Sofríe la huachana aparte y escurre el excedente graso en colador.",
+        "Usa solo media cucharadita de su aceite rojo para freír los huevos.",
+        "Reduce la sal de la res a 6 g en 520 g para equilibrar la sazón del embutido."
+      ]
+    },
+    {
+      "id": "sofrito-salchicha-huacho",
+      "heading": "Sofrito suave de la salchicha de Huacho sin quemar el achiote",
+      "level": 2,
+      "paragraphs": [
+        "Retira la tripa de los 200 g de salchicha huachana artesanal y desmenúzala en trozos del tamaño de una arveja. Colócala en la Lodge L10SK3 tibia sin aceite extra a unos 145 °C.",
+        "Remueve durante 4 minutos hasta que suelte su grasa anaranjada y chisporrotee suave sin oscurecer. Reserva en un plato dejando una película fina de aceite especiado en la base."
+      ],
+      "callout": {
+        "label": "Señal de alerta",
+        "text": "Si ves humo denso saliendo del aceite rojo o notas picor en los ojos, el achiote se está quemando: baja la llama al mínimo al instante."
+      }
+    },
+    {
+      "id": "medallon-res-y-huevo-huachano",
+      "heading": "Medallón de 130 g, queso Edam y huevo en aceite de achiote",
+      "level": 2,
+      "paragraphs": [
+        "Porciona cuatro discos de 130 g con carne 80/20 fría para lograr un tamaño cómodo al morder junto al embutido y el huevo. Si buscas grosores parejos antes de cocinar, moldea en frío sobre papel encerado con el Cuisinart CSBP-100 y retira siempre el accesorio plástico antes de tocar la sartén.",
+        "Sube la sartén a 230 °C, sella 2 minutos y medio por cara hasta medir 65 °C internos con el termómetro ThermoPro TP19H y cubre 40 segundos con queso Edam. Baja luego a 155 °C y fríe los huevos en el resto del aceite huachano."
+      ]
+    },
+    {
+      "id": "tiempos-y-temperaturas-huachana",
+      "heading": "Secuencia ordenada en una sola sartén de hierro",
+      "level": 2,
+      "paragraphs": [
+        "Seguir un orden fijo evita lavar utensilios a mitad de servicio y permite sacar los cuatro sándwiches calientes al mismo tiempo.",
+        "Primero tuesta el pan brioche con mantequilla a 170 °C durante 60 segundos; segundo sofríe la huachana 4 minutos; tercero sella la carne y funde el queso en 5 minutos; y cuarto fríe los huevos 2 minutos y medio."
+      ]
+    },
+    {
+      "id": "armado-estilo-desayuno-sanguche",
+      "heading": "Armado final con mayonesa de ají amarillo y papas al hilo",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 80 g de mayonesa casera con 20 g de pasta de ají amarillo limpia para cortar la untuosidad del cerdo y la yema con un picor suave y frutal.",
+        "Unta ambas tapas del pan, pon lechuga seca y tomate en la base, apoya el medallón con Edam fundido, incrusta encima los 50 g de salchicha huachana tibia, corona con el huevo frito y remata con 30 g de papas al hilo crocantes."
+      ],
+      "bullets": [
+        "Presiona suave la huachana sobre el queso derretido para fijarla.",
+        "Sirve de inmediato para disfrutar el choque entre yema tibia y papa crocante.",
+        "Acompaña bien con café pasado peruano o cerveza pale ale."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo práctico para embutidos pigmentados y plancha",
+    "paragraphs": [
+      "La combinación de sartén Lodge L10SK3 y termómetro ThermoPro TP19H resuelve los dos extremos térmicos de la receta: proteger el achiote a 145 °C y sellar la carne de res a 230 °C hasta 65 °C internos.",
+      "Para discos perfectamente circulares antes de ir al hierro, el moldeador en frío Cuisinart CSBP-100 facilita el trabajo previo en mesada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde conseguir salchicha huachana fuera de Perú?",
+      "answer": "En tiendas latinas de España o EE. UU. suele venderse congelada al vacío; si no la hallas, sofríe cerdo molido con pasta de achiote, comino, ajo y jugo de naranja agria."
+    },
+    {
+      "question": "¿Puedo hacerla solo con huachana y huevo sin carne de res?",
+      "answer": "Ese es el clásico pan con huachana de desayuno, más blando; añadir 130 g de res 80/20 aporta estructura y mordida de hamburguesa."
+    },
+    {
+      "question": "¿Qué queso combina mejor con la huachana?",
+      "answer": "El queso Edam o el mantecoso cajamarquino acompañan sin competir con el comino y la naranja del embutido."
+    },
+    {
+      "question": "¿Cuánta sal lleva la carne de res en esta receta?",
+      "answer": "Usa solo unos 6 g para 520 g de res (alrededor del 1 %) porque la salchicha huachana ya viene bien sazonada."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

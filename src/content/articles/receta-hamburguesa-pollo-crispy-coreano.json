@@ -1,0 +1,206 @@
+{
+  "id": 329,
+  "slug": "receta-hamburguesa-pollo-crispy-coreano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Pollo Crispy Coreano con Gochujang y Miel",
+  "metaDescription": "Prepara receta hamburguesa pollo coreano gochujang con pesos en gramos y técnica paso a paso: Glaseado dulce-picante coreano, ensalada coleslaw asiática y sésamo tostado. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa pollo coreano gochujang",
+  "secondaryKeywords": [
+    "como hacer hamburguesa pollo coreano gochujang",
+    "receta hamburguesa pollo coreano gochujang casera",
+    "receta hamburguesa pollo coreano gochujang paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa pollo coreano gochujang: Glaseado dulce-picante coreano, ensalada coleslaw asiática y sésamo tostado",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "150 g de contramuslo deshuesado por hamburguesa",
+    "ingredients": [
+      "600 g de contramuslos de pollo deshuesados y sin piel (4 piezas de 150 g)",
+      "120 ml de leche entera + 20 ml de sillao (soya clara) + 6 g de kión rallado y 5 g de ajo",
+      "140 g de fécula de papa o maicena + 80 g de harina de trigo + 4 g de polvo de hornear + 6 g de sal",
+      "55 g de pasta gochujang + 45 g de miel de abeja + 20 ml de sillao + 15 ml de vinagre de arroz + 15 g de kétchup",
+      "10 ml de aceite de sésamo tostado + 8 g de semillas de sésamo tostadas",
+      "140 g de col blanca o morada en juliana fina + 40 g de zanahoria rallada",
+      "35 g de mayonesa + 12 ml de vinagre de arroz + 5 ml de aceite de sésamo + 3 g de azúcar",
+      "4 panes brioche suaves (70 g c/u) + 20 g de mantequilla + 30 g de pepinillos",
+      "700 ml de aceite vegetal neutro de alto punto de humo para freír"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta hamburguesa pollo coreano gochujang con corteza cristalina, marina 4 contramuslos de 150 g con kión, ajo y sillao, rebózalos en mezcla 65/35 de fécula de papa y harina, fríe en doble cocción a 165 °C y 185 °C hasta 74 °C internos y glasea con gochujang, miel y sésamo tostado sobre coleslaw asiática.",
+  "comparisonTable": {
+    "caption": "Control térmico de doble fritura y glaseado coreano en contramuslo crispy",
+    "headers": [
+      "Etapa técnica",
+      "Proporción / Material",
+      "Temperatura exacta",
+      "Resultado en textura y sabor"
+    ],
+    "rows": [
+      [
+        "Marinado aromático",
+        "Sillao, leche, kión y ajo",
+        "2 °C – 4 °C (2 a 6 h)",
+        "Tierniza la carne del contramuslo y perfuma el interior"
+      ],
+      [
+        "Costra seca coreana",
+        "140 g fécula + 80 g harina",
+        "Temperatura ambiente",
+        "Película vítrea fina que resiste la salsa de gochujang y miel"
+      ],
+      [
+        "Primera fritura",
+        "2 piezas por tanda (4 min)",
+        "Aceite a 165 °C",
+        "Cuece el núcleo hasta ~70 °C sin dorar en exceso"
+      ],
+      [
+        "Segunda fritura",
+        "Tras 3 min en rejilla (90 s)",
+        "Aceite a 185 °C",
+        "Expulsa vapor residual, cristaliza la costra y clava 74 °C – 76 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Doble fritura precisa",
+      "bestFor": "Mantener el aceite estable a 165 °C y subir rápido a 185 °C para pollo coreano",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm y 4,8 cm de pared",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes de 4,8 cm seguras para fritura media con 700 ml de aceite",
+        "2,4 kg de masa térmica que amortiguan la entrada de pollo frío",
+        "Doble pico vertedor para trasvasar el aceite limpio al enfriar",
+        "Apta para cocina de gas, inducción y vitrocerámica"
+      ],
+      "pros": [
+        "Evita que el rebozado de fécula absorba aceite tibio",
+        "Recupera rápido los 185 °C para la segunda fritura cristalina",
+        "Permite tostar los panes brioche al inicio sin ensuciar otra sartén"
+      ],
+      "cons": [
+        "Conviene freír máximo dos contramuslos por tanda",
+        "Exige termómetro de sonda para vigilar los 185 °C"
+      ],
+      "analysis": "El pollo frito coreano exige una corteza fina y sonora capaz de soportar un glaseado denso de miel y gochujang sin ablandarse en dos minutos. Esa física depende de la doble fritura, donde la Lodge L10SK3 destaca frente a sartenes delgadas de aluminio. Sus paredes de 4,8 cm contienen cómodamente 2,5 cm de aceite vegetal sin salpicaduras excesivas, mientras sus 2,4 kilos de hierro impiden que la temperatura se desplome al apoyar dos contramuslos fríos. Tras retirar la primera tanda a 165 °C, solo toma un par de minutos elevar el baño a 185 °C para el golpe final que cristaliza la fécula.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clave-del-pollo-coreano-fecula-y-doble-fritura",
+      "heading": "Por qué la fécula y la doble fritura crean la corteza K-chicken",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el pollo americano usa casi pura harina de trigo, el pollo coreano apoya su crujiente en una mayoría de fécula de papa o maicena: 140 g frente a 80 g de harina y 4 g de polvo de hornear.",
+        "Al no desarrollar gluten, la fécula forma una película vítrea con microburbujas que resiste el glaseado dulce-picante tras la doble fritura."
+      ],
+      "bullets": [
+        "Empareja los contramuslos de 150 g golpeándolos suavemente hasta 1,8 cm de grosor.",
+        "Marina 2 a 6 horas en 120 ml de leche, 20 ml de sillao, 6 g de kión y 5 g de ajo."
+      ]
+    },
+    {
+      "id": "glaseado-gochujang-miel-y-coleslaw",
+      "heading": "Paso 1: Glaseado de gochujang y miel más coleslaw asiática",
+      "level": 2,
+      "paragraphs": [
+        "Calienta a fuego mínimo 55 g de pasta gochujang, 45 g de miel, 20 ml de sillao, 15 ml de vinagre de arroz y 15 g de kétchup durante 3 minutos sin hervir. Apaga e integra 10 ml de aceite de sésamo tostado.",
+        "Mezcla 140 g de col en juliana fina y 40 g de zanahoria con 35 g de mayonesa, 12 ml de vinagre de arroz, 5 ml de aceite de sésamo y 3 g de azúcar; refrigera hasta montar."
+      ],
+      "callout": {
+        "label": "Toque nikkei-peruano",
+        "text": "Si no consigues vinagre de arroz, usa vinagre blanco suave con 3 g extra de miel y una pizca de kión fresco rallado en el aderezo."
+      }
+    },
+    {
+      "id": "rebozado-seco-y-reposo",
+      "heading": "Paso 2: Rebozado en seco y reposo sobre rejilla",
+      "level": 2,
+      "paragraphs": [
+        "Une en una bandeja los 140 g de fécula, 80 g de harina, 4 g de polvo de hornear y 6 g de sal. Escurre ligeramente los contramuslos del marinado y presiona por ambas caras en la mezcla seca.",
+        "Sacude el exceso y reposa 10 minutos sobre rejilla para que el rebozado se fije antes de tocar el aceite."
+      ]
+    },
+    {
+      "id": "doble-fritura-y-glaseado-al-momento",
+      "heading": "Paso 3: Doble fritura en hierro y pincelado en caliente",
+      "level": 2,
+      "paragraphs": [
+        "Calienta el aceite en la Lodge L10SK3 hasta 165 °C medidos con el ThermoPro TP19H y fríe dos piezas por tanda 4 minutos hasta tono pálido dorado; reposa 3 minutos en rejilla.",
+        "Sube el aceite a 185 °C y fríe 90 segundos más hasta lograr dorado intenso y 74 °C – 76 °C internos. Pincela enseguida con el glaseado tibio de gochujang y espolvorea los 8 g de sésamo tostado."
+      ],
+      "bullets": [
+        "Pincela una capa brillante en lugar de ahogar el pollo en salsa fría.",
+        "Puedes usar la prensa Cuisinart CSBP-100 para tostar los panes planos y parejos con mantequilla."
+      ]
+    },
+    {
+      "id": "montaje-y-variantes-picor",
+      "heading": "Paso 4: Montaje en brioche y equilibrio térmico",
+      "level": 2,
+      "paragraphs": [
+        "Coloca pepinillos sobre la base tostada del brioche, apoya el contramuslo glaseado humeante y corona con una porción generosa de coleslaw fría.",
+        "El contraste entre el glaseado tibio de gochujang y la ensalada crocante de nevera evita que el dulzor empalague."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento clave para fritura coreana sin complicaciones",
+    "paragraphs": [
+      "La doble fritura exige estabilidad térmica y precisión: la sartén Lodge L10SK3 recupera de 165 °C a 185 °C en minutos, mientras el termómetro ThermoPro TP19H valida tanto el baño de aceite como los 74 °C internos del contramuslo.",
+      "La prensa Cuisinart CSBP-100 completa el equipo si alternas smash burgers de res en la misma sesión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo reemplazar el gochujang si no lo encuentro?",
+      "answer": "Mezcla 30 g de pasta de ají panca suave, 15 g de pasta de tomate concentrada, 10 ml de sillao y 6 g de ají limo o cayena molida junto a la miel."
+    },
+    {
+      "question": "¿Funciona igual usar solo maicena en vez de fécula de papa?",
+      "answer": "Sí. La fécula de papa crea microburbujas algo más resistentes al glaseado, pero 140 g de maicena ofrecen un crujiente excelente."
+    },
+    {
+      "question": "¿Es imprescindible la doble fritura?",
+      "answer": "Sí cuando aplicas salsa con miel: en una sola fritura la humedad interna del pollo ablanda la costra a los pocos minutos."
+    },
+    {
+      "question": "¿Cómo evitar que la miel del glaseado se queme?",
+      "answer": "Caliéntala a fuego mínimo apenas 2 o 3 minutos solo para fluidificar la pasta gochujang, sin dejar que hierva."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

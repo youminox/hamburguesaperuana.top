@@ -1,0 +1,228 @@
+{
+  "id": 219,
+  "slug": "street-burger-miraflores-lima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Street Burger Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Street Burger Miraflores en Miraflores, Lima: prueba su Street Double Cheddar & Bacon, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "street burger miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "street burger miraflores mejores hamburguesas",
+    "como llegar street burger miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de Street Burger Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Street Double Cheddar & Bacon en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Street Burger — Miraflores",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Calle San Martín 459, Miraflores, Lima",
+    "lat": -12.1267,
+    "lng": -77.0289,
+    "priceRange": "S/ 28 – S/ 40",
+    "signatureBurger": "Street Double Cheddar & Bacon",
+    "styleTag": "Artesanal 200 g & Inspiración Urbana"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1163,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Street Burger Miraflores se ubica en Calle San Martín 459, a pocas cuadras de la Av. Larco y el Parque Kennedy, en Miraflores, Lima. Su carta gira en torno a medallones artesanales de 200 g y creaciones dobles con cheddar y tocino crocante, con precios entre S/ 28.00 y S/ 40.00 por hamburguesa y piqueos desde S/ 15.00.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Street Burger Miraflores",
+    "headers": [
+      "Producto / Opción",
+      "Ingredientes principales",
+      "Porción",
+      "Precio referencial"
+    ],
+    "rows": [
+      [
+        "Clásica Street",
+        "Carne artesanal 200 g, lechuga, tomate, aros de cebolla y salsa Street",
+        "Individual",
+        "S/ 28.00 – S/ 31.00"
+      ],
+      [
+        "Street Double Cheddar & Bacon",
+        "Doble carne, doble queso cheddar fundido, tocino crocante y salsa de casa",
+        "Doble XL",
+        "S/ 34.00 – S/ 40.00"
+      ],
+      [
+        "Larco Street / Wall Street",
+        "Medallón 200 g con combinación gourmet de quesos y cebolla caramelizada",
+        "Individual",
+        "S/ 32.00 – S/ 36.00"
+      ],
+      [
+        "28 de Julio / Capón Street",
+        "Fusión criolla u oriental sobre carne artesanal de res y vegetales",
+        "Individual",
+        "S/ 32.00 – S/ 36.00"
+      ],
+      [
+        "La Crispy Chicken",
+        "Pollo crocante, ensalada coleslaw y salsa tártara casera",
+        "Individual",
+        "S/ 29.00 – S/ 33.00"
+      ],
+      [
+        "Aros de cebolla / Papas / Alitas",
+        "Guarniciones y piqueos para compartir en mesa",
+        "Guarnición",
+        "S/ 15.00 – S/ 25.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido 42 x 24 cm",
+      "badge": "Plancha recomendada",
+      "bestFor": "Dorar tocino crocante y sellar dos medallones a la vez sin perder calor",
+      "priceRange": "45 € – 65 € / $39 – $55",
+      "keySpecs": [
+        "Hierro fundido precurado con cara lisa y cara parrilla de 42 x 24 cm",
+        "Canal perimetral que recoge el exceso de grasa del tocino"
+      ],
+      "pros": [
+        "Cubre dos quemadores y permite trabajar panes, tocino y carne en orden",
+        "Retención térmica ideal para costra firme"
+      ],
+      "cons": [
+        "Pesa más de 5 kg y exige limpieza manual sin lavavajillas",
+        "Requiere secado inmediato tras enjuagar"
+      ],
+      "analysis": "Para replicar una Street Double Cheddar & Bacon en casa necesitas espacio ancho y calor estable. La plancha Lodge LDP3 te da 42 cm de superficie lisa para tostar panes, dorar el tocino y sellar dos discos en la misma grasa limpia sin amontonar ingredientes.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle M18290 Espátula Rígida",
+      "badge": "Espátula pro",
+      "bestFor": "Voltear hamburguesas dobles con queso sin doblar la hoja",
+      "priceRange": "20 € – 28 € / $18 – $24",
+      "keySpecs": [
+        "Acero japonés inoxidable biselado de 15 x 7,6 cm",
+        "Mango resistente al calor hasta 232 °C"
+      ],
+      "pros": [
+        "Borde afilado que levanta la costra Maillard intacta",
+        "Rigidez firme para medallones pesados de 200 g"
+      ],
+      "cons": [
+        "Solo apta para hierro o acero, no sobre antiadherente",
+        "Mango algo voluminoso"
+      ],
+      "analysis": "Al voltear una burger doble con cheddar fundido, las espátulas blandas rompen la costra inferior. La Mercer Hell's Handle M18290 combina rigidez profesional y borde biselado para despegar toda la reacción de Maillard limpia y segura.",
+      "queryES": "Mercer Hell's Handle M18290 espatula",
+      "queryUS": "Mercer Culinary M18290 Hell's Handle turner"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ubicación en Miraflores y concepto de Street Burger",
+      "paragraphs": [
+        "Situado en Calle San Martín 459, a pocos minutos caminando de la Av. Larco y del Parque Kennedy, Street Burger Miraflores defiende la hamburguesa artesanal generosa inspirada en calles icónicas limeñas y neoyorquinas.",
+        "Con presencia también en San Isidro (Av. Dos de Mayo y Av. Los Conquistadores), ofrece un salón urbano casual pensado para disfrutar porciones reales de 200 g, cervezas y coctelería clásica."
+      ],
+      "bullets": [
+        "Dirección exacta: Calle San Martín 459, Miraflores, Lima.",
+        "Acceso sencillo desde Av. Larco, Av. Pardo o por apps de taxi y delivery."
+      ],
+      "callout": {
+        "label": "Tip de visita",
+        "text": "Los viernes y sábados desde las 20:00 hay alta demanda en salón; ten en cuenta que los precios en apps de delivery pueden variar ligeramente frente al local."
+      }
+    },
+    {
+      "heading": "Carta y precios referenciales en soles",
+      "paragraphs": [
+        "La carta se estructura alrededor de medallones de res artesanal de 200 g con precios entre S/ 28.00 y S/ 36.00 según los toppings. Las versiones dobles o XL oscilan entre S/ 34.00 y S/ 40.00.",
+        "También incluye opciones de pollo crocante como La Crispy Chicken, hamburguesas vegetarianas y piqueos como aros de cebolla, papas fritas o alitas desde S/ 15.00 hasta S/ 25.00."
+      ],
+      "bullets": [
+        "Ticket promedio con burger y bebida: S/ 38.00 a S/ 50.00 por persona.",
+        "Bebidas y cócteles clásicos como chilcanos entre S/ 6.00 y S/ 20.00."
+      ]
+    },
+    {
+      "heading": "Qué pedir: Street Double Cheddar & Bacon y clásicos limeños",
+      "paragraphs": [
+        "Para medir su sazón base conviene empezar por la Clásica Street, aunque la favorita entre quienes buscan contundencia es la Street Double Cheddar & Bacon. Su propuesta destaca por la mordida alta: doble carne jugosa, doble lámina de cheddar derretido y tocino ahumado crocante.",
+        "Quienes prefieren un guiño local pueden optar por combinaciones inspiradas en calles peruanas como 28 de Julio o Capón Street."
+      ],
+      "bullets": [
+        "Pide cocción al punto o tres cuartos para preservar jugosidad en discos de 200 g.",
+        "Acompaña con aros de cebolla crocantes para sumar textura."
+      ]
+    },
+    {
+      "heading": "Cómo replicar su Street Double Cheddar & Bacon en casa",
+      "paragraphs": [
+        "Divide 200 g de carne molida 80/20 (mitad asado de tira, mitad pecho o aguja) en dos discos parejos de 100 g usando una prensa en frío Cuisinart CSBP-100. Dora primero tres tiras de tocino a fuego medio en tu plancha Lodge LDP3 hasta dejarlas bien crocantes y resérvalas.",
+        "Sube la plancha a 230 °C aprovechando una película mínima de esa grasa, sala ambas caras de la carne y sella 2 minutos por lado. Al voltear, cubre cada disco con queso cheddar y tapa 25 segundos. Arma sobre pan brioche tostado con mantequilla, salsa burger con pepinillos picados y el tocino partido encima."
+      ],
+      "bullets": [
+        "Dividir en dos discos de 100 g duplica la superficie caramelizada y el queso fundido.",
+        "Escurre el exceso de grasa del tocino para que la burger no resulte pesada."
+      ]
+    },
+    {
+      "heading": "Street Burger frente al circuito smash de Miraflores",
+      "paragraphs": [
+        "Mientras locales vecinos como Burger Boy, Boycott o Blast apuestan por smash burgers delgadas de bordes crujientes para comer rápido, Street Burger Miraflores conserva el espíritu de burger bar artesanal con medallones altos.",
+        "Es la elección adecuada cuando buscas sentarte en mesa con amigos y salir satisfecho con una hamburguesa contundente y piqueos para compartir."
+      ],
+      "bullets": [
+        "Elige Street Burger si prefieres medallón grueso de 200 g y ambiente de mesa.",
+        "Elige barra smash si buscas porciones compactas con encaje ultracrocante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo ideal para recrear su burger doble con queso y tocino",
+    "paragraphs": [
+      "Una plancha amplia de hierro fundido como la Lodge LDP3 permite cocinar tocino, pan y carnes en secuencia ordenada sin perder temperatura.",
+      "Combínala con un molde Cuisinart CSBP-100 para discos uniformes de 100 g y una espátula rígida Mercer Hell's Handle para voltear las capas sin desarmar el queso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de Street Burger en Miraflores?",
+      "answer": "Está en Calle San Martín 459, Miraflores, Lima, cerca de la Av. Larco y del Parque Kennedy."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Street Burger Miraflores?",
+      "answer": "Las hamburguesas individuales de 200 g van de S/ 28.00 a S/ 36.00 y las dobles de S/ 34.00 a S/ 40.00. Con bebida o acompañamiento, el gasto ronda los S/ 40.00 a S/ 55.00."
+    },
+    {
+      "question": "¿Qué hamburguesa recomiendan probar primero?",
+      "answer": "La Clásica Street para evaluar su carne y salsa base, o la Street Double Cheddar & Bacon si prefieres doble porción con tocino crocante."
+    },
+    {
+      "question": "¿Cómo evitar que la réplica casera quede muy grasosa?",
+      "answer": "Retira el exceso de grasa tras dorar el tocino, tuesta el brioche con mantequilla para sellar la miga e incluye pepinillos en la salsa."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

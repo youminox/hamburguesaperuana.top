@@ -1,0 +1,261 @@
+{
+  "id": 31,
+  "slug": "osso-burger-san-isidro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Osso Burger San Isidro: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Osso Burger San Isidro en San Isidro, Lima: prueba su Osso Classic Dry-Aged, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "osso burger san isidro carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas san isidro, lima",
+    "osso burger san isidro mejores hamburguesas",
+    "como llegar osso burger san isidro"
+  ],
+  "searchIntentSummary": "Guía verificada de Osso Burger San Isidro (San Isidro, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Osso Classic Dry-Aged en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Osso Carnicería y Salumería",
+    "city": "Lima",
+    "district": "San Isidro",
+    "address": "Av. Santo Toribio 173, Torre Real Seis, San Isidro, Lima",
+    "lat": -12.0975,
+    "lng": -77.0468,
+    "priceRange": "S/ 45 – S/ 85",
+    "signatureBurger": "Osso Classic Dry-Aged",
+    "styleTag": "Steakhouse & Dry-Aged"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Osso San Isidro se ubica en Av. Santo Toribio 173 (y Av. Central 172), Edificio Torre Real Seis, Local 4, San Isidro, Lima. Aunque es célebre por sus cortes a la parrilla de Renzo Garibaldi, su carta incluye hamburguesas emblemáticas acompañadas de papas fritas: la Hamburguesa Clásica Dry-Aged a S/ 55.00 (con Gruyère, tocino y salsa Animal), Sliders Clásicos a S/ 45.00 y la Hamburguesa Wagyu a S/ 85.00.",
+  "comparisonTable": {
+    "caption": "Carta de hamburguesas y acompañamientos en soles (S/) en Osso San Isidro",
+    "headers": [
+      "Plato de carta",
+      "Cortes e ingredientes principales",
+      "Precio en salón",
+      "Incluye / Detalles"
+    ],
+    "rows": [
+      [
+        "Hamburguesa Clásica (Dry-Aged)",
+        "Carne de res seleccionada, queso Gruyère, tocino artesanal, salsa Animal, tomate y lechuga en pan Osso",
+        "S/ 55.00",
+        "Incluye porción de papas fritas"
+      ],
+      [
+        "Hamburguesa Wagyu",
+        "Carne Wagyu jugosa, queso Taleggio, cebolla caramelizada trufada, salsa Animal, tomate y lechuga en pan Osso",
+        "S/ 85.00",
+        "Incluye porción de papas fritas"
+      ],
+      [
+        "Sliders Clásicos (2 unidades)",
+        "Dos mini burgers de carne Angus madurada, queso Gruyère, tocino, salsa Animal, lechuga y tomate",
+        "S/ 45.00",
+        "Entrada ideal para compartir"
+      ],
+      [
+        "Morcilla a la parrilla",
+        "Charcutería artesanal de la casa sellada a las brasas",
+        "S/ 28.00",
+        "Entrada emblemática de Osso"
+      ],
+      [
+        "Carpaccio Dry-Aged",
+        "Láminas finas de carne madurada con aliño clásico",
+        "S/ 63.00",
+        "Muestra pura del trabajo de maduración"
+      ],
+      [
+        "Risotto de Tuétano / Cortes",
+        "Risotto cremoso con médula o cortes madurados por peso",
+        "S/ 56.00 – S/ 200+",
+        "Opciones de steakhouse completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Sellado nivel steakhouse",
+      "bestFor": "Crear costra profunda en blends secos o madurados sin arrebatar el centro",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de alta densidad térmica",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Placa de 42,5 x 24,1 cm apta para fuego alto",
+        "4,2 kg de hierro con golpe térmico constante",
+        "Lado liso para sellado y lado acanalado"
+      ],
+      "pros": [
+        "Crea costra rápida en carnes maduradas",
+        "Permite fundir Gruyère mientras reposas la pieza"
+      ],
+      "cons": [
+        "Genera humo intenso (usar extractor)",
+        "Requiere curado y secado manual"
+      ],
+      "analysis": "La carne madurada (dry-aged) pierde humedad y concentra aminoácidos. Si la cocinas en sartén ligera se cuece lento; la Lodge LDP3 entrega calor sostenido para caramelizar ese sabor profundo a nuez y mantequilla en minutos.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger",
+      "badge": "Contacto térmico total",
+      "bestFor": "Asentar hamburguesas artesanales gruesas o sliders de carne Angus",
+      "category": "Prensa de hierro fundido",
+      "materialSpec": "Hierro fundido pesado con mango resistente",
+      "originSpec": "EE. UU. (Cuisinart)",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Base de hierro fundido de ~15 cm",
+        "Contacto térmico parejo en el medallón"
+      ],
+      "pros": [
+        "Elimina bolsas de aire para sellado uniforme",
+        "Útil para aplanar tocino artesanal sin que se enrosque"
+      ],
+      "cons": [
+        "En burgers gruesas aplicar suave solo al inicio",
+        "Secar al calor tras lavar"
+      ],
+      "analysis": "Para una burger tipo Osso no debes aplastar hasta dejarla delgada, sino apoyar la Cuisinart CSBP-100 con suavidad durante 4 segundos para fijar el contacto contra el hierro y conservar altura y jugosidad.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smash burger press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Soporte para medallón grueso",
+      "bestFor": "Manipular hamburguesas pesadas de corte premium con Gruyère fundido",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable rígido y mango resistente hasta 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida de 10 x 12,7 cm con filo biselado",
+        "Mango resistente hasta 232 °C"
+      ],
+      "pros": [
+        "Carga burgers de 180 a 220 g sin partirlas",
+        "Despega el sellado limpio sin dejar restos"
+      ],
+      "cons": [
+        "Incompatible con antiadherentes suaves",
+        "Limpieza manual"
+      ],
+      "analysis": "Un corte madurado o Wagyu molido en casa tiene demasiado valor como para romperlo al voltear. La Mercer Hell's Handle M18290 da la palanca exacta para girar la pieza intacta sobre el pan.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "osso-san-isidro-propuesta",
+      "heading": "Osso en San Isidro: de carnicería de culto a referente de la burger dry-aged",
+      "level": 2,
+      "paragraphs": [
+        "Osso, el proyecto de Renzo Garibaldi nacido de la charcutería artesanal y los cortes madurados en seco, convirtió sus hamburguesas de San Isidro en plato de culto por derecho propio.",
+        "Aquí la burger extiende el trabajo de su cámara de maduración: quesos europeos como Gruyère o Taleggio, tocino curado en casa y su característica salsa Animal."
+      ],
+      "bullets": [
+        "Carne Angus madurada y opción Wagyu con sabor profundo.",
+        "Quesos Gruyère o Taleggio en lugar de cheddar industrial.",
+        "Papas fritas incluidas en el precio de cada hamburguesa."
+      ]
+    },
+    {
+      "id": "osso-classic-dry-aged-y-wagyu",
+      "heading": "Osso Classic Dry-Aged vs Hamburguesa Wagyu: qué pedir de la carta",
+      "level": 2,
+      "paragraphs": [
+        "La protagonista equilibrada es la Hamburguesa Clásica (S/ 55.00 con papas): carne madurada, queso Gruyère, tocino artesanal, lechuga, tomate, pan Osso y salsa Animal.",
+        "Si vas en grupo, los Sliders Clásicos (S/ 45.00 x2) replican esa fórmula en carne Angus madurada; para ocasiones especiales destaca la Hamburguesa Wagyu (S/ 85.00) con queso Taleggio y cebolla trufada."
+      ],
+      "callout": {
+        "label": "Nota de presupuesto y experiencia",
+        "text": "Aunque S/ 55.00 supera el ticket de una smash urbana al paso, recuerda que incluye papas fritas y servicio de restaurante steakhouse; compartir unos Sliders Clásicos más una morcilla a la parrilla (S/ 28.00) es otra forma inteligente de disfrutar Osso."
+      }
+    },
+    {
+      "id": "ubicacion-torre-real-san-isidro",
+      "heading": "Ubicación exacta en Av. Santo Toribio 173, horarios y reservas",
+      "level": 2,
+      "paragraphs": [
+        "Osso San Isidro opera en Av. Santo Toribio 173 (acceso también por Av. Central 172), Edificio Torre Real Seis, Local 4, en el centro financiero cerca de Camino Real.",
+        "Atiende de lunes a sábado de 12:30 p.m. a 10:00 p.m. y domingos de 12:00 p.m. a 4:00 p.m. Conviene reservar en almuerzos corporativos y fines de semana."
+      ],
+      "bullets": [
+        "Dirección Google Maps: Av. Santo Toribio 173, Torre Real Seis, Local 4, San Isidro.",
+        "Entradas recomendadas: Morcilla a la parrilla (S/ 28.00) y Carpaccio Dry-Aged (S/ 63.00)."
+      ]
+    },
+    {
+      "id": "como-replicar-osso-classic-dry-aged",
+      "heading": "Cómo replicar la Osso Classic Dry-Aged en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para acercarte a Osso pide un blend 70 % asado de aguja y 30 % bife madurado picado grueso una sola vez, o añade 10 % de tuétano asado frío picado fino a carne fresca para sumar profundidad.",
+        "Marca la pieza de 180 g sobre la Lodge LDP3 bien caliente (solo un toque inicial con la Cuisinart CSBP-100), voltea con la Mercer M18290 tras 3 minutos, funde Gruyère rallado y arma con tocino grueso y salsa estilo Animal."
+      ],
+      "bullets": [
+        "Usa Gruyère suizo rallado en hebras: funde mucho más uniforme que en lámina gruesa.",
+        "Carameliza la cebolla lentamente 30 minutos para la salsa Animal casera."
+      ]
+    },
+    {
+      "id": "veredicto-osso-san-isidro",
+      "heading": "Veredicto final: cuando buscas la mejor burger de perfil carnicero",
+      "level": 2,
+      "paragraphs": [
+        "Osso San Isidro juega en otra liga frente a las hamburgueserías rápidas: aquí el foco absoluto está en la calidad del corte, la maduración controlada y quesos europeos bien casados con el pan.",
+        "Si valoras una carne con personalidad propia más allá de las salsas y quieres una experiencia cómoda en mesa en San Isidro, su Clásica de S/ 55.00 justifica cada sol."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir equipo de cocina para cortes madurados y medallones gruesos",
+    "paragraphs": [
+      "Las hamburguesas estilo steakhouse de 180 a 200 g exigen retención térmica alta. Una plancha de hierro fundido como la Lodge LDP3 sella la corteza sin hervir la carne, junto a una espátula rígida biselada y una prensa usada con tacto ligero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda Osso en San Isidro?",
+      "answer": "Está en Av. Santo Toribio 173 (y Av. Central 172), Edificio Torre Real Seis, Local 4, en el centro financiero de San Isidro, Lima."
+    },
+    {
+      "question": "¿Cuánto cuestan las hamburguesas en Osso San Isidro?",
+      "answer": "La Hamburguesa Clásica cuesta S/ 55.00 y la Hamburguesa Wagyu cuesta S/ 85.00 (ambas incluyen papas fritas), mientras que los Sliders Clásicos de entrada cuestan S/ 45.00."
+    },
+    {
+      "question": "¿Qué lleva la Hamburguesa Clásica de Osso?",
+      "answer": "Se prepara con carne de res seleccionada, queso Gruyère, tocino artesanal, salsa Animal, tomate y lechuga dentro de pan Osso, acompañada de papas fritas."
+    },
+    {
+      "question": "¿Es necesario reservar para comer hamburguesas en Osso?",
+      "answer": "Sí es recomendable reservar durante los almuerzos corporativos de lunes a viernes y las noches de fin de semana, ya que el salón suele llenarse con rapidez."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

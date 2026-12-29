@@ -1,0 +1,248 @@
+{
+  "id": 84,
+  "slug": "hamburgo-burger-miraflores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Hamburgo Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Hamburgo Miraflores en Miraflores, Lima: prueba su Hamburgo Dry-Aged Cheddar, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "hamburgo miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "hamburgo miraflores mejores hamburguesas",
+    "como llegar hamburgo miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de Hamburgo Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburgo Dry-Aged Cheddar en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Hamburgo",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Calle Berlín 340, Miraflores, Lima",
+    "lat": -12.1201,
+    "lng": -77.0338,
+    "priceRange": "S/ 28 – S/ 45",
+    "signatureBurger": "Hamburgo Dry-Aged Cheddar",
+    "styleTag": "Cortes Parrilleros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hamburgo Miraflores está ubicado en Calle Berlín 340, Miraflores, Lima, a pocas cuadras del Parque Kennedy, con hamburguesas artesanales de cortes parrilleros entre S/ 28.00 y S/ 45.00. Su pieza insignia es la Hamburgo Dry-Aged Cheddar, preparada con carne molida en frío de sabor intenso, doble queso cheddar fundido y pan brioche dorado en mantequilla.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Hamburgo Miraflores",
+    "headers": [
+      "Opción en carta",
+      "Ingredientes principales",
+      "Precio sola",
+      "Con papas / bebida"
+    ],
+    "rows": [
+      [
+        "Hamburgo Dry-Aged Cheddar",
+        "Blend de cortes madurados en frío, doble cheddar y salsa de la casa",
+        "S/ 35.00",
+        "S/ 45.00"
+      ],
+      [
+        "Super Cheese",
+        "Carne parrillera, doble cheddar, gouda, relish y brioche",
+        "S/ 33.00",
+        "S/ 43.00"
+      ],
+      [
+        "Clásica Hamburgo",
+        "Res sellada, cheddar, lechuga, tomate y pepinillos",
+        "S/ 28.00",
+        "S/ 38.00"
+      ],
+      [
+        "Bacon & Cebolla Caramelizada",
+        "Blend parrillero, tocino ahumado, cebolla lenta y cheddar",
+        "S/ 36.00",
+        "S/ 45.00"
+      ],
+      [
+        "Papas artesanales / Camote",
+        "Porción individual crujiente",
+        "S/ 10.00 – S/ 12.00",
+        "—"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Calor de barra",
+      "bestFor": "Sellar medallones gruesos madurados y tostar brioche a la vez",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado reversible",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "55 € – 75 € / $40 – $55",
+      "keySpecs": [
+        "Superficie de 42,5 x 24 cm para dos hornillas",
+        "Cara lisa para costra Maillard y cara grill"
+      ],
+      "pros": [
+        "Mantiene calor estable sobre 220 °C",
+        "Permite dorar pan y carne en la misma sesión"
+      ],
+      "cons": [
+        "Pesa 4,5 kg y pide secado inmediato tras lavar"
+      ],
+      "analysis": "Para replicar la Hamburgo Dry-Aged Cheddar en casa necesitas masa térmica que no caiga al apoyar carne fría de 160 gramos. La Lodge LDP3 abarca dos hornillas y combina cara lisa para sellar toda la proteína con gran capacidad calorífica.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Firmeza en plancha",
+      "bestFor": "Voltear medallones pesados con doble cheddar sin romper la costra",
+      "category": "Espátula gastronómica",
+      "materialSpec": "Acero rígido con mango térmico hasta 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de 10 x 12,7 cm",
+        "Mango antideslizante resistente al calor"
+      ],
+      "pros": [
+        "Despega la costra completa en un movimiento",
+        "No flexa bajo discos pesados de 180 g"
+      ],
+      "cons": [
+        "No apta para sartenes antiadherentes"
+      ],
+      "analysis": "Los cortes parrilleros sellados a alta temperatura se adhieren con fuerza al hierro. La hoja biselada rígida de la Mercer M18290 entra plana bajo la hamburguesa y levanta la pieza con todo su queso fundido sin partirla.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Moldeador de Hamburguesas",
+      "badge": "Grosor uniforme",
+      "bestFor": "Formar discos clásicos parejos en frío antes de la plancha",
+      "category": "Moldeador en frío",
+      "materialSpec": "Polímero antiadherente libre de BPA",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Diámetro de 11,4 cm con base móvil",
+        "Ideal para medallones de 150 a 180 g"
+      ],
+      "pros": [
+        "Evita calentar la grasa con las manos al armar",
+        "Cocción pareja sin bordes secos"
+      ],
+      "cons": [
+        "Uso exclusivo en frío sobre encimera"
+      ],
+      "analysis": "Amasar demasiado con las manos derrite la grasa antes de tocar el fuego. Con el Cuisinart CSBP-100 formas discos limpios en frío del diámetro exacto de un brioche peruano.",
+      "queryES": "Cuisinart CSBP-100 moldeador hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-hamburgo-miraflores",
+      "heading": "Propuesta de Hamburgo en el circuito burger de Miraflores",
+      "level": 2,
+      "paragraphs": [
+        "Frente al auge de las smash burgers ultrafinas en Lima, Hamburgo Miraflores defiende la escuela de cortes parrilleros molidos en frío. Su enfoque prioriza mordida jugosa, textura suelta y sabor vacuno intenso.",
+        "Funciona en formato restobar relajado con carta acotada y barra de cervezas artesanales, ideal para cenar sentado sin prisa."
+      ],
+      "bullets": [
+        "Estilo: medallones gruesos de cortes parrilleros en plancha.",
+        "Rango de precios: S/ 28.00 a S/ 45.00 en carta.",
+        "Maridaje habitual con cervezas artesanales y coctelería."
+      ]
+    },
+    {
+      "id": "analisis-hamburgo-dry-aged-cheddar",
+      "heading": "Hamburgo Dry-Aged Cheddar y Super Cheese: qué pedir",
+      "level": 2,
+      "paragraphs": [
+        "La insignia de la casa es la Hamburgo Dry-Aged Cheddar (S/ 35.00 referenciales sola / S/ 45.00 con acompañamiento). La maduración controlada concentra notas profundas casi a nuez, equilibradas por doble lámina de cheddar fundido.",
+        "Como segunda opción destaca la Super Cheese, con mezcla de cheddar y gouda, relish ácido y salsa secreta en brioche dorado."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Pide tu medallón en término medio (3/4 suave) para conservar la jugosidad del blend madurado en frío; muy cocido pierde matices."
+      }
+    },
+    {
+      "id": "ubicacion-google-maps-como-llegar",
+      "heading": "Ubicación en Calle Berlín 340 y cómo llegar",
+      "level": 2,
+      "paragraphs": [
+        "El local se encuentra en Calle Berlín 340, Miraflores, Lima (coordenadas -12.1201, -77.0338), a pocas cuadras del Parque Kennedy y la avenida José Pardo.",
+        "Si llegas en Metropolitano, baja en Ricardo Palma o Benavides y camina hacia el oeste. De noche conviene usar estacionamientos privados en calles paralelas como Bolívar o José Gálvez."
+      ],
+      "bullets": [
+        "Dirección: Calle Berlín 340, Miraflores, Lima 15074.",
+        "Referencia cercana: Parque Kennedy y Óvalo de Miraflores.",
+        "Disponible en salón y reparto en distritos céntricos."
+      ]
+    },
+    {
+      "id": "como-replicar-dry-aged-cheddar-casa",
+      "heading": "Cómo replicar la Hamburgo Dry-Aged Cheddar en casa",
+      "level": 2,
+      "paragraphs": [
+        "Prepara un blend 80/20 de bife ancho con asado de tira picado a disco grueso de 8 mm manteniendo la carne entre 0 °C y 2 °C para evitar que la grasa se emulsione. Para emular la concentración dry-aged sin cámara profesional, deja los medallones descubiertos 24 horas sobre rejilla en la zona más fría de tu nevera con sal fina previa (dry-brining).",
+        "Al perder humedad superficial, sellan rápido en la plancha Lodge LDP3 a 225 °C durante 2 minutos por lado hasta alcanzar 62 °C internos. Funde doble cheddar madurado bajo campana 30 segundos y sirve en brioche tostado con mantequilla, mostaza Dijon y pepinillos picados."
+      ]
+    },
+    {
+      "id": "para-quien-es-hamburgo",
+      "heading": "Cuándo elegir Hamburgo frente a otros locales de Miraflores",
+      "level": 2,
+      "paragraphs": [
+        "Mientras Burger Boy, Boycott o Blast apuestan fuerte por el perfil smash y salsas callejeras, Hamburgo es la parada indicada cuando buscas carne protagonista de porte parrillero y un ambiente de restobar relajado para compartir cervezas artesanales en buena mesa.",
+        "Su rango de S/ 28.00 a S/ 45.00 se defiende por la calidad del corte madurado y el gramaje contundente de cada hamburguesa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo para recrear ese punto en tu cocina",
+    "paragraphs": [
+      "Respeta tres reglas: moldea en frío con el Cuisinart CSBP-100 sin amasar, sella sobre hierro fundido Lodge LDP3 bien precalentado y voltea con espátula rígida Mercer Hell's Handle para mantener intacta la costra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de Hamburgo Miraflores?",
+      "answer": "Está en Calle Berlín 340, Miraflores, Lima, a pocos minutos a pie del Parque Kennedy."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Hamburgo Miraflores?",
+      "answer": "Las hamburguesas individuales rondan entre S/ 28.00 y S/ 36.00, llegando hasta S/ 45.00 con papas y bebida."
+    },
+    {
+      "question": "¿Cuál es su hamburguesa insignia?",
+      "answer": "La Hamburgo Dry-Aged Cheddar por el sabor profundo de sus cortes madurados con doble cheddar, junto a la Super Cheese."
+    },
+    {
+      "question": "¿Es estilo smash o hamburguesa gruesa?",
+      "answer": "Trabajan medallones gruesos de cortes parrilleros molidos en frío para priorizar mordida carnosa y centro jugoso."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

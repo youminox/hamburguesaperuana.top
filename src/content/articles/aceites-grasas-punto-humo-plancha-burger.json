@@ -1,0 +1,234 @@
+{
+  "id": 229,
+  "slug": "aceites-grasas-punto-humo-plancha-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Qué Aceite o Grasa Usar en la Plancha de Hamburguesas (Punto de Humo)",
+  "metaDescription": "Guía técnica completa sobre mejor aceite para hacer smash burgers: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "mejor aceite para hacer smash burgers",
+  "secondaryKeywords": [
+    "mejor aceite para hacer smash burgers guia",
+    "mejor aceite para hacer smash burgers peru",
+    "mejor aceite para hacer smash burgers consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo mejor aceite para hacer smash burgers con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor aceite para hacer smash burgers cuando necesitas lubricar ligeramente la plancha o curar el hierro es un aceite neutro refinado de punto de humo alto: palta refinado (~270 °C), canola (~204–225 °C) o girasol alto oleico (~225–230 °C), o bien sebo de res clarificado (~210–250 °C). Con carne 80/20, conviene aplastar sobre hierro casi seco.",
+  "comparisonTable": {
+    "caption": "Punto de humo y uso ideal de aceites y grasas en plancha de hamburguesas",
+    "headers": [
+      "Aceite o grasa",
+      "Punto de humo aprox.",
+      "Sabor",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Aceite de palta refinado",
+        "260 °C – 271 °C",
+        "Neutro limpio",
+        "Película fina en acero inox o carnes magras"
+      ],
+      [
+        "Ghee (mantequilla clarificada)",
+        "240 °C – 252 °C",
+        "Lácteo tostado",
+        "Tostar pan brioche y sellar burgers gruesas"
+      ],
+      [
+        "Sebo de res refinado",
+        "205 °C – 250 °C",
+        "Cárnico umami",
+        "Potenciar sabor en cortes 85/15 o 90/10"
+      ],
+      [
+        "Canola / soya / vegetal refinado",
+        "204 °C – 232 °C",
+        "Neutro económico",
+        "Curado de planchas de hierro y engrase ligero"
+      ],
+      [
+        "Oliva virgen extra",
+        "160 °C – 190 °C",
+        "Frutado (amarga al quemar)",
+        "Evitar a 250 °C; reservar para salsas en frío"
+      ],
+      [
+        "Mantequilla entera",
+        "150 °C – 175 °C",
+        "Dulce (quema rápido)",
+        "Solo fuego medio-bajo para pan o cebolla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Superficie ideal Maillard",
+      "bestFor": "Sellar a 240–255 °C casi en seco aprovechando la grasa 80/20",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa de 42,5 x 24,1 cm precurada con aceite vegetal",
+        "Resiste 260 °C sin recubrimientos sintéticos"
+      ],
+      "pros": [
+        "Permite raspar costra con espátula metálica",
+        "Retiene calor estable sin requerir charcos de aceite"
+      ],
+      "cons": [
+        "Exceso de aceite frío forma capas pegajosas",
+        "Pesa más de 4 kg"
+      ],
+      "analysis": "En la Lodge LDP3 no necesitas freír la hamburguesa en aceite: su hierro precurado transmite el calor a 245 °C y deja que la grasa 80/20 de la res lubrique el despegue al pasar la espátula biselada.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de punto",
+      "bestFor": "Confirmar cocción interna exacta al trabajar a altas temperaturas",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 segundos hasta 300 °C con precisión ±0,5 °C",
+        "Cuerpo impermeable IP65 y pantalla giratoria"
+      ],
+      "pros": [
+        "Evita secar medallones en planchas muy calientes",
+        "Sonda fina que conserva jugos"
+      ],
+      "cons": [
+        "Mide carne, no temperatura superficial de plancha",
+        "Usa pila AAA"
+      ],
+      "analysis": "Cuando cocinas con grasas de alto punto de humo a 245 °C, unos segundos extra secan la carne. El ThermoPro TP19H confirma al instante si el centro alcanzó 63 °C o 71 °C.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne 2000 W",
+      "badge": "Grasa 80/20 real",
+      "bestFor": "Picar cortes con 20 % de grasa para no añadir aceite en plancha",
+      "priceRange": "135 € – 175 € / $145 – $185",
+      "keySpecs": [
+        "Motor 2000 W con discos de 3 mm, 4,8 mm y 8 mm",
+        "Capacidad hasta 3,5 kg por minuto"
+      ],
+      "pros": [
+        "Garantiza proporción 80/20 con pecho y asado de tira",
+        "Elimina el pegado de carnes magras comerciales"
+      ],
+      "cons": [
+        "Piezas deben enfriarse antes de picar",
+        "Ocupa espacio en cocina"
+      ],
+      "analysis": "Muchas veces se añade aceite porque la carne comprada es demasiado magra (90/10). Picar cortes con 20 % de grasa en la Bosch MFW67440 hace que la propia res libere el sebo justo en la plancha.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "smash-en-plancha-seca",
+      "heading": "Por qué una smash burger 80/20 empieza casi sin aceite",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar el mejor aceite para hacer smash burgers conviene partir de una regla física: si trabajas con blend 80/20 sobre hierro fundido o acero al carbono curado a 245 °C, no eches un chorro de aceite. La bola fría necesita adherirse ligeramente al metal seco para maximizar la transferencia de calor.",
+        "Si hay demasiado aceite líquido debajo, la carne patina al aplastar, hierve en grasa y no forma bordes crujientes. En 15 segundos la propia grasa intramuscular funde y lubrica la costra."
+      ],
+      "bullets": [
+        "Plancha seca en hierro fundido con mezcla 80/20.",
+        "Solo película microscópica si usas acero inoxidable desnudo o carne 90/10.",
+        "Evita sartenes de teflón: no resisten 250 °C ni crean costra."
+      ]
+    },
+    {
+      "id": "punto-de-humo-aceites",
+      "heading": "Punto de humo: aceites que resisten 240–260 °C sin amargar",
+      "level": 2,
+      "paragraphs": [
+        "El punto de humo marca la temperatura en que una grasa empieza a descomponerse, liberar humo azulado acre y dejar sabor amargo. Cuando necesitas engrasar acero o sellar cortes magros, exige aceites refinados por encima de 210 °C.",
+        "El aceite de palta refinado (~270 °C) lidera por estabilidad y neutralidad; en bodegas de Perú o España, las alternativas más prácticas y económicas son canola refinada (~204–225 °C), girasol alto oleico (~225–230 °C) o aceite vegetal neutro de soya (~230 °C)."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Verifica la etiqueta del aceite de palta: solo la versión refinada supera los 260 °C; el prensado en frío sin refinar humea cerca de 195 °C."
+      }
+    },
+    {
+      "id": "sebo-y-ghee",
+      "heading": "Sebo de res y ghee: cuándo aportan un extra de sabor",
+      "level": 2,
+      "paragraphs": [
+        "El sebo de res clarificado (205–250 °C) refuerza el perfil cárnico en mezclas magras: basta frotar una gota sobre la plancha o la cara superior de la carne antes de voltear.",
+        "El ghee o mantequilla clarificada elimina agua y sólidos lácteos, subiendo el punto de humo de 150 °C hasta ~250 °C. Es la grasa perfecta para tostar pan brioche dorado sin quemarlo."
+      ],
+      "bullets": [
+        "Pide recortes de grasa blanca firme de pecho en carnicería para hacer sebo casero.",
+        "Reserva la mantequilla común solo para calor suave o cebolla caramelizada lenta."
+      ]
+    },
+    {
+      "id": "errores-comunes-aceite",
+      "heading": "Errores típicos: oliva virgen extra, mantequilla y spray",
+      "level": 2,
+      "paragraphs": [
+        "Verter aceite de oliva virgen extra sobre una plancha a 250 °C llena la cocina de humo porque sus compuestos fenólicos queman entre 160 °C y 190 °C, dejando un regusto amargo.",
+        "También conviene evitar aerosoles antiadherentes comerciales: contienen lecitina que se carboniza formando una capa pegajosa difícil de retirar del hierro."
+      ],
+      "bullets": [
+        "Guarda el oliva virgen extra para mayonesas o salsas en frío.",
+        "Aplica el aceite neutro frotando 3 gotas con papel doblado y pinzas."
+      ]
+    },
+    {
+      "id": "curado-plancha-humedad",
+      "heading": "Qué aceite usar para curar tu plancha en climas húmedos",
+      "level": 2,
+      "paragraphs": [
+        "En ciudades húmedas como Lima, después de raspar y secar la Lodge LDP3 al fuego, extiende una gota mínima de aceite neutro de canola, soya o pepita de uva hasta dejar el metal casi seco al tacto.",
+        "Evita guardar planchas cubiertas de oliva o manteca animal sin refinar, pues se enrancian si pasan semanas sin uso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor aceite para hacer smash burgers?",
+      "answer": "Con carne 80/20 en hierro fundido conviene cocinar casi en seco; si necesitas película antiadherente, usa aceite de palta refinado (~270 °C), canola (~204–225 °C) o vegetal neutro refinado."
+    },
+    {
+      "question": "¿Sirve el aceite de oliva virgen extra para hamburguesas en plancha?",
+      "answer": "No a 240–260 °C, porque su punto de humo ronda 160–190 °C, humea rápido y amarga la costra."
+    },
+    {
+      "question": "¿Se puede sellar con mantequilla?",
+      "answer": "La mantequilla entera se quema a 150–175 °C; usa ghee (mantequilla clarificada) que resiste hasta ~250 °C para sellar o tostar pan brioche."
+    },
+    {
+      "question": "¿Es mejor sebo de res o aceite vegetal?",
+      "answer": "El sebo de res aporta más sabor cárnico al cocinar cortes magros, mientras el aceite vegetal neutro es más limpio para curar y guardar planchas."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

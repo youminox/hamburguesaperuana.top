@@ -1,0 +1,233 @@
+{
+  "id": 393,
+  "slug": "receta-papas-gajo-wedges-air-fryer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Papas Gajo (Wedges) Especiadas en Freidora de Aire",
+  "metaDescription": "Prepara receta papas gajo freidora de aire con pesos en gramos y técnica paso a paso: Pimentón ahumado, ajo en polvo, orégano y parmesano listas en 20 minutos. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta papas gajo freidora de aire",
+  "secondaryKeywords": [
+    "como hacer papas gajo freidora de aire",
+    "receta papas gajo freidora de aire casera",
+    "receta papas gajo freidora de aire paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta papas gajo freidora de aire: Pimentón ahumado, ajo en polvo, orégano y parmesano listas en 20 minutos",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "servings": 3,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "650 g de papa blanca firme con piel (Canchan, Yungay o Russet)",
+      "18 ml (15 g) de aceite de girasol o neutro",
+      "6 g de maicena (fécula de maíz)",
+      "4 g de pimentón ahumado dulce",
+      "3 g de ajo en polvo",
+      "2 g de orégano seco molido",
+      "5 g de sal fina + 1 g de pimienta negra",
+      "25 g de queso parmesano rallado fino"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1044,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer papas gajo en freidora de aire crujientes por fuera y cremosas por dentro en 20 minutos, corta 650 g de papa blanca con piel en gajos de 2 cm, sécalos bien, mézclalos con 18 ml de aceite, maicena, pimentón ahumado, ajo en polvo y orégano, y cocina a 200 °C durante 16 minutos antes de añadir parmesano los últimos 3 minutos.",
+  "comparisonTable": {
+    "caption": "Balance de ingredientes y momentos de adición en freidora de aire",
+    "headers": [
+      "Ingrediente",
+      "Cantidad",
+      "Momento",
+      "Propósito"
+    ],
+    "rows": [
+      [
+        "Papa blanca con piel",
+        "650 g (gajos 2 cm)",
+        "Lavado y secado previo",
+        "Cocción pareja sin romperse"
+      ],
+      [
+        "Aceite + maicena",
+        "18 ml + 6 g",
+        "Antes de especias",
+        "Corteza dorada sin fritura"
+      ],
+      [
+        "Pimentón, ajo, orégano",
+        "4 g + 3 g + 2 g",
+        "En crudo",
+        "Aroma tostado sin quemarse"
+      ],
+      [
+        "Sal y pimienta",
+        "5 g + 1 g",
+        "Mezcla inicial",
+        "Sazonado interno uniforme"
+      ],
+      [
+        "Queso parmesano fino",
+        "25 g",
+        "Últimos 3 a 4 min",
+        "Gratinado dorado sin amargar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Precisión en air fryer",
+      "bestFor": "Verificar 94 °C internos en el gajo más grueso sin partirlo",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Sonda fina con lectura rápida en 2 a 3 segundos",
+        "Rango hasta 300 °C con pantalla retroiluminada giratoria",
+        "Resistencia al agua IP65 e imán trasero integrado"
+      ],
+      "pros": [
+        "Confirma que el núcleo superó 93 °C para textura suave",
+        "Evita pinchar o destrozar gajos para comprobar dureza",
+        "Reutilizable en smash burgers, pollo y aceites"
+      ],
+      "cons": [
+        "No debe quedar dentro de la canasta durante la cocción",
+        "Requiere limpiar la punta tras medir especias aceitosas"
+      ],
+      "analysis": "El mayor reto de las papas gajo en freidora de aire es calcular el punto interno exacto: muchas veces se ven doradas por fuera a los 14 minutos, pero conservan un centro duro y arenoso. Pinchar un gajo grueso con un tenedor rompe su estructura y deja escapar el vapor. Con la punta fina del ThermoPro TP19H mides en apenas dos segundos la temperatura central de la cuña más ancha: cuando alcanza entre 93 °C y 96 °C, el almidón ya está gelatinizado y mantecoso por dentro. Además, su pantalla grande giratoria lee cómodo desde cualquier ángulo de la cocina y su carcasa IP65 resiste limpieza bajo el grifo. Terminadas las papas, usas el mismo termómetro para verificar hamburguesas o pechugas de pollo sin adivinar tiempos.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué variedad de papa funciona mejor y corte en gajos parejos",
+      "paragraphs": [
+        "La papa amarilla peruana queda exquisita en puré, pero en freidora de aire tiende a quebrarse al sacudir la canasta. Elige una papa blanca firme con piel fina como Canchan, Yungay o Russet.",
+        "Lava 650 g de papas medianas cepillando la piel y córtalas en octavos iguales de unos 2 cm en su lomo exterior para que terminen todas al mismo ritmo."
+      ],
+      "bullets": [
+        "Remoja los gajos 10 minutos en agua fría si tienes tiempo y sécalos por completo con un paño limpio.",
+        "Conserva la piel: protege la pulpa y aporta mordida rústica."
+      ]
+    },
+    {
+      "heading": "El orden correcto de aceite, maicena y especias secas",
+      "paragraphs": [
+        "Poner el queso parmesano desde el principio quema el queso y amarga el pimentón tras 18 minutos a 200 °C. Resérvalo para los últimos 3 a 4 minutos.",
+        "Baña primero los gajos secos con 18 ml de aceite de girasol, espolvorea 6 g de maicena hasta cubrir y luego integra 4 g de pimentón ahumado, 3 g de ajo en polvo, 2 g de orégano, 5 g de sal y 1 g de pimienta."
+      ],
+      "callout": {
+        "label": "Por qué usar maicena",
+        "text": "La fécula absorbe humedad superficial y forma una microcorteza crocante sin baño de aceite."
+      }
+    },
+    {
+      "heading": "Curva de cocción en freidora de aire a 200 °C",
+      "paragraphs": [
+        "Precalienta 3 minutos a 200 °C. Acomoda los gajos en una sola capa holgada y cocina 10 minutos antes de sacudir o voltear con pinzas para seguir otros 6 minutos."
+      ],
+      "table": {
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "Tiempo",
+          "Acción"
+        ],
+        "rows": [
+          [
+            "Precalentado",
+            "200 °C",
+            "3 min",
+            "Calentar canasta antes de cargar"
+          ],
+          [
+            "Primera fase",
+            "200 °C",
+            "10 min",
+            "Una sola capa sin amontonar"
+          ],
+          [
+            "Segunda fase",
+            "200 °C",
+            "6 min",
+            "Voltear y confirmar 93 °C internos"
+          ],
+          [
+            "Gratinado final",
+            "190 °C",
+            "3–4 min",
+            "Sumar 25 g de parmesano fino"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Toque final de parmesano y salsas peruanas",
+      "paragraphs": [
+        "Baja a 190 °C, espolvorea los 25 g de queso parmesano y cocina 3 a 4 minutos hasta que burbujee y dore sin quemarse.",
+        "Sirve de inmediato junto a smash burgers selladas en sartén Lodge L10SK3 con prensa Cuisinart CSBP-100 y acompaña con crema de ají amarillo ligera o alioli de ajo."
+      ],
+      "bullets": [
+        "Espolvorea perejil picado al sacar de la canasta para dar frescor.",
+        "Si cocinas más de 650 g, trabaja en dos tandas."
+      ]
+    },
+    {
+      "heading": "Fallos habituales en air fryer y cómo evitarlos",
+      "paragraphs": [
+        "Si salen blandas y pálidas, llenaste demasiado la canasta o dejaste agua antes de aceitar. El aire circulante necesita espacio entre gajos.",
+        "Si las especias se queman rápido, reduce a 190 °C manteniendo 20 minutos totales."
+      ],
+      "bullets": [
+        "Evita tapar la rejilla con papeles sin perforación abundante.",
+        "Usa aceite neutro de girasol en vez de oliva virgen extra a 200 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios prácticos para guarniciones de hamburguesería",
+    "paragraphs": [
+      "Un termómetro ThermoPro TP19H confirma en segundos la ternura interior de papas gruesas y carnes sin cortarlas antes de servir.",
+      "Combinarlo con una sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100 te permite sellar tus smash burgers en paralelo mientras la freidora termina el gratinado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta hervir antes las papas gajo para la freidora de aire?",
+      "answer": "No si cortas gajos de máximo 2 cm y cocinas 18 a 20 minutos a 200 °C tras un remojo breve y secado completo."
+    },
+    {
+      "question": "¿Puedo usar papa amarilla peruana para hacer wedges?",
+      "answer": "No conviene porque se desarma al sacudir la canasta; funciona mucho mejor la papa Canchan, Yungay o blanca firme."
+    },
+    {
+      "question": "¿Cómo evito que el queso y las especias se quemen?",
+      "answer": "Adhiere las especias sobre aceite y maicena, y agrega el parmesano solo en los últimos 3 a 4 minutos a 190 °C."
+    },
+    {
+      "question": "¿Cuántos gramos caben por tanda en una freidora de 5 litros?",
+      "answer": "Entre 600 y 650 gramos en una sola capa; superar esa cifra cuece las papas al vapor."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

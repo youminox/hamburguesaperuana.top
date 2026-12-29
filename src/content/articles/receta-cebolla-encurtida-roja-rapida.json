@@ -1,0 +1,204 @@
+{
+  "id": 387,
+  "slug": "receta-cebolla-encurtida-roja-rapida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Cebolla Roja Encurtida Rápida (Pickled Onions) en 20 Min",
+  "metaDescription": "Prepara receta cebolla encurtida roja con pesos en gramos y técnica paso a paso: Toque ácido y rosado vibrante que corta la grasa de cualquier smash doble. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta cebolla encurtida roja",
+  "secondaryKeywords": [
+    "como hacer cebolla encurtida roja",
+    "receta cebolla encurtida roja casera",
+    "receta cebolla encurtida roja paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta cebolla encurtida roja: Toque ácido y rosado vibrante que corta la grasa de cualquier smash doble",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "servings": 8,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "300 g de cebolla roja peruana firme en pluma fina de 2 mm",
+      "180 ml de vinagre de manzana o blanco al 5 % de acidez",
+      "120 ml de agua filtrada",
+      "25 g de azúcar blanca refinada",
+      "10 g de sal marina fina sin yodo",
+      "2 g de pimienta negra entera y 2 g de semillas de cilantro",
+      "1 diente de ajo (4 g) aplastado y 1 hoja de laurel"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar esta receta de cebolla encurtida roja en 20 minutos, corta 300 g de cebolla roja firme en láminas de 2 mm y cúbrelas en frasco de vidrio con salmuera a 85 °C hecha con 180 ml de vinagre, 120 ml de agua, 25 g de azúcar y 10 g de sal. Al enfriar, las antocianinas tiñen la cebolla de rosado intenso conservando su mordida crocante.",
+  "comparisonTable": {
+    "caption": "Proporciones exactas, temperatura de salmuera y resultado según el método",
+    "headers": [
+      "Tipo de encurtido",
+      "Relación vinagre / agua",
+      "Temperatura",
+      "Tiempo y textura final"
+    ],
+    "rows": [
+      [
+        "Rápido clásico (recomendado)",
+        "60 % / 40 % (180 ml / 120 ml)",
+        "82 °C – 88 °C",
+        "20 min: crujiente, acidez limpia y rosado brillante"
+      ],
+      [
+        "Suave con limón sutil",
+        "40 % vinagre / 20 % limón / 40 % agua",
+        "75 °C – 80 °C",
+        "25 min: aroma cítrico limeño para burgers de pollo"
+      ],
+      [
+        "Intenso en frío",
+        "75 % / 25 %",
+        "20 °C – 22 °C",
+        "12 h refrigerado: mordida muy firme y picor marcado"
+      ],
+      [
+        "Criollo con ají limo",
+        "60 % / 40 % con 5 g ají limo",
+        "85 °C",
+        "30 min: nota frutal picante para burger anticuchera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Control térmico",
+      "bestFor": "Medir los 85 °C exactos de la salmuera y el punto interno de tus smash burgers",
+      "category": "Termómetro digital de cocina",
+      "materialSpec": "Sonda de acero inoxidable impermeable IP65",
+      "originSpec": "Lectura de 2 a 3 segundos",
+      "priceRange": "18 € – 26 € / $16 – $24",
+      "keySpecs": [
+        "Lectura rápida en 2 a 3 segundos",
+        "Rango de -50 °C a 300 °C",
+        "Pantalla retroiluminada giratoria 180°",
+        "Imán trasero y cuerpo lavable"
+      ],
+      "pros": [
+        "Evita hervir el vinagre y perder acidez volátil",
+        "Sirve para salmueras, aceites de fritura y carnes",
+        "Apagado automático tras 90 segundos"
+      ],
+      "cons": [
+        "No debe quedar dentro de hornos cerrados",
+        "Usa pila AAA incluida"
+      ],
+      "analysis": "Cuando preparas una receta cebolla encurtida roja casera, el error más común es hervir el vinagre a borbotones y verterlo a 100 °C sobre láminas delgadas. Ese exceso térmico rompe las paredes de pectina de la cebolla roja en pocos segundos, dejándola flácida, apagada y sin mordida. Con el termómetro ThermoPro TP19H verificas en apenas dos segundos cuándo la salmuera alcanza exactamente los 85 °C: el punto ideal donde los 25 g de azúcar y los 10 g de sal se disuelven por completo sin volatilizar el ácido acético del vinagre ni cocinar la fibra vegetal. Además, su sonda fina impermeable soporta vapor ácido sin empañarse gracias a su protección IP65 y pantalla retroiluminada giratoria. Terminado el encurtido, el mismo equipo pasa directo a la estación de plancha para confirmar los 64 °C internos de tus discos de res sellados en la sartén Lodge L10SK3 y prensados con la Cuisinart CSBP-100.",
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-cebolla-encurtida-equilibra-una-smash-burger",
+      "heading": "Por qué la cebolla roja encurtida transforma una smash doble",
+      "level": 2,
+      "paragraphs": [
+        "Una smash burger doble con doble queso Cheddar o Edam y salsa cremosa concentra grasa saturada, proteínas doradas por la reacción de Maillard y un pan brioche rico en mantequilla. Sin un contrapunto ácido que limpie el paladar, la hamburguesa empalaga a mitad del bocado.",
+        "La cebolla roja encurtida resuelve ese desequilibrio: aporta acidez directa que corta la grasa, conserva un chasquido vegetal fresco frente al queso derretido y suma un tono rosado fucsia natural gracias a las antocianinas de la cebolla."
+      ],
+      "bullets": [
+        "Aligera cada bocado sin enfriar la carne recién salida de la plancha.",
+        "Suaviza los compuestos sulfurados irritantes de la cebolla cruda en 20 minutos.",
+        "Se conserva hasta tres semanas en refrigeración lista para servir."
+      ]
+    },
+    {
+      "id": "corte-y-seleccion-de-ingredientes",
+      "heading": "Paso 1: Selección de cebolla roja peruana y corte uniforme de 2 mm",
+      "level": 2,
+      "paragraphs": [
+        "Elige cebollas rojas firmes, pesadas y sin brotes verdes internos. La cebolla morada arequipeña destaca por su alta densidad de pigmentos naturales y un dulzor limpio que reacciona rápido ante el vinagre de manzana.",
+        "Pela, retira polos, parte a la mitad de polo a polo y filetea en pluma de 2 mm. Un grosor parejo garantiza que ninguna tira quede lacia mientras las más gruesas siguen picantes."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si prefieres suavidad total al morder, enjuaga la cebolla cortada en agua fría 10 segundos y escúrrela bien antes de envasarla para arrastrar enzimas irritantes."
+      }
+    },
+    {
+      "id": "preparacion-de-la-salmuera-a-85-grados",
+      "heading": "Paso 2: Salmuera equilibrada a 85 °C y control de acidez",
+      "level": 2,
+      "paragraphs": [
+        "En una olla pequeña de acero inoxidable —evita aluminio o hierro sin curar porque reaccionan con el vinagre—, mezcla 180 ml de vinagre de manzana, 120 ml de agua filtrada, 25 g de azúcar blanca y 10 g de sal marina sin yodo.",
+        "Calienta a fuego medio removiendo hasta disolver los cristales y apaga cuando el ThermoPro TP19H marque entre 82 °C y 88 °C. Vierte sobre los 300 g de cebolla acomodados en un frasco de vidrio limpio junto al ajo, la pimienta y el laurel."
+      ],
+      "bullets": [
+        "Usa sal sin yodo para evitar que la salmuera se enturbie tras 48 horas.",
+        "Presiona la cebolla con una cuchara limpia para eliminar burbujas de aire."
+      ]
+    },
+    {
+      "id": "reposo-coloracion-y-uso-en-hamburguesas",
+      "heading": "Paso 3: Enfriado abierto, viraje de color y montaje en burger",
+      "level": 2,
+      "paragraphs": [
+        "Deja el frasco destapado 20 minutos en la encimera mientras baja hacia 30 °C. El pH ácido convierte los pigmentos violetas en un rosado intenso en diez minutos.",
+        "Al armar una smash doble en tu Lodge L10SK3 prensada con la Cuisinart CSBP-100, escurre las hebras sobre papel absorbente antes de apoyarlas sobre el queso caliente para mantener seco el pan."
+      ]
+    },
+    {
+      "id": "variaciones-criollas-y-conservacion",
+      "heading": "Variaciones peruanas y fallos que arruinan la textura",
+      "level": 2,
+      "paragraphs": [
+        "Añade 5 g de ají limo sin venas al frasco para lograr un perfil cevichero ideal en hamburguesas anticucheras, o reemplaza 15 g de azúcar por miel de abeja para acompañar tocino ahumado.",
+        "No tapes el frasco en caliente porque el vapor condensado ablanda la capa superior. Guarda siempre en refrigeración usando pinzas limpias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo práctico para encurtidos rápidos y plancha sin fallos",
+    "paragraphs": [
+      "Controlar 85 °C exactos con el ThermoPro TP19H evita ablandar la fibra de la cebolla y asegura la misma acidez equilibrada en cada lote.",
+      "Completa el plato sellando tus carnes en la sartén de hierro Lodge L10SK3 con la prensa Cuisinart CSBP-100 para contraponer costra caramelizada caliente y cebolla encurtida crujiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la cebolla roja encurtida en el refrigerador?",
+      "answer": "En frasco hermético a 4 °C y cubierta por la salmuera dura entre 2 y 3 semanas, manteniendo su mejor textura crocante durante los primeros diez días."
+    },
+    {
+      "question": "¿Puedo usar limón en vez de vinagre?",
+      "answer": "Sí, aunque el limón sutil oxida el aroma tras 4 o 5 días. Lo óptimo es mezclar 120 ml de vinagre con 60 ml de zumo de limón añadido fuera del fuego."
+    },
+    {
+      "question": "¿Por qué lleva azúcar si no es una receta dulce?",
+      "answer": "Los 25 g de azúcar redondean el golpe punzante del vinagre y equilibran el sodio de la sal sin endulzar el bocado."
+    },
+    {
+      "question": "¿Sirve reutilizar la salmuera para otro lote?",
+      "answer": "Conviene preparar salmuera nueva porque la cebolla libera agua y diluye la acidez original; puedes aprovechar la sobrante en vinagretas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

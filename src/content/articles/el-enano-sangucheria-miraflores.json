@@ -1,0 +1,242 @@
+{
+  "id": 183,
+  "slug": "el-enano-sangucheria-miraflores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "El Enano Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de El Enano Miraflores en Miraflores, Lima: prueba su Hamburguesa con queso Edam, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "el enano miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "el enano miraflores mejores hamburguesas",
+    "como llegar el enano miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de El Enano Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburguesa con queso Edam en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "El Enano — Miraflores",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Calle Arica 490 (esquina con Jr. Chiclayo), Miraflores, Lima",
+    "lat": -12.1165,
+    "lng": -77.0332,
+    "priceRange": "S/ 23 – S/ 31",
+    "signatureBurger": "Hamburguesa con queso Edam",
+    "styleTag": "Sanguchería Clásica Limeña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1103,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La sanguchería El Enano se ubica en Calle Arica 490 (esquina con Jr. Chiclayo), Miraflores, Lima, con atención desde las 6:00 a. m. hasta la 1:00 a. m. (y 3:00 a. m. viernes y sábados). Sus hamburguesas clásicas —como la Cheese Burger con queso Edam, la Royal y la de la casa— cuestan entre S/ 23.00 y S/ 24.00, y S/ 28.00–31.00 al plato.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de El Enano Miraflores",
+    "headers": [
+      "Producto",
+      "Ingredientes principales",
+      "Formato",
+      "Precio referencial"
+    ],
+    "rows": [
+      [
+        "Cheese Burger (Queso Edam)",
+        "Carne a la plancha y lámina generosa de queso Edam fundido",
+        "Sándwich",
+        "S/ 24.00"
+      ],
+      [
+        "Hamburguesa Royal",
+        "Carne a la plancha, queso Edam y huevo frito",
+        "Sándwich",
+        "S/ 24.00"
+      ],
+      [
+        "Hamburguesa \"El Enano\"",
+        "Especial de la casa con carne, queso y agregados de barra",
+        "Sándwich",
+        "S/ 24.00"
+      ],
+      [
+        "Hamburguesa Hawaiana",
+        "Carne de res, queso fundido y piña a la plancha",
+        "Sándwich",
+        "S/ 24.00"
+      ],
+      [
+        "Hamburguesa Simple",
+        "Medallón clásico para combinar con cremas de barra",
+        "Sándwich",
+        "S/ 23.00"
+      ],
+      [
+        "Hamburguesa / Royal al Plato",
+        "Carne (y huevo en la Royal) con ensalada y papas fritas",
+        "Al plato",
+        "S/ 28.00 – S/ 31.00"
+      ],
+      [
+        "Salchipapa Especial",
+        "Papas doradas con salchicha, huevo y agregados",
+        "Porción",
+        "S/ 24.00 – S/ 29.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Calor constante",
+      "bestFor": "Reproducir la plancha sanguchera limeña sobre dos quemadores de cocina",
+      "priceRange": "55 € – 78 € / $40 – $55",
+      "keySpecs": [
+        "Hierro fundido precurado de 42,5 × 24 cm",
+        "Cara lisa para hamburguesas y pan; cara acanalada para carnes",
+        "Alta masa térmica para dorar carne, huevo y cebolla"
+      ],
+      "pros": [
+        "Mantiene el calor estable al voltear medallones jugosos",
+        "Espacio suficiente para tostar pan con mantequilla al lado",
+        "Durabilidad eterna con mantenimiento básico"
+      ],
+      "cons": [
+        "Pesa más de 6 kg al manipularla",
+        "Requiere secado rápido para evitar óxido"
+      ],
+      "analysis": "En la barra de El Enano el secreto es una plancha caliente sin caídas de temperatura. La cara lisa de la Lodge LDP3 te da en casa esa misma inercia térmica para sellar el medallón de 140 g, freír el huevo y fundir el queso Edam sin enfriar la superficie.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Control de plancha",
+      "bestFor": "Levantar burgers con queso Edam fundido y huevo sin romper la yema",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida de acero inoxidable con filo biselado",
+        "Mango resistente hasta 232 °C con agarre seguro",
+        "Certificación sanitaria NSF"
+      ],
+      "pros": [
+        "Rescata el queso dorado pegado sin desgarrar la carne",
+        "Firmeza para mover hamburguesas dobles o Royal",
+        "Resiste calor intenso cerca de la placa"
+      ],
+      "cons": [
+        "No dejarla apoyada sobre el metal ardiente",
+        "Menos flexible que paletas largas finas"
+      ],
+      "analysis": "Cuando el queso Edam desborda y forma bordes crujientes en la plancha, una espátula blanda de silicona resbala y rompe la carne. La Mercer M18290 corta por debajo a ras de hierro y lleva todo intacto directo al pan.",
+      "queryES": "Mercer Hells Handle espatula biselada M18290",
+      "queryUS": "Mercer Culinary Hells Handle M18290"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde Prensa 3 en 1",
+      "badge": "Medallón parejo",
+      "bestFor": "Formar en frío discos uniformes de 140 g estilo sanguchería tradicional",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Plástico libre de BPA apto para lavavajillas",
+        "Molde desmontable para burgers clásicas, minis o rellenas",
+        "Grosor homogéneo para cocción pareja"
+      ],
+      "pros": [
+        "Evita medallones gruesos al centro y secos en los bordes",
+        "Desmolde sencillo con papel manteca",
+        "Práctico para porcionar lotes anticipados"
+      ],
+      "cons": [
+        "Solo para formado en frío; nunca toca la plancha",
+        "No sirve para técnica smash directa"
+      ],
+      "analysis": "La hamburguesa clásica de sanguchería limeña busca un medallón jugoso de grosor medio, distinto al disco ultrafino de una smash. Con la Cuisinart CSBP-100 logras piezas simétricas antes de llevarlas al hierro caliente.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Un clásico nocturno y mañanero de Miraflores",
+      "paragraphs": [
+        "El Enano en Calle Arica 490 (esquina con Jr. Chiclayo) representa la sanguchería miraflorina de toda la vida: barra rápida, jugos frescos licuados al instante y una plancha que arranca a las seis de la mañana y sigue atendiendo pasada la medianoche.",
+        "Lejos de las hamburgueserías boutique minimalistas, aquí manda la contundencia directa y el horario amplio para desayunar, almorzar al paso o cerrar la noche."
+      ],
+      "bullets": [
+        "Dirección: Calle Arica 490, esquina con Jr. Chiclayo, Miraflores.",
+        "Horario habitual: domingo a jueves 6:00 a. m.–1:00 a. m.; viernes y sábados hasta 3:00 a. m."
+      ]
+    },
+    {
+      "heading": "La carta: Cheese Burger con queso Edam, Royal y jugos de barra",
+      "paragraphs": [
+        "Entre sus hamburguesas destaca la Cheese Burger con queso Edam junto a la Royal (S/ 24.00) y la especial de la casa. En lugar del cheddar amarillo procesado, la tradición limeña apuesta por el queso Edam de barra, de fundido cremoso y sabor lácteo suave.",
+        "Quienes buscan un plato completo eligen la versión al plato con papas fritas (S/ 28.00–31.00) o combinan la burger con chicharrón, pavo o un jugo surtido recién preparado."
+      ],
+      "callout": {
+        "label": "Tip de barra",
+        "text": "Acompaña siempre con las cremas de la casa —mayonesa, ají pollero y tártara— en porción equilibrada para no tapar el sabor del queso Edam fundido."
+      }
+    },
+    {
+      "heading": "Cómo llegar a El Enano Miraflores",
+      "paragraphs": [
+        "Calle Arica corre paralela entre las avenidas Pardo y Comandante Espinar, muy cerca del Óvalo Gutiérrez. Desde el cruce de Av. Pardo con Espinar caminas menos de cinco minutos hacia Jr. Chiclayo.",
+        "De noche resulta más sencillo ubicar estacionamiento en calles residenciales próximas que alrededor del parque Kennedy, respetando siempre las señales de zona rígida."
+      ]
+    },
+    {
+      "heading": "Por qué su estilo difiere de las smash burgers modernas",
+      "paragraphs": [
+        "Frente a propuestas smash vecinas como Burger Boy o Boycott que prensan bolas de 85 g hasta dejar bordes crujientes, El Enano mantiene el medallón clásico limeño de grosor medio: jugoso por dentro, dorado parejo y acompañado de lechuga fresca, tomate en rodajas y pan suave."
+      ]
+    },
+    {
+      "heading": "Cómo replicar la Hamburguesa con queso Edam en casa",
+      "paragraphs": [
+        "Pide en carnicería 70% aguja (o bife ancho) y 30% pecho molidos una vez (blend 80/20). Forma discos de 140 g con el molde Cuisinart CSBP-100 sin amasar demasiado y sella sobre la plancha Lodge LDP3 a 210 °C tres minutos por lado.",
+        "Al voltear, añade dos láminas gruesas de queso Edam, tapa treinta segundos para fundir y monta en pan tostado con mantequilla, lechuga seda, tomate y crema de ají amarillo con mayonesa casera."
+      ],
+      "bullets": [
+        "Carne: 140 g por burger con 20% de grasa natural.",
+        "Queso: 2 láminas de Edam (o gouda tierno fuera de Perú).",
+        "Cremas: mayonesa casera y ají pollero emulsionado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de El Enano Miraflores?",
+      "answer": "Calle Arica 490, esquina con Jr. Chiclayo, Miraflores, Lima, a pocas cuadras de Av. Pardo y Av. Comandante Espinar."
+    },
+    {
+      "question": "¿Cuánto cuesta una hamburguesa en El Enano?",
+      "answer": "Las hamburguesas en sándwich (Cheese Burger con Edam, Royal, Hawaiana y El Enano) cuestan S/ 23.00–24.00; al plato con papas fritas rondan S/ 28.00–31.00."
+    },
+    {
+      "question": "¿En qué horario atiende El Enano?",
+      "answer": "Abre aproximadamente de 6:00 a. m. a 1:00 a. m. de domingo a jueves, y hasta las 3:00 a. m. los viernes y sábados."
+    },
+    {
+      "question": "¿Qué queso reemplaza mejor al Edam fuera de Perú?",
+      "answer": "El gouda joven en láminas ofrece prácticamente la misma suavidad láctea y fundido elástico que el queso Edam de barra peruano."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

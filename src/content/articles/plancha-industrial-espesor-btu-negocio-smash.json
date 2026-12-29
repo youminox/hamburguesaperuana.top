@@ -1,0 +1,239 @@
+{
+  "id": 96,
+  "slug": "plancha-industrial-espesor-btu-negocio-smash",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Plancha Industrial para Negocio Smash: Espesor 1/2\" vs 3/4\" y BTU",
+  "metaDescription": "Guía técnica completa sobre plancha industrial para smash burgers espesor: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "plancha industrial para smash burgers espesor",
+  "secondaryKeywords": [
+    "plancha industrial para smash burgers espesor guia",
+    "plancha industrial para smash burgers espesor peru",
+    "plancha industrial para smash burgers espesor consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo plancha industrial para smash burgers espesor con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1053,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un negocio de smash burgers con flujo continuo de pedidos, el espesor mínimo recomendado en plancha industrial es 3/4 de pulgada (19 mm) con quemadores de 25,000 a 30,000 BTU por cada 30 cm de ancho. Una placa de 1/2 pulgada (12,7 mm) solo rinde bien en eventos, food trucks o dark kitchens de volumen moderado; placas más delgadas pierden temperatura al prensar carne fría en horas pico.",
+  "comparisonTable": {
+    "caption": "Comparativa de espesores de acero en planchas industriales smash",
+    "headers": [
+      "Espesor",
+      "Milímetros",
+      "Recuperación térmica",
+      "Precalentado",
+      "Uso comercial"
+    ],
+    "rows": [
+      [
+        "3/8\" (Básica)",
+        "9,5 mm",
+        "Baja: cae al prensar 4+ bolas",
+        "10 – 14 min",
+        "Desayunos o bajo volumen"
+      ],
+      [
+        "1/2\" (Estándar)",
+        "12,7 mm",
+        "Media-alta en tandas alternas",
+        "15 – 20 min",
+        "Food trucks y dark kitchens iniciales"
+      ],
+      [
+        "3/4\" (Smash pro)",
+        "19,0 mm",
+        "Muy alta: soporta cadena continua",
+        "22 – 28 min",
+        "Hamburgueserías y hora punta"
+      ],
+      [
+        "1\" (Alto tráfico)",
+        "25,4 mm",
+        "Extrema: caída mínima",
+        "30 – 40 min",
+        "Locales de +150 burgers/hora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Double Play Plancha Reversible",
+      "badge": "Banco de pruebas",
+      "bestFor": "Validar gramajes de bola y tiempos de costra antes de comprar plancha industrial",
+      "category": "Plancha de desarrollo",
+      "materialSpec": "Hierro fundido de 42,5 × 24 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Masa térmica de 4,2 kg para pruebas de carta",
+        "Superficie lisa sin recubrimientos químicos",
+        "Apta para cocina doméstica de gas o inducción"
+      ],
+      "pros": [
+        "Reproduce la transferencia directa del acero desnudo a bajo costo",
+        "Soporta prensado firme y espátulas metálicas de restaurante"
+      ],
+      "cons": [
+        "Capacidad limitada a 2–3 discos para I+D",
+        "No reemplaza un equipo comercial de 1/2\" o 3/4\""
+      ],
+      "analysis": "Antes de invertir en una fry-top de 90 cm y 3/4 de pulgada para tu local en Lima o provincia, conviene calibrar gramajes (75 vs 90 g), porcentajes 80/20 vs 75/25 y tiempos de fundido sobre hierro desnudo. La Lodge LDP3 te permite testear la carta completa y estandarizar costos con inversión mínima.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 double play cast iron griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de calidad",
+      "bestFor": "Auditar cadena de frío (< 4 °C) y seguridad interna (71 °C) en pruebas",
+      "category": "Termómetro profesional",
+      "materialSpec": "Sonda inoxidable IP65 con lectura en 3–4 s",
+      "originSpec": "EE. UU.",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Calibrable para protocolos de inocuidad en cocina",
+        "Pantalla retroiluminada auto-rotatoria"
+      ],
+      "pros": [
+        "Controla la temperatura de ingreso del blend antes del smash",
+        "Lavable bajo el grifo tras cada turno"
+      ],
+      "cons": [
+        "No mide temperatura superficial de la plancha (requiere IR)",
+        "Funciona con pila AAA"
+      ],
+      "analysis": "Cuando sube la rotación o cambia la presión de gas GLP, depender solo del reloj provoca inconsistencias. Con el ThermoPro TP19H auditas que las bolas molidas salgan de cámara por debajo de 4 °C y que las dobles y triples alcancen cocción segura sin resecarse.",
+      "queryES": "ThermoPro TP19H termometro digital",
+      "queryUS": "ThermoPro TP19H instant read thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-espesor-define-costra-smash",
+      "heading": "Por qué el espesor define la velocidad de despacho",
+      "level": 2,
+      "paragraphs": [
+        "Al aplastar una bola fría de 80 g sobre acero a 240 °C, la evaporación superficial absorbe calor de golpe. En placas de 3/8\" o menos, la temperatura cae por debajo de 160 °C más rápido de lo que el quemador la repone.",
+        "Bajo ese umbral, la carne deja de dorarse en su grasa para cocerse al vapor, volviéndose gris y pegándose sin formar encaje crujiente en los bordes."
+      ],
+      "bullets": [
+        "El acero actúa como batería térmica: mayor espesor implica mayor reserva energética.",
+        "En hora punta necesitas recuperar la zona de sellado en menos de 45 segundos tras retirar una tanda."
+      ]
+    },
+    {
+      "id": "comparativa-media-pulgada-vs-tres-cuartos",
+      "heading": "1/2\" (12,7 mm) vs 3/4\" (19 mm) según tu volumen",
+      "level": 2,
+      "paragraphs": [
+        "Una placa de 1/2\" (12,7 mm) calienta en unos 15–20 minutos, pesa menos y cumple bien en food trucks o dark kitchens que despachan 30 a 60 burgers por noche.",
+        "Si superas las 80 a 120 hamburguesas en tres horas, el salto a 3/4\" (19 mm) marca la diferencia: soporta prensar tandas seguidas en el mismo cuadrante sin enfriarse ni pandearse con los meses."
+      ],
+      "callout": {
+        "label": "Cuidado con el material de placa",
+        "text": "Evita planchas económicas fabricadas en acero inoxidable puro en la placa superior: conduce peor el calor que el acero al carbono SAE 1020/A36 y crea zonas frías."
+      }
+    },
+    {
+      "id": "calculo-btu-por-quemador-y-tipo-gas",
+      "heading": "Cálculo de BTU por quemador y gas natural vs GLP",
+      "level": 2,
+      "paragraphs": [
+        "El espesor sin potencia de fuego abajo sirve de poco. Exige entre 25,000 y 30,000 BTU/hora por cada 30 cm (1 pie) de ancho, con un quemador en «U» dedicado por módulo.",
+        "En Perú confirma al fabricante desde el inicio si usarás gas natural (Cálidda) o balones GLP de 45 kg, porque cambian los inyectores y el regulador."
+      ],
+      "table": {
+        "caption": "Dimensionamiento de plancha, quemadores y BTU",
+        "headers": [
+          "Ancho",
+          "Quemadores",
+          "Potencia sugerida",
+          "Capacidad smash"
+        ],
+        "rows": [
+          [
+            "24\" (60 cm)",
+            "2 en U",
+            "50,000 – 60,000 BTU",
+            "6 a 8 discos"
+          ],
+          [
+            "36\" (90 cm)",
+            "3 en U",
+            "75,000 – 90,000 BTU",
+            "10 a 12 discos"
+          ],
+          [
+            "48\" (120 cm)",
+            "4 en U",
+            "100,000 – 120,000 BTU",
+            "14 a 18 discos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "valvula-manual-vs-termostatica-superficie",
+      "heading": "Válvulas termostáticas vs manuales y acabado de placa",
+      "level": 2,
+      "paragraphs": [
+        "Las válvulas termostáticas regulan la llama automáticamente para sostener, por ejemplo, 235 °C constantes, ahorrando gas en horas valle. Las manuales responden más rápido al giro directo del planchero experto, pero exigen vigilancia continua.",
+        "Para smash burgers elige acero al carbono pulido en lugar de cromo duro: ofrece mejor micro-agarre para formar costra y no sufre rayaduras costosas con la espátula."
+      ]
+    },
+    {
+      "id": "mantenimiento-diario-en-local-smash",
+      "heading": "Limpieza al cierre sin deformar el acero",
+      "level": 2,
+      "paragraphs": [
+        "Nunca lances agua helada ni hielo sobre una plancha industrial a 240 °C: el choque térmico fisura soldaduras y alabea la placa. Espera a que baje hacia 120 °C, raspa con cuchilla plana, frota con aceite tibio y ladrillo limpiador, y deja una película mínima protectora contra el óxido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar la plancha de tu negocio",
+    "paragraphs": [
+      "Lleva un calibrador para verificar el grosor real del borde (muchas fichas prometen 1/2\" pero montan plancha de 9 mm) y revisa que la canaleta frontal tenga al menos 7 cm de ancho para evacuar la grasa del 80/20.",
+      "Antes de equipar el local, valida tus recetas y gramajes con la Lodge LDP3 y controla temperaturas de lote con el ThermoPro TP19H."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor una plancha de 1/2\" o de 3/4\" para smash burgers?",
+      "answer": "Para locales dedicados y picos fuertes, 3/4\" (19 mm) es superior porque retiene mucha más energía entre tandas. La de 1/2\" (12,7 mm) rinde bien en food trucks o flujo moderado."
+    },
+    {
+      "question": "¿Cuántos BTU necesita una plancha industrial de 90 cm?",
+      "answer": "Entre 75,000 y 90,000 BTU repartidos en tres quemadores independientes (25,000–30,000 BTU por cada 30 cm)."
+    },
+    {
+      "question": "¿Qué material calienta mejor: acero al carbono o acero inoxidable?",
+      "answer": "El acero al carbono (fierro negro pulido A36/1020) conduce el calor de forma más rápida y pareja que el acero inoxidable puro, siendo el estándar para smash."
+    },
+    {
+      "question": "¿Se puede limpiar una plancha industrial caliente con hielo?",
+      "answer": "No. El choque térmico entre el hielo y el acero ardiente puede torcer (alabear) la placa y romper las soldaduras del canal colector."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

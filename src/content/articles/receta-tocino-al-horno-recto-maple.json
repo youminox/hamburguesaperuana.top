@@ -1,0 +1,209 @@
+{
+  "id": 397,
+  "slug": "receta-tocino-al-horno-recto-maple",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Tocino (Bacon) al Horno Recto y Caramelizado al Maple",
+  "metaDescription": "Prepara receta tocino crocante al horno con pesos en gramos y técnica paso a paso: Tiras perfectamente planas y crujientes sin salpicar toda la cocina. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta tocino crocante al horno",
+  "secondaryKeywords": [
+    "como hacer tocino crocante al horno",
+    "receta tocino crocante al horno casera",
+    "receta tocino crocante al horno paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta tocino crocante al horno: Tiras perfectamente planas y crujientes sin salpicar toda la cocina",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 22,
+    "servings": 6,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "450 g de tocino ahumado en lonjas gruesas (corte de 3 a 4 mm de espesor, aprox. 12 tiras)",
+      "45 g de miel de maple pura (jarabe de arce grado A oscuro)",
+      "15 g de azúcar rubia o panela fina molida",
+      "4 g de pimienta negra 16-mesh recién quebrada",
+      "2 g de ají limo o cayena molida fina (opcional para contraste picante)",
+      "3 g de vinagre de manzana para equilibrar el glaseado"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta tocino crocante al horno recta y sin salpicaduras, coloca 450 g de lonjas de 3 a 4 mm sobre papel manteca y rejilla en bandeja fría. Hornea desde frío a 190 °C durante 14 minutos para rendir la grasa, pincela con 45 g de miel de maple, 15 g de azúcar rubia y 4 g de pimienta, y hornea 6 minutos más.",
+  "comparisonTable": {
+    "caption": "Control térmico y tiempos por etapa para tocino recto caramelizado al maple",
+    "headers": [
+      "Etapa del proceso",
+      "Temperatura del horno",
+      "Tiempo exacto",
+      "Resultado en grasa y superficie"
+    ],
+    "rows": [
+      [
+        "Arranque en horno frío",
+        "De ambiente a 190 °C",
+        "8 – 10 min",
+        "Funde grasa intramuscular antes de contraer fibras"
+      ],
+      [
+        "Secado y renderizado",
+        "190 °C estables",
+        "5 – 6 min",
+        "Tiras planas con 40 % de grasa liberada en bandeja"
+      ],
+      [
+        "Glaseado al maple y pimienta",
+        "Fuera del horno (en tibio)",
+        "2 min",
+        "Adhesión uniforme de 45 g de maple y azúcar rubia"
+      ],
+      [
+        "Caramelización final",
+        "190 °C (o 200 °C con vigilancia)",
+        "5 – 7 min",
+        "Laca brillante ámbar sin amargar ni quemar bordes"
+      ],
+      [
+        "Enfriado sobre rejilla",
+        "Temperatura ambiente (22 °C)",
+        "5 min",
+        "Solidificación del azúcar en capa crujiente al morder"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido Pesada de 17 cm",
+      "badge": "Rectitud garantizada",
+      "bestFor": "Aplanar tiras rebeldes de tocino y prensar smash burgers con costra pareja",
+      "category": "Prensa culinaria de hierro fundido",
+      "materialSpec": "Hierro fundido macizo de 1,35 kg con base lisa o texturizada",
+      "originSpec": "Diseño profesional de cocina americana",
+      "priceRange": "22 € – 32 € / $18 – $28",
+      "keySpecs": [
+        "Peso de 1,35 kg que evita el arqueo del tocino grueso",
+        "Diámetro de 17 cm ideal para tiras cortadas a la mitad",
+        "Mango frío en espiral de acero inoxidable",
+        "Resiste temperaturas de horno y plancha superiores a 260 °C"
+      ],
+      "pros": [
+        "Mantiene contacto total entre tocino y plancha",
+        "Sirve tanto para bacon como para hamburguesas smash",
+        "Retiene calor para dorar por arriba sin voltear"
+      ],
+      "cons": [
+        "Requiere secado y ligera capa de aceite tras lavar",
+        "Cubre dos o tres medias tiras por tanda en sartén"
+      ],
+      "analysis": "Aunque el método principal de esta receta ocurre en el horno, quienes terminan lotes pequeños sobre sartén o buscan lonjas milimétricamente planas para hamburguesas dobles encuentran en la Cuisinart CSBP-100 una aliada directa en la cocina. Sus 1,35 kg de hierro fundido ejercen presión constante sobre las fibras de colágeno que suelen encogerse al contacto con el calor, evitando que los extremos se levanten o queden partes chiclosas. Si prefieres hacer tres tiras rápidas en sartén de hierro Lodge o prensar dos medias lonjas caramelizadas justo antes de montar una bacon cheeseburger, su mango espiralado se mantiene frío mientras la base ancha cubre el corte completo. Además, es la misma prensa robusta que utilizarás después para aplastar discos smash de 80 g y lograr bordes encaje dorados y crujientes en menos de dos minutos. Solo exige secarla al fuego y aplicar una gota de aceite tras cada uso para preservar su curado original.",
+      "queryES": "Cuisinart CSBP-100 prensa hierro fundido hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-horno-frio-tocino-plano",
+      "heading": "Por qué empezar en horno frío mantiene el tocino completamente recto",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al preparar tocino para hamburguesas es lanzarlo sobre una superficie ardiente. El choque térmico contrae de golpe las fibras magras mientras la grasa sigue sólida, arqueando cada tira y dejando puntas quemadas con centros chiclosos.",
+        "Al introducir la bandeja en el horno frío y programar 190 °C sin ventilador agresivo, la grasa funde alrededor de los 55 °C antes de que las proteínas se tensen. Ese desfase térmico relaja las fibras sobre la rejilla."
+      ],
+      "bullets": [
+        "Usa lonjas gruesas de 3 a 4 mm para que no se resequen al caramelizar.",
+        "Forra la bandeja inferior con aluminio y papel manteca para recoger la grasa limpia.",
+        "Usa rejilla metálica encima si buscas circulación de aire por debajo."
+      ]
+    },
+    {
+      "id": "formulacion-glaseado-maple-peruano",
+      "heading": "Paso 1: Cómo equilibrar el glaseado de maple, azúcar rubia y ají",
+      "level": 2,
+      "paragraphs": [
+        "Un buen bacon caramelizado para acompañar una smash burger salada con queso cheddar no debe resultar empalagoso. Por cada 450 g de tocino ahumado necesitas 45 g de miel de maple pura, 15 g de azúcar rubia, 3 g de vinagre de manzana y 4 g de pimienta negra quebrada.",
+        "El vinagre corta la densidad del azúcar y realza el ahumado de la panceta, mientras los 2 g opcionales de ají limo o cayena aportan un picor sutil al final del bocado."
+      ],
+      "callout": {
+        "label": "Regla del glaseado tardío",
+        "text": "Nunca pintes el tocino con maple desde el minuto cero: los azúcares se carbonizan por encima de 175 °C antes de que la grasa termine de rendirse."
+      }
+    },
+    {
+      "id": "secuencia-horneado-paso-a-paso",
+      "heading": "Paso 2: Secuencia exacta de horneado y caramelización sin humo",
+      "level": 2,
+      "paragraphs": [
+        "Extiende los 450 g de tocino en paralelo sin superponer bordes. Introduce la bandeja en el riel central del horno apagado y enciéndelo a 190 °C (calor arriba y abajo). Cronometra 14 minutos desde el encendido hasta ver un tono rosado dorado uniforme.",
+        "Retira la bandeja, escurre el exceso de grasa líquida en un frasco de vidrio y pincela ambas caras de cada lonja con el glaseado. Devuelve al horno de 6 a 8 minutos más vigilando los últimos segundos para que el azúcar burbujee ámbar sin quemarse."
+      ],
+      "bullets": [
+        "Si alguna tira gruesa se levanta, apóyale una prensa fría como la Cuisinart CSBP-100 durante 2 minutos al salir.",
+        "La grasa de tocino colada se conserva 3 semanas refrigerada para tostar pan brioche."
+      ]
+    },
+    {
+      "id": "punto-vitreo-enfriado-y-corte-burger",
+      "heading": "Paso 3: El enfriado crítico que transforma la melaza en crunch",
+      "level": 2,
+      "paragraphs": [
+        "Cuando saques el tocino caramelizado del horno, todavía parecerá ligeramente blando porque la miel de maple sigue líquida por encima de 110 °C. No lo hornees más tiempo o terminarás con carbón amargo.",
+        "Traslada las lonjas de inmediato sobre una rejilla limpia o papel manteca seco y reposa 5 minutos. Al bajar de 45 °C, el jarabe cristaliza en una película delgada y crujiente que se parte limpiamente al morder."
+      ]
+    },
+    {
+      "id": "maridaje-hamburguesas-lima-y-conservacion",
+      "heading": "Cómo cortarlo y combinarlo en hamburguesas peruanas y americanas",
+      "level": 2,
+      "paragraphs": [
+        "Para montar sobre panes de 10 a 11 cm, corta cada tira recta por la mitad y cruza dos mitades en X sobre el queso cheddar fundido en una sartén Lodge L10SK3.",
+        "En versiones limeñas con salsa de ají amarillo, el contraste dulce-salado del maple equilibra la acidez de los encurtidos. Guarda sobras en envase hermético hasta 4 días y reactívalas 45 segundos en sartén seca."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios para evitar salpicaduras y lograr dorado parejo",
+    "paragraphs": [
+      "Con una bandeja amplia y rejilla horneas sin ensuciar, mientras la sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100 reactivan raciones en segundos.",
+      "Suma el termómetro ThermoPro TP19H para verificar 65 °C internos en tus burgers antes de coronarlas con este bacon al maple."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no precalentar el horno para hacer tocino crocante?",
+      "answer": "Empezar en frío funde la grasa gradualmente antes de que las fibras se contraigan, dejando tiras rectas sin quemar extremos."
+    },
+    {
+      "question": "¿Se puede usar miel de abeja o chancaca en lugar de maple?",
+      "answer": "Sí, reemplaza los 45 g por miel de abeja o chancaca ligera diluida y vigila los últimos 4 minutos porque doran más rápido."
+    },
+    {
+      "question": "¿Cómo evito que el papel manteca se pegue al caramelizar?",
+      "answer": "Pasa el tocino a una rejilla limpia apenas salga del horno mientras el jarabe sigue líquido; si enfría en la bandeja se pega."
+    },
+    {
+      "question": "¿Cuánto tocino lleva una doble cheeseburger?",
+      "answer": "Dos tiras cortadas por la mitad (4 mitades en cruz), equivalentes a unos 50 g netos ya crocantes."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

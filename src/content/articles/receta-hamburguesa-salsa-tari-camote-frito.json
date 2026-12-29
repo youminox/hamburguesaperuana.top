@@ -1,0 +1,196 @@
+{
+  "id": 145,
+  "slug": "receta-hamburguesa-salsa-tari-camote-frito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa con Crema de Ají Tari y Camote Crocante",
+  "metaDescription": "Prepara receta hamburguesa salsa tari camote con pesos en gramos y técnica paso a paso: Contraste dulce del camote amarillo frito con crema picante de ají amarillo. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa salsa tari camote",
+  "secondaryKeywords": [
+    "como hacer hamburguesa salsa tari camote",
+    "receta hamburguesa salsa tari camote casera",
+    "receta hamburguesa salsa tari camote paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa salsa tari camote: Contraste dulce del camote amarillo frito con crema picante de ají amarillo",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos smash de 80 g) por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 (asado de tira y aguja, bien fría)",
+      "2 panes brioche o pan francés artesanal suave (75 g c/u)",
+      "140 g de camote amarillo pelado en láminas finas de 2 mm",
+      "60 g de queso Edam o mantecoso andino en 4 láminas",
+      "80 g de pasta de ají amarillo sin venas ni pepas",
+      "15 g de hojas de huacatay fresco + 10 g de culantro fresco",
+      "45 g de cebolla roja en aros muy finos lavados en agua helada",
+      "30 g de queso fresco + 40 g de leche evaporada + 35 g de aceite vegetal para la crema Tarí",
+      "15 g de galleta de soda molida",
+      "20 g de mantequilla sin sal + 4 g de sal y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1018,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa con salsa Tarí y camote frito necesitas 160 g de res 80/20 en dos discos smash de 80 g por porción, chips crocantes de camote amarillo cortados a 2 mm y fritos a 175 °C, queso Edam fundido y una crema emulsionada de ají amarillo con huacatay, queso fresco y leche evaporada sobre pan brioche tostado.",
+  "comparisonTable": {
+    "caption": "Control técnico de gramajes, temperaturas y tiempos",
+    "headers": [
+      "Elemento",
+      "Gramaje por ración",
+      "Temperatura",
+      "Tiempo y textura"
+    ],
+    "rows": [
+      [
+        "Camote amarillo (chips 2 mm)",
+        "70 g en crudo",
+        "170 °C – 175 °C",
+        "2 – 3 min hasta borde crocante"
+      ],
+      [
+        "Carne de res 80/20",
+        "160 g (2 × 80 g)",
+        "230 °C – 240 °C",
+        "75 s + 45 s (63 °C – 65 °C internos)"
+      ],
+      [
+        "Crema ají amarillo estilo Tarí",
+        "35 g – 40 g",
+        "En frío",
+        "Emulsión sedosa picante medio"
+      ],
+      [
+        "Queso Edam",
+        "30 g (2 láminas)",
+        "Calor residual",
+        "30 s sobre carne recién volteada"
+      ],
+      [
+        "Pan brioche",
+        "75 g",
+        "165 °C mantequilla",
+        "45 s hasta capa sellada dorada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado smash",
+      "bestFor": "Lograr costra Maillard uniforme en discos de 80 g",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido macizo de 26 cm precurado de fábrica",
+        "Paredes de 4,8 cm que retienen salpicaduras",
+        "Apta para gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "No pierde calor al aplastar carne fría a 4 °C",
+        "Genera bordes crujientes en 75 segundos",
+        "Dura toda la vida con secado básico"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, requiere manopla térmica",
+        "Debe secarse al fuego tras lavar"
+      ],
+      "analysis": "Para que el dulzor del camote y la crema estilo Tarí no vuelvan pesado el bocado, la carne necesita una costra salada y crocante. Una sartén ligera suelta vapor y cuece el picado; con la masa térmica de la Lodge L10SK3 a 235 °C, dos discos de 80 g se sellan al instante equilibrando el contraste peruano.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El contraste peruano: camote dulce crocante frente a crema de ají",
+      "paragraphs": [
+        "Las mejores sangucherías limeñas equilibran cada bocado combinando grasa vacuna sellada, un elemento dulce crocante y una crema picante emulsionada que limpia el paladar.",
+        "Sustituir las papas tradicionales por chips de camote amarillo y crema inspirada en la salsa Tarí aporta aroma andino de huacatay, dulzor meloso y textura crujiente sobre discos smash 80/20."
+      ],
+      "bullets": [
+        "El camote amarillo carameliza mejor que la papa blanca.",
+        "El huacatay refresca la grasa de la carne y el queso Edam.",
+        "Dos discos de 80 g duplican la superficie tostada frente a uno grueso."
+      ]
+    },
+    {
+      "heading": "Paso 1: Emulsión casera de crema de ají amarillo estilo Tarí",
+      "paragraphs": [
+        "Licúa 80 g de pasta de ají amarillo (o tres ajíes blanqueados sin venas) con 30 g de queso fresco, 40 g de leche evaporada, 15 g de galleta de soda, las hojas de huacatay y el culantro.",
+        "Con la licuadora en marcha, añade 35 g de aceite en hilo fino hasta emulsionar como mayonesa espesa. Ajusta sal, cuatro gotas de limón y refrigera veinte minutos."
+      ],
+      "callout": {
+        "label": "Tip de picor",
+        "text": "Si prefieres picor estilo pollería limeña, suma 3 g de ají limo sin pepas al licuado."
+      }
+    },
+    {
+      "heading": "Paso 2: Cómo freír el camote amarillo sin que quede blando",
+      "paragraphs": [
+        "El camote amarillo contiene más azúcares que la papa, por lo que pasa de dorado a amargo en segundos si el aceite supera los 185 °C. Corta láminas parejas de 2 mm y sécalas con papel absorbente.",
+        "Mide el aceite a 170–175 °C con un termómetro ThermoPro TP19H y fríe en dos tandas de 2 a 3 minutos sin amontonar. Escurre en rejilla y sala al momento."
+      ]
+    },
+    {
+      "heading": "Paso 3: Sellado smash de los discos 80/20 en hierro fundido",
+      "paragraphs": [
+        "Forma cuatro bolas frías de 80 g sin amasar. Precalienta la Lodge L10SK3 a 235 °C y tuesta los panes con mantequilla durante 45 segundos.",
+        "Aplasta dos bolas con la prensa Cuisinart CSBP-100 y papel manteca durante 8 segundos, salpimienta arriba, sella 75 segundos, voltea, añade queso Edam y cocina 45 segundos hasta 64 °C internos."
+      ]
+    },
+    {
+      "heading": "Paso 4: Ensamblaje para mantener el chasquido del camote",
+      "paragraphs": [
+        "Unta 20 g de crema Tarí en la base sellada del pan, coloca los dos discos con queso fundido y suma los aros finos de cebolla roja lavada.",
+        "Dispón los chips de camote arriba justo antes de cerrar la tapa superior untada con 15 g más de crema, evitando que el vapor directo ablande el crujiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico de Amazon para repetir el punto exacto",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 aporta el calor constante del sellado smash y la prensa plana Cuisinart CSBP-100 garantiza discos de 4 mm uniformes sin pegarse usando papel manteca.",
+      "El termómetro digital ThermoPro TP19H clava los 175 °C del aceite para el camote y los 64 °C internos de la carne en tres segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar batata naranja en lugar de camote amarillo peruano?",
+      "answer": "Sí; sécala muy bien tras cortar a 2 mm y fríe a 165–170 °C porque su mayor contenido de azúcar se dora más rápido."
+    },
+    {
+      "question": "¿Se puede hacer el camote en freidora de aire?",
+      "answer": "Sí, pincelando apenas con aceite a 180 °C durante 10–12 minutos en una sola capa, volteando a mitad de tiempo."
+    },
+    {
+      "question": "¿Qué sustituye al huacatay fresco fuera de Perú?",
+      "answer": "Una cucharadita de pasta de huacatay en frasco mezclada con culantro fresco y una hoja pequeña de menta."
+    },
+    {
+      "question": "¿Puedo preparar la crema de ají amarillo el día anterior?",
+      "answer": "Sí, mejora su textura tras reposar y se conserva tres días en frasco hermético refrigerado."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

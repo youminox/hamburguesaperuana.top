@@ -1,0 +1,212 @@
+{
+  "id": 382,
+  "slug": "receta-mayonesa-chipotle-ahumado-picante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Mayonesa de Chipotle Ahumado para Smash y Pollo Crispy",
+  "metaDescription": "Prepara receta mayonesa de chipotle con pesos en gramos y técnica paso a paso: Chipotle en adobo, jugo de lima y miel suave en 5 minutos. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mayonesa de chipotle",
+  "secondaryKeywords": [
+    "como hacer mayonesa de chipotle",
+    "receta mayonesa de chipotle casera",
+    "receta mayonesa de chipotle paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mayonesa de chipotle: Chipotle en adobo, jugo de lima y miel suave en 5 minutos",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "servings": 8,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "200 g de mayonesa base espesa (casera de huevo entero o comercial con al menos 75 % de aceite)",
+      "35 g de chiles chipotles en adobo (2 chiles medianos sin semillas más 15 g de su adobo)",
+      "18 g de jugo fresco de lima o limón sutil peruano recién exprimido y colado",
+      "12 g de miel de abeja suave o néctar de agave",
+      "5 g de ajo asado machacado (o 2 g de ajo en polvo fino)",
+      "3 g de pimentón ahumado dulce",
+      "2 g de sal fina marina y 1 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1245,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de mayonesa de chipotle en 5 minutos, tritura 200 g de mayonesa espesa con 35 g de chipotles en adobo, 18 g de jugo fresco de lima o limón sutil, 12 g de miel suave, 5 g de ajo asado y 2 g de sal hasta lograr una emulsión homogénea. Refrigera 20 minutos a 4 °C antes de servir en smash burgers o pollo crispy.",
+  "comparisonTable": {
+    "caption": "Ajuste exacto de picor y acidez según el tipo de hamburguesa",
+    "headers": [
+      "Perfil de salsa",
+      "Chipotle en adobo",
+      "Jugo de lima",
+      "Miel suave",
+      "Aplicación ideal"
+    ],
+    "rows": [
+      [
+        "Suave",
+        "20 g (adobo + ½ chile)",
+        "15 g",
+        "14 g",
+        "Pollo crispy suave y papas amarillas"
+      ],
+      [
+        "Equilibrada (estándar)",
+        "35 g (2 chiles sin semillas)",
+        "18 g",
+        "12 g",
+        "Smash burger doble con Cheddar y tocino"
+      ],
+      [
+        "Picante intensa",
+        "55 g (3 chiles con semillas)",
+        "22 g",
+        "10 g",
+        "Burger anticuchera o crispy picante"
+      ],
+      [
+        "Versión criolla",
+        "30 g + 15 g ají amarillo",
+        "20 g limón sutil",
+        "10 g",
+        "Hamburguesa a lo pobre o sanguche broaster"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Calor para smash y ajo asado",
+      "bestFor": "Asar el diente de ajo en seco y sellar smash burgers con costra Maillard",
+      "priceRange": "€35 – €48 / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido de 26 cm con gran inercia térmica",
+        "Precurada con aceite vegetal de fábrica",
+        "Apta para gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "Asa el ajo con piel en seco antes de emulsionar",
+        "Sella discos smash de 80 g a 230 °C sin perder calor",
+        "Durabilidad de por vida con mantenimiento mínimo"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige manejo firme",
+        "Debe secarse enseguida tras lavarla"
+      ],
+      "analysis": "Aunque esta mayonesa de chipotle se prepara en frío, la diferencia entre una salsa plana y una digna de hamburguesería artesanal empieza en el tostado del ajo y en la costra de la carne que la recibe. La sartén Lodge L10SK3 permite asar el diente de ajo con piel en seco durante seis minutos hasta volverlo dulce y cremoso antes de incorporarlo a la emulsión. Inmediatamente después, su masa térmica de hierro fundido alcanza los 230 °C necesarios para sellar dos discos smash de res 80/20 o piezas de pollo crispy, creando el contraste crujiente y salado que equilibra el humo del adobo, la acidez de la lima y el toque de miel.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-chipotle-lima-miel",
+      "heading": "Por qué funciona el equilibrio entre chipotle, lima y miel",
+      "level": 2,
+      "paragraphs": [
+        "Una buena receta mayonesa de chipotle no busca tapar la carne ni el empanizado, sino equilibrar cuatro estímulos: grasa emulsionada, humo del jalapeño madurado, acidez cítrica y un punto mínimo de dulzor.",
+        "En una smash burger de res 80/20 con costra tostada, la capsaicina del adobo despierta el paladar mientras el jugo de lima aligera la grasa del queso Cheddar fundido. En pollo crispy o broaster, esos 12 g de miel suave redondean el sabor de la fritura sin convertir la salsa en un aderezo empalagoso."
+      ],
+      "bullets": [
+        "El chipotle enlatado en adobo aporta tomate concentrado, vinagre y especias cocidas.",
+        "La lima o limón sutil peruano corta la untuosidad sin aguar la emulsión si se pesa exacto.",
+        "La miel suaviza las notas amargas del chile ahumado y redondea el final picante."
+      ]
+    },
+    {
+      "id": "como-hacer-mayonesa-chipotle-paso-a-paso",
+      "heading": "Cómo hacer mayonesa de chipotle casera paso a paso en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Para aprender cómo hacer mayonesa de chipotle sin que se corte ni quede líquida, tritura primero los sólidos con el ácido y la miel antes de integrar la mayor parte de la mayonesa. Batir toda la mayonesa a máxima velocidad durante demasiado tiempo rompe la emulsión.",
+        "Retira las venas y semillas si buscas picor medio, pesa exactamente 35 g entre carne de chile y adobo, y procésalos 20 segundos con los 18 g de lima, 12 g de miel, el ajo, el pimentón y la sal hasta lograr una pasta roja fina."
+      ],
+      "bullets": [
+        "Paso 1: Procesa el chipotle con lima, miel, ajo asado, pimentón y sal hasta obtener un puré liso.",
+        "Paso 2: Añade 50 g de mayonesa base y pulsa 5 segundos para formar un núcleo estable.",
+        "Paso 3: Integra los 150 g restantes a mano con espátula usando movimientos envolventes.",
+        "Paso 4: Refrigera tapada 20 minutos a 4 °C antes de pasarla a biberón o servir."
+      ],
+      "callout": {
+        "label": "Truco de textura profesional",
+        "text": "Si partes de mayonesa casera recién hecha, incorpora el adobo al final con espátula. Licuar mayonesa comercial más de 10 segundos destruye su cuerpo."
+      }
+    },
+    {
+      "id": "eleccion-base-y-control-picor",
+      "heading": "Elección de la mayonesa base y control del picor",
+      "level": 2,
+      "paragraphs": [
+        "Las mayonesas ligeras contienen agua y almidones que se separan al mezclarse con el vinagre del adobo y el jugo de lima. Para esta receta mayonesa de chipotle casera, emplea una base con al menos 75 % de aceite vegetal o yema de huevo entera.",
+        "Cada marca de chipotle en lata varía en intensidad. Las semillas concentran la mayor parte de la capsaicina, así que retirarlas te da sabor ahumado limpio con picor amable."
+      ],
+      "bullets": [
+        "Base ideal: mayonesa tradicional espesa o estilo japonés por su toque umami.",
+        "Aroma profundo: asa el ajo en la Lodge L10SK3 para suavizar su mordida.",
+        "Color vivo: 3 g de pimentón ahumado refuerzan el tono sin subir el picor."
+      ]
+    },
+    {
+      "id": "temperatura-servicio-y-maridaje-peruano",
+      "heading": "Temperatura ideal de servicio y maridaje con smash y pollo crispy",
+      "level": 2,
+      "paragraphs": [
+        "Saca la salsa del refrigerador 10 minutos antes de servir entre 6 °C y 10 °C. Muy fría oculta el perfume ahumado.",
+        "Unta 20 g en el pan superior y 15 g en la base sobre discos sellados con la prensa Cuisinart CSBP-100. En pollo crispy, comprueba con el termómetro ThermoPro TP19H que alcance 74 °C internos."
+      ]
+    },
+    {
+      "id": "conservacion-seguridad-alimentaria",
+      "heading": "Conservación, rendimiento y seguridad alimentaria",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta mayonesa de chipotle paso a paso rinde alrededor de 270 g terminados, suficientes para 8 hamburguesas generosas. Guarda el sobrante en frasco de vidrio hermético entre 2 °C y 4 °C.",
+        "Preparada con mayonesa comercial se conserva en buen estado hasta 10 días; si utilizaste huevo fresco crudo en la base casera, consúmela dentro de los 4 días siguientes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo práctico para salsa y hamburguesa en casa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 asa ajos en seco y sella carne sin que pierda jugos; la prensa Cuisinart CSBP-100 logra bordes crujientes en 10 segundos.",
+      "Suma el termómetro ThermoPro TP19H para verificar 65 °C en res o 74 °C en pollo crispy."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la mayonesa de chipotle casera en el refrigerador?",
+      "answer": "Con mayonesa comercial como base dura entre 7 y 10 días en frasco hermético a 4 °C. Con mayonesa casera de huevo fresco crudo conviene consumirla en 3 a 4 días."
+    },
+    {
+      "question": "¿Qué hago si no consigo chipotles en adobo en lata?",
+      "answer": "Hidrata 15 g de chipotle seco en agua caliente 15 minutos y tritúralo con 15 g de pasta de tomate, 10 g de vinagre de manzana y 2 g de comino antes de integrarlo."
+    },
+    {
+      "question": "¿Por qué se vuelve líquida al licuarla?",
+      "answer": "Por exceso de batido mecánico o por usar mayonesa light con almidones. Tritura primero los condimentos y mezcla la mayor parte de la mayonesa a mano."
+    },
+    {
+      "question": "¿Es mejor usar lima o limón sutil peruano?",
+      "answer": "Ambos funcionan muy bien: la lima aporta perfume redondo y dulce, mientras el limón sutil entrega acidez más directa que corta la grasa de burgers con tocino."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

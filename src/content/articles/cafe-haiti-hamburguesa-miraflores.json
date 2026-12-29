@@ -1,0 +1,245 @@
+{
+  "id": 201,
+  "slug": "cafe-haiti-hamburguesa-miraflores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Café Haití Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Café Haití Miraflores en Miraflores, Lima: prueba su Hamburguesa Royal del Haití, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "café haití miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "café haití miraflores mejores hamburguesas",
+    "como llegar café haití miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de Café Haití Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburguesa Royal del Haití en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Café Haití",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Av. Diagonal 160, Miraflores, Lima",
+    "lat": -12.1204,
+    "lng": -77.0307,
+    "priceRange": "S/ 29 – S/ 53",
+    "signatureBurger": "Hamburguesa Royal del Haití",
+    "styleTag": "Café Clásico Miraflorino"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Café Haití Miraflores está en Av. Diagonal 160, frente al Parque Kennedy en Miraflores, Lima (horario de 07:30 a 01:00 h). En su carta clásica las hamburguesas van desde S/ 29.00 (simple) y S/ 31.00 (con queso) hasta S/ 44.00 (a la Mozzarella con huevo frito y papas) o S/ 47.00 al plato, destacando su estilo Royal tradicional de fuente de soda limeña.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de hamburguesas en Café Haití Miraflores",
+    "headers": [
+      "Opción en carta",
+      "Ingredientes principales",
+      "Precio ref.",
+      "Formato"
+    ],
+    "rows": [
+      [
+        "Hamburguesa (Clásica)",
+        "Medallón artesanal de res en pan tradicional",
+        "S/ 29.00",
+        "Sándwich"
+      ],
+      [
+        "Hamburguesa con Queso",
+        "Carne a la plancha con queso fundido",
+        "S/ 31.00",
+        "Sándwich"
+      ],
+      [
+        "Hamburguesa a la Mozzarella",
+        "Con huevo frito, tomate, mozzarella gratinada y papas fritas",
+        "S/ 44.00",
+        "Plato completo"
+      ],
+      [
+        "Hamburguesa al Plato",
+        "Medallón jugoso sin pan con guarniciones de la casa",
+        "S/ 47.00",
+        "Al plato"
+      ],
+      [
+        "Hamburguesa Saltimbocca",
+        "Con salsa napolitana, mozzarella gratinada y puré o arroz",
+        "S/ 53.00",
+        "Plato especial"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Plancha de café",
+      "bestFor": "Sellar medallones de 160 g, freír huevo y tostar pan al mismo tiempo",
+      "category": "Plancha doble de hierro",
+      "materialSpec": "Hierro fundido pre-curado cara lisa y estriada",
+      "originSpec": "EE. UU.",
+      "priceRange": "44 € – 65 € / $34 – $49",
+      "keySpecs": [
+        "Superficie de 42,5 x 24 cm sobre dos quemadores",
+        "Lado liso ideal para hamburguesa clásica y huevo frito",
+        "Lado acanalado para marcar pan o carnes"
+      ],
+      "pros": [
+        "Cocina carne, tocino y huevo en paralelo sin enfriar",
+        "Gran retención térmica para sellado uniforme"
+      ],
+      "cons": [
+        "Pesa ~6 kg",
+        "Requiere precalentado parejo en dos hornillas"
+      ],
+      "analysis": "Para replicar el ritmo de plancha de un café tradicional como el Haití, necesitas espacio simultáneo para carne, queso y huevo. La cara lisa de la Lodge LDP3 dora el medallón y fríe el huevo con yema intacta sin cambiar de sartén.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Espátula rígida",
+      "bestFor": "Levantar medallones con mozzarella fundida y huevo montado sin romper la yema",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inox japonés + mango resistente a 232 °C",
+      "originSpec": "EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de 10 x 12,7 cm",
+        "Mango antideslizante aislado del calor",
+        "Certificación NSF"
+      ],
+      "pros": [
+        "Soporta el peso completo de carne, mozzarella y huevo sin doblarse",
+        "Despega limpio sin romper la costra"
+      ],
+      "cons": [
+        "Ancha para sartenes menores de 22 cm",
+        "Sin ranuras de escurrido"
+      ],
+      "analysis": "La Mercer Hell's Handle M18290 es clave para trasladar la Hamburguesa Royal desde la plancha al pan manteniendo el queso fundido y la yema blanda intactos.",
+      "queryES": "Mercer Culinary Hells Handle espatula M18290",
+      "queryUS": "Mercer Hell's Handle M18290 turner"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde Formador de Hamburguesas",
+      "badge": "Disco uniforme",
+      "bestFor": "Formar medallones redondos compactos de 150–170 g estilo cafetería limeña",
+      "category": "Molde 3 en 1",
+      "materialSpec": "Plástico ABS libre de BPA",
+      "originSpec": "EE. UU.",
+      "priceRange": "15 € – 24 € / $12 – $20",
+      "keySpecs": [
+        "Diámetro de 11,4 cm para altura homogénea",
+        "Base desmontable rápida",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Consigue forma redonda tradicional sin bordes rotos",
+        "Muy fácil de limpiar"
+      ],
+      "cons": [
+        "Solo uso en frío",
+        "Cuerpo plástico ligero"
+      ],
+      "analysis": "A diferencia del smash irregular, la burger de cafetería limeña mantiene un disco redondo parejo de 160 g que se logra rápido con el molde Cuisinart CSBP-100.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Café Haití: historia viva frente al Parque Kennedy desde 1957",
+      "paragraphs": [
+        "Situado en Av. Diagonal 160 desde 1957, el Café Haití forma parte de la memoria urbana de Miraflores con su terraza semicircular, mesas de mármol y mozos de chaqueta clásica. Lejos de las barras modernas de smash burgers, conserva la tradición de cafetería y fuente de soda limeña donde las hamburguesas conviven con sánguches criollos y café pasado.",
+        "Su clientela mezcla vecinos habituales, grupos tras el cine y viajeros que buscan servicio constante hasta pasada la medianoche con porciones generosas."
+      ],
+      "bullets": [
+        "Horario habitual: lunes a domingo de 07:30 a.m. a 01:00 a.m.",
+        "Terraza exterior privilegiada frente al Parque Kennedy",
+        "Atención tradicional en mesa sin prisas"
+      ]
+    },
+    {
+      "heading": "Qué pedir: la Hamburguesa Royal del Haití y opciones de carta",
+      "paragraphs": [
+        "La carta ofrece desde la Hamburguesa clásica (S/ 29.00) y con queso (S/ 31.00) hasta la contundente Hamburguesa a la Mozzarella (S/ 44.00) con huevo frito, tomate, queso gratinado y papas fritas, o la versión al plato (S/ 47.00). Al pedir el perfil Royal del Haití obtienes carne jugosa, queso derretido y huevo montado de escuela limeña.",
+        "Quienes prefieren plato completo de cubiertos eligen la Hamburguesa Saltimbocca (S/ 53.00) bañada en salsa napolitana con mozzarella y puré o arroz."
+      ],
+      "callout": {
+        "label": "Mejor hora para ir sin espera",
+        "text": "Entre 18:00 y 21:00 h los fines de semana la terraza se llena; ir antes de las 17:30 h o después de las 22:00 h garantiza mesa inmediata."
+      }
+    },
+    {
+      "heading": "Ubicación exacta en Miraflores y cómo llegar",
+      "paragraphs": [
+        "Queda en Av. Diagonal 160, justo entre el Óvalo de Miraflores y la bajada hacia el malecón, frente al borde oeste del Parque Kennedy. Desde el Metropolitano puedes bajar en la estación Ricardo Palma o Benavides y caminar unos 8 minutos.",
+        "Si vas en auto, conviene usar los estacionamientos subterráneos del Parque Kennedy o calles paralelas como Schell, ya que Av. Diagonal no permite parqueo en vía."
+      ]
+    },
+    {
+      "heading": "Cómo replicar la Hamburguesa Royal del Haití en casa",
+      "paragraphs": [
+        "Forma con el Cuisinart CSBP-100 un disco firme de 160 g de carne 80/20 sazonada por fuera con sal, pimienta y pizca de ajo en polvo. Precalienta tu plancha Lodge LDP3 a 210 °C con gotas de aceite y sella 3,5 minutos por cara.",
+        "Cubre la carne con dos láminas de mozzarella o edam bajo tapa 45 segundos para fundir, mientras fríes al lado un huevo con yema blanda y dos tiras de tocino. Tuesta un pan francés grande o brioche firme con mantequilla, unta mayonesa y mostaza, añade lechuga y tomate, monta el disco con la espátula Mercer M18290 y corona con huevo y tocino."
+      ],
+      "bullets": [
+        "Carne: 160 g de aguja y pecho 80/20",
+        "Queso fiel: mozzarella o edam que funda suave",
+        "Guarnición: papas blancas en bastones y ají aparte"
+      ]
+    },
+    {
+      "heading": "Bebidas y ritmo de sobremesa miraflorina",
+      "paragraphs": [
+        "La experiencia del Haití se completa acompañando la burger con chicha morada, jugo de naranja recién hecho o un café expreso cortado para alargar la charla nocturna.",
+        "Tanto en desayuno tardío como en cena pasada la medianoche, sigue siendo una parada icónica dentro del circuito de Miraflores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para recrear burgers de cafetería limeña",
+    "paragraphs": [
+      "La plancha reversible Lodge LDP3 permite sellar carne, tostar pan y freír huevo al mismo tiempo sin saturar quemadores.",
+      "Una espátula rígida como la Mercer M18290 evita que se rompa la yema al pasar la pieza terminada al pan."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda exactamente Café Haití en Miraflores?",
+      "answer": "En Av. Diagonal 160, Miraflores, Lima, frente al Parque Kennedy y a pasos del Óvalo de Miraflores."
+    },
+    {
+      "question": "¿Cuánto cuesta una hamburguesa en Café Haití Miraflores?",
+      "answer": "Van desde S/ 29.00 (clásica) y S/ 31.00 (con queso) hasta S/ 44.00 – S/ 53.00 con mozzarella, huevo, papas fritas o al plato."
+    },
+    {
+      "question": "¿Cuál es el horario de atención?",
+      "answer": "Atiende todos los días de lunes a domingo habitualmente de 07:30 a.m. a 01:00 a.m."
+    },
+    {
+      "question": "¿En qué se diferencia de una smash burger moderna?",
+      "answer": "Mantiene medallón grueso de plancha tradicional, pan crocante clásico, queso mozzarella fundido y servicio en mesa con cubiertos o sándwich grande."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

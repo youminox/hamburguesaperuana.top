@@ -1,0 +1,213 @@
+{
+  "id": 304,
+  "slug": "receta-truffle-smash-burger-champinones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Truffle Smash Burger con Mayonesa de Trufa y Portobello",
+  "metaDescription": "Prepara receta truffle burger trufada con pesos en gramos y técnica paso a paso: Champiñones salteados en mantequilla, queso brie/suizo y mayo trufada. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta truffle burger trufada",
+  "secondaryKeywords": [
+    "como hacer truffle burger trufada",
+    "receta truffle burger trufada casera",
+    "receta truffle burger trufada paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta truffle burger trufada: Champiñones salteados en mantequilla, queso brie/suizo y mayo trufada",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 14,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "360 g de blend 80/20 (4 bolas smash de 90 g)",
+    "ingredients": [
+      "360 g de carne molida 80/20 (50 % aguja, 35 % pecho y 15 % asado de tira sin salar)",
+      "180 g de hongos portobello o champiñones cremini laminados en láminas de 4 mm",
+      "25 g de mantequilla sin sal + 5 ml de aceite neutro para saltear los hongos",
+      "80 g de queso suizo (Emmental o Gruyère) o queso brie en 4 láminas finas",
+      "80 g de mayonesa base neutra o casera de huevo",
+      "8 ml (1,5 cucharaditas) de aceite de trufa negra de buena calidad",
+      "5 g de pasta o salsa de trufa negra opcional (tartufata) y 3 g de ajo picado fino",
+      "6 g de sal kosher o sal de maras fina + 3 g de pimienta negra recién molida",
+      "2 panes brioche artesanales suaves (aprox. 75 g cada uno) y 15 g de mantequilla para tostar"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer esta receta truffle burger trufada con resultado de restaurante, divide 360 g de carne 80/20 en cuatro bolas de 90 g. Saltea primero 180 g de portobello en mantequilla hasta evaporar toda su agua, mezcla 80 g de mayonesa con 8 ml de aceite de trufa, aplasta las carnes a 245 °C por 10 segundos y funde queso brie o suizo sobre pan brioche tostado.",
+  "comparisonTable": {
+    "caption": "Guía de gramajes, temperaturas y tiempos por componente (para 2 smash dobles)",
+    "headers": [
+      "Componente",
+      "Peso / Medida exacta",
+      "Temperatura de trabajo",
+      "Tiempo y punto objetivo"
+    ],
+    "rows": [
+      [
+        "Bolas smash 80/20 (x4)",
+        "90 g cada bola (360 g total)",
+        "Carne a 2–4 °C / Sartén 245 °C",
+        "90 s cara 1 + 45 s cara 2 (costra fina)"
+      ],
+      [
+        "Portobello / champiñones",
+        "180 g en láminas de 4 mm",
+        "Fuego medio-alto (~190 °C)",
+        "6 a 8 min hasta dorado seco sin líquido"
+      ],
+      [
+        "Mayonesa trufada",
+        "80 g mayo + 8 ml aceite trufa",
+        "En frío / temperatura ambiente",
+        "Reposar 15 min antes de untar"
+      ],
+      [
+        "Queso brie o suizo",
+        "40 g por burger doble",
+        "Calor residual + vapor breve",
+        "30–40 s al voltear la segunda cara"
+      ],
+      [
+        "Pan brioche",
+        "2 unidades (75 g c/u)",
+        "Fuego medio (~175 °C)",
+        "35–45 s hasta borde dorado y suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada 30,5 cm (12\")",
+      "badge": "Sartén protagonista",
+      "bestFor": "Saltear portobellos sin hervirlos y sellar dos smash burgers a la vez",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido precurado con asa auxiliar opuesta",
+      "originSpec": "EE. UU.",
+      "priceRange": "42 € – 62 € / $30 – $45",
+      "keySpecs": [
+        "30,5 cm de boca superior y ~23,2 cm de superficie plana útil",
+        "3,5 kg de masa térmica para evitar caídas al prensar carne fría",
+        "Apta para gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Evapora rápido la humedad de los portobellos para lograr dorado real",
+        "Espacio suficiente para aplastar dos bolas de 90 g simultáneamente",
+        "Paredes de 5,7 cm que reducen salpicaduras de mantequilla y grasa"
+      ],
+      "cons": [
+        "Peso de 3,5 kg que exige usar ambas manos al moverla",
+        "No admite lavavajillas ni remojo prolongado"
+      ],
+      "analysis": "Una Truffle Smash Burger falla por dos vías habituales: hongos aguados que empapan el pan y carne hervida sin costra. La sartén Lodge L10SK3 de 30,5 cm resuelve ambos problemas gracias a sus 3,5 kg de hierro fundido macizo. Al echar 180 g de portobello laminado, una sartén delgada pierde calor de golpe y libera agua grisácea; la L10SK3 conserva la energía térmica para evaporar la humedad al instante y dorar los bordes en mantequilla con sabor a nuez. Luego, tras limpiar la base con papel absorbente, subes la llama hasta 245 °C y sellas dos bolas de 90 g a la vez presionando durante diez segundos con la prensa de hierro Cuisinart y papel manteca. Su boca ancha deja espacio cómodo para deslizar la espátula bajo los bordes finos y fundir el queso brie o suizo sin apelmazar la pieza ni atrapar vapor húmedo durante el montaje.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equilibrio-trufa-champinones",
+      "heading": "El secreto de una Truffle Burger que sepa a trufa real y no a perfume",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en la receta truffle burger trufada es quemar aceite de trufa sobre carne ardiente, saturando el paladar.",
+        "La técnica correcta separa funciones: portobellos en mantequilla para el umami terroso, carne 80/20 para la costra salada y mayo trufada en frío sobre el pan tostado."
+      ],
+      "bullets": [
+        "Elige portobello o cremini antes que champiñón blanco acuoso.",
+        "Aplica la mayonesa trufada fuera del fuego.",
+        "Combina queso brie cremoso o suizo fundido."
+      ]
+    },
+    {
+      "id": "paso-1-mayo-trufada-y-portobello",
+      "heading": "Paso 1: Mayonesa trufada en frío y salteado seco de portobellos",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 80 g de mayonesa con 8 ml de aceite de trufa negra, 2 ml de limón, pizca de sal y opcionalmente 5 g de tartufata. Refrigera tapada.",
+        "Lamina 180 g de portobello a 4 mm. En la Lodge L10SK3 con 5 ml de aceite neutro cocina 4 minutos sin sal hasta secar; suma 25 g de mantequilla, 3 g de ajo, sal y pimienta por 3 minutos hasta dorar."
+      ],
+      "callout": {
+        "label": "Truco de restaurante",
+        "text": "Nunca sales los hongos al inicio: la sal extrae agua por ósmosis y evita que doren."
+      }
+    },
+    {
+      "id": "paso-2-tostado-brioche-y-bolas",
+      "heading": "Paso 2: Tostado del brioche y preparación de bolas frías 80/20",
+      "level": 2,
+      "paragraphs": [
+        "Limpia la sartén con papel, unta los 2 panes brioche con 15 g de mantequilla y tuéstalos 40 segundos a ~175 °C.",
+        "Forma 4 bolas sueltas de 90 g sin compactar la carne fría (2 °C – 4 °C medidos con el ThermoPro TP19H)."
+      ]
+    },
+    {
+      "id": "paso-3-smash-y-fundido-queso",
+      "heading": "Paso 3: Smash a 245 °C, fundido de brie/suizo y montaje",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la Lodge L10SK3 a 245 °C, apoya dos bolas de 90 g, cubre con papel manteca y aplasta 10 segundos con la prensa Cuisinart. Sazona con sal de maras y pimienta.",
+        "A los 90 segundos raspa firme, voltea, cubre con 20 g de brie o suizo por disco y cocina 45 segundos más. Repite con las otras dos bolas."
+      ],
+      "bullets": [
+        "Unta 15 g de mayo trufada en base y tapa del brioche.",
+        "Apila dos discos con queso y corona con portobellos tibios.",
+        "Sirve de inmediato sin aplastar."
+      ]
+    },
+    {
+      "id": "variaciones-peruanas-y-conservacion",
+      "heading": "Adaptación con insumos locales en Perú y errores a evitar",
+      "level": 2,
+      "paragraphs": [
+        "En Perú encuentras portobellos y aceite de trufa en supermercados o tiendas gourmet; si deseas un guiño local, suma una lámina fina de queso andino semimaduro junto al suizo.",
+        "Evita lechuga o tomate crudo en esta receta porque su agua fría diluye el aroma de trufa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo que asegura la textura perfecta en esta receta",
+    "paragraphs": [
+      "La combinación de la sartén Lodge L10SK3 de 30,5 cm y una prensa circular de hierro tipo Cuisinart te permite dorar los portobellos y ejecutar el smash doble en el mismo recipiente.",
+      "Apóyate en un termómetro rápido como el ThermoPro TP19H para comprobar que el blend arranque frío (2–4 °C) antes de tocar el hierro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor usar queso brie o queso suizo en la Truffle Smash Burger?",
+      "answer": "El queso brie aporta cremosidad aterciopelada que abraza muy bien la mayonesa trufada, mientras que el suizo (Gruyère o Emmental) ofrece un fundido ligeramente más elástico y notas de nuez tostada. Incluso puedes combinar una lámina de cada uno."
+    },
+    {
+      "question": "¿Puedo preparar la mayonesa de trufa un día antes?",
+      "answer": "Sí, guardada en frasco hermético refrigerado entre 2 °C y 4 °C dura hasta 3 días si usas mayonesa comercial o 24 horas si lleva huevo crudo casero. De hecho, reposar al menos 30 minutos redondea su sabor."
+    },
+    {
+      "question": "¿Qué hago si no consigo aceite de trufa negra?",
+      "answer": "Puedes usar mantequilla trufada (20 g derretida para saltear los hongos al final) o pasta tartufata de champiñones y trufa mezclada directamente en la mayonesa a razón de 1 cucharadita por porción."
+    },
+    {
+      "question": "¿Sirven champiñones blancos comunes en lugar de portobello?",
+      "answer": "Sí funcionan, aunque sueltan un poco más de agua y tienen aroma más suave. Córtalos en láminas de 4 a 5 mm y dales 2 minutos extra de sartén caliente hasta que queden bien dorados y secos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

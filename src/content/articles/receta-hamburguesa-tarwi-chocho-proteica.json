@@ -1,0 +1,228 @@
+{
+  "id": 252,
+  "slug": "receta-hamburguesa-tarwi-chocho-proteica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Tarwi (Chocho Andino) Alta en Proteína",
+  "metaDescription": "Prepara receta hamburguesa de tarwi chocho con pesos en gramos y técnica paso a paso: Súper alimento andino con textura firme, ajo rostizado y crema de palta. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de tarwi chocho",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de tarwi chocho",
+    "receta hamburguesa de tarwi chocho casera",
+    "receta hamburguesa de tarwi chocho paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de tarwi chocho: Súper alimento andino con textura firme, ajo rostizado y crema de palta",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "135 g por medallón (540 g de masa total)",
+    "ingredients": [
+      "320 g de tarwi (chocho) cocido, desamargado y bien escurrido",
+      "90 g de avena en hojuelas molida o harina de quinua tostada",
+      "80 g de cebolla roja en brunoise fino y sudada",
+      "25 g de ajo rostizado en pasta (1 cabeza pequeña asada a 180 °C)",
+      "45 g de huevo batido (1 unidad) o 35 g de gel de linaza",
+      "18 g de pasta de ají amarillo peruano sin pepas",
+      "15 g de culantro picado, 6 g de sal y 2 g de comino",
+      "140 g de palta fuerte, 10 ml de limón sutil y 2 g de sal",
+      "4 panes brioche o de papa (75 g c/u) y 15 ml de aceite neutro"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de tarwi (chocho) sin que se desarme, procesa 320 g de chocho desamargado y seco con 90 g de avena molida, 25 g de ajo rostizado, cebolla sudada y 18 g de ají amarillo. Reposa la masa 20 minutos en frío, forma medallones de 135 g y séllalos en hierro fundido a 195 °C por 3 minutos cada lado hasta 74 °C internos.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos técnicos para hamburguesa de tarwi",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura",
+      "Tiempo y objetivo"
+    ],
+    "rows": [
+      [
+        "Tarwi procesado",
+        "80 g base (135 g masa)",
+        "190 °C – 200 °C",
+        "3 min por lado (72 °C – 74 °C internos)"
+      ],
+      [
+        "Ajo rostizado",
+        "6 g por burger",
+        "180 °C horno/aire",
+        "30 – 35 min hasta textura cremosa"
+      ],
+      [
+        "Crema de palta",
+        "35 g por burger",
+        "Frío (8 °C – 12 °C)",
+        "Emulsión con limón sutil y sal"
+      ],
+      [
+        "Pan brioche/papa",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s hasta sellar miga dorada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurado 26 cm",
+      "badge": "Sellado firme",
+      "bestFor": "Lograr costra dorada sin pegado en medallones vegetales ricos en proteína",
+      "priceRange": "32 € – 48 € / $20 – $32",
+      "keySpecs": [
+        "Diámetro de 26 cm apto para gas, inducción y horno",
+        "Retención térmica estable a 195 °C – 200 °C"
+      ],
+      "pros": [
+        "Dora la avena y el tarwi con muy poco aceite",
+        "Sirve para rostizar el ajo y luego sellar las burgers"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige secado inmediato al fuego",
+        "El mango requiere agarradera térmica"
+      ],
+      "analysis": "Las masas de legumbres fallan cuando enfrían la sartén y se pegan al voltear. La Lodge L10SK3 mantiene estable el calor cerca de 195 °C al recibir dos medallones fríos de 135 g, permitiendo despegar la costra de tarwi y avena sin romper el interior cremoso de ajo rostizado.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido",
+      "queryUS": "Lodge L10SK3 cast iron skillet 10.25"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde Prensa 3 en 1 para Hamburguesas",
+      "badge": "Compactado uniforme",
+      "bestFor": "Formar en frío discos de 135 g con grosor parejo y bordes sellados",
+      "priceRange": "15 € – 24 € / $12 – $20",
+      "keySpecs": [
+        "Base desmontable antiadherente libre de BPA",
+        "Función clásica, sliders y relleno central con queso"
+      ],
+      "pros": [
+        "Evita fisuras laterales al compactar masa vegetal",
+        "Fácil lavado en lavavajillas"
+      ],
+      "cons": [
+        "Solo para mesada en frío; nunca sobre sartén caliente",
+        "Conviene usar papel manteca si la masa está húmeda"
+      ],
+      "analysis": "El tarwi no se aplasta en caliente como la carne 80/20: requiere compactación en frío previa. El Cuisinart CSBP-100 comprime 135 g de mezcla con presión uniforme, eliminando bolsas de aire para que cada medallón resista el volteo sin desmigajarse.",
+      "queryES": "Cuisinart CSBP-100 prensa molde hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control térmico",
+      "bestFor": "Confirmar 74 °C internos en masas con huevo sin resecar el exterior",
+      "priceRange": "18 € – 28 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 2 – 3 segundos con precisión ±0,5 °C",
+        "Sonda fina impermeable IP65 e imán posterior"
+      ],
+      "pros": [
+        "Evita centros crudos cuando la avena ya doró por fuera",
+        "Útil también para controlar temperatura del aceite"
+      ],
+      "cons": [
+        "No debe quedar dentro del horno cerrado",
+        "Limpieza manual sin inmersión prolongada"
+      ],
+      "analysis": "La avena tostada oscurece rápido mientras el centro puede seguir pastoso. Con el ThermoPro TP19H compruebas en tres segundos que el corazón alcance 72 °C – 74 °C, punto exacto donde el huevo cuaja y el medallón adquiere mordida firme.",
+      "queryES": "ThermoPro TP19H termometro cocina instantaneo",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el tarwi o chocho es una base proteica superior",
+      "paragraphs": [
+        "El tarwi (Lupinus mutabilis), llamado chocho en la sierra y costa norte del Perú, concentra entre 41 % y 46 % de proteína sobre materia seca, superando al garbanzo y la lenteja. Su pasta natural resulta cremosa y soporta condimentos criollos sin volverse harinosa.",
+        "El secreto de esta receta hamburguesa de tarwi chocho está en controlar el agua libre. El grano desamargado retiene humedad superficial; por eso hay que escurrirlo 15 minutos, secarlo con papel absorbente y equilibrarlo con avena molida."
+      ],
+      "bullets": [
+        "Aporte estimado: 18 g a 21 g de proteína por medallón de 135 g.",
+        "Textura mixta: tritura 75 % del grano en pasta y aplasta 25 % con tenedor para dar mordida."
+      ]
+    },
+    {
+      "heading": "Paso 1: Ajo rostizado y sofrito criollo sin humedad",
+      "paragraphs": [
+        "Corta la punta de una cabeza de ajo, rocía 5 ml de aceite, envuelve en aluminio y hornea 35 minutos a 180 °C hasta obtener pasta dulce sin picor crudo. Paralelamente, suda los 80 g de cebolla roja en brunoise fino por 6 minutos a fuego medio.",
+        "Agrega los 18 g de pasta de ají amarillo y el comino durante 90 segundos para evaporar líquidos y deja enfriar por completo antes de unir con el chocho."
+      ],
+      "callout": {
+        "label": "Regla del sofrito",
+        "text": "Nunca mezcles cebolla o ajo calientes con el tarwi: el vapor ablanda la avena antes de tiempo y rompe el medallón en la sartén."
+      }
+    },
+    {
+      "heading": "Paso 2: Mezcla, reposo en frío y formado de medallones",
+      "paragraphs": [
+        "Procesa 240 g de tarwi seco con el ajo rostizado, el sofrito frío, el huevo batido (o linaza hidratada), culantro y sal en pulsos cortos hasta lograr pasta cohesiva. Incorpora los 80 g de tarwi machacados y los 90 g de avena molida.",
+        "Refrigera 20 minutos a 4 °C para que la fibra absorba líquidos libres. Divide en 4 porciones de 135 g y compáctalas con el Cuisinart CSBP-100 en discos de 1,6 cm de espesor."
+      ]
+    },
+    {
+      "heading": "Paso 3: Sellado en hierro fundido y crema de palta",
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 a 195 °C – 200 °C, añade 10 ml de aceite neutro y sella dos medallones 3 minutos sin moverlos hasta formar costra marrón. Voltea con espátula ancha, cubre con queso opcional y verifica 74 °C internos con el ThermoPro TP19H.",
+        "Mientras reposan, aplasta la palta fuerte con el jugo de limón sutil y sal hasta lograr una crema sedosa verde brillante."
+      ]
+    },
+    {
+      "heading": "Montaje final y acompañamientos peruanos",
+      "paragraphs": [
+        "Tuesta los panes brioche o de papa 45 segundos en la sartén limpia para sellar la miga. Unta la base con crema de palta, coloca el medallón caliente de tarwi y suma tomate fino o cebolla blanca crocante.",
+        "Combina excelente con camote horneado o papas nativas al aire libre, logrando una burger saciante, ligera en grasas saturadas y con auténtico sello andino."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios clave para hamburguesas vegetales de tarwi",
+    "paragraphs": [
+      "A diferencia de la carne 80/20, las masas de chocho dependen del control de humedad, compactación previa en molde y estabilidad térmica del hierro fundido.",
+      "Sumar un termómetro de lectura rápida asegura cocción completa del huevo aglutinante sin resecar ni quemar la superficie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tarwi del mercado necesita cocción previa?",
+      "answer": "El tarwi listo para consumo ya viene cocido y desamargado. Solo enjuágalo si trae mucha sal, prueba un grano y sécalo muy bien antes de procesar."
+    },
+    {
+      "question": "¿Cómo hacer la receta 100 % vegana?",
+      "answer": "Cambia el huevo por 12 g de linaza molida hidratada 10 minutos en 30 ml de agua tibia y omite el queso o usa versión vegetal."
+    },
+    {
+      "question": "¿Se pueden congelar los medallones crudos?",
+      "answer": "Sí, separados con papel manteca hasta 6 semanas. Cocínalos directo congelados a fuego medio (175 °C) sumando 2 minutos por cara."
+    },
+    {
+      "question": "¿Qué reemplaza a la avena sin gluten?",
+      "answer": "Sustituye los 90 g de avena por 85 g de quinua blanca cocida bien seca más 25 g de harina de quinua o chuño tostado."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

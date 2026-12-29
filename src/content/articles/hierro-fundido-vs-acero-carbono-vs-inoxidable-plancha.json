@@ -1,0 +1,257 @@
+{
+  "id": 249,
+  "slug": "hierro-fundido-vs-acero-carbono-vs-inoxidable-plancha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Hierro Fundido vs Acero al Carbono vs Inox: Física Térmica al Sellar",
+  "metaDescription": "Guía técnica completa sobre hierro fundido vs acero al carbono para hamburguesas: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "hierro fundido vs acero al carbono para hamburguesas",
+  "secondaryKeywords": [
+    "hierro fundido vs acero al carbono para hamburguesas guia",
+    "hierro fundido vs acero al carbono para hamburguesas peru",
+    "hierro fundido vs acero al carbono para hamburguesas consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo hierro fundido vs acero al carbono para hamburguesas con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al comparar hierro fundido vs acero al carbono para hamburguesas, el hierro fundido lidera en retención térmica gracias a sus 4–5 mm de espesor ideales para tandas seguidas de smash burgers, mientras el acero al carbono calienta más rápido y ofrece superficie lisa para raspar sin trabas. El acero inoxidable rinde bien solo con núcleo grueso de aluminio y precalentamiento controlado.",
+  "comparisonTable": {
+    "caption": "Propiedades térmicas de cada metal al sellar hamburguesas",
+    "headers": [
+      "Metal",
+      "Conductividad aprox.",
+      "Masa térmica",
+      "Tiempo a 240 °C",
+      "Desempeño smash"
+    ],
+    "rows": [
+      [
+        "Hierro fundido (4–5 mm)",
+        "~50–55 W/m·K",
+        "Muy alta",
+        "6 – 8 min",
+        "Cero caída térmica en tandas seguidas"
+      ],
+      [
+        "Acero al carbono (2,5–3 mm)",
+        "~45–52 W/m·K",
+        "Media-alta",
+        "3 – 4 min",
+        "Calienta veloz y raspa súper limpio"
+      ],
+      [
+        "Inox 3-ply (con aluminio)",
+        "~16 W/m·K (inox) / ~200 (Al)",
+        "Media",
+        "3 – 4 min",
+        "Buena adherencia Maillard si precalientas bien"
+      ],
+      [
+        "Acero laminado comercial (8–12 mm)",
+        "~48–50 W/m·K",
+        "Extrema",
+        "12 – 18 min",
+        "Estándar en burger joints para alto volumen"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Inercia térmica total",
+      "bestFor": "Sellar varias smash burgers seguidas sobre dos hornallas sin perder calor",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie de 42,5 x 24,1 cm con cara lisa y cara acanalada",
+        "Más de 4 kg de hierro fundido precurado"
+      ],
+      "pros": [
+        "Permite prensar tres discos juntos sin enfriar el metal",
+        "Soporta raspado fuerte con espátula de acero"
+      ],
+      "cons": [
+        "Requiere secado al fuego tras lavar",
+        "Tarda 7–8 minutos en estabilizar el calor"
+      ],
+      "analysis": "La Lodge LDP3 muestra en cocina por qué el grosor importa: su masa absorbe el choque frío de la carne de 85 g sin bajar del umbral Maillard, evitando que la burger suelte agua.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control interno",
+      "bestFor": "Medir cocción exacta de hamburguesas gruesas tras sellar en hierro o acero",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 segundos hasta 300 °C con precisión ±0,5 °C",
+        "Pantalla rotatoria 180° y cuerpo IP65"
+      ],
+      "pros": [
+        "Evita sobrecocer discos gruesos por calor residual",
+        "Imán trasero práctico para campana"
+      ],
+      "cons": [
+        "Mide carne, no superficie metálica",
+        "Usa pila AAA"
+      ],
+      "analysis": "Al pasar de teflón a hierro o acero al carbono, el calor residual cocina más rápido de lo esperado. El ThermoPro TP19H confirma al instante cuándo retirar a 63 °C o 71 °C.",
+      "queryES": "ThermoPro TP19H termometro carne instantaneo",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne",
+      "badge": "Carne 80/20 fresca",
+      "bestFor": "Moler cortes frescos en casa para maximizar el dorado en plancha",
+      "priceRange": "140 € – 185 € / $160 – $210",
+      "keySpecs": [
+        "Motor con bloqueo hasta 2000 W y 3,5 kg/min",
+        "Discos metálicos de 3, 4,8 y 8 mm"
+      ],
+      "pros": [
+        "Evita carne molida comercial aguada que enfría el metal",
+        "Permite ajustar proporción grasa 80/20 exacta"
+      ],
+      "cons": [
+        "Ocupa espacio en alacena",
+        "Requiere secado rápido de cuchillas"
+      ],
+      "analysis": "Incluso la mejor plancha falla si la carne trae agua añadida. Picar asado de tira y pecho frescos con la Bosch MFW67440 asegura grasa limpia y costra veloz.",
+      "queryES": "Bosch ProPower MFW67440 picadora de carne",
+      "queryUS": "Bosch ProPower MFW67440 meat mincer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Conductividad térmica vs capacidad calorífica al tocar la carne",
+      "paragraphs": [
+        "No hay que confundir cuán rápido viaja el calor dentro de un metal (conductividad) con cuánta energía retiene antes de enfriarse (capacidad calorífica). Al prensar carne a 4 °C contra una plancha a 245 °C, el primer golpe consume energía de golpe.",
+        "Si la base es fina, cae por debajo de 150 °C y la hamburguesa hierve en gris. Un hierro fundido de 4,5 mm actúa como volante térmico continuo, mientras un acero al carbono de 3 mm pide unos segundos entre tandas."
+      ],
+      "bullets": [
+        "Reacción Maillard intensa exige sostener más de 170 °C durante los primeros 40 segundos.",
+        "El acero inox puro conduce mal (~16 W/m·K) salvo que integre núcleo grueso de aluminio."
+      ],
+      "callout": {
+        "label": "Dato Físico",
+        "text": "Una sartén de hierro fundido de 2,4 kg a 245 °C almacena cerca de un 35 % más de energía térmica disponible que una sartén de acero al carbono de 1,7 kg."
+      }
+    },
+    {
+      "heading": "Hierro fundido: inercia térmica para tandas múltiples",
+      "paragraphs": [
+        "El hierro fundido brilla en cocinas domésticas con quemadores de potencia media porque su masa guarda el calor del precalentamiento de 7 minutos y lo entrega parejo al aplastar smash burgers seguidas.",
+        "Su contra es la lentitud para enfriarse si te pasas de temperatura y una textura arenosa inicial que exige espátula rígida biselada al raspar."
+      ],
+      "bullets": [
+        "Nunca enfríes hierro fundido caliente bajo el chorro de agua fría para evitar grietas.",
+        "Ideal si cocinas 4 a 6 medallones por turno en casa."
+      ]
+    },
+    {
+      "heading": "Acero al carbono: velocidad de reacción y raspado limpio",
+      "paragraphs": [
+        "Con cerca de 99 % hierro y 1 % carbono en chapa laminada de 2,5–3 mm, calienta en la mitad de tiempo y responde al instante al bajar la llama para dorar pan brioche.",
+        "Su fondo liso de fábrica facilita que la espátula deslice sin tropiezos. En planchas comerciales de 8 a 12 mm de acero laminado, une esta superficie espejo con una masa térmica casi inagotable."
+      ],
+      "bullets": [
+        "Paredes inclinadas más cómodas para entrar plano al raspar.",
+        "Sube la inducción gradualmente para no alabear el fondo."
+      ]
+    },
+    {
+      "heading": "Acero inoxidable: adherencia útil y prueba de Leidenfrost",
+      "paragraphs": [
+        "El acero inoxidable no lleva pátina de aceite, pero en smash burgers esa adherencia controlada ayuda a fijar la carne mientras se dora la costra.",
+        "Usa inoxidable multicapa (3-ply) y espera al punto Leidenfrost (~210 °C, cuando gotas de agua ruedan en bolitas) antes de untar aceite neutro y sellar sin mover la carne 45 segundos."
+      ],
+      "table": {
+        "caption": "Diagnóstico de fallos comunes según el metal",
+        "headers": [
+          "Problema",
+          "Hierro fundido",
+          "Acero al carbono",
+          "Acero inoxidable"
+        ],
+        "rows": [
+          [
+            "Carne pegada y rota",
+            "Falta de precalentamiento",
+            "Curado incompleto",
+            "No alcanzó punto Leidenfrost"
+          ],
+          [
+            "Humo negro excesivo",
+            "Aceite de oliva a 250 °C",
+            "Resina pegajosa de curado",
+            "Restos quemados sin limpiar"
+          ],
+          [
+            "Base arqueada",
+            "Choque térmico con agua",
+            "Boost 100 % en inducción",
+            "Olla delgada sin núcleo Al"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué metal conviene en casa o negocio en Perú",
+      "paragraphs": [
+        "Para departamento en Perú con hornalla a gas estándar, el hierro fundido de 4,5 mm (como la Lodge L10SK3 o LDP3) perdona errores de potencia y logra costras oscuras consistentes. Si prefieres agilidad diaria y menor peso, elige acero al carbono de 28 cm.",
+        "En dark kitchens o locales comerciales, salta directo a plancha de acero laminado de 8 a 12 mm capaz de sostener decenas de smash burgers por hora sin perder temperatura."
+      ],
+      "bullets": [
+        "Tandas domésticas seguidas: hierro fundido.",
+        "Uso diario rápido + versatilidad: acero al carbono.",
+        "Negocio / alto volumen: plancha de acero comercial de 8–12 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves técnicas antes de invertir en tu plancha o sartén",
+    "paragraphs": [
+      "Verifica siempre el grosor y la planitud de la base si cocinas en inducción o vitrocerámica, ya que las planchas reversibles con bordes altos pierden contacto directo frente a sartenes planas.",
+      "Si optas por acero inoxidable para sellar hamburguesas ocasionalmente, exige construcción tricapa completa (3-ply) con alma de aluminio para evitar anillos quemados justo sobre la llama."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El acero al carbono dora igual de bien que el hierro fundido?",
+      "answer": "Sí en tandas de una o dos hamburguesas. Al cocinar cuatro o seis seguidas en hornalla casera, el hierro fundido grueso retiene mejor el calor."
+    },
+    {
+      "question": "¿Se puede hacer smash burger en sartén de acero inoxidable?",
+      "answer": "Sí, precalentando hasta el punto Leidenfrost (~210 °C), usando carne 80/20 y raspando firme con espátula biselada tras 45 segundos."
+    },
+    {
+      "question": "¿Por qué las hamburgueserías usan planchas de acero y no hierro fundido?",
+      "answer": "Una plancha comercial de acero laminado de 10–12 mm ofrece enorme masa térmica sin fragilidad ante golpes y con una superficie lisa continua fácil de raspar."
+    },
+    {
+      "question": "¿Cómo evitar óxido en hierro y acero al carbono en ciudades húmedas como Lima?",
+      "answer": "Lava en tibio con malla suave, seca completamente 1 minuto sobre el fuego y frota una gota mínima de aceite neutro con papel absorbente."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

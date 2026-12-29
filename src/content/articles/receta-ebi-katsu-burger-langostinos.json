@@ -1,0 +1,211 @@
+{
+  "id": 338,
+  "slug": "receta-ebi-katsu-burger-langostinos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Ebi Katsu Burger de Langostinos Crujientes Estilo Japonés",
+  "metaDescription": "Prepara receta hamburguesa langostinos ebi katsu con pesos en gramos y técnica paso a paso: Medallón de camarones picados empanizados en panko con salsa tártara. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa langostinos ebi katsu",
+  "secondaryKeywords": [
+    "como hacer hamburguesa langostinos ebi katsu",
+    "receta hamburguesa langostinos ebi katsu casera",
+    "receta hamburguesa langostinos ebi katsu paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa langostinos ebi katsu: Medallón de camarones picados empanizados en panko con salsa tártara",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 8,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "135 g por medallón antes del panko (165 g empanizado)",
+    "ingredients": [
+      "270 g de langostinos crudos pelados y desvenados (peso limpio)",
+      "1 clara de huevo fría (35 g) para la emulsión ligante",
+      "1 huevo entero batido (55 g) para empanizar",
+      "20 g de maicena (10 g en la pasta + 10 g para enharinar)",
+      "60 g de panko japonés grueso",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "50 g de col blanca en juliana ultrafina",
+      "60 g de mayonesa, 15 g de pepinillos picados y 10 g de cebolla blanca para la tártara",
+      "5 g de alcaparras, 5 ml de limón sutil y 3 g de perejil o eneldo",
+      "300 ml de aceite vegetal neutro para fritura",
+      "4 g de sal fina, 2 g de pimienta blanca y 3 g de jengibre rallado"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de langostinos ebi katsu procesa 90 g de langostinos fríos con clara de huevo, 10 g de maicena, sal y jengibre hasta obtener una pasta ligante, y mézclala con 180 g picados en cubos de 8 mm. Empaniza en maicena, huevo y panko, refrigera 15 minutos y fríe a 175 °C por 3 minutos por lado hasta 63 °C internos.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de textura, fritura y armado del Ebi Katsu Burger",
+    "headers": [
+      "Componente",
+      "Cantidad para 2 piezas",
+      "Temperatura recomendada",
+      "Tiempo y resultado esperado"
+    ],
+    "rows": [
+      [
+        "Emulsión ligante (1/3)",
+        "90 g + 35 g clara + 10 g maicena",
+        "4 °C (muy frío)",
+        "15 s de procesado hasta pasta adhesiva natural"
+      ],
+      [
+        "Langostinos picados (2/3)",
+        "180 g en dados de 8 mm",
+        "4 °C",
+        "Mordida elástica y visible al cortar el medallón"
+      ],
+      [
+        "Reposo post-panko",
+        "2 medallones de 165 g",
+        "4 °C en nevera",
+        "15 min para fijar el panko antes del aceite"
+      ],
+      [
+        "Fritura en aceite neutro",
+        "300 ml (1,5 cm altura)",
+        "172 °C – 178 °C constantes",
+        "3 min por lado hasta panko dorado y 63 °C internos"
+      ],
+      [
+        "Salsa tártara + col fina",
+        "90 g salsa + 50 g col",
+        "En frío",
+        "Col remojada en agua helada 5 min y bien escurrida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Fritura estable",
+      "bestFor": "Mantener el aceite a 175 °C sin caídas térmicas al sumergir el panko frío",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes de 4,8 cm aptas para fritura poco profunda con 300 ml de aceite",
+        "Base gruesa de hierro fundido con rápida recuperación térmica",
+        "Diámetro de 26 cm para freír dos discos juntos sin encimarlos"
+      ],
+      "pros": [
+        "Evita que el panko absorba aceite frío y quede pesado",
+        "Dora de forma pareja en 6 minutos totales",
+        "Sirve antes para tostar los panes brioche"
+      ],
+      "cons": [
+        "Requiere termómetro para no superar los 185 °C",
+        "Pesa 2,4 kg y exige apoyo firme sobre la hornilla"
+      ],
+      "analysis": "En el Ebi Katsu Burger, el fallo más frecuente es un aceite que cae de 175 °C a 140 °C apenas entra el medallón frío desde la nevera. Cuando eso ocurre en una sartén liviana, el panko absorbe grasa como una esponja antes de sellar su corteza y termina pesado al paladar. La masa térmica de la Lodge L10SK3 absorbe ese choque térmico sin perder potencia y sostiene un burbujeo fino constante alrededor del empanizado japonés, logrando escamas aireadas, doradas y secas al tacto con solo 300 ml de aceite en lugar de llenar una freidora profunda. Sus paredes altas de 4,8 cm contienen salpicaduras y sus picos laterales facilitan colar el aceite al enfriar. Combinada con el termómetro ThermoPro TP19H, verificas los 175 °C del baño antes de sumergir las piezas y confirmas en dos segundos los 63 °C internos del camarón para mantenerlo tierno y elástico sin pasarte de cocción.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnica-doble-textura-ebi-katsu",
+      "heading": "El secreto de la doble textura: emulsión natural sin miga de relleno",
+      "level": 2,
+      "paragraphs": [
+        "El auténtico Ebi Katsu japonés —tan apreciado en la cocina nikkei limeña— se sostiene gracias a la proteína del propio crustáceo. Al triturar un tercio de los langostinos (90 g) con clara fría, sal y 10 g de maicena, la mezcla forma una pasta adhesiva limpia.",
+        "Al unirla con los 180 g restantes picados a cuchillo en dados de 8 mm, cada bocado ofrece trozos enteros jugosos bajo una capa crujiente de panko."
+      ],
+      "bullets": [
+        "Seca los langostinos con papel absorbente antes de pesarlos para evitar exceso de agua.",
+        "Trabaja siempre con ingredientes fríos de nevera para que la pasta no pierda cohesión.",
+        "Usa panko japonés en escamas gruesas en lugar de pan rallado fino."
+      ]
+    },
+    {
+      "id": "paso-1-preparacion-y-empanizado",
+      "heading": "Paso 1: Procesado parcial, formado y empanizado en panko",
+      "level": 2,
+      "paragraphs": [
+        "Procesa hasta formar pasta 90 g de langostinos con la clara fría (35 g), 10 g de maicena, 3 g de jengibre rallado, sal y pimienta blanca. Integra a mano los 180 g de langostinos en cubos de 8 mm.",
+        "Forma dos discos de 135 g sobre papel manteca nivelándolos a 1,8 cm con una prensa plana como la Cuisinart CSBP-100. Pasa por los 10 g de maicena seca, huevo batido y panko presionando suavemente; refrigera 15 minutos."
+      ],
+      "callout": {
+        "label": "Truco de adherencia",
+        "text": "Rociar el panko con apenas unas gotas de agua atomizada antes de empanizar logra escamas más doradas y parejo crujiente."
+      }
+    },
+    {
+      "id": "paso-2-salsa-tartara-y-col",
+      "heading": "Paso 2: Salsa tártara equilibrada y col ultrafina crujiente",
+      "level": 2,
+      "paragraphs": [
+        "Corta 50 g de col blanca en juliana ultrafina, remójala cinco minutos en agua con hielo y escúrrela bien seca para lograr máxima rigidez.",
+        "Mezcla 60 g de mayonesa con 15 g de pepinillos picados, 10 g de cebolla blanca lavada, 5 g de alcaparras, perejil, 5 ml de limón sutil y pimienta negra; añade ají limo picado si buscas perfil nikkei."
+      ]
+    },
+    {
+      "id": "paso-3-fritura-a-175c",
+      "heading": "Paso 3: Fritura limpia a 175 °C y tostado del pan brioche",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta las caras internas del pan brioche en la Lodge L10SK3 seca a 170 °C por 45 segundos y reserva. Vierte 300 ml de aceite neutro y calienta hasta que el ThermoPro TP19H marque 175 °C.",
+        "Fríe ambos medallones 3 minutos por lado hasta dorar el panko y medir 63 °C internos en el langostino. Escurre 60 segundos sobre rejilla metálica."
+      ],
+      "bullets": [
+        "La rejilla evita que el vapor ablande la base del empanizado.",
+        "Espolvorea una pizca de sal fina apenas salen del aceite."
+      ]
+    },
+    {
+      "id": "ensamblaje-final-y-alternativa-horno",
+      "heading": "Paso 4: Ensamblaje correcto y variante en freidora de aire",
+      "level": 2,
+      "paragraphs": [
+        "Unta salsa tártara en la base del pan tostado, agrega un colchón abundante de col seca, apoya el medallón crujiente de langostinos y termina con más tártara en la corona.",
+        "Para hacerlos en air fryer, tuesta primero el panko en sartén con 10 ml de aceite, empaniza y cocina a 190 °C durante 11 minutos volteando a mitad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo indispensable para fritura de precisión en casa",
+    "paragraphs": [
+      "Un medallón de mariscos con panko exige estabilidad térmica más que litros de aceite. La Lodge L10SK3 permite fritura poco profunda con 300 ml sin enfriarse al recibir las piezas frías.",
+      "Con el termómetro ThermoPro TP19H controlas los 175 °C del aceite y los 63 °C del langostino, logrando un Ebi Katsu jugoso y crocante cada vez."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar langostinos congelados para hacer Ebi Katsu?",
+      "answer": "Sí, descongelándolos en nevera sobre rejilla y secándolos muy bien con papel absorbente antes de pesar los 270 g para evitar que suelten agua bajo el panko."
+    },
+    {
+      "question": "¿Por qué no lleva queso el Ebi Katsu tradicional?",
+      "answer": "El dulzor del langostino y la acidez de la tártara se aprecian mejor sin quesos curados; si deseas más cremosidad, suma huevo duro picado a la tártara."
+    },
+    {
+      "question": "¿Cómo evitar que el panko se desprenda al morder?",
+      "answer": "Seca el medallón con maicena antes del huevo y respeta los 15 minutos de reposo en refrigeración antes de llevarlo al aceite caliente."
+    },
+    {
+      "question": "¿Qué salsa peruana combina bien además de la tártara?",
+      "answer": "Una salsa acevichada suave con limón sutil y culantro o una salsa golf ligera con crema de ají amarillo combinan excelente con el langostino."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

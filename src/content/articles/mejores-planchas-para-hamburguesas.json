@@ -1,0 +1,333 @@
+{
+  "id": 5,
+  "slug": "mejores-planchas-para-hamburguesas",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "contentFormat": "transactional",
+  "cluster": "planchas-y-parrillas",
+  "title": "Mejores Planchas para Hacer Smash Burgers en Casa (Amazon)",
+  "metaDescription": "Ranking actualizado de las mejores planchas de hierro fundido, acero al carbono y gas para lograr una costra Maillard brutal en casa.",
+  "primaryKeyword": "mejores planchas para hamburguesas",
+  "secondaryKeywords": [
+    "mejores planchas para hamburguesas amazon",
+    "mejores planchas para hamburguesas opiniones",
+    "mejores planchas para hamburguesas calidad precio",
+    "Lodge LDP3"
+  ],
+  "searchIntentSummary": "Comparativa comercial y análisis técnico de mejores planchas para hamburguesas en Amazon.es y Amazon.com",
+  "amazonBrandsModels": [
+    "Lodge LDP3",
+    "Blackstone 1814 22",
+    "De Buyer Mineral B",
+    "Ninja Sizzle GR101",
+    "Victoria Cast Iron"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1715,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-planchas-para-hamburguesas.webp",
+  "imageAlt": "Plancha reversible de hierro fundido sobre hornilla de gas asando dos smash burgers crujientes junto a panes brioche con sésamo",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La mejor plancha para hacer smash burgers en casa sobre gas es la Lodge LDP3 de hierro fundido reversible por sus 4,25 kg de masa térmica y su cara lisa para dos quemadores. Si buscas estación exterior para grupos, la Blackstone de 17 o 22 pulgadas lidera por potencia; en cocinas de inducción gana la De Buyer Mineral B, y la Ninja Sizzle GR101 es la opción eléctrica más capaz.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las mejores planchas para smash burgers en Amazon",
+    "headers": [
+      "Plancha / Modelo",
+      "Material",
+      "Superficie útil",
+      "Fuente de calor",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Lodge LDP3 Double Play",
+        "Hierro fundido precurado",
+        "42,5 x 24,1 cm",
+        "Gas, horno, barbacoa",
+        "Cocina doméstica de 2 hornillas"
+      ],
+      [
+        "Blackstone 1814 / 22\" Tabletop",
+        "Acero laminado en frío",
+        "1720 – 2180 cm²",
+        "Gas propano integrado",
+        "Terraza, patio y tandas grandes"
+      ],
+      [
+        "De Buyer Mineral B (28–32 cm)",
+        "Acero al carbono 3 mm",
+        "Ø 20,5 – 24 cm base",
+        "Inducción, gas, vitro",
+        "Uso diario rápido sin tanto peso"
+      ],
+      [
+        "Ninja Sizzle GR101",
+        "Aluminio con cerámica PFAS-free",
+        "36,5 x 23,5 cm",
+        "Eléctrica (hasta 260 °C)",
+        "Departamentos sin gas o barra interior"
+      ],
+      [
+        "Victoria Cast Iron Reversible",
+        "Hierro fundido (linaza)",
+        "47 x 25 cm (con asas)",
+        "Gas, horno, brasa",
+        "Mayor largo que Lodge a buen precio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Mejor plancha doméstica",
+      "bestFor": "Hacer 4 smash burgers simultáneas sobre cocina de gas de dos hornillas",
+      "category": "Plancha reversible",
+      "materialSpec": "Hierro fundido curado de fábrica con aceite vegetal",
+      "originSpec": "EE. UU. (South Pittsburg, TN)",
+      "priceRange": "48 € – 68 € / $39 – $55",
+      "keySpecs": [
+        "Medidas de 42,5 x 24,1 cm (16,75 x 9,5 pulgadas) y 1,6 cm de grosor total",
+        "Peso de ~4,25 kg (9,35 lb) que estabiliza la temperatura al aplastar",
+        "Una cara totalmente lisa para smash y huevos; otra acanalada para parrilla",
+        "Canal perimetral en el lado liso que recoge el exceso de grasa fundida"
+      ],
+      "pros": [
+        "No pierde calor al aplastar dos o tres bolas frías al mismo tiempo",
+        "Su lado liso sin paredes altas facilita trabajar la espátula en ángulo rasante",
+        "Prácticamente eterna si se seca bien y se mantiene con una capa fina de aceite"
+      ],
+      "cons": [
+        "No es ideal para inducción por su tamaño doble y ligeras asas elevadas",
+        "El lado acanalado cuesta algo más de limpiar si lo colocas hacia el fuego"
+      ],
+      "analysis": "La Lodge LDP3 es una institución para quienes buscan resultados de hamburguesería en la cocina de casa sin invertir en una plancha exterior a gas. Al cubrir dos quemadores de gas a la vez, sus 4,25 kilos de hierro macizo acumulan una reserva de energía térmica enorme: cuando presionas una bola de carne de 90 gramos con la prensa, la plancha apenas cae unos grados y dispara al instante la reacción de Maillard. Su cara lisa lleva un pequeño canal alrededor para evitar que la grasa desborde sobre la cocina, aunque deja espacio suficiente para dorar cuatro panes brioche con mantequilla mientras sazonas la carne. Su único requisito es precalentarla con paciencia: dedica diez minutos a fuego medio-alto antes de subir a fuerte para evitar puntos fríos entre ambas hornillas.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron reversible grill griddle"
+    },
+    {
+      "name": "Blackstone Tabletop Griddle (1814 17\" y Serie 22\")",
+      "badge": "Rey de la terraza",
+      "bestFor": "Cocinar al aire libre para grupos con control de dos zonas térmicas",
+      "category": "Plancha de gas portátil",
+      "materialSpec": "Placa de acero laminado en frío sobre quemadores H",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "190 € – 320 € / $149 – $260",
+      "keySpecs": [
+        "Modelo 1814 de 17 pulgadas con campana y 12.500 BTU; serie 22\" con doble quemador de 24.000 BTU",
+        "Placa plana de acero laminado con drenaje trasero de grasa",
+        "Encendido piezoeléctrico y compatibilidad con botellas portátiles o bombona grande",
+        "Superficie para 6 a 12 smash burgers por tanda según versión"
+      ],
+      "pros": [
+        "Superficie de trabajo profesional sin paredes que estorben a la espátula",
+        "La versión de 22\" permite tener una zona a 250 °C para sellar y otra tibia para el pan",
+        "Recogedor trasero de grasa limpio y muy rápido entre tandas"
+      ],
+      "cons": [
+        "Solo apta para exteriores (balcón ventilado, patio o terraza)",
+        "Exige curado inicial completo con varias capas de aceite y funda protectora"
+      ],
+      "analysis": "Si alguna vez te preguntaste por qué las smash burgers de food truck saben distinto a las hechas en sartén, la respuesta está en la plancha abierta de acero laminado de equipos como Blackstone. Mientras la 1814 de 17 pulgadas con tapa integrada ofrece portabilidad real con unos 13,6 kg de peso, dar el salto a la versión de 22 pulgadas desbloquea dos quemadores H independientes con 24.000 BTU totales. Eso te permite aplastar la carne en el lado izquierdo a máxima potencia y tostar pan brioche o pochar cebolla dulce en el derecho sin quemar nada. Además, tener toda la grasa cayendo por la ranura trasera mantiene la superficie despejada para conseguir costras secas y crujientes durante toda la noche.",
+      "queryES": "Blackstone plancha gas sobremesa 17 22 pulgadas",
+      "queryUS": "Blackstone 1814 17 inch 22 inch tabletop griddle"
+    },
+    {
+      "name": "De Buyer Mineral B Sartén Acero al Carbono (28 / 32 cm)",
+      "badge": "Mejor para inducción",
+      "bestFor": "Cocinas modernas de inducción, vitrocerámica o gas de un fuego",
+      "category": "Sartén plana acero al carbono",
+      "materialSpec": "Acero al carbono 3 mm acabado con cera de abeja",
+      "originSpec": "Francia",
+      "priceRange": "55 € – 85 € / $75 – $110",
+      "keySpecs": [
+        "Espesor de 3 mm que evita deformaciones en placas de inducción potentes",
+        "Calentamiento mucho más rápido que el hierro fundido equivalente",
+        "Superficie lisa ideal para raspar con espátula biselada de acero",
+        "Disponible en 28 cm (1–2 burgers) y 32 cm (2–3 burgers)"
+      ],
+      "pros": [
+        "Funciona de maravilla en placas de inducción sin puntos muertos",
+        "Pesa menos que una plancha doble de hierro fundido y se guarda fácil",
+        "Construye una pátina antiadherente natural con cada hamburguesa"
+      ],
+      "cons": [
+        "Las paredes acampanadas reducen el ángulo libre de la espátula",
+        "Capacidad limitada frente a una plancha rectangular de dos fuegos"
+      ],
+      "analysis": "No todo el mundo tiene dos quemadores de gas alineados ni una terraza para colocar una Blackstone. En cocinas de inducción o vitrocerámica, una plancha rectangular puente suele calentar de forma irregular y dejar esquinas frías. Ahí es donde brilla la De Buyer Mineral B en talla de 28 o 32 cm. Sus 3 mm de acero al carbono transfieren el calor con gran velocidad, soportan el modo booster de la inducción sin alabearse y ofrecen una superficie totalmente lisa —sin la textura arenosa del hierro fundido— para que la espátula despegue la costra limpia. Si eliges la de 32 cm con dos asas o mango largo, ganas base suficiente para hacer una doble smash en una sola ronda.",
+      "queryES": "De Buyer Mineral B 28 cm 32 cm acero al carbono",
+      "queryUS": "De Buyer Mineral B carbon steel fry pan 11 12 inch"
+    },
+    {
+      "name": "Ninja Sizzle GR101 Plancha y Parrilla Eléctrica",
+      "badge": "Mejor plancha eléctrica",
+      "bestFor": "Apartamentos sin gas o cocinado directo en mesa con poco humo",
+      "category": "Plancha eléctrica de encimera",
+      "materialSpec": "Placas intercambiables con revestimiento cerámico sin PFAS",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "120 € – 155 € / $110 – $140",
+      "keySpecs": [
+        "Temperatura máxima real de 260 °C (500 °F) regulable por dial",
+        "Incluye placa lisa tipo griddle y placa acanalada de 36,5 x 23,5 cm",
+        "Tapa perforada antisalpicaduras desmontable y lavable",
+        "Canales laterales que dirigen el exceso de grasa al depósito"
+      ],
+      "pros": [
+        "Alcanza 260 °C, muy por encima de planchas eléctricas baratas de 200 °C",
+        "La placa plana amplia permite aplastar 4 smash burgers sin bordes molestos",
+        "Reducción notable de salpicaduras gracias a la tapa superior de malla"
+      ],
+      "cons": [
+        "Su revestimiento cerámico no admite raspado agresivo con espátula de acero",
+        "Menor retención térmica que una plancha maciza de hierro fundido"
+      ],
+      "analysis": "La mayoría de planchas eléctricas de supermercado fracasan con las smash burgers porque su termostato corta a 200 °C y cuecen la carne en vez de dorarla. La Ninja Sizzle GR101 rompe esa barrera llegando hasta los 260 °C reales con resistencia de borde a borde. Su placa plana intercambiable mide 36,5 x 23,5 cm, espacio cómodo para cuatro smash medianas o una tanda de carne con cebolla. Como usa recubrimiento cerámico antiadherente sin PFAS, debes adaptar ligeramente el utensilio: sigue usando prensa metálica con papel de horno para aplastar, pero voltea con espátula rígida de silicona de alta temperatura o nailon firme para no rayar la placa.",
+      "queryES": "Ninja Sizzle GR101 plancha electrica 260 grados",
+      "queryUS": "Ninja Sizzle GR101 indoor grill and griddle"
+    },
+    {
+      "name": "Victoria Cast Iron Plancha Reversible de Hierro Fundido",
+      "badge": "Alternativa calidad-precio",
+      "bestFor": "Quienes buscan una plancha rectangular más larga que la Lodge a menor costo",
+      "category": "Plancha reversible",
+      "materialSpec": "Hierro fundido curado con aceite de linaza orgánico",
+      "originSpec": "Colombia",
+      "priceRange": "38 € – 56 € / $34 – $48",
+      "keySpecs": [
+        "Formato amplio cercano a 47 x 25 cm con asas integradas (~4,4 kg)",
+        "Curado de fábrica con aceite de linaza 100 % orgánico no transgénico",
+        "Doble cara: superficie plana para smash y parrilla estriada en el reverso",
+        "Asas anchas ergonómicas para agarrar con guantes de cocina"
+      ],
+      "pros": [
+        "Ligeramente más espaciosa que la Lodge LDP3 en ancho y largo",
+        "Acabado de linaza suave que mejora rápido con los primeros usos",
+        "Excelente relación superficie-precio en Amazon"
+      ],
+      "cons": [
+        "Sus asas largas ocupan más espacio en encimeras estrechas",
+        "Como todo hierro fundido, exige precalentado gradual en dos fuegos"
+      ],
+      "analysis": "Fabricada en Colombia, la plancha reversible de Victoria Cast Iron compite tú a tú con la Lodge LDP3 y a menudo se encuentra unos euros más económica en Amazon España y con excelente disponibilidad en América. Sus casi 47 cm de punta a punta y sus asas abiertas facilitan moverla de los quemadores al horno o a la mesa para servir. El curado con aceite de linaza aporta una base inicial oscura bastante homogénea, aunque conviene pasarle papel aceitado en las primeras tandas. Con más de 4 kilos de hierro fundido, ofrece la masa necesaria para sellar carne molida fresca de asado de tira o aguja con bordes tostados de primera.",
+      "queryES": "Victoria plancha reversible hierro fundido 47x25 cm",
+      "queryUS": "Victoria cast iron double burner reversible griddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-calor-y-reaccion-maillard",
+      "heading": "Masa térmica vs potencia: por qué no sirve cualquier plancha",
+      "level": 2,
+      "paragraphs": [
+        "Para que una smash burger desarrolle costra oscura y crujiente sin quedar seca por dentro, toda la cara en contacto con el metal debe superar los 180 °C de forma inmediata y sostenida, impulsando la reacción de Maillard por encima de los 220 °C de superficie inicial. Si colocas una bola fría de 90 gramos sobre aluminio fino, la temperatura del metal cae en picado, la carne suelta agua y termina hirviendo en tono gris.",
+        "Por eso mandan el hierro fundido y el acero al carbono o acero laminado grueso. No se trata solo de alcanzar 240 °C en vacío, sino de cuánta energía almacenada conserva la plancha cuando presionas carne fría contra ella."
+      ],
+      "bullets": [
+        "Hierro fundido (Lodge, Victoria): máxima retención térmica una vez caliente; tarda 8–10 minutos en estabilizarse.",
+        "Acero al carbono (De Buyer 3 mm): respuesta térmica más veloz y superficie más lisa para raspar con espátula.",
+        "Acero laminado de plancha gas (Blackstone): gran superficie plana sin paredes y recuperación rápida por quemadores H."
+      ]
+    },
+    {
+      "id": "superficie-lisa-frente-a-rayada",
+      "heading": "Plancha lisa frente a grill acanalado: el error más común",
+      "level": 2,
+      "paragraphs": [
+        "Las marcas de parrilla quedan vistosas en un bife grueso, pero arruinan una smash burger. Las estrías dejan más del 60 % de la superficie de la carne suspendida sobre aire caliente en lugar de tocar el metal directamente, impidiendo que la grasa fundida caramelice toda la base en una lámina continua.",
+        "Aunque compres modelos reversibles como la Lodge LDP3 o la Victoria Cast Iron, utiliza siempre la cara completamente lisa para tus smash burgers y reserva el lado estriado únicamente para cortes gruesos, verduras o chorizos criollos."
+      ],
+      "table": {
+        "caption": "Impacto de la superficie de la plancha en el resultado de la burger",
+        "headers": [
+          "Tipo de placa",
+          "Contacto directo carne-metal",
+          "Resultado en smash burger"
+        ],
+        "rows": [
+          [
+            "Totalmente lisa (hierro / acero)",
+            "95 % – 100 %",
+            "Costra Maillard continua y bordes de encaje"
+          ],
+          [
+            "Acanalada (grill clásico)",
+            "30 % – 40 %",
+            "Sin costra uniforme; carne cocida al vapor entre estrías"
+          ],
+          [
+            "Antiadherente fino de teflón",
+            "85 % – 90 % (a menor temp.)",
+            "Límite térmico seguro de 220 °C y riesgo de rayado al raspar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-gestionar-el-humo-en-casa",
+      "heading": "Cómo hacer smash burgers a 240 °C sin disparar la alarma de humo",
+      "level": 2,
+      "paragraphs": [
+        "Sellar carne grasa a alta temperatura inevitablemente genera aerosol de grasa y vapor. El truco para minimizar el humo en un departamento no es bajar el fuego —eso arruina la costra—, sino eliminar los aceites de bajo punto de humo antes de empezar.",
+        "No añadas aceite de oliva virgen ni mantequilla sobre la plancha vacía para cocinar la carne. La propia grasa del blend 80/20 basta para lubricar el hierro caliente. Si untas la plancha con una película microscópica antes de calentar, usa aceite de girasol alto oleico, canola o aguacate, enciende la campana extractora cinco minutos antes de colocar la carne y abre una ventana cercana."
+      ]
+    },
+    {
+      "id": "tamano-y-compatibilidad-con-tu-cocina",
+      "heading": "Mide tu cocina antes de elegir entre plancha doble, sartén o gas",
+      "level": 2,
+      "paragraphs": [
+        "Una plancha rectangular como la Lodge LDP3 o la Victoria mide entre 42 y 47 cm de largo. Antes de comprarla, mide la distancia entre los centros de dos quemadores consecutivos de tu cocina de gas y verifica que quepa en diagonal o en paralelo sin golpear la pared trasera ni los mandos frontales.",
+        "Si cocinas en placa de inducción estándar con zonas circulares de 21 cm, descarta las planchas rectangulares salvo que tu placa tenga función puente real (FlexInduction); de lo contrario, tendrás dos círculos ardiendo y un centro tibio que puede generar tensiones en el hierro. En ese escenario, una sartén redonda De Buyer Mineral B de 28 o 32 cm o una plancha eléctrica como la Ninja Sizzle GR101 rinden muchísimo mejor."
+      ]
+    },
+    {
+      "id": "curado-y-limpieza-sin-estropear-la-patina",
+      "heading": "Limpieza rápida en caliente y cuidado de la pátina tras cocinar",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de una plancha de hierro o acero es dejar los restos pegados hasta el día siguiente. Cuando termines de montar tus hamburguesas, aprovecha que la superficie sigue tibia (sin estar al rojo) para pasar una rasqueta metálica o espátula plana y arrastrar los residuos caramelizados hacia la esquina o bandeja.",
+        "Limpia con papel de cocina grueso o agua caliente y cepillo sin detergentes abrasivos, seca al fuego durante sesenta segundos y aplica dos gotas de aceite neutro repartidas en capa invisible. Cuantas más tandas hagas, más negra, lisa y naturalmente antiadherente se volverá la plancha."
+      ],
+      "callout": {
+        "label": "Proporción de carne recomendada",
+        "text": "Pide al carnicero mezcla 80 % magro y 20 % grasa (por ejemplo 70 % aguja o pecho y 30 % asado de tira); en plancha muy caliente esa grasa crea el borde crujiente sin necesidad de aceite extra."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía definitiva: qué plancha comprar según dónde cocinas",
+    "paragraphs": [
+      "Para cocinas de gas domésticas, la Lodge LDP3 ofrece la mejor combinación de masa térmica, tamaño compacto y precio duradero, con la Victoria Cast Iron como excelente alternativa si quieres unos centímetros extra de largo. Si tienes placa de inducción, apuesta por una De Buyer Mineral B de 28 o 32 cm para asegurar contacto magnético uniforme.",
+      "Si cuentas con patio, terraza o balcón amplio y quieres velocidad de hamburguesería para familia y amigos, la Blackstone de 22 pulgadas (o la 1814 de 17\" si priorizas portabilidad) es imbatible. Y si vives en departamento sin gas y quieres mantener las salpicaduras bajo control, la Ninja Sizzle GR101 destaca por alcanzar 260 °C reales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar la Lodge LDP3 sobre placa de inducción?",
+      "answer": "Solo es recomendable si tu placa de inducción cuenta con zona puente continua (Flex Zone) capaz de calentar todo el rectángulo de forma uniforme. En zonas redondas separadas queda un tramo central frío y puede deformarse por tensión térmica."
+    },
+    {
+      "question": "¿Qué temperatura necesita una plancha para hacer smash burgers?",
+      "answer": "Lo ideal es precalentar entre 225 °C y 250 °C antes de apoyar la bola de carne. Un termómetro infrarrojo de cocina te ayuda a clavar el punto exacto sin quemar la carne al instante."
+    },
+    {
+      "question": "¿Cuántas smash burgers caben a la vez en la Lodge LDP3?",
+      "answer": "En su cara lisa útil de aproximadamente 42 x 24 cm puedes aplastar cómodamente 4 bolas de 80 a 90 gramos a la vez, o 2 hamburguesas junto con 2 pares de panes brioche tostándose."
+    },
+    {
+      "question": "¿Se puede usar la Blackstone 1814 o 22\" dentro de casa?",
+      "answer": "No. Las planchas Blackstone funcionan con gas propano y están homologadas exclusivamente para uso en exteriores bien ventilados por acumulación de monóxido de carbono y humos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-parrillas-para-hamburguesas",
+    "mejores-parrillas-electricas-sin-humo",
+    "lodge-plancha-reversible-hierro-fundido-ldp3",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": 307,
+  "slug": "receta-blue-cheese-bacon-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Blue Cheese & Bacon Burger con Cebolla al Balsámico",
+  "metaDescription": "Prepara receta hamburguesa queso azul tocino con pesos en gramos y técnica paso a paso: Queso azul gorgonzola o roquefort fundido con tocino grueso y rúcula. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa queso azul tocino",
+  "secondaryKeywords": [
+    "como hacer hamburguesa queso azul tocino",
+    "receta hamburguesa queso azul tocino casera",
+    "receta hamburguesa queso azul tocino paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa queso azul tocino: Queso azul gorgonzola o roquefort fundido con tocino grueso y rúcula",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "170 g (2 discos de 85 g) por hamburguesa",
+    "ingredients": [
+      "340 g de carne molida de res 80/20 (60% aguja o bife ancho y 40% asado de tira sin hueso)",
+      "80 g de queso azul Gorgonzola Dolce o Roquefort desmenuzado en trozos medianos",
+      "100 g de tocino ahumado de corte grueso (4 láminas de unos 25 g cada una)",
+      "160 g de cebolla blanca o roja cortada en pluma fina (3 mm)",
+      "15 ml de vinagre balsámico de Módena y 5 g de azúcar rubia",
+      "30 g de hojas frescas de rúcula baby lavadas y bien escurridas",
+      "2 panes brioche de mantequilla (aprox. 80 g por unidad)",
+      "25 g de mantequilla sin sal dividida para el pan y la cebolla",
+      "30 g de mayonesa casera con 5 g de mostaza Dijon",
+      "4 g de sal fina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa queso azul tocino equilibrada usa 170 g de carne 80/20 por persona (dos discos smash de 85 g), 40 g de queso Gorgonzola o Roquefort fundido con tapa, 50 g de tocino grueso crujiente, cebolla al vinagre balsámico y 15 g de rúcula sobre pan brioche tostado. Cocina en hierro fundido a 225 °C hasta lograr 63 °C – 65 °C internos.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de gramajes, temperaturas y tiempos por componente",
+    "headers": [
+      "Componente",
+      "Peso por porción",
+      "Temperatura de trabajo",
+      "Tiempo y punto objetivo"
+    ],
+    "rows": [
+      [
+        "Carne de res 80/20",
+        "170 g (2 x 85 g)",
+        "220 °C – 235 °C en plancha",
+        "90 s primer lado + 45 s tras voltear (63 °C – 65 °C)"
+      ],
+      [
+        "Queso azul (Gorgonzola / Roquefort)",
+        "40 g desmenuzado",
+        "Calor residual con campana o tapa",
+        "30 – 40 s hasta ablandar sin licuarse por completo"
+      ],
+      [
+        "Tocino ahumado grueso",
+        "50 g (2 tiras)",
+        "155 °C – 165 °C inicio en sartén fría",
+        "6 – 8 min hasta dorar y expulsar grasa lenta"
+      ],
+      [
+        "Cebolla al balsámico",
+        "80 g cruda (35 g cocida)",
+        "150 °C fuego medio-bajo",
+        "12 min con mantequilla + 2 min reducción balsámica"
+      ],
+      [
+        "Pan brioche",
+        "80 g",
+        "175 °C con grasa limpia o mantequilla",
+        "45 s hasta sellar la miga dorada"
+      ],
+      [
+        "Rúcula fresca + mayo Dijon",
+        "15 g + 17 g",
+        "En frío al ensamblar",
+        "Aporta amargor herbáceo frente a la grasa láctea"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Retención térmica",
+      "bestFor": "Dorar tocino grueso, caramelizar cebolla al balsámico y sellar discos smash 80/20 sin caídas de calor",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm precurado con aceite vegetal",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie útil de 26 cm ideal para cocinar dos discos de 85 g a la vez",
+        "Paredes de 4,8 cm que retienen salpicaduras de grasa de tocino",
+        "Compatible con inducción, gas, vitrocerámica, horno y brasas"
+      ],
+      "pros": [
+        "Almacena enorme energía térmica para crear costra Maillard en 90 segundos",
+        "Permite aprovechar la grasa del tocino para pochar la cebolla en el mismo recipiente",
+        "Prácticamente indestructible si se seca al fuego tras el lavado"
+      ],
+      "cons": [
+        "Peso de 2,4 kg exige buen agarre con paño o funda de silicona",
+        "Tarda unos 4 minutos en estabilizarse de manera homogénea"
+      ],
+      "analysis": "En una hamburguesa de queso azul y tocino, el control térmico define la textura final. Si usas una sartén delgada de aluminio, al apoyar carne fría el metal pierde calor de inmediato, la carne hierve en su propio jugo y el tocino queda gomoso en los extremos. La Lodge L10SK3 de 26 cm resuelve ambos problemas gracias a la inercia térmica del hierro fundido grueso. Permite comenzar en frío para renderizar lentamente la grasa del tocino grueso, reutilizar esa base aromática para caramelizar la cebolla con vinagre balsámico y, luego, subir la potencia hasta superar los 225 °C sin deformaciones ni puntos fríos. Al prensar los discos de 85 g con una prensa pesada, la reacción de Maillard construye una costra crujiente en noventa segundos que contrasta de maravilla con la cremosidad salina del Gorgonzola, el toque fresco de la rúcula, el crujido del tocino y la miga tostada del brioche artesanal.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equilibrio-sabores-blue-cheese-bacon",
+      "heading": "Equilibrio entre queso azul, tocino y cebolla al balsámico",
+      "level": 2,
+      "paragraphs": [
+        "El queso azul posee un perfil umami intenso y salino que puede opacar una carne magra. Para equilibrarlo combinamos carne bovina 80/20 dorada a alta temperatura, acidez dulce de la cebolla al balsámico y frescor ligeramente amargo de la rúcula.",
+        "Un Gorgonzola Dolce funde cremoso y suave, mientras que un Roquefort ofrece un golpe más punzante; evita quesos azules demasiado secos porque se separan en grumos aceitosos."
+      ],
+      "bullets": [
+        "40 g de queso azul por ración aportan presencia sin saturar.",
+        "El balsámico corta la grasa del tocino grueso.",
+        "La rúcula suma frescura en lugar de lechuga acuosa."
+      ]
+    },
+    {
+      "id": "preparacion-tocino-cebolla-balsamico",
+      "heading": "Paso 1: Tocino crujiente en frío y cebolla al balsámico",
+      "level": 2,
+      "paragraphs": [
+        "Coloca las tiras de tocino en la Lodge L10SK3 fría y enciende a fuego medio-bajo (160 °C) durante 7 minutos para renderizar la grasa de forma pareja sin quemar puntas.",
+        "Conserva una cucharada de grasa con 15 g de mantequilla, añade los 160 g de cebolla en pluma y pocha 12 minutos. Al tomar color ámbar, incorpora 15 ml de balsámico y 5 g de azúcar rubia para reducir 2 minutos."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si la cebolla dora demasiado rápido antes de ablandar, desglasa con una cucharada de agua tibia."
+      }
+    },
+    {
+      "id": "sellado-smash-y-fundido-queso-azul",
+      "heading": "Paso 2: Sellado smash 80/20 y fundido del queso",
+      "level": 2,
+      "paragraphs": [
+        "Divide los 340 g de carne fría en cuatro bolas de 85 g sin amasar. Precalienta la sartén a 225 °C – 235 °C y salpimienta por fuera al apoyar.",
+        "Prensa cada bola 10 segundos con la Cuisinart CSBP-100 y papel manteca. Sella 90 segundos, voltea, reparte los 80 g de queso azul, tapa 35 segundos y verifica 63 °C – 65 °C internos con el termómetro ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Dos discos de 85 g duplican la superficie tostada frente a un medallón único.",
+        "Tuesta el pan brioche aparte 45 segundos con 10 g de mantequilla."
+      ]
+    },
+    {
+      "id": "ensamblaje-arquitectura-burger",
+      "heading": "Paso 3: Orden exacto de ensamblaje",
+      "level": 2,
+      "paragraphs": [
+        "Unta 17 g de mayo-Dijon sobre la base tostada para impermeabilizar la miga. Coloca los 15 g de rúcula fresca, apoya el par de discos con queso azul fundido, cruza dos tiras de tocino y corona con la cebolla al balsámico tibia."
+      ]
+    },
+    {
+      "id": "variaciones-peruanas-y-maridaje",
+      "heading": "Adaptaciones en Perú y maridaje recomendado",
+      "level": 2,
+      "paragraphs": [
+        "Si no hallas Gorgonzola Dolce, mezcla 30 g de queso azul nacional con 10 g de Edam o queso crema, y reemplaza el azúcar rubia por media cucharadita de chancaca rallada. Acompaña con papas nativas fritas y cerveza IPA o Stout."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para ejecutar esta receta sin fallos",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 encadena tocino, cebolla y carne en un mismo bloque térmico estable, mientras la prensa Cuisinart CSBP-100 aplana discos parejos de 85 g.",
+      "Completa con el termómetro rápido ThermoPro TP19H para verificar 64 °C internos sin perder jugos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor queso azul para hamburguesas?",
+      "answer": "El Gorgonzola Dolce funde cremoso con dulzor lácteo. Si buscas mayor intensidad, usa Roquefort o Stilton bajando a 30 g por porción."
+    },
+    {
+      "question": "¿Puedo preparar la cebolla al balsámico antes?",
+      "answer": "Sí, dura hasta 4 días en frasco hermético refrigerado; solo tiémplala un minuto en sartén antes de servir."
+    },
+    {
+      "question": "¿Se puede hacer en parrilla al carbón?",
+      "answer": "Para discos smash de 85 g conviene apoyar la sartén Lodge L10SK3 sobre la parrilla para evitar que el queso azul caiga entre las rejillas."
+    },
+    {
+      "question": "¿Cómo evitar que el pan brioche se humedezca?",
+      "answer": "Tuesta la cara interna con mantequilla 45 segundos y coloca rúcula con mayo-Dijon debajo de la carne."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

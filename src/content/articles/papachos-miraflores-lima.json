@@ -1,0 +1,233 @@
+{
+  "id": 34,
+  "slug": "papachos-miraflores-lima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Papacho's Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Papacho's Miraflores en Miraflores, Lima: prueba su La Pobre y La Chimichurri, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "papacho's miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "papacho's miraflores mejores hamburguesas",
+    "como llegar papacho's miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de Papacho's Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su La Pobre y La Chimichurri en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Papacho's",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Calle La Paz 1045, Miraflores, Lima",
+    "lat": -12.1268,
+    "lng": -77.0285,
+    "priceRange": "S/ 32 – S/ 49",
+    "signatureBurger": "La Chimichurri & La Pobre Papacho's",
+    "styleTag": "Fusión Peruana"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Papacho's Miraflores está ubicado en Calle La Paz 1045, Miraflores, Lima, con hamburguesas artesanales de autor desde S/ 29.00 hasta S/ 49.00 según tamaño y acompañamientos. Sus dos emblemas criollos son La Pobre (con huevo frito, plátano maduro, salsa criolla y crema de rocoto) y La Chimichurri (con queso provolone, palta, cebolla salteada y chimichurri de la casa), servidas en pan artesanal con papas nativas peruanas.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Papacho's Miraflores",
+    "headers": [
+      "Hamburguesa / Extra",
+      "Ingredientes principales",
+      "Precio referencial",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "La Pobre (Papacho's)",
+        "Carne de res artesanal, huevo frito, plátano frito, salsa criolla, crema de rocoto, lechuga y tomate",
+        "S/ 34.00 – S/ 44.00",
+        "Clásico peruano contundente con picor de rocoto"
+      ],
+      [
+        "La Chimichurri / Gaucha",
+        "Carne a la plancha, queso provolone fundido, chimichurri fresco, palta, cebolla salteada y tomate",
+        "S/ 34.00 – S/ 44.00",
+        "Sabor herbal y cremoso estilo parrillero"
+      ],
+      [
+        "Papacho's Burger (Clásica)",
+        "Blend de carne, queso cheddar o andino, tocino ahumado y salsa de la casa",
+        "S/ 32.00 – S/ 41.00",
+        "Ideal para primera visita sin picante"
+      ],
+      [
+        "La Pituca / Power 200 g",
+        "Medallón grueso de 200 g con quesos seleccionados, cebolla caramelizada y aderezo gourmet",
+        "S/ 39.00 – S/ 49.00",
+        "Para quienes prefieren carne gruesa en término 3/4"
+      ],
+      [
+        "Papas nativas / Camotes fritos",
+        "Papas amarillas o nativas con cáscara, o camotes crocantes con salsas peruanas",
+        "S/ 10.00 – S/ 16.00",
+        "Acompañamiento obligado para compartir"
+      ],
+      [
+        "Milkshakes y chilcanos",
+        "Shakes espesos artesanales o coctelería ligera con pisco",
+        "S/ 19.00 – S/ 28.00",
+        "Maridaje de tarde o noche en terraza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Cocción todo en uno",
+      "bestFor": "Sellar carne gruesa de 180 g mientras doras plátano maduro y huevo en la misma plancha",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido macizo precurado de alto espesor",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie plana amplia de 42,5 x 24,1 cm para dos hornallas",
+        "Masa térmica de 4,2 kg que mantiene el calor estable al sellar",
+        "Cara lisa para hamburguesas, huevo y plátano; cara estriada para parrilla"
+      ],
+      "pros": [
+        "Permite cocinar al mismo tiempo la carne, las láminas de plátano y el pan con mantequilla",
+        "Retiene temperatura constante para desarrollar costra exterior sin secar el centro"
+      ],
+      "cons": [
+        "Pesa más de 4 kg y exige lavado manual con secado inmediato al fuego",
+        "Requiere unos 8 minutos de precalentamiento previo a fuego medio"
+      ],
+      "analysis": "Para replicar una hamburguesa de Papacho's en casa necesitas coordinar carne de 170 g, queso provolone, plátano maduro y huevo frito calientes a la vez. La Lodge LDP3 ocupa dos quemadores y ofrece superficie continua de hierro fundido para dorar el medallón en un extremo mientras caramelizas el plátano y terminas el huevo en el otro.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Control de medallón y huevo",
+      "bestFor": "Girar carnes pesadas con queso fundido y levantar huevos fritos sin romper la yema",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable japonés rígido con mango térmico hasta 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de 10 x 12,7 cm con borde frontal afilado",
+        "Mango texturizado antideslizante resistente al calor de barra"
+      ],
+      "pros": [
+        "Soporta el peso de hamburguesas gruesas de 200 g sin flexionarse",
+        "Su filo biselado desliza limpio bajo huevo frito y queso derretido"
+      ],
+      "cons": [
+        "No debe utilizarse sobre recubrimientos antiadherentes delicados",
+        "Lavado a mano recomendado para conservar el mango"
+      ],
+      "analysis": "Al montar La Pobre en casa, el momento clave ocurre al trasladar la carne con queso y colocar el huevo encima sin romper la yema. La Mercer Hell's Handle M18290 ofrece hoja ancha rígida con filo biselado para entrar limpia bajo la costra y levantar huevos o plátanos con precisión.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-papachos-miraflores",
+      "heading": "Identidad de Papacho's Miraflores: la hamburguesería peruana de Gastón Acurio",
+      "level": 2,
+      "paragraphs": [
+        "Papacho's llevó la hamburguesa artesanal al terreno de la despensa peruana sin perder el espíritu de barra americana. En Calle La Paz (Miraflores), cada receta combina carne seleccionada, pan suave resistente y salsas elaboradas con ajíes, hierbas y quesos locales.",
+        "Frente a las barras de smash ultrafino, Papacho's apuesta por medallones de 160 a 200 g en formato Power, pensados para servirse jugosos junto a papas nativas o camotes fritos con trío de salsas."
+      ],
+      "bullets": [
+        "Carta con fuerte presencia de rocoto, ají amarillo, huacatay, queso andino y plátano maduro.",
+        "Local amplio en Miraflores con ambiente casual, barra de coctelería y terraza.",
+        "Opciones personalizables en término de cocción, tipo de papa y agregados criollos."
+      ]
+    },
+    {
+      "id": "la-pobre-y-la-chimichurri-analisis",
+      "heading": "La Pobre y La Chimichurri: análisis de sus dos hamburguesas insignia",
+      "level": 2,
+      "paragraphs": [
+        "La Pobre traslada el clásico plato criollo entre panes: carne jugosa, huevo frito de yema tierna, tajadas de plátano maduro frito, lechuga, tomate, salsa criolla y crema de rocoto que equilibra el dulzor del plátano con picor aromático.",
+        "La Chimichurri (y su versión Gaucha) gira hacia notas herbales: sobre la carne se funde queso provolone, coronado con palta, cebolla salteada y chimichurri fresco de perejil, ajo, orégano y vinagre que corta la grasa del queso."
+      ],
+      "callout": {
+        "label": "Consejo de pedido en mesa",
+        "text": "Si pides La Pobre o La Chimichurri, cambia las papas clásicas por papas nativas peruanas y pide extra de salsa huacatay y crema de rocoto al centro para remojar tanto las papas como las esquinas del pan."
+      }
+    },
+    {
+      "id": "ubicacion-horarios-papachos-miraflores",
+      "heading": "Ubicación en Google Maps, cómo llegar y horarios en Calle La Paz",
+      "level": 2,
+      "paragraphs": [
+        "Papacho's Miraflores está en Calle La Paz 1045, Miraflores, Lima, cerca de Av. Benavides y Parque Reducto N.º 2. Desde el Parque Kennedy llegas caminando en unos 12 minutos.",
+        "Atiende de lunes a domingo desde el mediodía hasta las 11:00 p. m. aprox. Viernes y sábados por la noche conviene llegar temprano o reservar."
+      ],
+      "bullets": [
+        "Dirección exacta: Calle La Paz 1045, Miraflores, Lima.",
+        "Presupuesto estimado: S/ 45 a S/ 65 por persona con acompañamiento y bebida.",
+        "También opera en centros comerciales como Jockey Plaza y Larcomar, además de delivery."
+      ]
+    },
+    {
+      "id": "como-replicar-la-pobre-y-chimichurri-en-casa",
+      "heading": "Cómo replicar La Pobre y La Chimichurri de Papacho's en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para acercarte a Papacho's en casa, usa carne molida 80/20 (pecho y asado de tira) en discos de 170 g sin compactar de más. Calienta la plancha Lodge LDP3 a fuego medio-alto y sella 3 minutos por lado.",
+        "Para La Pobre: dora láminas de plátano bellaco maduro en mantequilla hasta caramelizar, fríe un huevo con yema líquida y licúa rocoto despepitado hervido dos veces con queso fresco, aceite, leche evaporada y sal. Monta en pan brioche tostado con lechuga, tomate, carne, plátano, huevo, salsa criolla y rocoto.",
+        "Para La Chimichurri: cubre el disco recién volteado con queso provolone y tápalo 45 segundos. Mezcla perejil picado a cuchillo, orégano, ajo rallado, ají limo, aceite de oliva y vinagre tinto con antelación; sirve sobre pan tostado con palta, cebolla salteada y chimichurri."
+      ],
+      "bullets": [
+        "Hierve el rocoto cambiando el agua un par de veces si prefieres picor amable y aromático.",
+        "Usa pan brioche o papa ligeramente tostado en mantequilla para resistir el jugo de la yema."
+      ]
+    },
+    {
+      "id": "veredicto-papachos-miraflores",
+      "heading": "Cuándo elegir Papacho's frente a otras hamburgueserías de Miraflores",
+      "level": 2,
+      "paragraphs": [
+        "Papacho's destaca en Miraflores cuando buscas mesa con servicio completo, coctelería y hamburguesas de identidad peruana. No compite en rapidez de barra al paso contra Burger Boy o Blast, sino en cocina sabrosa con insumos regionales.",
+        "Si quieres mostrar cómo el recetario criollo transforma una hamburguesa mediante plátano frito, rocoto, huacatay y papas nativas, Calle La Paz cumple con nota."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde queda Papacho's Miraflores exactamente?",
+      "answer": "Está ubicado en Calle La Paz 1045, Miraflores, Lima, a pocas cuadras del cruce con la Av. Benavides y del Parque Reducto."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Papacho's Miraflores?",
+      "answer": "Las hamburguesas individuales rondan entre S/ 32.00 y S/ 49.00 según el corte y los toppings, mientras que una orden completa con papas nativas y bebida suele ubicarse entre S/ 45.00 y S/ 65.00 por persona."
+    },
+    {
+      "question": "¿Qué ingredientes lleva la hamburguesa La Pobre de Papacho's?",
+      "answer": "Combina carne de res artesanal a la plancha, huevo frito, plátano maduro frito, salsa criolla, crema de rocoto, lechuga y tomate en pan suave."
+    },
+    {
+      "question": "¿Es necesario reservar en Papacho's Miraflores?",
+      "answer": "Entre semana al mediodía suele haber mesa directa, pero para cenas de viernes, sábado o grupos grandes conviene reservar con anticipación."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

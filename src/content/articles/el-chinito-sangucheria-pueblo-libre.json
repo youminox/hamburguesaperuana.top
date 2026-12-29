@@ -1,0 +1,247 @@
+{
+  "id": 111,
+  "slug": "el-chinito-sangucheria-pueblo-libre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "El Chinito Pueblo Libre: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de El Chinito Pueblo Libre en Pueblo Libre, Lima: prueba su Hamburguesa Royal criolla, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "el chinito pueblo libre carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas pueblo libre, lima",
+    "el chinito pueblo libre mejores hamburguesas",
+    "como llegar el chinito pueblo libre"
+  ],
+  "searchIntentSummary": "Guía verificada de El Chinito Pueblo Libre (Pueblo Libre, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburguesa Royal criolla en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "El Chinito — Pueblo Libre",
+    "city": "Lima",
+    "district": "Pueblo Libre",
+    "address": "Av. Simón Bolívar 1098, Pueblo Libre, Lima",
+    "lat": -12.0764,
+    "lng": -77.0642,
+    "priceRange": "S/ 21 – S/ 34",
+    "signatureBurger": "Hamburguesa Especial & Sánguches Criollos",
+    "styleTag": "Sanguchería Histórica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1017,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Chinito en Pueblo Libre —referenciado en Av. Simón Bolívar 1098 y su sede tradicional de Calle Paracas 532— es un clásico de la sanguchería limeña desde 1960. Su carta combina sánguches de chicharrón y chasiu (desde S/ 25.90) con hamburguesas Royal criollas en pan francés crocante, queso Edam, huevo frito, tomate y ají de la casa.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de El Chinito Pueblo Libre",
+    "headers": [
+      "Producto",
+      "Ingredientes principales",
+      "Precio solo",
+      "En combo"
+    ],
+    "rows": [
+      [
+        "Hamburguesa Royal / Especial",
+        "Carne sazonada, queso Edam, huevo frito, lechuga, tomate y mayonesa en pan francés",
+        "S/ 21.00 – S/ 24.90",
+        "S/ 27.00 – S/ 32.90"
+      ],
+      [
+        "Sánguche de Chicharrón",
+        "Panceta dorada crocante, camote frito y salsa criolla",
+        "S/ 25.90",
+        "S/ 31.90 (Combo Taypá)"
+      ],
+      [
+        "Chasiu del Chinito",
+        "Panceta asada estilo oriental, mayonesa de kión y nabito encurtido",
+        "S/ 25.90 – S/ 26.90",
+        "S/ 31.90 – S/ 33.90"
+      ],
+      [
+        "Butifarra / Jamón del País",
+        "Jamón artesanal limeño, lechuga, mostaneza y salsa criolla",
+        "S/ 24.90 – S/ 25.90",
+        "S/ 30.90 – S/ 32.90"
+      ],
+      [
+        "Mixto Dos Carnes",
+        "Combinación de dos carnes de barra en pan francés",
+        "S/ 28.90 – S/ 31.90",
+        "S/ 34.00+"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 × 24 cm)",
+      "badge": "Doble cara",
+      "bestFor": "Cocinar carne criolla, huevo frito y pan francés a la vez",
+      "category": "Plancha reversible hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 4,2 kg",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Cara lisa para huevo, carne y tostado",
+        "Cara estriada para carnes parrilleras",
+        "Compatible con gas, inducción y horno"
+      ],
+      "pros": [
+        "Espacio amplio para montar carne y huevo juntos",
+        "Calor estable para sellado rápido"
+      ],
+      "cons": [
+        "Pesa más de 4 kg",
+        "Exige secado al fuego tras lavar"
+      ],
+      "analysis": "La Lodge LDP3 reproduce el ritmo de barra limeña en casa: en su lado liso sellas la carne aderezada junto al huevo frito mientras tuestas el pan francés abierto.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido",
+      "badge": "Sellado parejo",
+      "bestFor": "Mantener contacto uniforme de la carne en la plancha",
+      "category": "Prensa de hierro",
+      "materialSpec": "Hierro fundido de 16,5 cm con mango espiral",
+      "originSpec": "EE. UU.",
+      "priceRange": "22 € – 32 € / $18 – $25",
+      "keySpecs": [
+        "1,3 kg de peso para compactar",
+        "Mango frío disipador"
+      ],
+      "pros": [
+        "Evita que el medallón se abombe al cocer",
+        "Acelera el dorado exterior"
+      ],
+      "cons": [
+        "Usar papel manteca si buscas cero adherencia",
+        "Lavado manual"
+      ],
+      "analysis": "Un prensado breve de 5 segundos con la Cuisinart CSBP-100 evita que el medallón se encoja en el centro y asegura una costra pareja.",
+      "queryES": "Cuisinart CSBP-100 prensa smash",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula M18290",
+      "badge": "Precisión en barra",
+      "bestFor": "Mover carne con queso Edam y huevo sin romper la yema",
+      "category": "Espátula biselada",
+      "materialSpec": "Acero inox rígido y mango resistente a 232 °C",
+      "originSpec": "EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida de 10 × 12,7 cm",
+        "Mango antideslizante resistente al calor"
+      ],
+      "pros": [
+        "Sostiene carne y huevo sin doblarse",
+        "Despega limpiamente bordes de huevo frito"
+      ],
+      "cons": [
+        "No usar en sartenes antiadherentes suaves",
+        "Lavar a mano"
+      ],
+      "analysis": "La pala rígida de la Mercer M18290 traslada intacto el huevo frito de yema tierna encima de la hamburguesa Royal recién salida del fuego.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "historia-el-chinito-pueblo-libre",
+      "heading": "Tradición chino-peruana en Pueblo Libre desde 1960",
+      "level": 2,
+      "paragraphs": [
+        "Nacida en el Centro de Lima gracias a Félix Yong, El Chinito llevó a Pueblo Libre su mezcla de sazón cantonesa y sanguchería limeña. Frente al auge de los brioches dulces modernos, aquí manda el pan francés crocante recién salido y la plancha rápida.",
+        "Su salón conserva el espíritu de fuente de soda familiar, con desayunos de chicharrón y tamales, lonches con café pasado y cenas veloces en barra."
+      ],
+      "bullets": [
+        "Pan francés crocante como sello frente al pan industrial blando.",
+        "Salsas de la casa: ají verde criollo, mayonesa y zarza de cebolla roja."
+      ]
+    },
+    {
+      "id": "carta-hamburguesa-royal-y-sanguches",
+      "heading": "Qué pedir: de la Hamburguesa Royal criolla al Chasiu",
+      "level": 2,
+      "paragraphs": [
+        "Su Hamburguesa Royal / Especial (entre S/ 21.00 y S/ 24.90) destaca por la carne sazonada al estilo criollo con ajo, pimienta y comino, coronada con queso Edam fundido, huevo frito, tomate y lechuga en pan francés.",
+        "Si compartes mesa, acompáñala con un Sánguche de Chicharrón o un Chasiu con mayonesa de kión y nabito encurtido (desde S/ 25.90, o cerca de S/ 31.90 en Combo Taypá con chicha morada natural)."
+      ],
+      "callout": {
+        "label": "Toque de barra",
+        "text": "Pide zarza criolla o ají verde de la casa para la hamburguesa: la acidez de la cebolla roja corta la untuosidad del huevo y el queso Edam."
+      }
+    },
+    {
+      "id": "ubicacion-horarios-como-llegar-pueblo-libre",
+      "heading": "Ubicación en Pueblo Libre, horarios y cómo llegar",
+      "level": 2,
+      "paragraphs": [
+        "El punto referenciado en nuestra guía se ubica en Av. Simón Bolívar 1098, Pueblo Libre (con fácil acceso desde Av. Brasil y Av. Universitaria), además de la conocida esquina de Calle Paracas 532 en el mismo distrito.",
+        "Atiende desde el turno desayuno (alrededor de las 8:00 a. m.) hasta las 10:00–11:00 p. m. Para evitar las colas dominicales del chicharrón matutino, la tarde y la noche entre semana son ideales para disfrutar su burger en mesa."
+      ],
+      "bullets": [
+        "Coordenadas de mapa: -12.0764, -77.0642 (Av. Simón Bolívar 1098, Pueblo Libre).",
+        "Gasto medio por comensal: S/ 24 a S/ 35 con bebida."
+      ]
+    },
+    {
+      "id": "como-replicar-hamburguesa-royal-criolla-en-casa",
+      "heading": "Cómo replicar su Hamburguesa Royal criolla en casa",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 160 g de carne molida 80/20 con 2 g de ajo molido fresco, sal, pimienta, media cucharadita de sillao suave y una pizca de comino sin amasar de más. Precalienta la cara lisa de la Lodge LDP3 a 215 °C, presiona el disco 5 segundos con la Cuisinart CSBP-100 y sella 2,5 minutos por lado.",
+        "Al girar, cubre con dos láminas de queso Edam. Fríe un huevo de yema blanda a un costado y tuesta un pan francés abierto por la miga. Monta con mayonesa ligera, carne, huevo levantado con la Mercer M18290, tomate, lechuga y ají verde casero."
+      ],
+      "bullets": [
+        "Tuesta solo el interior del pan francés para mantener su cáscara crujiente.",
+        "Usa queso Edam en lugar de cheddar si buscas fidelidad limeña."
+      ]
+    },
+    {
+      "id": "veredicto-el-chinito-pueblo-libre",
+      "heading": "Cuándo elegir El Chinito frente a las barras smash modernas",
+      "level": 2,
+      "paragraphs": [
+        "Para bordes encaje tipo americano hay barras dedicadas en Lima, pero cuando buscas pan francés crocante, carne sazonada de barrio y convivencia entre hamburguesa Royal, chicharrón y café pasado, El Chinito mantiene una identidad insustituible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde queda El Chinito en Pueblo Libre?",
+      "answer": "Su punto de referencia en nuestra ficha está en Av. Simón Bolívar 1098 y también opera en Calle Paracas 532, Pueblo Libre, Lima."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en El Chinito Pueblo Libre?",
+      "answer": "Las hamburguesas y sánguches individuales cuestan entre S/ 21.00 y S/ 26.90 aproximadamente, y los combos con bebida entre S/ 27.00 y S/ 34.00."
+    },
+    {
+      "question": "¿Qué pan usan en El Chinito?",
+      "answer": "Usan tradicionalmente pan francés peruano recién horneado, crocante por fuera y ligero por dentro."
+    },
+    {
+      "question": "¿Qué lleva su Hamburguesa Royal criolla?",
+      "answer": "Carne sazonada a la plancha, queso Edam, huevo frito, tomate, lechuga y mayonesa clásica en pan francés tostado."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

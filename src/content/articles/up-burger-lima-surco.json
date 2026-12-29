@@ -1,0 +1,222 @@
+{
+  "id": 102,
+  "slug": "up-burger-lima-surco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Up Burger Surco: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Up Burger Surco en Surco, Lima: prueba su Up Bacon Jam Smash, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "up burger surco carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas surco, lima",
+    "up burger surco mejores hamburguesas",
+    "como llegar up burger surco"
+  ],
+  "searchIntentSummary": "Guía verificada de Up Burger Surco (Surco, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Up Bacon Jam Smash en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Up Burger",
+    "city": "Lima",
+    "district": "Santiago de Surco",
+    "address": "Av. El Polo 706, Block C, N104 y C.C. Jockey Plaza (Av. Javier Prado Este 4200), Santiago de Surco, Lima",
+    "lat": -12.1047,
+    "lng": -76.9708,
+    "priceRange": "S/ 18 – S/ 30",
+    "signatureBurger": "Up Burger (Bacon Jam & Queso Suizo)",
+    "styleTag": "Smash & Pan de Papa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1107,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Up Burger en Santiago de Surco atiende en el C.C. Jockey Plaza (Av. Javier Prado Este 4200, puerta Av. Olguín) y en Av. El Polo 706, Block C. Su carta ofrece hamburguesas en pan de papa desde S/ 18.00 (Classic) hasta S/ 29.90 por la Up Burger con doble house blend, queso suizo, bacon jam y salsa secreta, disponible en salón y delivery por Rappi o PedidosYa.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Up Burger Surco",
+    "headers": [
+      "Hamburguesa / Extra",
+      "Ingredientes principales",
+      "Simple",
+      "Doble / Detalle"
+    ],
+    "rows": [
+      [
+        "Up Burger (Especial)",
+        "Doble house blend, queso suizo, bacon jam, lechuga y salsa secreta",
+        "—",
+        "S/ 29.90"
+      ],
+      [
+        "Classic Burger",
+        "Pan de papa, carne 100 g, lechuga, tomate, cebolla blanca y mayo BBQ",
+        "S/ 18.00",
+        "S/ 22.00"
+      ],
+      [
+        "Cheese Burger",
+        "Pan de papa, carne 100 g, queso cheddar, lechuga, tomate, cebolla y mayo BBQ",
+        "S/ 20.00",
+        "S/ 25.00"
+      ],
+      [
+        "Royal Up Burger",
+        "Carne estilo smash, queso cheddar, huevo frito, lechuga, tomate y mayo BBQ",
+        "S/ 19.00",
+        "S/ 25.90"
+      ],
+      [
+        "Bar-B-Q Burger",
+        "Carne 100 g, cheddar, tocino ahumado, cebolla caramelizada y doble BBQ",
+        "S/ 21.00",
+        "S/ 27.00"
+      ],
+      [
+        "Sweet Chili Chicken",
+        "Pechuga 100 g, lechuga, pepinillos, salsa sweet chili y ajonjolí blanco",
+        "S/ 23.00",
+        "Classic: S/ 22.00"
+      ],
+      [
+        "Papas Up y salsas",
+        "Papas regulares / Ají de la casa, Mayo BBQ, Ranch o Mayo Tocino",
+        "S/ 7.00",
+        "S/ 3.90 – S/ 5.90"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa Smash de Hierro Fundido",
+      "badge": "Sellado uniforme",
+      "bestFor": "Lograr discos finos y costra caramelizada al estilo Up Burger",
+      "category": "Prensa para hamburguesas",
+      "materialSpec": "Hierro fundido con base lisa de 16,5 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "22 € – 32 € / $20 – $28",
+      "keySpecs": [
+        "Base lisa de 16,5 cm para discos de 90 a 110 g",
+        "Peso de 1,3 kg que evita el abombamiento central",
+        "Mango espiral de acero inoxidable disipador de calor"
+      ],
+      "pros": [
+        "Multiplica la reacción de Maillard en 45 segundos",
+        "Superficie sin ranuras, fácil de limpiar",
+        "Ajuste exacto para pan de papa"
+      ],
+      "cons": [
+        "Exige secado inmediato tras lavar",
+        "Requiere papel manteca si la carne está muy fría"
+      ],
+      "analysis": "Para acercar una hamburguesa casera al mordisco tostado de Up Burger, presionar con espátula flexible deja los bordes gruesos y crudos. La Cuisinart CSBP-100 reparte más de un kilo de presión sobre la bola de 100 gramos, creando costra fina que equilibra el dulzor del bacon jam y la suavidad del pan de papa sin resecar el centro.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger hierro fundido",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-up-burger-surco",
+      "heading": "Qué hace distinta la propuesta de Up Burger en Surco",
+      "level": 2,
+      "paragraphs": [
+        "Up Burger nació vinculada al grupo de Juicy Lucy y consolidó su espacio en Santiago de Surco con una carta directa, precios contenidos y un eje claro: pan de papa suave combinado con discos de 100 gramos bien sellados.",
+        "Frente a hamburguesas gigantes difíciles de sostener, prioriza la portabilidad y la proporción entre carne, queso fundido y salsas. Ese enfoque funciona igual de bien para almuerzos rápidos cerca de oficinas que para pedidos nocturnos."
+      ],
+      "bullets": [
+        "Discos de 100 g para elegir versión simple (S/ 18 a S/ 21) o doble.",
+        "Pan de papa elástico que resiste salsas sin deshacerse en el delivery.",
+        "Salsas adicionales peruanizadas como ají de la casa (S/ 3.90) y mayo tocino (S/ 5.90)."
+      ]
+    },
+    {
+      "id": "analisis-up-burger-bacon-jam-y-carta",
+      "heading": "La Up Burger con Bacon Jam frente al resto de la carta",
+      "level": 2,
+      "paragraphs": [
+        "La protagonista es la Up Burger especial (S/ 29.90), armada con doble house blend, queso suizo, mermelada de tocino (bacon jam), lechuga americana y salsa secreta. El queso suizo modera con suavidad láctea el tono dulce y ahumado del bacon jam.",
+        "Para perfiles más clásicos destacan la Royal Up Burger (S/ 19.00 simple) con huevo frito, la Bar-B-Q Burger (S/ 21.00 simple / S/ 27.00 doble) con cebolla caramelizada y el Sweet Chili Chicken Sandwich (S/ 23.00) con pepinillos."
+      ],
+      "callout": {
+        "label": "Consejo de pedido",
+        "text": "Acompaña la Up Burger con un pote de ají de la casa (S/ 3.90) para aportar acidez picante al bacon jam, más unas Papas Up (S/ 7.00)."
+      }
+    },
+    {
+      "id": "ubicaciones-google-maps-surco",
+      "heading": "Ubicación exacta en Surco, horarios y cómo llegar",
+      "level": 2,
+      "paragraphs": [
+        "En Surco opera en dos puntos clave. El local del C.C. Jockey Plaza está en Av. Javier Prado Este 4200, entrando por Av. Olguín dentro del espacio de Juicy Lucy, con atención diaria de 11:00 a 23:00 horas.",
+        "La segunda base se ubica en Av. El Polo 706, primer piso (Block C, N104), a pasos de centros empresariales. Hacia Jockey Plaza llegas directo por los corredores de Javier Prado; en El Polo conviene usar estacionamientos comerciales cercanos en hora pico."
+      ],
+      "bullets": [
+        "Jockey Plaza: Av. Javier Prado Este 4200 (acceso Av. Olguín), 11:00 a.m. – 11:00 p.m.",
+        "El Polo: Av. El Polo 706, Block C, N104, Santiago de Surco.",
+        "Delivery en Surco vía web oficial, Rappi y PedidosYa."
+      ]
+    },
+    {
+      "id": "como-replicar-up-bacon-jam-smash-casa",
+      "heading": "Cómo replicar la Up Bacon Jam Smash en casa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para imitarla en casa necesitas un blend molido con 20 % a 25 % de grasa (60 % aguja y 40 % asado de tira o pecho), mermelada de tocino equilibrada y queso suizo joven de fundido rápido.",
+        "Dora 200 g de tocino picado, retira el exceso de grasa, pocha 1 cebolla blanca 15 minutos y reduce con 2 cucharadas de azúcar rubia, 2 de vinagre de manzana y un chorrito de café o salsa inglesa."
+      ],
+      "bullets": [
+        "Forma dos bolas frías de 95 g sin compactar.",
+        "Calienta una plancha Lodge LDP3 a 225 °C y prensa con la Cuisinart CSBP-100 durante 10 segundos.",
+        "Voltea con espátula rígida Mercer Hell's Handle M18290, funde el queso suizo y sirve en pan de papa tostado con lechuga y bacon jam tibio."
+      ]
+    },
+    {
+      "id": "relacion-calidad-precio-surco",
+      "heading": "Relación calidad-precio y público ideal en Surco",
+      "level": 2,
+      "paragraphs": [
+        "Con precios desde S/ 18.00 hasta S/ 29.90 en la doble especial, Up Burger ofrece un ticket competitivo frente a barras de Miraflores que superan los S/ 38.00.",
+        "Es una opción práctica para vecinos y oficinas de Surco que buscan sabor consistente en pan resistente al traslado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento clave para clavar el estilo Up Burger en casa",
+    "paragraphs": [
+      "Prioriza una plancha pesada como la Lodge LDP3 para evitar caídas de calor al sellar dos bolas a la vez, junto a la prensa Cuisinart CSBP-100 y la espátula rígida Mercer Hell's Handle M18290 para despegar la costra intacta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda Up Burger en Surco exactamente?",
+      "answer": "En Av. Javier Prado Este 4200 dentro del C.C. Jockey Plaza (puerta Av. Olguín, interior de Juicy Lucy) y en Av. El Polo 706, Block C, N104, Surco."
+    },
+    {
+      "question": "¿Cuánto cuesta la Up Burger con bacon jam?",
+      "answer": "La Up Burger doble (house blend, queso suizo, bacon jam, lechuga y salsa secreta) cuesta S/ 29.90 de forma referencial."
+    },
+    {
+      "question": "¿Qué opciones económicas tienen en carta?",
+      "answer": "La Classic Burger empieza en S/ 18.00 (S/ 22.00 doble), la Royal Up Burger en S/ 19.00 y la Cheese Burger en S/ 20.00."
+    },
+    {
+      "question": "¿Con qué carne puedo replicar su house blend en Lima?",
+      "answer": "Pide en carnicería una mezcla molida una sola vez de 60 % aguja o paleta y 40 % asado de tira o pecho para asegurar 20 % a 25 % de grasa."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

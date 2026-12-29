@@ -1,0 +1,297 @@
+{
+  "id": 110,
+  "slug": "planchas-acero-al-carbono-hamburguesas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "contentFormat": "transactional",
+  "cluster": "planchas-y-parrillas",
+  "title": "Planchas y Sartenes de Acero al Carbono para Hamburguesas",
+  "metaDescription": "Más ligeras que el hierro fundido y con reacción térmica fulminante: analizamos las mejores sartenes y planchas de acero al carbono en Amazon.",
+  "primaryKeyword": "plancha acero al carbono hamburguesas",
+  "secondaryKeywords": [
+    "plancha acero al carbono hamburguesas amazon",
+    "plancha acero al carbono hamburguesas opiniones",
+    "plancha acero al carbono hamburguesas calidad precio",
+    "De Buyer Mineral B 28cm"
+  ],
+  "searchIntentSummary": "Comparativa comercial y análisis técnico de plancha acero al carbono hamburguesas en Amazon.es y Amazon.com",
+  "amazonBrandsModels": [
+    "De Buyer Mineral B 28cm",
+    "Made In Carbon Steel Griddle",
+    "Matfer Bourgeat 28cm",
+    "Lodge Carbon Steel"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1331,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las sartenes y planchas de acero al carbono de 2,5 a 3 mm igualan la capacidad de dorado Maillard del hierro fundido con menor peso y respuesta térmica mucho más ágil. Para cocinas domésticas destacan la De Buyer Mineral B 28 cm y la Matfer Bourgeat 28 cm, mientras que para tandas múltiples en dos quemadores sobresale la Made In Carbon Steel Griddle.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de sartenes y planchas de acero al carbono en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Espesor / Peso",
+      "Acabado inicial",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "De Buyer Mineral B 28 cm",
+        "Sartén francesa (base ~20,5 cm)",
+        "3 mm / ~2,1 kg",
+        "Cera de abeja orgánica",
+        "Smash dobles estables en inducción y gas"
+      ],
+      [
+        "Made In Carbon Steel Griddle",
+        "Plancha doble quemador con asas",
+        "~2,5 mm / ~4,8 kg",
+        "Sin curar o precurada",
+        "4 a 6 smash burgers y panes en paralelo"
+      ],
+      [
+        "Matfer Bourgeat 28 cm",
+        "Sartén profesional sin remaches",
+        "2,5 – 3 mm / ~1,9 kg",
+        "Capa protectora industrial",
+        "Raspado limpio y uso en horno sin límite"
+      ],
+      [
+        "Lodge Carbon Steel 12\" (CRS12)",
+        "Sartén amplia americana (30 cm)",
+        "~2 mm / ~1,95 kg",
+        "Precurada con aceite vegetal",
+        "Mayor superficie lista desde el primer día"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "De Buyer Mineral B Element Sartén Acero al Carbono 28 cm",
+      "badge": "Estabilidad térmica",
+      "bestFor": "Costra Maillard agresiva en inducción o gas sin deformaciones",
+      "category": "Sartén francesa acero al carbono",
+      "materialSpec": "Acero al carbono de 3 mm (99 % hierro, 1 % carbono)",
+      "originSpec": "Francia",
+      "priceRange": "55 € – 75 € / $70 – $95",
+      "keySpecs": [
+        "Grosor de 3 mm antialabeo en inducción",
+        "Base útil de ~20,5 cm",
+        "Protección inicial de cera de abeja"
+      ],
+      "pros": [
+        "Retiene calor casi como el hierro fundido pesando menos",
+        "Paredes inclinadas cómodas para espátulas rígidas",
+        "Desarrolla pátina muy antiadherente con el uso"
+      ],
+      "cons": [
+        "Mango epoxi limitado a 10 min de horno a 200 °C",
+        "Exige retirar la cera de abeja antes de curar"
+      ],
+      "analysis": "La De Buyer Mineral B de 28 cm combina 3 mm de espesor con gran agilidad de manejo frente a fundiciones pesadas. Resiste la potencia alta de placas de inducción sin arquearse y acumula suficiente calor para sellar dos discos smash de 75 g simultáneos sin hervir la carne. Sus paredes acampanadas facilitan deslizar una espátula biselada bien plana bajo la costra caramelizada.",
+      "queryES": "De Buyer Mineral B 28 cm acero al carbono",
+      "queryUS": "De Buyer Mineral B 11 inch carbon steel pan"
+    },
+    {
+      "name": "Made In Carbon Steel Griddle (Plancha Doble Quemador)",
+      "badge": "Para tandas grandes",
+      "bestFor": "Cocinar 4 a 6 smash burgers y tostar panes a la vez",
+      "category": "Plancha acero al carbono",
+      "materialSpec": "Acero al carbono grueso con asas y bordes bajos",
+      "originSpec": "Suecia",
+      "priceRange": "150 € – 210 € / $169 – $219",
+      "keySpecs": [
+        "Superficie cercana a 49 × 27 cm para dos hornallas",
+        "Borde perimetral para contener grasa",
+        "Soporta hasta 650 °C en parrilla u horno"
+      ],
+      "pros": [
+        "Espacio abierto para aplastar con prensa sin estorbos",
+        "Calienta más rápido que planchas gruesas de fundición",
+        "Control en dos zonas de temperatura"
+      ],
+      "cons": [
+        "Inversión notable frente a sartenes simples",
+        "En inducción requiere precalentamiento progresivo"
+      ],
+      "analysis": "La Made In Carbon Steel Griddle lleva el flujo de una hamburguesería a tu estufa o barbacoa. Sin paredes altas que estorben a los nudillos al prensar, permite trabajar cuatro o cinco smash burgers mientras tuestas los panes en el quemador vecino. Con menos de 5 kg, resulta mucho más manejable que las planchas macizas de 6 mm.",
+      "queryES": "Made In plancha acero al carbono griddle",
+      "queryUS": "Made In Carbon Steel Griddle"
+    },
+    {
+      "name": "Matfer Bourgeat Black Steel 28 cm (062004)",
+      "badge": "Sin remaches",
+      "bestFor": "Raspado continuo sin remaches internos donde se pegue el queso",
+      "category": "Sartén profesional acero al carbono",
+      "materialSpec": "Acero laminado en frío de 2,5–3 mm con mango soldado",
+      "originSpec": "Francia",
+      "priceRange": "50 € – 72 € / $65 – $88",
+      "keySpecs": [
+        "Mango de acero soldado sin remaches interiores",
+        "100 % metálica apta para gratinador y horno",
+        "Base plana de ~21 cm"
+      ],
+      "pros": [
+        "Interior liso fácil de raspar y limpiar",
+        "Admite horno a máxima temperatura sin limitaciones",
+        "Calibre pensado para ritmo de restaurante"
+      ],
+      "cons": [
+        "El mango metálico se calienta al fuego largo",
+        "Llega con recubrimiento protector lavable antes de curar"
+      ],
+      "analysis": "La Matfer Bourgeat Black Steel destaca por su mango soldado externamente: sin cabezas de remaches en el interior, la espátula desliza limpia y no quedan restos de queso quemado en esquinas. Además, al carecer de recubrimientos plásticos en el asa, puedes meterla directo al horno para gratinar hamburguesas gruesas.",
+      "queryES": "Matfer Bourgeat sarten acero 28 cm",
+      "queryUS": "Matfer Bourgeat Black Steel Frying Pan 11 inch"
+    },
+    {
+      "name": "Lodge Carbon Steel Skillet 12\" (CRS12 / 30 cm)",
+      "badge": "Listo para usar",
+      "bestFor": "Quienes buscan más diámetro y evitar el primer curado desde cero",
+      "category": "Sartén americana acero al carbono",
+      "materialSpec": "Acero al carbono calibre 12 (~2 mm) precurado",
+      "originSpec": "EE. UU.",
+      "priceRange": "48 € – 68 € / $45 – $60",
+      "keySpecs": [
+        "Diámetro amplio de 30,5 cm para hasta 3 smash",
+        "Precurado de fábrica con aceite vegetal",
+        "Mango largo remachado"
+      ],
+      "pros": [
+        "Lista para cocinar desde el primer día",
+        "Mayor capacidad que modelos de 28 cm",
+        "Paredes bajas cómodas para girar la espátula"
+      ],
+      "cons": [
+        "Espesor algo más fino (~2 mm); cuidado en inducción fuerte",
+        "Remaches internos visibles"
+      ],
+      "analysis": "La Lodge Carbon Steel de 12 pulgadas llega precurada con aceite polimerizado para ahorrarte la limpieza inicial de ceras industriales. Gracias a sus 30,5 cm de boca acomoda hasta tres discos pequeños a la vez, aunque en placas de inducción potentes conviene subir la temperatura de forma progresiva por su espesor de 2 mm.",
+      "queryES": "Lodge Carbon Steel sarten acero carbono 30 cm",
+      "queryUS": "Lodge 12 inch carbon steel skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acero-al-carbono-vs-hierro-fundido",
+      "heading": "Acero al carbono frente a hierro fundido: peso y velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Ambos comparten composición ferrítica sin recubrimientos sintéticos y sellan mediante pátina polimerizada. La diferencia radica en la agilidad térmica: una sartén de acero al carbono de 28 cm pesa unos 2 kg, calienta en tres minutos y baja de temperatura rápido cuando pasas a tostar brioche con mantequilla.",
+        "El hierro fundido macizo retiene calor de sobra para largas tandas continuas de carne fría, pero resulta más pesado y lento para reaccionar."
+      ],
+      "bullets": [
+        "Acero al carbono: ideal si alternas carne, huevos y pan en la misma pieza.",
+        "En inducción, elige espesores de 2,5 a 3 mm para evitar alabeos."
+      ]
+    },
+    {
+      "id": "como-curar-sarten-acero-carbono",
+      "heading": "Limpieza inicial y primer curado sin capas pegajosas",
+      "level": 2,
+      "paragraphs": [
+        "Retira la cera de abeja o aceite protector con agua muy caliente, jabón y estropajo firme. Seca al fuego, frota una gota mínima de aceite refinado de girasol o canola, retira casi todo con papel absorbente y calienta hasta que humee cinco minutos."
+      ],
+      "callout": {
+        "label": "Regla de oro al curar",
+        "text": "Tres capas ultrafinas secadas por completo con papel generan una pátina negra duradera; el exceso de aceite deja manchas gomosas."
+      }
+    },
+    {
+      "id": "tecnica-smash-en-acero-al-carbono",
+      "heading": "Temperatura óptima y raspado limpio sobre acero liso",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta tres minutos a fuego medio y sube a 220–235 °C antes de apoyar la carne. Usa una espátula biselada de borde recto paralela al fondo para levantar la costra Maillard sin rayar la pátina nueva."
+      ],
+      "table": {
+        "caption": "Comparativa térmica en cocina doméstica",
+        "headers": [
+          "Parámetro",
+          "Acero al carbono (3 mm)",
+          "Hierro fundido (4–5 mm)",
+          "Inox tricapa"
+        ],
+        "rows": [
+          [
+            "Precalentado a 230 °C",
+            "3 – 4 min",
+            "6 – 8 min",
+            "3 – 4 min"
+          ],
+          [
+            "Peso en 28 cm",
+            "1,9 – 2,2 kg",
+            "2,6 – 3,1 kg",
+            "1,3 – 1,7 kg"
+          ],
+          [
+            "Antiadherencia curada",
+            "Muy alta",
+            "Alta",
+            "Baja"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-post-burger-y-proteccion-patina",
+      "heading": "Cuidados después de cocinar y qué líquidos evitar",
+      "level": 2,
+      "paragraphs": [
+        "Despega los restos con agua tibia cuando la sartén haya bajado de temperatura —nunca fría bajo el grifo en caliente para no torcer el acero—, seca sobre el fuego 30 segundos y pasa una gota de aceite neutro."
+      ],
+      "bullets": [
+        "No la metas jamás en el lavavajillas.",
+        "Evita reducciones largas de tomate o limón que disuelven la pátina."
+      ]
+    },
+    {
+      "id": "tamano-de-sarten-vs-plancha-doble",
+      "heading": "¿Sartén de 28 cm o plancha rectangular para dos hornallas?",
+      "level": 2,
+      "paragraphs": [
+        "Una sartén de 28 cm (base útil de 20–21 cm) es inmejorable para cocinar una o dos smash dobles entre semana. Si preparas cenas frecuentes para cuatro a seis personas, una plancha rectangular como Made In ahorra varias tandas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu sartén o plancha de acero al carbono",
+    "paragraphs": [
+      "Mide la base plana de contacto y compárala con el diámetro de tu quemador o zona de inducción. Una sartén francesa de 28 cm aloja dos discos smash; para tres a la vez necesitas 30 cm como la Lodge CRS12.",
+      "Prioriza espesores de 2,5 a 3 mm como De Buyer Mineral B o Matfer Bourgeat en inducción, y reserva la plancha doble Made In si buscas máxima superficie abierta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el acero al carbono en cocinas de inducción?",
+      "answer": "Sí, es ferromagnético y calienta muy rápido. Conviene elegir modelos de al menos 2,5 a 3 mm y precalentar a potencia media antes de subir al máximo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre De Buyer Mineral B y Matfer Bourgeat?",
+      "answer": "La De Buyer incluye cera de abeja y mango con remaches e inserto epoxi, mientras que la Matfer usa mango metálico soldado sin remaches interiores y entra al horno sin límite."
+    },
+    {
+      "question": "¿Por qué se pega la carne al principio en acero al carbono?",
+      "answer": "Suele ocurrir si la superficie no superó los 220 °C o si intentas voltear el disco antes de que termine la reacción de caramelización."
+    },
+    {
+      "question": "¿Se puede usar jabón al limpiar acero al carbono?",
+      "answer": "Una gota de jabón suave en lavado manual ocasional no destruye una pátina bien formada, siempre que seques al fuego y aceites ligeramente al final."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-planchas-para-hamburguesas",
+    "mejores-parrillas-para-hamburguesas",
+    "mejores-parrillas-electricas-sin-humo",
+    "mejores-prensas-smash-burger"
+  ]
+}

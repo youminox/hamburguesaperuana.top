@@ -1,0 +1,208 @@
+{
+  "id": 352,
+  "slug": "receta-hamburguesa-champinones-portobello-grill",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Champiñón Portobello Entero Marinado",
+  "metaDescription": "Prepara receta hamburguesa portobello al grill con pesos en gramos y técnica paso a paso: Marinada de balsámico, ajo y tomillo sobre sombrero portobello carnoso. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa portobello al grill",
+  "secondaryKeywords": [
+    "como hacer hamburguesa portobello al grill",
+    "receta hamburguesa portobello al grill casera",
+    "receta hamburguesa portobello al grill paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa portobello al grill: Marinada de balsámico, ajo y tomillo sobre sombrero portobello carnoso",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "150 g – 170 g (1 sombrero portobello limpio por hamburguesa)",
+    "ingredients": [
+      "2 sombreros grandes de champiñón portobello carnosos (160 g c/u, 10–11 cm de diámetro)",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "30 g de vinagre balsámico de Módena espeso y 25 g de aceite de oliva virgen extra",
+      "12 g de salsa de soya o sillao oscuro",
+      "8 g de ajo fresco picado fino y 3 g de hojas de tomillo fresco",
+      "60 g de queso Provolone o Edam en 2 láminas gruesas",
+      "50 g de cebolla blanca o morada caramelizada y 30 g de rúcula fresca",
+      "40 g de mayonesa con 5 g de mostaza Dijon y 10 g de mantequilla para el pan",
+      "3 g de sal marina fina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa portobello al grill con textura carnosa, limpia dos sombreros de 160 g en seco, retira las láminas oscuras y marínalos 20 minutos en 30 g de balsámico, 25 g de aceite de oliva, 12 g de sillao, ajo y tomillo. Sella en hierro fundido a 220 °C unos 3 minutos por lado hasta llegar a 75 °C internos y funde Provolone.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de marinado, sellado y temperatura para portobello al grill",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura objetivo",
+      "Tiempo y punto exacto"
+    ],
+    "rows": [
+      [
+        "Sombrero portobello limpio",
+        "145 g",
+        "215 °C – 225 °C en plancha",
+        "3,5 min lado láminas + 3 min lado lomo (75 °C)"
+      ],
+      [
+        "Emulsión de marinada",
+        "38 g",
+        "Ambiente (20 °C)",
+        "15 a 20 min máximo para no encharcar"
+      ],
+      [
+        "Queso Provolone / Edam",
+        "30 g (1 lámina)",
+        "Calor residual con tapa",
+        "45 s sobre el sombrero caliente"
+      ],
+      [
+        "Cebolla caramelizada",
+        "25 g",
+        "185 °C fuego medio-alto",
+        "4 min hasta dorar bordes"
+      ],
+      [
+        "Pan brioche tostado",
+        "75 g",
+        "170 °C con 5 g mantequilla",
+        "45 s hasta sellar la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado seco",
+      "bestFor": "Evaporar la humedad del portobello y fijar un glaseado balsámico caramelizado",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie gruesa de hierro fundido de 26 cm",
+        "Capacidad para dos sombreros grandes a la vez",
+        "Apta para gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "No pierde calor cuando el champiñón suelta vapor inicial",
+        "Carameliza el vinagre balsámico sin hervir el sombrero",
+        "Soporta prensado ligero encima sin deformarse"
+      ],
+      "cons": [
+        "Requiere secado y fina capa de aceite tras lavar",
+        "Peso de 2,4 kg que exige manopla"
+      ],
+      "analysis": "El mayor enemigo de una hamburguesa de champiñón portobello al grill es la cocción al vapor: si la plancha pierde temperatura al recibir el hongo húmedo, el sombrero libera líquido y queda gomoso. La sartén Lodge L10SK3 de 26 cm resuelve ese fallo gracias a su masa térmica de hierro fundido. Precalentada a 220 °C, evapora al instante la humedad superficial de la marinada y permite caramelizar los azúcares del balsámico mientras concentra el sabor umami. Su diámetro acomoda dos sombreros de 11 cm sin amontonarlos y deja espacio para tostar el pan brioche en la misma pieza.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seleccion-y-limpieza-portobello",
+      "heading": "Cómo elegir y limpiar los sombreros portobello sin encharcarlos",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de esta receta hamburguesa portobello al grill empieza en el mercado: elige dos sombreros firmes de 160 g, con piel tersa y diámetro cercano al de tu pan (10 a 11 cm). Nunca los laves bajo el grifo porque su tejido esponjoso absorbe agua y arruina el sellado posterior.",
+        "Límpialos en seco con un paño húmedo o brocha. Retira el tallo con un giro suave y raspa con cucharilla las láminas oscuras del interior; así evitas que el queso blanco se tiña de negro y abres un hueco perfecto para retener los aromas."
+      ],
+      "bullets": [
+        "Haz cortes superficiales en rombo de 2 mm sobre el lomo para facilitar el paso del ajo y el tomillo.",
+        "Deja orear los sombreros 15 minutos sobre rejilla si vienen húmedos de refrigeración."
+      ]
+    },
+    {
+      "id": "marinada-balsamico-ajo-tomillo",
+      "heading": "Paso 1: Emulsión de vinagre balsámico, ajo y tomillo",
+      "level": 2,
+      "paragraphs": [
+        "Bate 30 g de vinagre balsámico espeso con 12 g de sillao oscuro, 8 g de ajo picado fino, 3 g de hojas de tomillo fresco y 2 g de pimienta negra. Añade 25 g de aceite de oliva virgen extra en hilo para emulsionar.",
+        "Pincela ambos lados y deja reposar los sombreros boca abajo entre 15 y 20 minutos como máximo. Salar la marinada antes de tiempo extrae agua por ósmosis y vuelve blando el hongo."
+      ],
+      "callout": {
+        "label": "Regla de oro del marinado",
+        "text": "Espolvorea los 3 g de sal marina justo 30 segundos antes de apoyar los sombreros en la sartén caliente para sellar sin soltar caldo."
+      }
+    },
+    {
+      "id": "tecnica-grill-y-prensado",
+      "heading": "Paso 2: Sellado en hierro fundido con prensado controlado",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la sartén Lodge L10SK3 a 220 °C. Unta el pan brioche con 10 g de mantequilla, tuéstalo 45 segundos y resérvalo. Apoya los sombreros con las láminas hacia abajo y coloca encima la prensa Cuisinart CSBP-100 con papel manteca durante 45 segundos para expulsar vapor y nivelar el borde.",
+        "Cocina 3,5 minutos de ese lado, voltea, añade sal marina, presiona suave otros 30 segundos y cocina 3 minutos más. Cubre con Provolone los últimos 45 segundos y verifica con el termómetro ThermoPro TP19H que el centro alcance 75 °C internos."
+      ],
+      "bullets": [
+        "Deja actuar el peso de 1,3 kg de la prensa sin aplastar con fuerza bruta.",
+        "En parrilla de carbón, sella sobre brasa directa y funde el queso en zona indirecta."
+      ]
+    },
+    {
+      "id": "salsa-y-ensamblaje-equilibrado",
+      "heading": "Paso 3: Salsa Dijon, cebolla caramelizada y montaje firme",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el portobello reposa un minuto sobre rejilla para escurrir gotas sobrantes, mezcla 40 g de mayonesa con 5 g de mostaza Dijon (y 5 g de pasta de ají amarillo si buscas un toque peruano).",
+        "Unta la base tostada del pan, coloca 15 g de rúcula como barrera protectora, apoya el portobello con el queso fundido, reparte 25 g de cebolla caramelizada y cierra con la tapa untada."
+      ]
+    },
+    {
+      "id": "guia-variantes-grill-y-horno",
+      "heading": "Variaciones criollas y cocción alternativa al horno",
+      "level": 2,
+      "paragraphs": [
+        "Para darle un giro peruano a esta receta hamburguesa portobello al grill casera, cambia el tomillo por 2 g de orégano serrano e incorpora 3 g de ají panca a la marinada balsámica.",
+        "Si cocinas sin plancha ni parrilla, asa los sombreros sobre rejilla metálica en el horno a 220 °C durante 12 minutos (6 por lado) para que el aire circule debajo sin acumular humedad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para un portobello dorado y nada acuoso",
+    "paragraphs": [
+      "Los champiñones contienen cerca de un 90 % de agua y bajan la temperatura de las sartenes delgadas al instante. La sartén Lodge L10SK3 junto con la prensa Cuisinart CSBP-100 mantienen contacto parejo y calor seco a 220 °C para caramelizar el balsámico.",
+      "Añadir el termómetro rápido ThermoPro TP19H permite comprobar en segundos los 75 °C internos y medir la temperatura real de la superficie antes de empezar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio quitar las láminas oscuras del champiñón portobello?",
+      "answer": "No es obligatorio por seguridad, pero rasparlas suavemente con una cucharilla retira humedad atrapada y evita que el líquido oscuro manche el queso fundido o ablande el pan."
+    },
+    {
+      "question": "¿Cuánto tiempo conviene marinar el portobello antes del grill?",
+      "answer": "Entre 15 y 20 minutos. Al ser muy poroso, una marinada larga en balsámico y sillao satura el sombrero de líquido y provoca que hierva en lugar de dorarse."
+    },
+    {
+      "question": "¿Por qué suelta agua la hamburguesa de portobello al morderla?",
+      "answer": "Ocurre al lavar el hongo bajo el grifo, salar con mucha antelación o cocinar a fuego bajo. Usa hierro fundido bien caliente a 220 °C y deja reposar un minuto sobre rejilla antes de armar."
+    },
+    {
+      "question": "¿Qué quesos combinan mejor con el portobello marinado?",
+      "answer": "El Provolone dulce o ahumado, el Edam peruano, el Gouda tierno y el queso de cabra equilibran la acidez del balsámico y el perfume de ajo y tomillo."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

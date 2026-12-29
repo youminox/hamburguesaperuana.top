@@ -1,0 +1,195 @@
+{
+  "id": 303,
+  "slug": "es-seguro-comer-hamburguesa-termino-medio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "¿Es Seguro Comer Hamburguesa Término Medio? Cuándo Sí y Cuándo No",
+  "metaDescription": "Guía técnica completa sobre es seguro comer hamburguesa termino medio: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "es seguro comer hamburguesa termino medio",
+  "secondaryKeywords": [
+    "es seguro comer hamburguesa termino medio guia",
+    "es seguro comer hamburguesa termino medio peru",
+    "es seguro comer hamburguesa termino medio consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo es seguro comer hamburguesa termino medio con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Comer una hamburguesa término medio (55 °C – 60 °C) NO es seguro si usas carne molida comercial o de mercado, porque el picado distribuye bacterias como E. coli por todo el interior. La norma sanitaria exige 71 °C (160 °F) en carne molida; solo resulta razonablemente seguro con corte entero limpio, superficie sellada y molienda casera al momento.",
+  "comparisonTable": {
+    "caption": "Matriz de seguridad alimentaria según origen de la carne y temperatura interna",
+    "headers": [
+      "Origen de la carne",
+      "Riesgo microbiológico",
+      "Temperatura mínima recomendada",
+      "¿Apta para término medio?"
+    ],
+    "rows": [
+      [
+        "Molida en bandeja de supermercado",
+        "Alto (mezcla de múltiples reses y superficies)",
+        "71 °C (160 °F) en el centro",
+        "No — cocinar siempre bien cocida"
+      ],
+      [
+        "Molida en mercado sin cadena de frío estricta",
+        "Muy alto (contaminación cruzada en máquina)",
+        "71 °C – 74 °C completos",
+        "No — evitar puntos rosados"
+      ],
+      [
+        "Corte entero limpio, sellado y molido en casa",
+        "Bajo si hay higiene estricta y frío continuo",
+        "60 °C – 63 °C (adultos sanos) / 71 °C general",
+        "Sí, bajo control riguroso de higiene"
+      ],
+      [
+        "Smash burger delgada (70–90 g aplastada)",
+        "Bajo tras cocción por espesor fino",
+        "Supera 71 °C rápido sin secarse",
+        "Innecesario: queda jugosa bien cocida"
+      ],
+      [
+        "Carne cocinada sous-vide (pasteurizada por tiempo)",
+        "Muy bajo si cumple tabla tiempo/temperatura",
+        "57 °C por al menos 90–120 min (según grosor)",
+        "Sí, técnica profesional controlada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control sanitario",
+      "bestFor": "Medir los 71 °C internos seguros o vigilar el enfriado previo al molido en 2–3 segundos",
+      "category": "Termómetro digital de sonda",
+      "materialSpec": "Sonda fina de acero inoxidable 304 y carcasa impermeable IP65",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "18 € – 26 € / $17 – $23",
+      "keySpecs": [
+        "Rango térmico de -50 °C a 300 °C con precisión de ±0,5 °C",
+        "Lectura ultrarrápida en 2 a 3 segundos sin perder jugos",
+        "Lavable bajo el grifo gracias a sellado IP65"
+      ],
+      "pros": [
+        "Elimina las adivinanzas mirando el color rosado de la carne",
+        "Permite retirar la burger justo al cruzar 71 °C sin pasarla a 82 °C y secarla",
+        "Sirve también para vigilar los 0 °C – 2 °C al moler carne en casa"
+      ],
+      "cons": [
+        "Funciona con pila AAA",
+        "No debe quedar clavado dentro de parrilla cerrada"
+      ],
+      "analysis": "El mayor error alrededor de si es seguro comer hamburguesa término medio nace de confiar en el ojo. Muchas hamburguesas se ven marrones por dentro a los 60 °C por oxidación de la mioglobina, mientras otras siguen rosadas incluso tras alcanzar los 71 °C seguros por nitritos naturales o pH alto del músculo. El ThermoPro TP19H elimina esa incertidumbre en tres segundos. Al insertar su punta fina lateralmente hasta el centro geométrico del medallón, sabes exactamente si alcanzaste los 71 °C obligatorios para carne molida comercial —retirándola de inmediato antes de que suba a 80 °C y se vuelva seca— o si lograste una temperatura controlada al trabajar con carne entera recién picada en la Bosch ProPower MFW67440. Su sellado impermeable IP65 permite lavarlo bajo el grifo tras manipular carne cruda, y además te sirve para verificar que los cortes en frío estén entre 0 °C y 2 °C antes del picado.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-bife-y-hamburguesa",
+      "heading": "Por qué un bife término medio es seguro y una burger molida no siempre",
+      "level": 2,
+      "paragraphs": [
+        "En un corte entero como un bife ancho, las bacterias patógenas (como Escherichia coli O157:H7 o Salmonella) viven solo en la superficie. Al sellar sobre hierro ardiente, el calor destruye los microorganismos externos mientras el interior permanece estéril y rosado a 55 °C.",
+        "Al pasar la carne por una picadora, las cuchillas arrastran esas bacterias hacia el centro de la hamburguesa. Si el núcleo queda tibio a 55 °C en carne comercial, los patógenos sobreviven."
+      ],
+      "bullets": [
+        "Un paquete comercial reúne carne de varios animales distintos.",
+        "Una máquina compartida en carnicería transfiere bacterias a todo el lote.",
+        "Solo la combinación temperatura-tiempo garantiza inocuidad."
+      ]
+    },
+    {
+      "id": "regla-71-grados-y-grupos-de-riesgo",
+      "heading": "La regla de los 71 °C (160 °F) y quiénes nunca deben comer carne rosada",
+      "level": 2,
+      "paragraphs": [
+        "Organismos sanitarios como el USDA fijan 71 °C (160 °F) internos como punto de eliminación instantánea para carne molida de res.",
+        "En Perú, si compras molida en supermercado o mercado sin sanitización entre clientes, cocinar a 71 °C es obligatorio para niños, adultos mayores, embarazadas e inmunocomprometidos."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Una burger a 71 °C no queda seca si usas blend 80/20 y la retiras justo al marcar 71 °C con el ThermoPro TP19H."
+      }
+    },
+    {
+      "id": "cuando-si-es-posible-termino-medio",
+      "heading": "Cuándo SÍ es seguro acercarse al término medio (protocolo de cocina)",
+      "level": 2,
+      "paragraphs": [
+        "Los locales especializados sirven puntos rosados (60 °C – 63 °C) usando cortes enteros de un solo origen, enfriados a 0–2 °C, sanitizando o sellando brevemente su exterior antes de moler en máquina limpia como la Bosch ProPower MFW67440.",
+        "Otra vía segura es la pasteurización sous-vide manteniendo el centro a 57 °C – 60 °C el tiempo necesario antes de sellar en plancha Lodge LDP3."
+      ],
+      "bullets": [
+        "Sella brevemente las caras externas del corte entero antes de moler.",
+        "Enfría 20 minutos en congelador antes de pasar por la picadora.",
+        "Cocina siempre el mismo día del molido."
+      ]
+    },
+    {
+      "id": "smash-burger-solucion-jugosa-a-71",
+      "heading": "Por qué la técnica smash resuelve el dilema sin sacrificar jugosidad",
+      "level": 2,
+      "paragraphs": [
+        "Al aplastar bolas de 80 a 90 g sobre una plancha Lodge LDP3 a 245 °C – 255 °C, el disco queda de apenas 6 a 8 mm de espesor.",
+        "En menos de dos minutos supera con facilidad los 71 °C – 75 °C seguros mientras la grasa del 20 % y la costra Maillard conservan la jugosidad."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-cocinar-burgers",
+      "heading": "Errores frecuentes al evaluar el punto de cocción",
+      "level": 2,
+      "paragraphs": [
+        "Aplastar la burger ya sellada expulsa grasa y agua sin acelerar la inocuidad.",
+        "Tampoco confíes en el color del jugo al cortar; mide lateralmente con termómetro digital antes de fundir el queso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo equiparte para cocinar hamburguesas seguras y jugosas",
+    "paragraphs": [
+      "Un termómetro instantáneo como el ThermoPro TP19H evita que pases de largo los 71 °C y seques la carne por miedo.",
+      "Si prefieres hamburguesas gruesas con control total del corte, moler en casa con la Bosch ProPower MFW67440 y sellar en plancha Lodge LDP3 te da el máximo margen de seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pedir hamburguesa término medio hecha con carne molida de supermercado?",
+      "answer": "No es recomendable. La carne molida empaquetada mezcla recortes de distintos animales y presenta mayor riesgo de bacterias distribuidas en toda la masa; debe cocinarse siempre hasta alcanzar 71 °C internos."
+    },
+    {
+      "question": "¿Por qué una hamburguesa puede seguir rosada a 71 °C o verse marrón estando cruda?",
+      "answer": "El color depende de factores como el pH de la res, la frescura y la oxidación de la mioglobina, no únicamente de la temperatura. Por eso el único indicador fiable de cocción segura es un termómetro digital de sonda."
+    },
+    {
+      "question": "¿Las smash burgers se comen término medio?",
+      "answer": "No. Por su grosor delgado y el sellado intenso en plancha ardiente, las smash burgers alcanzan más de 71 °C en un par de minutos, logrando inocuidad completa y bordes crujientes sin quedar secas."
+    },
+    {
+      "question": "¿Qué temperatura interna debo usar para hamburguesas de pollo o pavo?",
+      "answer": "Toda carne molida de ave (pollo o pavo) debe llegar siempre a un mínimo de 74 °C (165 °F) en el centro, sin excepciones de término medio."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

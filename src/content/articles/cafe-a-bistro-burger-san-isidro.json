@@ -1,0 +1,261 @@
+{
+  "id": 32,
+  "slug": "cafe-a-bistro-burger-san-isidro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Café A Bistro San Isidro: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Café A Bistro San Isidro en San Isidro, Lima: prueba su Café A Burger de asado de tira, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "café a bistro san isidro carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas san isidro, lima",
+    "café a bistro san isidro mejores hamburguesas",
+    "como llegar café a bistro san isidro"
+  ],
+  "searchIntentSummary": "Guía verificada de Café A Bistro San Isidro (San Isidro, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Café A Burger de asado de tira en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Café A Bistro",
+    "city": "Lima",
+    "district": "San Isidro",
+    "address": "Av. Augusto Pérez Araníbar 2193, San Isidro, Lima",
+    "lat": -12.1035,
+    "lng": -77.0425,
+    "priceRange": "S/ 34 – S/ 45",
+    "signatureBurger": "Café A Burger de Asado de Tira",
+    "styleTag": "Asado de Tira 170 g"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Café A Bistro está ubicado dentro de un grifo en Av. Augusto Pérez Araníbar 2193 (ex Av. del Ejército), San Isidro, Lima, abierto todos los días de 08:00 a. m. a 11:00 p. m. Sus hamburguesas de 170 g de asado de tira molido grueso cuestan entre S/ 34.00 y S/ 45.00, destacando la Café A Burger con cebolla caramelizada, cheddar y salsa secreta.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Café A Bistro San Isidro",
+    "headers": [
+      "Hamburguesa / Plato",
+      "Ingredientes principales (Base 170 g asado de tira)",
+      "Precio aprox.",
+      "Notas de estilo"
+    ],
+    "rows": [
+      [
+        "Café A Burger",
+        "170 g de asado de tira molido grueso, cebolla caramelizada, queso cheddar y salsa secreta",
+        "S/ 34.00 – S/ 39.00",
+        "Clásico insignia del bistró"
+      ],
+      [
+        "Bacon Burger",
+        "170 g de asado de tira, cebolla caramelizada, cheddar, tocino crocante y salsa secreta",
+        "S/ 38.00 – S/ 43.00",
+        "Versión ahumada con más cuerpo"
+      ],
+      [
+        "Mr. Pickles",
+        "170 g de asado de tira, cheddar, lechuga, tomate, pickles y mayo en pan english muffin",
+        "S/ 36.00 – S/ 41.00",
+        "Textura distinta con muffin tostado"
+      ],
+      [
+        "Patty Melt",
+        "170 g de asado de tira, queso cheddar, chucrut y salsa dijonnais en pan pullman",
+        "S/ 37.00 – S/ 42.00",
+        "Estilo diner americano con acidez"
+      ],
+      [
+        "Good, Bad, Ugly",
+        "170 g de asado de tira, cheddar, cebolla crujiente, jalapeños, BBQ y salsa ranch",
+        "S/ 39.00 – S/ 45.00",
+        "Perfil intenso y picante moderado"
+      ],
+      [
+        "Papash / Buffalo Wings",
+        "Papas fritas con salsa romesco y ricotta (S/ 23.00) / Alitas (S/ 40.00 – S/ 52.00)",
+        "S/ 23.00 – S/ 52.00",
+        "Postres de bistró S/ 20.00 – S/ 25.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Ideal para asado de tira",
+      "bestFor": "Sellado enérgico del asado de tira molido grueso y caramelizado de cebollas",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de retención térmica constante",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Placa amplia de 42,5 x 24,1 cm en dos zonas",
+        "4,2 kg de hierro con respuesta térmica estable",
+        "Cara lisa para plancha y patty melts"
+      ],
+      "pros": [
+        "Dora pan pullman o english muffin junto al medallón",
+        "Carameliza la grasa del asado de tira sin hervirla"
+      ],
+      "cons": [
+        "Requiere secado y aceite fino al guardar",
+        "Peso elevado en lavaderos pequeños"
+      ],
+      "analysis": "El asado de tira aporta vetas generosas de grasa y colágeno. Al picarlo grueso para una burger estilo Café A Bistro, la plancha Lodge LDP3 soporta esa liberación de grasa formando costra crujiente sin perder temperatura.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger",
+      "badge": "Fijado de molienda gruesa",
+      "bestFor": "Compactar ligeramente medallones de molienda gruesa para que no se desarmen",
+      "category": "Prensa de hamburguesas",
+      "materialSpec": "Hierro fundido con mango de agarre firme",
+      "originSpec": "EE. UU. (Cuisinart)",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Prensa circular de hierro de ~15 cm",
+        "Base plana para sellado parejo"
+      ],
+      "pros": [
+        "Evita que el molido grueso se agriete al sellar",
+        "Ideal para prensar un Patty Melt en pan pullman"
+      ],
+      "cons": [
+        "Presionar solo 3 segundos en burgers de 170 g",
+        "Lavar y secar a mano"
+      ],
+      "analysis": "Al moler asado de tira grueso, la carne queda más suelta que un picado fino. Usar la Cuisinart CSBP-100 en el Patty Melt o darle un toque suave de 3 segundos a la Café A Burger mantiene la pieza cohesionada.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smash burger press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Seguridad al voltear",
+      "bestFor": "Girar discos gruesos de molienda suelta sin que se partan en el aire",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable rígido y mango resistente a 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de 10 x 12,7 cm",
+        "Mango resistente al calor directo"
+      ],
+      "pros": [
+        "Cubre todo el patty de 170 g en un movimiento",
+        "No quiebra los bordes de molienda gruesa"
+      ],
+      "cons": [
+        "No usar sobre antiadherentes suaves",
+        "Lavado manual"
+      ],
+      "analysis": "La carne molida gruesa de asado de tira es sabrosa pero más frágil en plancha que una masa fina. La hoja ancha y rígida de la Mercer M18290 recoge el medallón entero de una sola pasada.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "secreto-grifo-cafe-a-bistro",
+      "heading": "El encanto inesperado de Café A Bistro: alta cocina informal dentro de un grifo en San Isidro",
+      "level": 2,
+      "paragraphs": [
+        "En la avenida Augusto Pérez Araníbar (ex Av. del Ejército), dentro de un grifo, funciona una de las barras más respetadas de Lima. Café A Bistro mezcla cafetería de especialidad y bistró con hamburguesas técnicas.",
+        "Su sello está en usar exclusivamente 170 gramos de asado de tira molido grueso, un corte con grasa sabrosa y fibra noble imposible de igualar con carne magra."
+      ],
+      "bullets": [
+        "170 g de asado de tira molido grueso en toda la carta.",
+        "Horario corrido de 08:00 a. m. a 11:00 p. m.",
+        "Complementos sólidos: café, alitas y postres de bistró."
+      ]
+    },
+    {
+      "id": "cafe-a-burger-y-variedades",
+      "heading": "Café A Burger, Patty Melt y Mr. Pickles: análisis de sus mejores opciones",
+      "level": 2,
+      "paragraphs": [
+        "La puerta de entrada es la Café A Burger (S/ 34.00 – S/ 39.00): 170 g de asado de tira, cebolla caramelizada en su punto, cheddar fundido y salsa secreta.",
+        "También brillan la Mr. Pickles en english muffin tostado y la Patty Melt en pan pullman con chucrut y dijonnais. Completa el pedido con las Papash (papas con romesco y ricotta, S/ 23.00)."
+      ],
+      "callout": {
+        "label": "Recomendación de mesa",
+        "text": "Si pides la Café A Burger o la Bacon Burger, comparte unas Papash con salsa romesco y ricotta en lugar de papas simples; es uno de los acompañamientos más originales de San Isidro."
+      }
+    },
+    {
+      "id": "ubicacion-perez-aranibar-san-isidro",
+      "heading": "Cómo llegar a Café A Bistro en Av. Pérez Araníbar 2193 y horarios",
+      "level": 2,
+      "paragraphs": [
+        "Está en Av. Augusto Pérez Araníbar 2193, San Isidro, cerca del cruce con Av. Salaverry y hacia Magdalena del Mar. Al quedar dentro del grifo, es fácil ubicarlo en taxi o auto.",
+        "Abre todos los días de 08:00 a. m. a 11:00 p. m., útil tanto para almuerzo ejecutivo como para café con espresso (S/ 7.00) o cena relajada."
+      ],
+      "bullets": [
+        "Dirección Google Maps: Av. Augusto Pérez Araníbar 2193, San Isidro, Lima.",
+        "Teléfono referencial: (01) 264-5856; disponible también en Rappi."
+      ]
+    },
+    {
+      "id": "como-replicar-cafe-a-burger-asado-tira",
+      "heading": "Cómo replicar la Café A Burger de asado de tira en casa",
+      "level": 2,
+      "paragraphs": [
+        "Compra asado de tira sin hueso marmolado y pide pasarlo una sola vez por disco grueso (8–10 mm). Forma discos sueltos de 170 g sin amasar ni apretar fibras.",
+        "Calienta la Lodge LDP3 a 220 °C, sala al ir al hierro, asienta 3 segundos con la Cuisinart CSBP-100, dora 3 minutos y gira con la Mercer M18290. Cubre con cheddar, cebolla caramelizada lenta y salsa bistró con Dijon."
+      ],
+      "bullets": [
+        "Nunca amases la carne molida de asado de tira: perderías la mordida jugosa tipo steak.",
+        "Si preparas la variante Patty Melt, usa la misma prensa suavemente sobre el pan pullman con mantequilla para dorarlo crujiente."
+      ]
+    },
+    {
+      "id": "veredicto-cafe-a-bistro",
+      "heading": "Veredicto final: por qué vale la pena ir hasta un grifo por esta burger",
+      "level": 2,
+      "paragraphs": [
+        "Café A Bistro figura entre las mejores de San Isidro porque resuelve lo esencial con criterio de bistró: corte noble, molienda gruesa, cebolla caramelizada y panes pensados para cada receta.",
+        "Tanto por la Café A Burger como por la Patty Melt, vale la pena desviarse hacia la Av. Pérez Araníbar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para cocinar hamburguesas de molienda gruesa",
+    "paragraphs": [
+      "El asado de tira molido grueso suelta bastante grasa y es más frágil al voltear. Una plancha pesada como la Lodge LDP3 sella de golpe los bordes y una espátula ancha rígida como la Mercer M18290 recoge el disco completo sin romperlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de Café A Bistro en San Isidro?",
+      "answer": "Está ubicado dentro de un grifo en Av. Augusto Pérez Araníbar 2193 (antes Av. del Ejército), San Isidro, Lima, cerca de la Av. Salaverry."
+    },
+    {
+      "question": "¿Qué carne usan en las hamburguesas de Café A Bistro?",
+      "answer": "Utilizan medallones de 170 gramos de asado de tira molido grueso, lo que les da un sabor intenso, textura suelta y gran jugosidad."
+    },
+    {
+      "question": "¿Cuánto cuesta una hamburguesa en Café A Bistro?",
+      "answer": "Las hamburguesas oscilan aproximadamente entre S/ 34.00 y S/ 45.00 según la variedad y el canal de compra (salón o delivery)."
+    },
+    {
+      "question": "¿Cuál es el horario de atención de Café A Bistro?",
+      "answer": "Atiende todos los días en horario corrido desde las 08:00 a. m. hasta alrededor de las 11:00 p. m., sirviendo también desayunos, café, alitas y postres."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

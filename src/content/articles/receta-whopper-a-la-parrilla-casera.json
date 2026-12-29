@@ -1,0 +1,212 @@
+{
+  "id": 289,
+  "slug": "receta-whopper-a-la-parrilla-casera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Whopper Casera a la Parrilla con Sabor Real a Brasa",
+  "metaDescription": "Prepara receta whopper casera a la parrilla con pesos en gramos y técnica paso a paso: Fuego abierto o humo natural, aros de cebolla cruda, tomate y mayonesa. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta whopper casera a la parrilla",
+  "secondaryKeywords": [
+    "como hacer whopper casera a la parrilla",
+    "receta whopper casera a la parrilla casera",
+    "receta whopper casera a la parrilla paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta whopper casera a la parrilla: Fuego abierto o humo natural, aros de cebolla cruda, tomate y mayonesa",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "120 g por burger (disco ancho de 12 cm)",
+    "ingredients": [
+      "240 g de carne molida de res 80/20 (aguja y pecho) en 2 discos anchos de 120 g",
+      "2 panes grandes con ajonjolí de 85 g cada uno (12 cm de diámetro)",
+      "40 g de mayonesa densa clásica (20 g por hamburguesa)",
+      "30 g de kétchup + 40 g de pepinillos dill en rodajas finas (8 rodajas)",
+      "50 g de cebolla blanca cortada en aros crudos de 3 mm",
+      "100 g de tomate firme en 4 rodajas finas + 50 g de lechuga iceberg en tiras",
+      "4 g de sal fina + 2 g de pimienta negra recién molida + 40 g de queso cheddar (opcional)",
+      "5 g de aceite neutro o un trozo pequeño de carbón/astilla para aroma a brasa"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una Whopper casera a la parrilla fiel al original, moldea dos discos anchos y delgados de 120 g de res 80/20 (12 cm) y ásalos sobre brasa directa o hierro muy caliente con humo natural hasta marcar 71 °C internos. Arma en orden exacto: pan con ajonjolí, carne, pepinillos, kétchup, aros de cebolla cruda, tomate, lechuga y mayonesa en la tapa.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos por componente para la Whopper casera a la brasa",
+    "headers": [
+      "Componente",
+      "Gramaje por burger",
+      "Temperatura / Corte",
+      "Función en la mordida"
+    ],
+    "rows": [
+      [
+        "Disco de res 80/20 ancho",
+        "120 g (12 cm × 9 mm)",
+        "Brasa 260 °C / 71 °C",
+        "Sabor ahumado y cobertura total"
+      ],
+      [
+        "Pan grande con ajonjolí",
+        "85 g",
+        "Tostado en seco 30 s",
+        "Soporta humedad de tomate y mayo"
+      ],
+      [
+        "Lechuga iceberg + tomate",
+        "25 g + 50 g",
+        "Fríos / 5 mm",
+        "Contraste térmico crocante"
+      ],
+      [
+        "Cebolla blanca + pepinillos",
+        "25 g + 20 g",
+        "Aros 3 mm + 4 láminas",
+        "Corte ácido sobre la grasa"
+      ],
+      [
+        "Mayonesa + kétchup",
+        "20 g + 15 g",
+        "Temperatura ambiente",
+        "Emulsión clásica equilibrada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Calor de brasa",
+      "bestFor": "Conseguir sellado ancho de 12 cm y ahumado controlado cuando no enciendes parrilla de carbón",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso precurado en fábrica",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base plana de 20,5 cm capaz de alojar discos anchos tipo Whopper sin doblarlos",
+        "Soporta temperaturas por encima de 260 °C sobre gas, inducción o brasas directas",
+        "Retención térmica ideal para sellar en 2 minutos por cara sin hervir la carne"
+      ],
+      "pros": [
+        "Funciona tanto en cocina doméstica como directamente sobre la parrilla de carbón",
+        "Permite ahumar con una brasa pequeña tapada bajo campana metálica",
+        "Tuesta el pan con ajonjolí de manera uniforme antes de pasar la carne"
+      ],
+      "cons": [
+        "Su peso de 2,4 kg requiere guante o protector térmico en el asa",
+        "Requiere buena extracción de humo al trabajar sobre 250 °C"
+      ],
+      "analysis": "El mayor reto al preparar una Whopper casera en departamento o cocina de gas es replicar ese aroma inconfundible a fuego abierto sin resecar un medallón que, por diseño, es ancho y relativamente delgado (12 cm de diámetro por menos de 1 cm de grosor). En una sartén de aluminio delgado, la grasa cae, se enfría el metal y terminas cociendo la carne sin marcas ni notas tostadas. La Lodge L10SK3 resuelve esto por pura masa térmica: precalentada cinco minutos hasta superar los 250 °C, sella el disco prensado con la Cuisinart CSBP-100 en noventa segundos por lado, vaporizando al instante las gotas de grasa en contacto con el hierro curado. Si además trabajas con parrilla de carbón o aplicas la técnica de una pequeña brasa encendida en un cuenco de aluminio tapado por treinta segundos junto a la carne, logras un ahumado natural limpio en casa sin recurrir jamás a humo líquido artificial.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "secretos-del-sabor-a-la-parrilla",
+      "heading": "Por qué el diámetro ancho y el humo natural definen a una Whopper",
+      "level": 2,
+      "paragraphs": [
+        "Una Whopper auténtica no es una burger gruesa de pub: nace de un disco ancho de 120 gramos prensado parejo para cubrir de borde a borde un pan grande con ajonjolí.",
+        "El segundo pilar es el aroma a llama. En parrilla de carbón la grasa 80/20 gotea y crea humo natural; en cocina interior, el hierro caliente más una brasa bajo tapa logra el mismo perfume."
+      ],
+      "bullets": [
+        "Congela 10 minutos los discos formados antes de asar para que no se encojan al tocar el fuego.",
+        "Usa carne 80/20 pura de res sin huevo ni pan rallado; el sabor cárnico debe mandar.",
+        "Evita humo líquido en exceso; basta un golpe real de brasa o carbón vegetal limpio."
+      ]
+    },
+    {
+      "id": "preparacion-vegetales-y-pan-paso-a-paso",
+      "heading": "Corte de vegetales fríos y tostado del pan con ajonjolí",
+      "level": 2,
+      "paragraphs": [
+        "Mientras enciendes la brasa o calientas la Lodge L10SK3, deja listos los vegetales fríos: rodajas de tomate firme de 5 mm sin extremos acuosos, aros de cebolla blanca de 3 mm y lechuga iceberg bien seca en tiras.",
+        "Parte los panes con ajonjolí y tuéstalos 30 segundos en seco cara abajo para crear una barrera firme que resista los jugos y salsas."
+      ],
+      "callout": {
+        "label": "Truco térmico de contraste",
+        "text": "Sirve los vegetales recién salidos del refrigerador frente a la carne recién retirada a 71 °C; ese choque frío-caliente es la firma sensorial del estilo Whopper."
+      }
+    },
+    {
+      "id": "coccion-parrilla-y-tecnica-en-sarten",
+      "heading": "Cocción paso a paso: en parrilla abierta o en hierro fundido",
+      "level": 2,
+      "paragraphs": [
+        "Preforma dos discos de 120 g y 13 cm con la prensa Cuisinart CSBP-100 entre papel manteca para compensar la merma, y salpimienta al entrar al fuego.",
+        "Asa 2 minutos y medio por el primer lado y 90 segundos tras voltear hasta marcar 71 °C con el termómetro ThermoPro TP19H. Si usas sartén Lodge L10SK3, ahúma 30 segundos bajo tapa con un carbón encendido en cuenco metálico y dos gotas de aceite."
+      ]
+    },
+    {
+      "id": "orden-exacto-de-armado-whopper",
+      "heading": "El orden exacto de capas para equilibrar calor y salsas",
+      "level": 2,
+      "paragraphs": [
+        "Apoya la carne caliente directo sobre la base tostada y coloca 4 pepinillos dill con el kétchup en espiral.",
+        "Sigue con aros de cebolla cruda, dos rodajas de tomate con pizca de sal, lechuga iceberg y 20 g de mayonesa densa untada en la tapa superior."
+      ],
+      "bullets": [
+        "Base de pan tostado -> carne caliente (y queso opcional) -> pepinillos -> kétchup.",
+        "Capa fresca intermedia -> aros de cebolla -> tomate -> lechuga iceberg.",
+        "Cierre superior -> mayonesa cremosa en la corona del pan."
+      ]
+    },
+    {
+      "id": "errores-que-evitar-en-whopper-casera",
+      "heading": "Errores típicos que arruinan una Whopper hecha en casa",
+      "level": 2,
+      "paragraphs": [
+        "Usar un pan pequeño de 9 cm para un disco grueso de 150 g rompe la proporción abierta del original, igual que usar lechuga húmeda que ablanda la miga.",
+        "Tampoco presiones la carne con la espátula durante la cocción ni te pases de 71 °C internos, pues un disco de 9 mm pierde jugosidad en cuestión de segundos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para dominar hamburguesas a la parrilla en casa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 ofrece versatilidad total para sellar sobre hornilla o directamente sobre carbón cuando buscas notas intensas de brasa.",
+      "Complementarla con la prensa Cuisinart CSBP-100 y el termómetro ThermoPro TP19H asegura discos de 13 cm parejos y retiro exacto a 71 °C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo conseguir el sabor a parrilla de la Whopper sin barbacoa de carbón?",
+      "answer": "Sella la carne 80/20 en hierro fundido sobre 250 °C y ahúma 30 segundos bajo tapa con un carbón vegetal encendido y dos gotas de aceite en un recipiente metálico."
+    },
+    {
+      "question": "¿Qué corte de carne peruana funciona mejor para Whopper casera?",
+      "answer": "Una mezcla 80/20 de aguja de res con pecho o falda molida una vez en disco medio aporta la grasa justa para aguantar fuego alto."
+    },
+    {
+      "question": "¿La Whopper original lleva mostaza o queso?",
+      "answer": "La versión clásica lleva solo mayonesa, kétchup, pepinillos, cebolla cruda, tomate y lechuga; el queso cheddar es un extra opcional."
+    },
+    {
+      "question": "¿Cuánto debe pesar la carne para cubrir el pan grande?",
+      "answer": "Entre 115 y 120 gramos crudos prensados a 13 cm de diámetro antes de cocinar, compensando el encogimiento en parrilla."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

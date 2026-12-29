@@ -1,0 +1,271 @@
+{
+  "id": 240,
+  "slug": "receta-hamburguesa-pescado-perico-tartara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Pescado Perico Crocante con Tártara Limeña",
+  "metaDescription": "Prepara receta hamburguesa pescado perico peruano con pesos en gramos y técnica paso a paso: Filete de perico o merluza en panko con salsa tártara de cebollita china. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa pescado perico peruano",
+  "secondaryKeywords": [
+    "como hacer hamburguesa pescado perico peruano",
+    "receta hamburguesa pescado perico peruano casera",
+    "receta hamburguesa pescado perico peruano paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa pescado perico peruano: Filete de perico o merluza en panko con salsa tártara de cebollita china",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "150 g de filete de perico (185 g ya empanizado) por hamburguesa",
+    "ingredients": [
+      "300 g de filete de perico (mahi-mahi) o merluza firme en 2 porciones de 150 g y 2 cm de grosor",
+      "2 panes brioche o pan de papa suave (75 g c/u) + 15 g de mantequilla",
+      "80 g de panko japonés + 45 g de harina sin preparar",
+      "1 huevo (55 g) batido con 15 g de mostaza y 5 ml de jugo de limón",
+      "3 g de sal fina, 1,5 g de pimienta, 1 g de ajo en polvo y 1 g de comino",
+      "90 g de mayonesa firme + 20 g de cebollita china picada fina",
+      "25 g de huevo duro picado + 15 g de alcaparras o pepinillo escurrido",
+      "12 ml de jugo de limón sutil + 5 g de culantro picado + 5 g de pasta de ají amarillo opcional",
+      "40 g de col blanca o lechuga en juliana fina + 250 ml de aceite neutro de punto de humo alto"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1230,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de pescado perico peruano usa dos filetes de perico de 150 g (2 cm de grosor), empanízalos en harina sazonada, huevo con mostaza y panko japonés, y fríelos a 175–180 °C durante 2,5 minutos por lado hasta marcar 62–63 °C internos. Sírvelos en pan brioche tostado con tártara limeña de cebollita china y limón sutil.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de cocción y armado para hamburguesa de perico crocante",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura clave",
+      "Tiempo y punto ideal"
+    ],
+    "rows": [
+      [
+        "Perico en panko",
+        "150 g crudo (~185 g)",
+        "175 °C – 180 °C aceite",
+        "2,5 – 3 min por lado (62–63 °C internos)"
+      ],
+      [
+        "Tártara limeña",
+        "45 g – 50 g",
+        "Frío (4 °C)",
+        "Reposar 15 min antes de armar"
+      ],
+      [
+        "Pan brioche / papa",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s hasta sellar la miga"
+      ],
+      [
+        "Col o lechuga seca",
+        "20 g",
+        "Fresca",
+        "Bien centrifugada bajo el filete"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido de 26 cm",
+      "badge": "Calor estable de fritura",
+      "bestFor": "Mantener aceite a 175–180 °C sin empapar el panko al sumergir el pescado",
+      "priceRange": "35 € – 52 € / $25 – $40",
+      "keySpecs": [
+        "Hierro fundido precurado de 26 cm con bordes altos",
+        "Sirve para tostar el pan y freír dos filetes"
+      ],
+      "pros": [
+        "Evita caídas bruscas de calor",
+        "Bordes seguros para fritura"
+      ],
+      "cons": [
+        "Pesa 2,4 kg",
+        "Exige secado rápido"
+      ],
+      "analysis": "Si el aceite baja de 180 °C al entrar el pescado, el panko absorbe grasa. La Lodge L10SK3 sostiene el calor para una corteza seca y crocante.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto jugoso exacto",
+      "bestFor": "Verificar 178 °C del aceite y retirar el perico justo a 62–63 °C internos",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 s hasta 300 °C (±0,5 °C)",
+        "Sonda fina impermeable IP65"
+      ],
+      "pros": [
+        "Evita resecar el pescado sobre 68 °C",
+        "Controla temperatura del aceite"
+      ],
+      "cons": [
+        "Limpiar sonda entre usos",
+        "Usa pila AAA"
+      ],
+      "analysis": "El perico tiene poca grasa y cinco grados extra lo resecan. El ThermoPro TP19H mide el aceite y marca el retiro justo a 62 °C internos.",
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa Formadora 3 en 1",
+      "badge": "Opción medallón picado",
+      "bestFor": "Compactar discos uniformes en frío si picas recortes de pescado a cuchillo",
+      "priceRange": "18 € – 25 € / $14 – $20",
+      "keySpecs": [
+        "Molde sin BPA para discos de 110–180 g",
+        "Base desmontable para extraer sin romper"
+      ],
+      "pros": [
+        "Útil para recortes de pescado",
+        "Grosor idéntico por disco"
+      ],
+      "cons": [
+        "No apta sobre fuego",
+        "Solo uso en frío"
+      ],
+      "analysis": "Si preparas hamburguesas con perico picado a cuchillo y clara de huevo en vez de filete entero, la Cuisinart CSBP-100 moldea discos parejos en frío.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el perico peruano supera al pescado blanco común en burger",
+      "paragraphs": [
+        "El perico (mahi-mahi) destaca en la sanguchería marina peruana por sus láminas musculares firmes y sabor limpio ligeramente dulce, que resisten la fritura y la mordida sin deshacerse en puré.",
+        "Fuera de temporada o desde España, sustitúyelo por lomo grueso de merluza, corvina o bacalao fresco en porciones de 9 x 9 cm y 2 cm de espesor."
+      ],
+      "bullets": [
+        "Seca el pescado por completo con papel absorbente antes de enharinar.",
+        "Dobla cualquier punta fina hacia adentro para cocción pareja."
+      ],
+      "callout": {
+        "label": "Tip de sanguchería limeña",
+        "text": "Mezclar 15 g de mostaza en el huevo batido emulsiona la capa húmeda y fija mejor el panko japonés para que no se desprenda al voltear."
+      }
+    },
+    {
+      "heading": "Tártara limeña paso a paso con cebollita china y limón sutil",
+      "paragraphs": [
+        "Una tártara comercial dulce apaga el pescado. La versión limeña brilla por su acidez cítrica y el crujido de la cebollita china finamente picada junto al huevo duro y las alcaparras.",
+        "Bate 90 g de mayonesa con 12 ml de limón sutil y 5 g de ají amarillo opcional; luego mezcla con espátula la cebollita china, huevo duro, alcaparras escurridas y culantro."
+      ],
+      "table": {
+        "caption": "Balance exacto de tártara limeña (~165 g para 2–3 burgers)",
+        "headers": [
+          "Ingrediente",
+          "Peso",
+          "Corte",
+          "Aporte"
+        ],
+        "rows": [
+          [
+            "Mayonesa firme",
+            "90 g",
+            "Base",
+            "Untuosidad estable"
+          ],
+          [
+            "Cebollita china",
+            "20 g",
+            "Aros 1–2 mm",
+            "Frescura y crujido"
+          ],
+          [
+            "Huevo duro",
+            "25 g",
+            "Cubos 3 mm",
+            "Cuerpo artesanal"
+          ],
+          [
+            "Alcaparras + limón + culantro",
+            "15 g + 12 ml + 5 g",
+            "Picado fino",
+            "Brillo cítrico que limpia la fritura"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Empanizado en panko y fritura en hierro a 175–180 °C",
+      "paragraphs": [
+        "Pasa cada filete por harina sazonada (sal, pimienta, ajo, comino), huevo con mostaza y panko japonés presionando suave con la palma para adherir las escamas.",
+        "Fríe en 250 ml de aceite de canola en la Lodge L10SK3 a 175–180 °C durante 2,5 a 3 minutos por lado hasta alcanzar 62–63 °C internos medidos con el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Escurre sobre rejilla metálica 60 segundos; el papel directo atrapa vapor y ablanda la base.",
+        "Sala ligeramente el panko al instante de salir del aceite."
+      ]
+    },
+    {
+      "heading": "Tostado del pan y armado sin perder el crocante del panko",
+      "paragraphs": [
+        "Tuesta las mitades de pan brioche o de papa con 15 g de mantequilla durante 45 segundos para sellar la miga frente a la humedad.",
+        "Arma de abajo hacia arriba: pan tostado, 20 g de col o lechuga seca en juliana aislante, el perico caliente, 45–50 g de tártara limeña fría y corona."
+      ],
+      "callout": {
+        "label": "Orden térmico clave",
+        "text": "Colocar la lechuga bien centrifugada entre el pan y el pescado evita que el calor directo genere condensación sobre el panko."
+      }
+    },
+    {
+      "heading": "Variantes peruanas rápidas: acevichada y criolla picante",
+      "paragraphs": [
+        "Para un perfil cebichero, sustituye 10 g de mayonesa de la tártara por leche de tigre concentrada fría y pasta de ají limo.",
+        "También puedes sumar láminas finas de palta fuerte o acompañar con camote glaseado y papas nativas amarillas crocantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para bordar hamburguesas de pescado en casa",
+    "paragraphs": [
+      "El pescado en panko exige estabilidad térmica: la sartén Lodge L10SK3 impide que el aceite enfríe al sumergir el filete y el ThermoPro TP19H asegura retirarlo a 62 °C.",
+      "Suma pinzas largas, rejilla de escurrido y un biberón de boquilla ancha para servir la tártara limeña."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo preparar esta burger con pescado picado en vez de filete entero?",
+      "answer": "Sí. Pica 300 g de perico a cuchillo, liga con 1 clara, 20 g de pan rallado y cebollita china, forma discos en frío con la Cuisinart CSBP-100 y fríe o sella."
+    },
+    {
+      "question": "¿Cómo evito que el panko se despegue durante la fritura?",
+      "answer": "Seca el filete al 100 %, sacude exceso de harina, añade mostaza al huevo y presiona el panko con la mano antes de freír a 175–180 °C."
+    },
+    {
+      "question": "¿Qué pescado reemplaza mejor al perico?",
+      "answer": "Merluza austral, corvina o bacalao fresco en lomos firmes de unos 2 cm de grosor."
+    },
+    {
+      "question": "¿Cuánto dura la tártara limeña en refrigeración?",
+      "answer": "Hasta 48–72 horas en envase cerrado entre 1 °C y 4 °C, aunque en las primeras 24 h la cebollita china luce más crocante."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": 192,
+  "slug": "el-peruanito-sangucheria-miraflores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "El Peruanito Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de El Peruanito Miraflores en Miraflores, Lima: prueba su Hamburguesa criolla con papas al hilo, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "el peruanito miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "el peruanito miraflores mejores hamburguesas",
+    "como llegar el peruanito miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de El Peruanito Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburguesa criolla con papas al hilo en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Sanguchería El Peruanito",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Av. Angamos Este 391, Miraflores, Lima",
+    "lat": -12.1137,
+    "lng": -77.0282,
+    "priceRange": "S/ 13 – S/ 22",
+    "signatureBurger": "Hamburguesa criolla con papas al hilo",
+    "styleTag": "Sanguchería Tradicional Limeña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1157,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Peruanito Miraflores está ubicado en Av. Angamos Este 391, Miraflores, Lima (cerca de Av. Arequipa) y atiende de lunes a domingo de 7:00 a. m. a medianoche. Fundado en 1958, ofrece sánguches criollos desde S/ 13.00 hasta S/ 21.00 con sarza criolla ilimitada y un perfil tradicional limeño ideal para replicar una hamburguesa criolla con papas al hilo en casa.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de El Peruanito Miraflores",
+    "headers": [
+      "Sánguche / Opción",
+      "Ingredientes principales",
+      "Precio aprox.",
+      "Nota de barra"
+    ],
+    "rows": [
+      [
+        "Sánguche de Pavo",
+        "Pavo horneado jugoso en pan francés con sarza criolla",
+        "S/ 16.00 – S/ 20.00",
+        "El clásico más pedido"
+      ],
+      [
+        "Pan con Chicharrón",
+        "Panceta crocante, camote frito y cebolla criolla",
+        "S/ 17.00 – S/ 21.00",
+        "Desayuno o lonche"
+      ],
+      [
+        "Pan con Lechón",
+        "Cerdo horneado con especias norteñas y jugos",
+        "S/ 16.00 – S/ 20.00",
+        "Ideal con rocoto"
+      ],
+      [
+        "Jamón del País / Lomito",
+        "Fiambre artesanal con ajo y ají amarillo",
+        "S/ 13.00 – S/ 17.00",
+        "Opción rápida y ligera"
+      ],
+      [
+        "Jugo Surtido / Café Pasado",
+        "Jugo de medio litro o café de barra",
+        "S/ 8.00 – S/ 12.00",
+        "Combo clásico de barra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash y Espátula",
+      "badge": "Prensado uniforme",
+      "bestFor": "Prensar discos finos para hamburguesa criolla con papas al hilo",
+      "category": "Prensa smash burger",
+      "materialSpec": "Hierro fundido precurado con espátula inox",
+      "originSpec": "EE. UU. (Cuisinart)",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Prensa circular pesada de hierro fundido",
+        "Incluye espátula rígida y papeles protectores",
+        "Mango frío para presión vertical"
+      ],
+      "pros": [
+        "Aplasta la carne de forma pareja en segundos",
+        "Evita que el disco se encoja al sellar"
+      ],
+      "cons": [
+        "Exige secado inmediato tras lavar",
+        "Diámetro estándar de ~15 cm"
+      ],
+      "analysis": "Para llevar la contundencia de una sanguchería limeña a una hamburguesa criolla con papas al hilo, necesitas un disco delgado con costra intensa que cocine rápido. El kit Cuisinart CSBP-100 combina prensa de hierro y espátula firme para lograr un sellado dorado en menos de dos minutos por lado sin perder jugosidad.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smash burger press"
+    },
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Calor de barra",
+      "bestFor": "Tostar panes y sellar carne en hornilla doméstica",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido de 42,5 x 24 cm",
+      "originSpec": "EE. UU. (Lodge)",
+      "priceRange": "48 € – 72 € / $39 – $55",
+      "keySpecs": [
+        "Cara lisa para smash y cara grill",
+        "Alta retención térmica en gas o inducción",
+        "Canaleta perimetral antigrasa"
+      ],
+      "pros": [
+        "Tuesta el pan mientras sella la carne",
+        "Construcción eterna con curado básico"
+      ],
+      "cons": [
+        "Pesa casi 5 kg",
+        "Tarda 7 minutos en precalentar"
+      ],
+      "analysis": "Las barras sangucheras trabajan sobre planchas gruesas que doran el pan al instante. La Lodge LDP3 reproduce esa inercia térmica sobre dos quemadores caseros, permitiendo sellar la carne y tostar el pan con mantequilla para frenar la humedad de la sarza criolla.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "Mercer Hell's Handle M18290 Espátula",
+      "badge": "Despegue limpio",
+      "bestFor": "Levantar discos sellados sin romper la costra",
+      "category": "Espátula de plancha",
+      "materialSpec": "Acero japonés y mango térmico 232 °C",
+      "originSpec": "Mercer Culinary",
+      "priceRange": "24 € – 36 € / $22 – $30",
+      "keySpecs": [
+        "Hoja biselada rígida de 15 x 7,6 cm",
+        "Mango sellado resistente al calor",
+        "Borde frontal fino para raspar Maillard"
+      ],
+      "pros": [
+        "Desliza bajo costras finas sin desgarrar",
+        "No flexa al hacer palanca"
+      ],
+      "cons": [
+        "Ancha para sartenes menores a 22 cm",
+        "No usar en teflón delicado"
+      ],
+      "analysis": "Cuando volteas una burger sellada en hierro, la costra rica en sabor suele pegarse al metal. La Mercer Hell's Handle M18290 entra de un solo golpe pegada a la plancha y conserva íntegro el dorado para recibir el queso y las papas al hilo.",
+      "queryES": "Mercer M18290 espatula plancha acero",
+      "queryUS": "Mercer Culinary Hell's Handle M18290"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Historia y propuesta de Sanguchería El Peruanito en Miraflores",
+      "paragraphs": [
+        "Fundada en 1958, Sanguchería El Peruanito es una barra clásica de Miraflores famosa por sus sánguches criollos de corte tradicional a precio accesible. Conserva el ritmo de las fuentes de soda limeñas: despacho veloz, panes crocantes y carnes horneadas o fritas con sazón norteña.",
+        "A diferencia de las hamburgueserías smash modernas, El Peruanito enfoca su carta en pavo horneado, chicharrón, lechón, lomito ahumado y jamón del país. Esa identidad criolla sirve como referencia directa para combinar carne sabrosa, pan firme y sarza criolla fresca."
+      ],
+      "bullets": [
+        "Más de 65 años de trayectoria continua en Miraflores.",
+        "Autoservicio rápido ideal para desayunos, almuerzos al paso o lonches nocturnos.",
+        "Salsa criolla disponible en barra para ajustar frescor y acidez al gusto."
+      ],
+      "callout": {
+        "label": "Dato de Barra",
+        "text": "Pide el sánguche de pavo con un toque de su jugo de cocción sobre la miga y acompáñalo con medio litro de jugo surtido o café pasado."
+      }
+    },
+    {
+      "heading": "Ubicación exacta en Miraflores, horarios y cómo llegar",
+      "paragraphs": [
+        "El local queda en Av. Angamos Este 391, Miraflores, Lima, a media cuadra del cruce con la Av. Arequipa y cerca del ICPNA. Es un punto muy práctico para quienes circulan entre Miraflores, San Isidro y Surquillo.",
+        "Atiende todos los días desde las 7:00 a. m. hasta la medianoche. Si llegas en transporte público, los corredores azules de Av. Arequipa te dejan en el paradero Angamos a menos de dos minutos caminando."
+      ]
+    },
+    {
+      "heading": "Análisis de precios y qué pedir según tu presupuesto",
+      "paragraphs": [
+        "Frente al promedio miraflorino, donde una burger artesanal supera los S/ 32.00 sin acompañamiento, El Peruanito mantiene precios entre S/ 13.00 y S/ 21.00 por sánguche. Con S/ 25.00 a S/ 30.00 almuerzas completo con bebida incluida.",
+        "Para una primera visita, el trío más recomendable combina pavo horneado por jugosidad, pan con chicharrón por contraste crocante y jamón del país para algo más ligero."
+      ]
+    },
+    {
+      "heading": "Cómo replicar una hamburguesa criolla con papas al hilo en casa",
+      "paragraphs": [
+        "Para trasladar esa sazón a una hamburguesa criolla con papas al hilo, usa un blend 80/20 de asado de tira y aguja. Precalienta la plancha Lodge LDP3 durante 7 minutos a fuego medio-alto hasta superar los 220 °C.",
+        "Forma bolas de 100 g, aplástalas 8 segundos con la prensa Cuisinart CSBP-100, sazona con sal y pimienta negra, y voltea con la espátula Mercer M18290 al aparecer jugos arriba. Añade queso edam o cheddar, sarza criolla bien escurrida, crema de ají amarillo y papas al hilo crocantes al final sobre pan tostado con mantequilla."
+      ],
+      "bullets": [
+        "Escurre la sarza criolla en colador para que el limón no ablande el pan.",
+        "Tuesta la cara interna del pan para impermeabilizar la miga.",
+        "Coloca las papas al hilo justo antes de cerrar la burger."
+      ]
+    },
+    {
+      "heading": "Errores comunes al llevar el estilo sanguchero a tu plancha",
+      "paragraphs": [
+        "El error más habitual en casa es usar sartén tibia o llenar la superficie con demasiadas carnes a la vez, cociendo el disco al vapor en lugar de dorarlo. También conviene evitar poner las papas al hilo directamente sobre el queso ardiente mucho antes de servir, porque pierden su crujiente.",
+        "Trabajar en tandas cortas sobre hierro muy caliente y montar los ingredientes fríos al último segundo asegura el equilibrio entre costra caliente, ají cremoso y papa crocante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de El Peruanito en Miraflores?",
+      "answer": "Está en Av. Angamos Este 391, Miraflores, Lima, a pocos metros de la Av. Arequipa y cerca del ICPNA de Miraflores."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Sanguchería El Peruanito?",
+      "answer": "Los sánguches oscilan entre S/ 13.00 y S/ 21.00 según la carne. Con café o jugo de medio litro, el consumo por persona ronda los S/ 22.00 a S/ 32.00."
+    },
+    {
+      "question": "¿El Peruanito vende hamburguesas o solo sánguches criollos?",
+      "answer": "Su especialidad histórica son los sánguches criollos de pavo, chicharrón, lechón, lomito ahumado y jamón del país. Si deseas una hamburguesa criolla con papas al hilo, puedes recrear su perfil en casa con nuestra técnica en plancha."
+    },
+    {
+      "question": "¿Qué horario tiene El Peruanito Miraflores?",
+      "answer": "Atiende de lunes a domingo de 7:00 a. m. a 12:00 a. m., cubriendo desayunos, almuerzos y cenas."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

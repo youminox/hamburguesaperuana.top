@@ -1,0 +1,202 @@
+{
+  "id": 298,
+  "slug": "receta-lacy-edge-ultra-thin-smash-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Lacy Edge Smash Burger de Bordes Ultra Crocantes",
+  "metaDescription": "Prepara receta lacy edge smash burger con pesos en gramos y técnica paso a paso: Técnica de aplastado en barrido lateral de 75 g para lograr encaje crujiente. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta lacy edge smash burger",
+  "secondaryKeywords": [
+    "como hacer lacy edge smash burger",
+    "receta lacy edge smash burger casera",
+    "receta lacy edge smash burger paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta lacy edge smash burger: Técnica de aplastado en barrido lateral de 75 g para lograr encaje crujiente",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 8,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "150 g (2 discos ultra finos de 75 g) por hamburguesa",
+    "ingredients": [
+      "300 g de carne molida 75/25 o 80/20 muy fría (pecho y asado de tira, disco 4,8 mm)",
+      "2 panes de papa o brioche suaves (70 g c/u)",
+      "60 g de queso Americano de fundido rápido (4 láminas)",
+      "20 g de mantequilla sin sal para el pan",
+      "30 g de pepinillos en rodajas de 2 mm",
+      "40 g de cebolla blanca en láminas de 1 mm",
+      "30 g de salsa burger (18 g mayo, 8 g kétchup, 4 g mostaza)",
+      "4 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta lacy edge smash burger de bordes ultra crocantes parte de bolas frías de 75 g de carne 80/20 sobre hierro fundido seco a 250 °C. Aplasta verticalmente cuatro segundos con prensa rígida y ejecuta un barrido lateral circular por el borde externo para estirar filamentos de 1–2 mm de espesor, creando un encaje caramelizado sin secar el centro.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos por zona del disco en una Lacy Edge Smash Burger de 75 g",
+    "headers": [
+      "Zona / Fase",
+      "Espesor objetivo",
+      "Temperatura",
+      "Tiempo y resultado"
+    ],
+    "rows": [
+      [
+        "Centro del disco (75 g)",
+        "4 mm – 5 mm",
+        "245 °C – 255 °C",
+        "55 s lado 1 + 25 s lado 2: centro jugoso"
+      ],
+      [
+        "Perímetro exterior (encaje)",
+        "1 mm – 2 mm",
+        "245 °C – 255 °C",
+        "Costra Maillard perforada ultra crocante"
+      ],
+      [
+        "Queso Americano",
+        "2 mm por lámina",
+        "Calor residual",
+        "20 – 25 s hasta fundir sobre la carne"
+      ],
+      [
+        "Pan de papa con mantequilla",
+        "Cara sellada",
+        "170 °C – 180 °C",
+        "40 s hasta dorar sin aplastar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido para Smash Burger",
+      "badge": "Barrido uniforme",
+      "bestFor": "Ejecutar presión vertical inicial y barrido lateral de bordes sin flexión",
+      "priceRange": "22 € – 32 € / $20 – $28",
+      "keySpecs": [
+        "Base plana de hierro fundido de 16,5 cm y 1,25 kg",
+        "Cara lisa sin estrías para contacto total",
+        "Mango largo remachado de acero inoxidable"
+      ],
+      "pros": [
+        "Cubre discos expandidos hasta 14 cm de diámetro",
+        "Su peso facilita el barrido circular perimetral",
+        "Evita que el borde se levante al tocar el hierro"
+      ],
+      "cons": [
+        "Requiere papel manteca si se usa fría",
+        "Demasiado ancha para sartenes menores a 22 cm"
+      ],
+      "analysis": "Aplastar una bola fría de 75 g hasta obtener filamentos de un milímetro alrededor del disco es prácticamente inviable con una espátula doméstica flexible, porque la hoja cede bajo presión y deja zonas gruesas sin caramelizar. La Cuisinart CSBP-100 aporta dos ventajas decisivas para la técnica lacy edge: un plato completamente liso de 16,5 cm que cubre con holgura los casi 14 cm que alcanza la carne expandida, y una masa sólida de 1,25 kg con mango largo remachado sin juego mecánico. Esa rigidez permite aplicar primero fuerza vertical durante cuatro segundos para compactar el centro a 4 mm y luego inclinar levemente la base para realizar el barrido lateral circular por todo el perímetro sin que la herramienta patine ni doble la muñeca. Usada con papel sulfurizado durante los primeros segundos o precalentada ligeramente sobre el hierro, logra una corona continua de encaje dorado crujiente que ninguna herramienta liviana consigue replicar en cocina doméstica.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas hierro fundido",
+      "queryUS": "Cuisinart CSBP-100 cast iron burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-lacy-edge-y-por-que-importa-el-gramaje",
+      "heading": "Por qué 75 gramos y barrido lateral crean el encaje crujiente",
+      "level": 2,
+      "paragraphs": [
+        "La versión lacy edge lleva la física de la smash burger al límite: extender una bola ligera de 75 g hasta conseguir un centro de 4 mm rodeado de fibras tostadas perforadas que crujen al morder.",
+        "Con bolas mayores a 100 g la carne no alcanza a adelgazarse igual en sartén doméstica; con 60 g pierde jugosidad. Dos discos de 75 g duplican el perímetro crocante manteniendo humedad entre el queso."
+      ],
+      "bullets": [
+        "Usa mezcla 80/20 o 75/25: la grasa fríe los bordes finos en su propio sebo.",
+        "Mantén las bolas a 3 °C hasta tocar la sartén.",
+        "Sala únicamente por fuera después de aplastar."
+      ]
+    },
+    {
+      "id": "preparacion-sarten-y-prensa",
+      "heading": "Paso 1: Puesta a punto del hierro fundido a 250 °C y pan sellado",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes con mantequilla en la sartén Lodge L10SK3 a 175 °C por 40 segundos, retíralos y unta la salsa y pepinillos en la base.",
+        "Limpia el exceso de mantequilla con papel y sube la hornilla al máximo hasta alcanzar 245 °C–255 °C en hierro seco: sin aceite líquido, la carne se ancla y no patina al barrer."
+      ],
+      "callout": {
+        "label": "Regla del papel manteca",
+        "text": "Coloca un cuadro de papel manteca de 15 x 15 cm entre la carne y la Cuisinart CSBP-100 si la prensa está fría, retirándolo a los 5 segundos."
+      }
+    },
+    {
+      "id": "tecnica-aplastado-barrido-lateral",
+      "heading": "Paso 2: Técnica exacta de aplastado en barrido lateral",
+      "level": 2,
+      "paragraphs": [
+        "Apoya una bola de 75 g en el centro de la Lodge L10SK3 (trabaja de una en una para tener espacio de expansión hasta 14 cm). Espera 2 segundos para fijar la base.",
+        "Presiona con la Cuisinart CSBP-100 verticalmente 4 segundos hasta 4 mm de grosor. Sin levantar peso, inclina 10 grados el borde de la prensa y haz un barrido circular 5 segundos para rasgar y afinar el contorno."
+      ],
+      "bullets": [
+        "Salpimienta de inmediato tras retirar la prensa y añade cebolla fina si buscas estilo Oklahoma.",
+        "Cocina 55 segundos sin mover hasta ver bordes oscuros y grasa burbujeando."
+      ]
+    },
+    {
+      "id": "raspado-y-fundido-queso",
+      "heading": "Paso 3: Raspado limpio para conservar el encaje intacto",
+      "level": 2,
+      "paragraphs": [
+        "Desliza una espátula rígida biselada casi paralela al hierro y raspa con golpe seco hacia adelante para despegar la costra completa sin romper las puntas de encaje.",
+        "Voltea, pon dos láminas de queso Americano y cocina 25 segundos. Si deseas comprobar temperatura, el ThermoPro TP19H confirmará más de 70 °C al instante en ese espesor."
+      ]
+    },
+    {
+      "id": "ensamblaje-doble-y-servicio-inmediato",
+      "heading": "Paso 4: Ensamblaje doble sin ablandar la costra",
+      "level": 2,
+      "paragraphs": [
+        "Apila los dos discos con queso dejando sobresalir el encaje crocante alrededor del pan. Evita lechuga o tomate húmedo que humedezcan el borde.",
+        "Sirve de inmediato sin envolver en aluminio cerrado, pues el vapor ablanda la textura en menos de tres minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para lograr bordes lacy edge consistentes",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 de 26 cm mantiene 250 °C estables entre tandas, mientras la prensa Cuisinart CSBP-100 ejecuta el barrido lateral sin flexionarse.",
+      "Completar con el termómetro ThermoPro TP19H asegura precisión térmica tanto en carnes gruesas como en aceite para papas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no me sale el borde de encaje y la carne se encoge?",
+      "answer": "Pasa cuando hay demasiado aceite en la sartén, levantas la prensa antes de los 9 segundos totales sin barrer los bordes, o la bola supera los 95 g."
+    },
+    {
+      "question": "¿Se pueden aplastar dos bolas lacy edge juntas en sartén de 26 cm?",
+      "answer": "Conviene hacer una por una porque cada disco de 75 g se expande hasta 14 cm; así evitas que choquen o enfríen el hierro."
+    },
+    {
+      "question": "¿Qué porcentaje de grasa funciona mejor en esta receta?",
+      "answer": "Entre 80/20 y 75/25: la grasa adicional fríe los filamentos del borde hasta volverlos crocantes."
+    },
+    {
+      "question": "¿Puedo usar queso Edam peruano en vez de queso Americano?",
+      "answer": "Sí, cortado en láminas muy delgadas de 1,5 mm o combinado mitad y mitad con Americano para que funda en 20 segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

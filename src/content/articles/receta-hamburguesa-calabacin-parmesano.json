@@ -1,0 +1,202 @@
+{
+  "id": 355,
+  "slug": "receta-hamburguesa-calabacin-parmesano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Calabacín (Zapallito Italiano) y Parmesano",
+  "metaDescription": "Prepara receta hamburguesa de calabacin con pesos en gramos y técnica paso a paso: Deshidratación con sal previa para lograr medallones dorados nada acuosos. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de calabacin",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de calabacin",
+    "receta hamburguesa de calabacin casera",
+    "receta hamburguesa de calabacin paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de calabacin: Deshidratación con sal previa para lograr medallones dorados nada acuosos",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 10,
+    "servings": 3,
+    "difficulty": "Media",
+    "pattyWeight": "115 g por medallón (3 medallones de zapallito escurrido)",
+    "ingredients": [
+      "450 g de calabacín o zapallito italiano fresco con piel, rallado grueso (~225 g escurrido)",
+      "65 g de queso Parmesano (Parmigiano-Reggiano) finamente rallado",
+      "60 g de pan rallado grueso tipo panko o avena molida",
+      "1 huevo mediano-grande (55 g)",
+      "30 g de cebolla blanca rallada y escurrida, más 6 g de ajo picado fino",
+      "4 g de perejil fresco picado, 2 g de ralladura de limón sutil y 2 g de orégano seco",
+      "5 g de sal fina (solo para purgar el calabacín) y 2 g de pimienta negra",
+      "25 g de aceite de oliva virgen extra para sellar y tostar el pan",
+      "3 panes brioche o de papa (75 g c/u), 45 g de mayonesa con albahaca y 3 rodajas de tomate"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1136,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La clave de la receta de hamburguesa de calabacín dorada y firme es deshidratar 450 g de zapallito italiano rallado con 5 g de sal por 15 minutos y exprimirlo en un paño hasta reducirlo a unos 225 g. Mezcla con 65 g de parmesano, 60 g de panko y 1 huevo, y sella en hierro fundido a 200 °C unos 4 minutos por lado hasta 74 °C.",
+  "comparisonTable": {
+    "caption": "Balance de humedad y parámetros de sellado para calabacín con parmesano",
+    "headers": [
+      "Etapa / Ingrediente",
+      "Peso antes / después",
+      "Temperatura",
+      "Tiempo y objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Calabacín rallado + sal",
+        "450 g → 225 g escurrido",
+        "Ambiente (20 °C)",
+        "15 min en colador + exprimido fuerte en paño"
+      ],
+      [
+        "Medallón formado",
+        "115 g por pieza",
+        "195 °C – 205 °C",
+        "3,5 – 4 min por lado hasta 74 °C internos"
+      ],
+      [
+        "Costra de queso parmesano",
+        "21 g por medallón",
+        "200 °C contacto directo",
+        "Dorado tipo frico sin quemar el ajo"
+      ],
+      [
+        "Pan brioche o de papa",
+        "75 g",
+        "170 °C",
+        "45 s en sartén para sellar la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Costra parmesana",
+      "bestFor": "Lograr dorado uniforme tipo frico de parmesano sin ablandar el zapallito",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie gruesa de hierro fundido de 26 cm",
+        "Estabilidad térmica a 200 °C en toda la base",
+        "Paredes de 4,8 cm que contienen salpicaduras"
+      ],
+      "pros": [
+        "Tuesta el panko y el parmesano al contacto creando corteza firme",
+        "Evapora cualquier humedad residual sin hervir la mezcla",
+        "Acomoda los 3 medallones de 115 g en una sola tanda"
+      ],
+      "cons": [
+        "Requiere fuego medio-alto controlado para no quemar el parmesano",
+        "Peso de 2,4 kg"
+      ],
+      "analysis": "El calabacín —llamado zapallito italiano en Perú— libera algo de vapor al tocar el calor incluso tras haber sido exprimido. En sartenes delgadas ese vapor queda atrapado bajo el disco y ablanda el panko. La Lodge L10SK3 de 26 cm sostiene la temperatura estable en 200 °C, evaporando al instante la humedad superficial mientras tuesta el parmesano y el pan rallado en una costra dorada que permite voltear limpio sin romper el medallón.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "deshidratacion-previa-calabacin",
+      "heading": "La física del zapallito italiano: por qué deshidratar con sal es clave",
+      "level": 2,
+      "paragraphs": [
+        "El calabacín fresco es agua en un 94 %. Si preparas una receta hamburguesa de calabacin sin purgarlo antes, el líquido soltado en la sartén diluye el huevo y deshace el medallón.",
+        "Ralla grueso 450 g de calabacín con piel (junto a 30 g de cebolla), mézclalo con 5 g de sal en un colador y espera 15 minutos. Vuelca todo en un paño de cocina limpio y retuerce con fuerza sobre el lavadero hasta reducir el peso a ~225 g bien secos."
+      ],
+      "bullets": [
+        "No añadas más sal después: entre la purga y los 65 g de parmesano queda en su punto.",
+        "Usa un paño de trama fina o gasa doble para poder apretar sin romper la tela."
+      ]
+    },
+    {
+      "id": "masa-parmesano-panko",
+      "heading": "Paso 1: Masa con parmesano rallado, panko y toque cítrico",
+      "level": 2,
+      "paragraphs": [
+        "Ahueca las tiras secas de zapallito en un bol y mezcla con 65 g de Parmigiano-Reggiano, 60 g de panko, 6 g de ajo picado, 4 g de perejil, 2 g de orégano seco, 2 g de ralladura de limón sutil y 2 g de pimienta negra.",
+        "Incorpora el huevo batido sin apretar en exceso, forma 3 discos de 115 g (1,8 cm de espesor) y refrigera 10 minutos si el ambiente es cálido para que el panko fije la estructura."
+      ],
+      "callout": {
+        "label": "Aporte de sabor umami",
+        "text": "Ralla parmesano madurado al momento; los quesos secos en bote llevan almidones antiaglomerantes que impiden formar costra dorada."
+      }
+    },
+    {
+      "id": "sellado-dorado-en-sarten",
+      "heading": "Paso 2: Sellado dorado en hierro fundido con contacto parejo",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 a 195 °C – 205 °C con 20 g de aceite de oliva. Apoya los tres medallones separados y asienta suave la prensa Cuisinart CSBP-100 encima 10 segundos para alisar la base sin aplastar.",
+        "Dora 3,5 a 4 minutos sin mover hasta ver borde ámbar, voltea con espátula ancha, cocina otros 3,5 minutos y verifica con el termómetro ThermoPro TP19H que el centro alcance 74 °C."
+      ],
+      "bullets": [
+        "Deja reposar los discos 1 minuto sobre rejilla para conservar intacto el crujiente inferior.",
+        "Tuesta los panes en la misma sartén con los últimos 5 g de aceite."
+      ]
+    },
+    {
+      "id": "salsa-y-ensamblaje-mediterraneo",
+      "heading": "Paso 3: Salsa fresca de albahaca y montaje limpio en brioche",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 45 g de mayonesa con una cucharadita de albahaca fresca picada o pesto y gotas de limón para acompañar el perfil vegetal del zapallito.",
+        "Unta la base del pan brioche tostado, coloca una hoja de lechuga crujiente, asienta el medallón caliente de parmesano, corona con una rodaja fina de tomate y cierra."
+      ]
+    },
+    {
+      "id": "ajustes-sin-gluten-y-al-horno",
+      "heading": "Variante sin gluten y cocción en horno para varias piezas",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer esta receta hamburguesa de calabacin casera sin gluten, sustituye los 60 g de panko por 55 g de harina de almendras o avena certificada sin gluten molida gruesa.",
+        "Si cocinas seis o más unidades a la vez, hornéalas sobre bandeja aceitada a 205 °C durante 18 minutos volteando a la mitad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Por qué el equipo adecuado evita medallones vegetales acuosos",
+    "paragraphs": [
+      "Incluso tras exprimir el calabacín con fuerza, una sartén delgada cuece los bordes de forma desigual. La masa térmica de la sartén Lodge L10SK3 garantiza 200 °C estables para sellar el panko y el parmesano al contacto.",
+      "Apoyarse en el termómetro ThermoPro TP19H y nivelar ligeramente con la prensa Cuisinart CSBP-100 asegura medallones dorados y cocidos a 74 °C en el centro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Debo pelar el calabacín antes de rallarlo?",
+      "answer": "No hace falta. La piel verde es fina, aporta color y ayuda a que las tiras mantengan estructura durante el exprimido."
+    },
+    {
+      "question": "¿Se puede exprimir el zapallito italiano solo con las manos?",
+      "answer": "Con las manos apenas sale la mitad del agua que extrae un paño limpio retorcido. Usar tela es indispensable para que no queden acuosos."
+    },
+    {
+      "question": "¿Por qué no se agrega sal a la masa tras escurrir?",
+      "answer": "Porque parte de los 5 g de sal usados en la purga queda en el calabacín y los 65 g de parmesano añejado aportan ya suficiente sazón."
+    },
+    {
+      "question": "¿Qué queso reemplaza al parmesano en esta receta?",
+      "answer": "El Grana Padano o Pecorino Romano (ajustando cantidad por su mayor salinidad); también puedes sustituir 20 g por Mozzarella seca rallada para un interior más fundente."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

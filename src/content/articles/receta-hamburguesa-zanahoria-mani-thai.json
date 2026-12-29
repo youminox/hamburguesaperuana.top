@@ -1,0 +1,217 @@
+{
+  "id": 368,
+  "slug": "receta-hamburguesa-zanahoria-mani-thai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Vegana de Zanahoria y Maní Estilo Thai",
+  "metaDescription": "Prepara receta hamburguesa zanahoria mani con pesos en gramos y técnica paso a paso: Crujiente con toque de jengibre, maní tostado y salsa agridulce casera. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa zanahoria mani",
+  "secondaryKeywords": [
+    "como hacer hamburguesa zanahoria mani",
+    "receta hamburguesa zanahoria mani casera",
+    "receta hamburguesa zanahoria mani paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa zanahoria mani: Crujiente con toque de jengibre, maní tostado y salsa agridulce casera",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "140 g por hamburguesa",
+    "ingredients": [
+      "260 g de zanahoria rallada fina (salteada 4 min hasta 200 g)",
+      "180 g de garbanzos cocidos y escurridos",
+      "75 g de maní tostado sin sal (45 g molido y 30 g picado)",
+      "55 g de harina de avena + 25 g de panko para rebozar",
+      "18 g de jengibre (kion) rallado y 6 g de ajo rallado",
+      "15 ml de sillao, 5 ml de aceite de ajonjolí y 10 g de pasta de curry rojo",
+      "15 g de culantro picado y 30 g de cebollita china",
+      "Salsa agridulce: 50 ml agua, 35 ml vinagre arroz, 30 g azúcar rubia, 5 g maicena y 1 ají limo",
+      "25 ml de aceite neutro, 4 panes veganos (75 g c/u) y 50 g de col morada"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa zanahoria mani vegana firme y crujiente, saltea 260 g de zanahoria rallada 4 minutos para secarla y mézclala con 180 g de garbanzos machacados, 75 g de maní tostado, 18 g de kion, sillao y 55 g de harina de avena. Forma discos de 140 g en panko y séllalos a 190 °C por 3,5 minutos por lado hasta 74 °C.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de deshidratación, cocción y salsa agridulce",
+    "headers": [
+      "Componente",
+      "Gramaje (4 raciones)",
+      "Temperatura",
+      "Tiempo y objetivo"
+    ],
+    "rows": [
+      [
+        "Zanahoria rallada",
+        "260 g -> 200 g salteada",
+        "165 °C sartén seca",
+        "4 min evaporando agua libre"
+      ],
+      [
+        "Garbanzo y maní",
+        "180 g + 75 g",
+        "Ambiente",
+        "Triturado rústico con trozos crujientes"
+      ],
+      [
+        "Medallón vegano",
+        "4 x 140 g",
+        "4 °C reposo",
+        "20 min antes de sellar"
+      ],
+      [
+        "Sellado en hierro",
+        "25 ml aceite neutro",
+        "185 °C – 195 °C",
+        "3,5 min/lado hasta 74 °C internos"
+      ],
+      [
+        "Salsa agridulce",
+        "120 g totales",
+        "100 °C hervor",
+        "3 min hasta espesar brillante"
+      ],
+      [
+        "Pan vegano + col",
+        "4 x 75 g + 50 g col",
+        "170 °C",
+        "45 s tostado sin mantequilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Costra crujiente",
+      "bestFor": "Evaporar humedad de la zanahoria y lograr sellado dorado en burgers 100% vegetales",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido de 26 cm con precurado vegetal",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie útil de 26 cm para tandas cómodas",
+        "Calor uniforme que carameliza la zanahoria sin quemarla",
+        "Precurado vegetal compatible con cocina vegana"
+      ],
+      "pros": [
+        "Permite saltear la zanahoria y sellar luego los discos",
+        "Mantiene 190 °C estables sin hervir los garbanzos",
+        "Dora el maní y panko usando poco aceite"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, conviene usar manopla térmica",
+        "Debe enfriarse un poco tras saltear antes de añadir aceite"
+      ],
+      "analysis": "Cocinar una hamburguesa vegana sin huevo requiere precisión térmica para que no se deshaga al voltearla ni absorba aceite en exceso durante la cocción. La sartén Lodge L10SK3 de 26 cm cumple dos roles clave dentro de esta receta: primero entrega calor seco parejo a 165 °C para evaporar en cuatro minutos el agua que libera la zanahoria rallada, concentrando su dulzor natural; luego, al recibir los discos fríos de 140 gramos a 190 °C, la gran masa térmica del hierro fundido impide caídas bruscas de temperatura y activa de inmediato el almidón de los garbanzos y la harina de avena. Así se forma una costra firme de panko y maní tostado que encierra el perfume fresco del jengibre sin necesidad de fritura profunda. Su superficie precurada completamente libre de grasas animales facilita deslizar una espátula rígida bajo cada pieza, manteniendo intactos los bordes al servir con salsa agridulce y col morada crujiente en casa.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clave-crujiente-hamburguesa-vegana",
+      "heading": "Por qué esta hamburguesa vegana de zanahoria y maní no se desarma",
+      "level": 2,
+      "paragraphs": [
+        "Sin huevo en una receta hamburguesa zanahoria mani, la cohesión depende de combinar el almidón del garbanzo machacado, la fibra de la avena y el secado previo de la zanahoria.",
+        "Saltear la zanahoria rallada cuatro minutos elimina 60 g de agua libre y evita que la mezcla suelte vapor al sellarse."
+      ],
+      "bullets": [
+        "Usa 45 g de maní molido para enriquecer la masa y 30 g picados a cuchillo para el crujiente.",
+        "El panko exterior forma una barrera seca al contacto con el aceite."
+      ]
+    },
+    {
+      "id": "paso-1-salsa-agridulce-casera",
+      "heading": "Paso 1: Salsa agridulce casera estilo Thai en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Hierve dos minutos 50 ml de agua, 35 ml de vinagre de arroz, 30 g de azúcar rubia, pizca de sal, 3 g de kion rallado y medio ají limo picado sin semillas.",
+        "Agrega 5 g de maicena disuelta en una cucharada de agua fría y remueve 60 segundos hasta espesar con brillo."
+      ],
+      "callout": {
+        "label": "Toque peruano-thai",
+        "text": "El ají limo aporta aroma frutal idéntico al chile tailandés; sustitúyelo por pimiento rojo si buscas cero picante."
+      }
+    },
+    {
+      "id": "paso-2-mezcla-zanahoria-jengibre-mani",
+      "heading": "Paso 2: Preparación de la masa de zanahoria, kion y garbanzos",
+      "level": 2,
+      "paragraphs": [
+        "Saltea en la Lodge L10SK3 a 165 °C los 260 g de zanahoria con 5 ml de aceite de ajonjolí por 4 minutos y deja entibiar.",
+        "Tritura 180 g de garbanzos dejando algo de textura y mezcla con la zanahoria, 18 g de kion, ajo, curry rojo, sillao, cebollita china, culantro, los 75 g de maní y 55 g de harina de avena. Refrigera 20 minutos."
+      ]
+    },
+    {
+      "id": "paso-3-formado-prensado-y-coccion",
+      "heading": "Paso 3: Formado con prensa en frío y sellado a 190 °C",
+      "level": 2,
+      "paragraphs": [
+        "Divide en cuatro bolas de 140 g y compáctalas entre papel manteca con la prensa Cuisinart CSBP-100 hasta lograr discos parejos de 1,8 cm; cubre con 25 g de panko.",
+        "Dora en la Lodge L10SK3 con 25 ml de aceite a 190 °C por 3,5 minutos cada lado hasta medir 74 °C centrales con el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Tuesta antes los panes veganos con unas gotas de aceite en la sartén limpia.",
+        "No muevas los discos durante los primeros 3 minutos."
+      ]
+    },
+    {
+      "id": "paso-4-ensamblaje-fresco-y-crujiente",
+      "heading": "Paso 4: Montaje con col morada y salsa agridulce tibia",
+      "level": 2,
+      "paragraphs": [
+        "Coloca sobre el pan tostado un lecho fino de 50 g de col morada en juliana para aportar crocancia fresca.",
+        "Apoya el medallón recién sellado, baña con salsa agridulce tibia, suma hojas de culantro y cierra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para hamburguesas veganas con acabado profesional",
+    "paragraphs": [
+      "La Lodge L10SK3 permite secar la zanahoria y luego sellar a 190 °C sin romper los discos, mientras la prensa Cuisinart CSBP-100 en frío compacta los bordes de forma uniforme.",
+      "Comprobar 74 °C internos con el ThermoPro TP19H garantiza que la avena quede bien ligada y el centro firme."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar mantequilla de maní en lugar de maní tostado?",
+      "answer": "Sustituye como máximo 15 g del maní molido por crema de maní natural y deja el resto picado para conservar textura crujiente."
+    },
+    {
+      "question": "¿Qué legumbre reemplaza a los garbanzos?",
+      "answer": "Frijoles blancos canarios o lentejas cocidas bien escurridas manteniendo los mismos 180 g netos."
+    },
+    {
+      "question": "¿Cómo hacerla sin gluten?",
+      "answer": "Usa harina de avena certificada sin gluten, reboza con panko sin gluten y cambia el sillao por tamari."
+    },
+    {
+      "question": "¿Cuánto dura la salsa agridulce casera?",
+      "answer": "Conservada en frasco hermético en nevera se mantiene en perfecto estado hasta 10 días."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

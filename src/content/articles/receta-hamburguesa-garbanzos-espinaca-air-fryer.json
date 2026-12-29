@@ -1,0 +1,234 @@
+{
+  "id": 358,
+  "slug": "receta-hamburguesa-garbanzos-espinaca-air-fryer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Garbanzos y Espinaca en Freidora de Aire",
+  "metaDescription": "Prepara receta hamburguesa garbanzos espinaca air fryer con pesos en gramos y técnica paso a paso: Dorado uniforme con apenas un spray de aceite de oliva en 14 minutos. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa garbanzos espinaca air fryer",
+  "secondaryKeywords": [
+    "como hacer hamburguesa garbanzos espinaca air fryer",
+    "receta hamburguesa garbanzos espinaca air fryer casera",
+    "receta hamburguesa garbanzos espinaca air fryer paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa garbanzos espinaca air fryer: Dorado uniforme con apenas un spray de aceite de oliva en 14 minutos",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 18,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "pattyWeight": "125 g por hamburguesa",
+    "ingredients": [
+      "300 g de garbanzos cocidos, escurridos y secados",
+      "120 g de hojas de espinaca fresca lavada",
+      "65 g de cebolla blanca picada fina",
+      "45 g de hojuelas de avena molida gruesa",
+      "30 g de harina de garbanzo tostada",
+      "20 g de tahini o pasta de ajonjolí",
+      "12 ml de aceite de oliva + spray ligero para la cesta",
+      "4 g de comino molido + 4 g de ajo en polvo + 5 g de sal",
+      "2 g de ralladura de limón + 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta de hamburguesa de garbanzos y espinaca en air fryer crujiente sin huevo, seca 300 g de garbanzos cocidos, saltea y exprime 120 g de espinaca, mezcla con 45 g de avena molida, 30 g de harina de garbanzo y 20 g de tahini, refrigera 20 minutos y hornea a 195 °C por 14 minutos con un spray de aceite.",
+  "comparisonTable": {
+    "caption": "Control de humedad, gramajes y tiempos en freidora de aire",
+    "headers": [
+      "Ingrediente / paso",
+      "Peso / ajuste",
+      "Tiempo / temperatura",
+      "Propósito técnico"
+    ],
+    "rows": [
+      [
+        "Garbanzos secos",
+        "300 g escurridos",
+        "4 min aireado previo",
+        "Evita pasta aguada y quebradiza"
+      ],
+      [
+        "Espinaca exprimida",
+        "120 g cruda (45 g netos)",
+        "2 min salteado + prensa",
+        "Color vivo sin soltar líquido"
+      ],
+      [
+        "Ligantes secos",
+        "45 g avena + 30 g garbanzo",
+        "Reposo frío 20 min",
+        "Absorbe humedad y da corte limpio"
+      ],
+      [
+        "Cocción cara A",
+        "Spray aceite (~2 ml)",
+        "195 °C por 8 min",
+        "Forma costra seca para voltear"
+      ],
+      [
+        "Cocción cara B",
+        "Volteo con espátula",
+        "195 °C por 6 min",
+        "Dorado parejo y centro a 74 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido para Hamburguesas",
+      "badge": "Grosor uniforme",
+      "bestFor": "Compactar discos vegetales de 125 g antes de la freidora de aire",
+      "priceRange": "24 € – 34 € / $20 – $29",
+      "keySpecs": [
+        "Base plana de hierro fundido de 16,5 cm y 1,3 kg",
+        "Mango remachado firme para prensar en frío o plancha",
+        "Incluye espátula rígida ideal para voltear piezas delicadas"
+      ],
+      "pros": [
+        "Deja los cuatro discos exactamente a 1,8 cm de grosor",
+        "Sella los bordes evitando grietas bajo el aire caliente",
+        "Su espátula levanta medallones vegetales sin partirlos"
+      ],
+      "cons": [
+        "Pide papel manteca para prensar masas húmedas",
+        "Lavado manual obligatorio para cuidar el curado"
+      ],
+      "analysis": "En la freidora de aire, el flujo convectivo seca con rapidez cualquier borde fino o superficie irregular antes de que el centro tome temperatura. Moldear hamburguesas vegetales a mano deja centros abombados y orillas delgadas que se queman antes de completar los 14 minutos de cocción. Al presionar cada bola de 125 gramos entre dos láminas de papel manteca con la prensa Cuisinart CSBP-100, consigues discos completamente planos de 1,8 cm y bordes compactos sin grietas laterales. Esa geometría uniforme recibe el spray de aceite de oliva de manera pareja, evitando zonas resecas y facilitando el volteo limpio a mitad de ciclo con su espátula rígida de acero incluida, sin riesgo de fracturar la masa tierna de garbanzo y espinaca.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto de la sequedad: garbanzos y espinaca sin agua libre",
+      "paragraphs": [
+        "Al buscar cómo hacer hamburguesa de garbanzos y espinaca en air fryer, el tropiezo común es una mezcla blanda que se pega a la rejilla por exceso de agua.",
+        "Escurre 300 g de garbanzos cocidos, sécalos con paño limpio y airea 4 minutos en la air fryer a 170 °C. Saltea 120 g de espinaca 2 minutos en sartén seca y exprímela con fuerza en colador hasta dejar unos 45 g secos."
+      ],
+      "bullets": [
+        "Procesa el 75% de los garbanzos y pisa el 25% restante con tenedor para dar mordida.",
+        "Pica la espinaca exprimida a cuchillo para repartir vetas verdes limpias."
+      ],
+      "callout": {
+        "label": "Regla de textura",
+        "text": "Si al apretar la masa escurre líquido entre los dedos, agrega 10 g extra de harina de garbanzo antes de formar."
+      }
+    },
+    {
+      "heading": "Mezcla aromática, tahini y reposo en frío de 20 minutos",
+      "paragraphs": [
+        "Une los garbanzos y espinaca con 65 g de cebolla picada fina, 45 g de avena molida, 30 g de harina de garbanzo, 20 g de tahini, 12 ml de aceite de oliva, 4 g de comino, 4 g de ajo en polvo, 2 g de ralladura de limón, 5 g de sal y 2 g de pimienta.",
+        "Divide en cuatro bolas de 125 g, aplasta entre papel manteca con la prensa Cuisinart CSBP-100 a 1,8 cm y refrigera 20 minutos para que la avena fije la estructura."
+      ],
+      "bullets": [
+        "El tahini aporta grasa y cohesión natural reemplazando al huevo.",
+        "El frío endurece la mezcla para resistir la convección sin romperse."
+      ]
+    },
+    {
+      "heading": "Ciclo exacto de 14 minutos en la freidora de aire a 195 °C",
+      "paragraphs": [
+        "Precalienta la freidora a 195 °C por 3 minutos. Aplica un spray breve de aceite en la cesta, coloca las piezas dejando 1 cm entre ellas y rocía apenas la cara superior.",
+        "Cocina 8 minutos sin abrir para sellar la base, voltea con espátula rígida y hornea 6 minutos adicionales hasta completar 14 minutos con dorado uniforme."
+      ],
+      "table": {
+        "headers": [
+          "Método",
+          "Aceite",
+          "Tiempo total",
+          "Acabado"
+        ],
+        "rows": [
+          [
+            "Air fryer 195 °C",
+            "1 spray (~2 ml)",
+            "14 min (8 + 6)",
+            "Dorado parejo y seco al tacto"
+          ],
+          [
+            "Hierro Lodge L10SK3",
+            "15 ml en sartén",
+            "7 min (3,5 + 3,5)",
+            "Costra tostada más marcada"
+          ],
+          [
+            "Horno 200 °C",
+            "10 ml pincelado",
+            "22 min (12 + 10)",
+            "Superficie más suave"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Control térmico y alternativa rápida en sartén de hierro",
+      "paragraphs": [
+        "La harina de garbanzo cruda y la cebolla requieren superar 72 °C internos para perder su nota harinosa. Verifica con el termómetro ThermoPro TP19H al minuto 14 que el centro marque 74 °C.",
+        "Si cocinas tandas grandes, sella estas piezas en la sartén de hierro Lodge L10SK3 a 205 °C con 15 ml de aceite durante 3 minutos y medio por lado."
+      ],
+      "callout": {
+        "label": "Salsa fresca",
+        "text": "Acompaña en pan tostado con crema de yogur vegetal, pepino rallado escurrido, limón y menta picada."
+      }
+    },
+    {
+      "heading": "Errores comunes en freidora de aire y conservación",
+      "paragraphs": [
+        "En esta receta paso a paso evita cubrir la rejilla con papel aluminio cerrado: bloquea el aire inferior y deja la base húmeda. Apoya los discos directo sobre la cesta aceitada.",
+        "Tampoco los amontones en doble fila; si tu cesta es pequeña, haz dos tandas."
+      ],
+      "bullets": [
+        "Reposar 2 minutos fuera de la cesta evita que se abran al servir.",
+        "Congela en crudo hasta 2 meses y hornea directo sumando 3 minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios clave para hamburguesas vegetales en casa",
+    "paragraphs": [
+      "La uniformidad en air fryer empieza al formar el disco. La prensa Cuisinart CSBP-100 compacta las piezas de 125 g sin grietas laterales para que no se resequen.",
+      "Un termómetro ThermoPro TP19H confirma los 74 °C internos y una sartén Lodge L10SK3 sirve de respaldo para sellados rápidos en hierro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se rompen mis hamburguesas de garbanzos en la air fryer?",
+      "answer": "Ocurre por exceso de agua en garbanzos o espinaca, o por saltarse el reposo frío de 20 minutos. Exprime bien la espinaca y mantén los 30 g de harina de garbanzo."
+    },
+    {
+      "question": "¿Hace falta usar huevo como ligante?",
+      "answer": "No. La combinación de 20 g de tahini, 45 g de avena molida y 30 g de harina de garbanzo liga la masa de forma 100% vegana."
+    },
+    {
+      "question": "¿Sirve espinaca congelada en lugar de fresca?",
+      "answer": "Sí, descongela 60 g de espinaca y exprímela con fuerza en un paño limpio hasta eliminar todo el líquido antes de mezclar."
+    },
+    {
+      "question": "¿Cuánto aguantan cocidas en el refrigerador?",
+      "answer": "Duran hasta 4 días en recipiente cerrado y recuperan su exterior crocante en 3 minutos dentro de la air fryer a 180 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

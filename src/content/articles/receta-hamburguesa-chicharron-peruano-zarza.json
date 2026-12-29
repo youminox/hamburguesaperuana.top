@@ -1,0 +1,242 @@
+{
+  "id": 199,
+  "slug": "receta-hamburguesa-chicharron-peruano-zarza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Fusión Chicharrón Peruano y Zarza Criolla",
+  "metaDescription": "Prepara receta hamburguesa chicharron peruano con pesos en gramos y técnica paso a paso: Blend mixto de panceta crocante y res con camote dorado y hierbabuena. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa chicharron peruano",
+  "secondaryKeywords": [
+    "como hacer hamburguesa chicharron peruano",
+    "receta hamburguesa chicharron peruano casera",
+    "receta hamburguesa chicharron peruano paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa chicharron peruano: Blend mixto de panceta crocante y res con camote dorado y hierbabuena",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 25,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "4 medallones de 155 g (110 g res 80/20 + 45 g panceta crocante)",
+    "ingredients": [
+      "440 g de res molida 80/20 (aguja o chuck bien fría a 2 °C)",
+      "220 g de panceta de cerdo fresca en cubos (rinde ~180 g de chicharrón)",
+      "240 g de camote amarillo pelado en láminas de 4 mm",
+      "120 g de cebolla roja en juliana fina lavada y escurrida",
+      "30 g de ají amarillo fresco sin venas en tiras finas",
+      "40 ml de jugo de limón sutil recién exprimido",
+      "8 g de hojas de hierbabuena fresca picadas al momento",
+      "4 panes brioche suaves o pan francés grande",
+      "60 g de mayonesa con 10 g de pasta de ají amarillo",
+      "10 g de sal de maras, 3 g de pimienta negra y 300 ml de aceite vegetal"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1162,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La receta hamburguesa chicharron peruano más equilibrada une un medallón jugoso de 110 g de res 80/20 sellado en hierro fundido con 45 g de chicharrón de panceta crocante picado dentro de la mezcla, coronado con láminas de camote amarillo dorado a 175 °C, zarza criolla de cebolla roja, ají amarillo, limón y hierbabuena fresca.",
+  "comparisonTable": {
+    "caption": "Pesos por porción y temperaturas clave de la fusión chicharrón",
+    "headers": [
+      "Componente",
+      "Peso / unidad",
+      "Temperatura",
+      "Función"
+    ],
+    "rows": [
+      [
+        "Res molida 80/20",
+        "110 g",
+        "230 °C sartén / 68 °C centro",
+        "Jugosidad bovina y estructura"
+      ],
+      [
+        "Chicharrón picado",
+        "45 g",
+        "Dorado en manteca a 175 °C",
+        "Crujiente y aroma a cerdo"
+      ],
+      [
+        "Camote amarillo",
+        "60 g",
+        "Fritura 170–175 °C (2,5 min)",
+        "Contraste dulce y firme"
+      ],
+      [
+        "Zarza con hierbabuena",
+        "45 g",
+        "Fría recién aliñada",
+        "Acidez que limpia la grasa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Sartén ideal",
+      "bestFor": "Dorar panceta, freír camote y sellar los medallones en un solo hierro",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido pre-curado de ~4,5 mm",
+      "originSpec": "EE. UU.",
+      "priceRange": "34 € – 48 € / $20 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm con paredes altas de 5 cm",
+        "Alta masa térmica para sellado parejo sin caídas",
+        "Apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Resuelve chicharrón, fritura de camote y sellado final sin cambiar de sartén",
+        "Costra Maillard intensa en mezcla mixta"
+      ],
+      "cons": [
+        "Pesa ~2,4 kg",
+        "Requiere secado inmediato tras lavar"
+      ],
+      "analysis": "La Lodge L10SK3 permite ejecutar las tres fases de esta receta con estabilidad térmica constante: confitar primero la panceta en su propia grasa, freír el camote en sus paredes altas y terminar sellando los medallones a 230 °C sin perder calor al contacto con la carne.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control térmico",
+      "bestFor": "Medir aceite a 175 °C y confirmar 68–71 °C seguros al mezclar cerdo",
+      "category": "Termómetro digital",
+      "materialSpec": "Sonda acero inox 304 + cuerpo IP65",
+      "originSpec": "EE. UU.",
+      "priceRange": "18 € – 26 € / $17 – $23",
+      "keySpecs": [
+        "Lectura en 2–3 segundos (±0,5 °C)",
+        "Rango amplio para aceite y centro de carne",
+        "Pantalla retroiluminada giratoria"
+      ],
+      "pros": [
+        "Evita quemar las láminas de camote",
+        "Asegura cocción inocua de la mezcla res-panceta sin resecarla"
+      ],
+      "cons": [
+        "Usa pila AAA",
+        "No dejar dentro de horno cerrado"
+      ],
+      "analysis": "Al combinar carne de res con chicharrón picado conviene vigilar tanto el baño de fritura del camote (175 °C) como el centro del medallón (68–71 °C). El ThermoPro TP19H responde en dos segundos y evita adivinar tiempos.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde Formador de Hamburguesas",
+      "badge": "Formado firme",
+      "bestFor": "Compactar los trocitos de panceta dentro de la res sin que se desarmen",
+      "category": "Molde 3 en 1",
+      "materialSpec": "Plástico ABS libre de BPA",
+      "originSpec": "EE. UU.",
+      "priceRange": "15 € – 24 € / $12 – $20",
+      "keySpecs": [
+        "Discos uniformes de 11,4 cm o centro relleno",
+        "Base desmontable rápida",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Evita grietas en los bordes al integrar chicharrón duro",
+        "Limpieza veloz tras manipular grasa fría"
+      ],
+      "cons": [
+        "Solo uso en frío",
+        "Hasta ~180 g cómodos"
+      ],
+      "analysis": "Añadir trozos crocantes de chicharrón dentro de carne picada tiende a romper bordes al moldear a mano. El Cuisinart CSBP-100 prensa de manera homogénea manteniendo unido el disco hasta caer en el hierro.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El concepto fusión: sabor dominical limeño sin resbalones",
+      "paragraphs": [
+        "El pan con chicharrón clásico funciona por el choque entre panceta crocante, camote dulce, hierbabuena y acidez de zarza criolla. Al adaptarlo a una burger artesanal, el reto técnico es evitar que los trozos de cerdo salgan disparados al primer mordisco.",
+        "La solución consiste en cocinar primero un chicharrón crujiente, picarlo en trozos de 4–5 mm e integrarlo suavemente en res molida 80/20 fría antes de sellar, rematando encima con camote laminado y zarza fresca."
+      ],
+      "bullets": [
+        "Relación ideal: 70 % res 80/20 y 30 % chicharrón picado ya cocido",
+        "Sala solo por fuera al tocar la sartén para mantener jugosidad",
+        "Aliña la zarza 5 minutos antes de montar"
+      ]
+    },
+    {
+      "heading": "Paso 1: Chicharrón de panceta y chips de camote dorado",
+      "paragraphs": [
+        "Pon los 220 g de panceta en dados dentro de la Lodge L10SK3 fría con 120 ml de agua, media cucharadita de sal y una ramita de hierbabuena. Al evaporarse el agua, la grasa del cerdo fríe los cubos unos 10–12 minutos hasta quedar bien dorados; retira, escurre y pica fino.",
+        "En esa misma sartén con aceite vegetal ajustado a 170–175 °C (verificado con ThermoPro TP19H), fríe las rodajas de camote de 4 mm en tandas durante 2,5 minutos hasta dorar bordes y escurre sobre rejilla."
+      ],
+      "callout": {
+        "label": "Grosor exacto del camote",
+        "text": "Láminas de 4 mm aportan dulzor crujiente y estabilidad; rodajas más gruesas hacen resbalar el pan al morder."
+      }
+    },
+    {
+      "heading": "Paso 2: Zarza criolla con hierbabuena y mayo de ají amarillo",
+      "paragraphs": [
+        "Enjuaga la cebolla roja en juliana fina 20 segundos bajo agua fría y sécala bien en papel para suavizar el picor sin perder crujido. Mezcla con el ají amarillo en tiras finas, 40 ml de limón sutil, sal y la hierbabuena picada al final.",
+        "Combina aparte 60 g de mayonesa con 10 g de pasta de ají amarillo para untar la base del pan y crear barrera impermeable frente al jugo."
+      ]
+    },
+    {
+      "heading": "Paso 3: Formado del blend mixto y sellado en hierro fundido",
+      "paragraphs": [
+        "Une sin amasar los 440 g de res fría con los 180 g de chicharrón picado y pimienta negra. Divide en cuatro bolas de 155 g y fórmalas con el Cuisinart CSBP-100.",
+        "Precalienta la sartén limpia a 230 °C, sala el exterior y sella 3 minutos por cara hasta alcanzar 68–71 °C internos, apoyando dos láminas de camote encima al final."
+      ]
+    },
+    {
+      "heading": "Montaje final y maridaje en mesa",
+      "paragraphs": [
+        "Tuesta los panes brioche 40 segundos en la sartén caliente. Unta la base con mayo de ají amarillo, coloca el medallón con el camote dorado, corona con zarza criolla bien escurrida y suma hojas enteras de hierbabuena.",
+        "Sírvela junto a chicha morada fría o una cerveza Pale Ale cítrica que equilibre la grasa dorada de la panceta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo para clavar esta receta en casa",
+    "paragraphs": [
+      "Una sartén Lodge L10SK3 de 26 cm resuelve panceta, fritura de camote y sellado Maillard manteniendo calor parejo.",
+      "Un termómetro instantáneo ThermoPro TP19H evita quemar el camote y asegura el punto justo en la mezcla con cerdo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner el chicharrón encima en vez de mezclarlo con la carne?",
+      "answer": "Sí, sobre una smash burger de 90 g también funciona muy bien en láminas finas, aunque picado dentro evita que el relleno se deslice al comer."
+    },
+    {
+      "question": "¿Qué corte de res combina mejor con panceta de cerdo?",
+      "answer": "Aguja (chuck) con 20 % de grasa aporta sabor bovino intenso y buena cohesión frente a los trozos crocantes."
+    },
+    {
+      "question": "¿Sirve el camote naranja o batata en lugar de camote amarillo?",
+      "answer": "Sí, basta secar bien las láminas con papel antes de freírlas porque retiene algo más de humedad."
+    },
+    {
+      "question": "¿Con cuánta antelación preparo la zarza criolla?",
+      "answer": "Puedes picar la cebolla antes y guardarla fría, pero añade limón, sal y hierbabuena máximo 5 minutos antes de servir."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

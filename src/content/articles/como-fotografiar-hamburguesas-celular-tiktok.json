@@ -1,0 +1,211 @@
+{
+  "id": 141,
+  "slug": "como-fotografiar-hamburguesas-celular-tiktok",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Cómo Fotografiar Hamburguesas con el Celular para Instagram y Delivery",
+  "metaDescription": "Guía técnica completa sobre como tomar fotos de hamburguesas con celular: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "como tomar fotos de hamburguesas con celular",
+  "secondaryKeywords": [
+    "como tomar fotos de hamburguesas con celular guia",
+    "como tomar fotos de hamburguesas con celular peru",
+    "como tomar fotos de hamburguesas con celular consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo como tomar fotos de hamburguesas con celular con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tomar fotos de hamburguesas con celular que vendan en Instagram o delivery, usa luz lateral suave junto a una ventana (nunca flash frontal), cambia al lente 2x para no deformar el pan y dispara casi a nivel de mesa (0° a 15°). Tuesta el brioche, funde el cheddar con vapor y fotografia dentro de los primeros 90 segundos.",
+  "comparisonTable": {
+    "caption": "Configuración óptima del celular según plataforma: Delivery vs Redes Sociales",
+    "headers": [
+      "Parámetro",
+      "Rappi / PedidosYa",
+      "Instagram Feed",
+      "TikTok / Reels"
+    ],
+    "rows": [
+      [
+        "Formato",
+        "Horizontal 4:3 o 1:1",
+        "Vertical 4:5",
+        "Vertical 9:16"
+      ],
+      [
+        "Lente",
+        "2x teleobjetivo",
+        "2x o 3x sin zoom digital",
+        "1x general + 2x detalle"
+      ],
+      [
+        "Ángulo",
+        "15° – 25°",
+        "0° – 10° plano héroe",
+        "Paneo de 45° a 0°"
+      ],
+      [
+        "Iluminación",
+        "Ventana lateral + rebote",
+        "Luz lateral o contraluz",
+        "Panel 5500 K continuo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Base del héroe visual",
+      "bestFor": "Lograr costra oscura real, queso fundido limpio y clips en caliente",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 42,5 x 24,1 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $39 – $55",
+      "keySpecs": [
+        "Cara plana para sellado marrón oscuro fotogénico",
+        "Superficie amplia para grabar el smash en vertical",
+        "Acabado negro mate que evita reflejos molestos"
+      ],
+      "pros": [
+        "La textura Maillard uniforme luce increíble bajo luz lateral",
+        "Retiene calor para grabar queso fundiéndose en TikTok",
+        "Fondo oscuro ideal para tomas cenitales de cocina"
+      ],
+      "cons": [
+        "Pesa 4,24 kg y proyecta vapor sobre el lente cercano",
+        "No incluye trípode ni luz LED"
+      ],
+      "analysis": "Ningún filtro de edición rescata una hamburguesa gris o mal sellada. En fotografía gastronómica con celular, gran parte del impacto visual nace directamente sobre el fuego: necesitas una costra marrón profunda que contraste contra el amarillo brillante del cheddar fundido y el tono dorado del pan brioche. Cocinar el disco héroe sobre hierro fundido como la Lodge LDP3 ofrece dos ventajas claras frente a una sartén antiadherente común: primero, logra bordes calados y crujientes reales sin recurrir a barnices artificiales ni aceites falsos; segundo, su acabado negro mate absorbe reflejos molestos y funciona como fondo dramático perfecto para grabar clips virales en TikTok aplastando la carne o fundiendo el queso al instante.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible grill griddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "iluminacion-y-angulo-cero-flash",
+      "heading": "Iluminación lateral y ángulo correcto: adiós al flash y gran angular",
+      "level": 2,
+      "paragraphs": [
+        "El flash frontal del teléfono aplana todas las sombras, vuelve pálido el pan brioche y crea reflejos plásticos sobre las salsas, mientras el lente gran angular 1x muy de cerca deforma la tapa superior.",
+        "Apaga el flash, sitúa la burger junto a una ventana con cortina blanca difusora, cambia al lente teleobjetivo 2x (aproximadamente 50 mm) y baja el celular casi al borde de la mesa entre 0° y 15° para mostrar todas las capas."
+      ],
+      "bullets": [
+        "Coloca una cartulina blanca en el lado opuesto a la ventana para rellenar sombras duras.",
+        "Limpia el cristal de la cámara con microfibra antes de empezar para evitar neblina por grasa."
+      ]
+    },
+    {
+      "id": "food-styling-real-sin-trucos-falsos",
+      "heading": "Food styling honesto para Rappi, PedidosYa e Instagram",
+      "level": 2,
+      "paragraphs": [
+        "Prometer torres artificiales en apps de delivery genera malas reseñas; arma la foto con los mismos gramos de tu carta, orientando las capas hacia el lente.",
+        "Oculta dos palillos por detrás si la burger es doble, asoma la punta del queso hacia el frente y dosifica la salsa solo en el tercio frontal visible."
+      ],
+      "callout": {
+        "label": "Regla de los 90 segundos",
+        "text": "Ajusta encuadre y enfoque sobre un plato vacío antes de retirar la carne de la plancha."
+      }
+    },
+    {
+      "id": "preparacion-previa-de-carne-pan-y-queso",
+      "heading": "Preparación de carne y queso para destacar en pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Moler un blend 80/20 en disco de 4,8 mm con la Bosch ProPower MFW67440 deja textura uniforme. Sella en la Lodge LDP3 y controla hamburguesas gruesas a 62 °C con el ThermoPro TP19H para cortes transversales jugosos.",
+        "Pincela el disco con una gota mínima de su propia grasa tibia y funde el cheddar bajo tapa durante 12 segundos para lograr brillo satinado."
+      ],
+      "table": {
+        "headers": [
+          "Elemento",
+          "Error frecuente",
+          "Solución en cocina"
+        ],
+        "rows": [
+          [
+            "Pan brioche",
+            "Tapa arrugada",
+            "Elegir la pieza más lisa y tostar base"
+          ],
+          [
+            "Queso cheddar",
+            "Puntas tiesas",
+            "Fundir 15 s con gota de agua y tapa"
+          ],
+          [
+            "Tomate/lechuga",
+            "Agua en el pan",
+            "Secar rodajas con papel antes de montar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-de-camara-y-edicion-movil",
+      "heading": "Ajustes de cámara móvil y edición limpia",
+      "level": 2,
+      "paragraphs": [
+        "Toca la pantalla sobre el borde de la carne o el queso y desliza el control de exposición ligeramente hacia abajo (-0.3 a -0.7 EV) para evitar luces quemadas sobre el pan brioche o las salsas claras.",
+        "Para TikTok o Reels graba en 4K a 60 fps si planeas ralentizar el corte transversal o la presión en plancha; en Lightroom Mobile añade apenas +10 de Textura y +5 de calidez sin saturar verdes ni naranjas."
+      ],
+      "bullets": [
+        "Activa la cuadrícula 3x3 de cámara para mantener líneas horizontales rectas.",
+        "Bloquea enfoque y exposición (AE/AF Lock) en videos donde acercas salsa o manos."
+      ]
+    },
+    {
+      "id": "errores-en-menus-de-delivery",
+      "heading": "Errores que reducen clics en Rappi y PedidosYa",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso en dark kitchens peruanas es subir fotos verticales de Instagram a apps de delivery: el recorte automático corta la mitad superior del pan en la miniatura. Dispara siempre en formato horizontal 4:3 dejando 20 % de aire alrededor.",
+        "Evita también fotografiar dentro de la caja de cartón cerrada o bajo tubos fluorescentes verdosos de cocina comercial; mueve la mesa a una entrada con luz natural o usa un panel LED continuo de 5500 K."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico que mejora tus fotos desde la cocina",
+    "paragraphs": [
+      "Una plancha Lodge LDP3 entrega costra oscura uniforme y sirve de fondo mate para clips en TikTok, mientras el ThermoPro TP19H asegura el punto rosado exacto al cortar hamburguesas gruesas.",
+      "Complementar con una picadora Bosch ProPower MFW67440 garantiza grano abierto y fotogénico en cada toma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué lente del celular conviene usar para hamburguesas?",
+      "answer": "El teleobjetivo 2x (aprox. 50 mm), porque conserva las proporciones reales del pan sin distorsionar los bordes."
+    },
+    {
+      "question": "¿Luz natural de ventana o aro de luz?",
+      "answer": "Luz natural lateral junto a una ventana difuminada; los aros frontales crean brillos circulares poco apetitosos."
+    },
+    {
+      "question": "¿Cómo evitar que la burger se vea aplastada en foto?",
+      "answer": "Dispara a la altura de la mesa (0° a 15°), adelanta el relleno hacia el borde frontal y usa un plato pequeño."
+    },
+    {
+      "question": "¿Qué formato subir a Rappi o PedidosYa?",
+      "answer": "Formato horizontal 4:3 de al menos 1200 px de ancho con margen libre alrededor de toda la hamburguesa."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

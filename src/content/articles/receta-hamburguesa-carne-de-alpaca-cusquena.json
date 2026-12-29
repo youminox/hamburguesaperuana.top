@@ -1,0 +1,163 @@
+{
+  "id": 50,
+  "slug": "receta-hamburguesa-carne-de-alpaca-cusquena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Carne de Alpaca Cusqueña Jugosa",
+  "metaDescription": "Prepara receta hamburguesa de alpaca con pesos en gramos y técnica paso a paso: Cómo equilibrar la carne magra de alpaca con grasa noble y queso andino. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de alpaca",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de alpaca",
+    "receta hamburguesa de alpaca casera",
+    "receta hamburguesa de alpaca paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de alpaca: Cómo equilibrar la carne magra de alpaca con grasa noble y queso andino",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "150 g (80% alpaca / 20% grasa noble)",
+    "ingredients": [
+      "480 g de carne de lomo o pierna de alpaca molida fría",
+      "120 g de grasa de pecho de res o panceta fresca de cerdo molida",
+      "140 g de queso paria o queso andino semimaduro en 4 lonjas",
+      "200 g de cebolla roja cortada en pluma fina",
+      "45 ml de cerveza negra cusqueña o chicha de jora",
+      "15 g de chancaca o panela rallada",
+      "80 g de mayonesa casera",
+      "15 g de hojas frescas de huacatay",
+      "10 ml de jugo de limón",
+      "20 g de mantequilla sin sal",
+      "4 panes brioche o pan de papa de 75 g",
+      "6 g de sal de Maras y 2 g de pimienta negra molida"
+    ]
+  },
+  "directAnswer": "Para lograr una receta hamburguesa de alpaca realmente jugosa, compensa su bajísimo porcentaje graso (2% a 4%) mezclando 480 g de alpaca molida fría con 120 g de grasa de pecho de res o panceta fresca (proporción 80/20). Sella cada disco de 150 g en hierro fundido a 225 °C hasta alcanzar 60–63 °C internos con queso andino fundido.",
+  "comparisonTable": {
+    "caption": "Guía de equilibrio graso y temperaturas para carne de alpaca",
+    "headers": ["Parámetro", "Valor recomendado", "Riesgo si se omite", "Control práctico"],
+    "rows": [
+      ["Proporción carne / grasa", "80% alpaca / 20% grasa noble", "Disco seco y granuloso", "480 g alpaca + 120 g grasa fría"],
+      ["Temperatura de plancha", "220 – 230 °C", "Cocción lenta sin costra", "Precalentado 6 min en Lodge L10SK3"],
+      ["Punto interno (grasa res)", "60 – 62 °C (término medio)", "Sobre 68 °C pierde humedad", "Medición lateral con ThermoPro TP19H"],
+      ["Punto interno (panceta)", "68 – 70 °C tras reposo", "Cocción insuficiente del cerdo", "Retirar a 67 °C y reposar 3 min"]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Imprescindible en carnes magras",
+      "bestFor": "Clavar el punto medio exacto de la alpaca sin resecarla",
+      "priceRange": "€24 – €32 / $18 – $26",
+      "keySpecs": [
+        "Tiempo de respuesta de 2 a 3 segundos mediante termopar",
+        "Sonda fina de acero inoxidable de 11 cm con punta estrecha",
+        "Certificación impermeable IP65 y pantalla giratoria 180°"
+      ],
+      "pros": [
+        "Evita superar los 63 °C donde la fibra de alpaca se endurece",
+        "Orificio mínimo sin fuga apreciable de jugos",
+        "Botón Hold para leer la temperatura fuera del calor"
+      ],
+      "cons": [
+        "Exige inserción lateral horizontal en discos de 1.8 cm",
+        "No debe dejarse dentro de hornos cerrados"
+      ],
+      "analysis": "La carne de alpaca destaca por sus fibras finas, alto aporte de hierro y menos del 4% de grasa intramuscular. Esa magrez saludable vuelve implacable su cocción a la plancha: apenas tres o cuatro grados por encima del punto óptimo convierten un bocado tierno en una textura reseca y astillosa. El ThermoPro TP19H resulta decisivo en esta receta porque ofrece lecturas estables en dos a tres segundos con precisión verificada de ±0.5 °C. Su punta cónica delgada penetra por el costado del patty de 150 g sin romper la costra exterior ni abrir canales por donde escape la grasa noble añadida. Cuando trabajas con grasa de pecho de res, permite retirar los discos exactamente a 58–59 °C para que terminen en 61 °C tras dos minutos de reposo; si usas panceta de cerdo, te asegura llegar de forma controlada a 69 °C sin pasarte ni diez segundos gracias a su pantalla retroiluminada giratoria.",
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H instant read meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la carne de alpaca exige un 20% de grasa noble",
+      "paragraphs": [
+        "Pedir 100% lomo o pierna de alpaca molida sin grasa extra es el fallo más frecuente al preparar una hamburguesa de alpaca casera. Al tener menos de 4% de lípidos naturales, sus proteínas se contraen rápido y expulsan el agua interna dejando el disco seco.",
+        "Mezcla 480 g de alpaca molida con 120 g de grasa de pecho de res o panceta de cerdo fresca pasadas por disco de 6 mm bien frías. La grasa bovina permite punto medio jugoso (60–62 °C), mientras la panceta aporta untuosidad pero exige llegar a 70 °C."
+      ],
+      "bullets": [
+        "Trabaja siempre la carne entre 1 °C y 3 °C para no derretir la grasa con las manos",
+        "Forma 4 discos de 150 g sin apretar en exceso la fibra",
+        "Sala con sal de Maras y pimienta únicamente por fuera antes de sellar"
+      ],
+      "callout": {
+        "label": "Dato de textura",
+        "text": "Evita salar la carne molida por dentro con antelación: la sal disuelve proteínas y vuelve gomosa la mordida."
+      }
+    },
+    {
+      "heading": "Cebolla caramelizada en cerveza negra y mayonesa de huacatay",
+      "paragraphs": [
+        "La alpaca tiene un sabor limpio y ligeramente dulzón que pide acompañamientos andinos medidos. Cocina 200 g de cebolla roja en pluma con 10 g de mantequilla a fuego bajo durante 15 minutos hasta dorar suave.",
+        "Desglasa con 45 ml de cerveza negra cusqueña (o chicha de jora) y 15 g de chancaca rallada hasta obtener un glaseado oscuro. Aparte, procesa 80 g de mayonesa con 15 g de huacatay escaldado 5 segundos y 10 ml de limón."
+      ]
+    },
+    {
+      "heading": "Sellado rápido en hierro fundido y fundido del queso paria",
+      "paragraphs": [
+        "Precalienta la sartén Lodge L10SK3 a 220–230 °C con una película mínima de aceite neutro. Apoya los discos fríos sazonados y asienta apenas 2 segundos con la prensa Cuisinart CSBP-100 solo para asegurar contacto uniforme sin exprimir el disco.",
+        "Dora 2.5 minutos por la primera cara, voltea, añade 35 g de queso paria o andino en lonjas finas y cubre 45 segundos mientras verificas la temperatura central con el ThermoPro TP19H."
+      ]
+    },
+    {
+      "heading": "Tostado del pan y montaje andino equilibrado",
+      "paragraphs": [
+        "Dora las caras internas de los 4 panes brioche con los 10 g de mantequilla restantes durante 40 segundos para sostener los jugos sin humedecer la miga.",
+        "Unta la base con mayonesa de huacatay, acomoda el patty de alpaca con el queso andino fundido, corona con la cebolla caramelizada en cerveza negra y añade un hilo extra de salsa en la tapa."
+      ]
+    },
+    {
+      "heading": "Sustituciones regionales y errores que endurecen la carne",
+      "paragraphs": [
+        "Además de cocinar sin grasa o pasarse de 68 °C, conviene evitar marinadas ácidas o exceso de ají panca crudo que anulen el sabor delicado del corte cusqueño.",
+        "Si dispones de tuétano de res asado y frío, puedes reemplazar 40 g de la grasa de pecho por tuétano picado muy fino para sumar profundidad umami."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para clavar el punto en carnes andinas magras",
+    "paragraphs": [
+      "Proteínas tan magras como la alpaca exigen medición real: el termómetro ThermoPro TP19H evita errores de cocción y protege la jugosidad exacta en cada tanda.",
+      "Combínalo con una sartén de hierro fundido Lodge L10SK3 para sellar rápido a 225 °C sin perder temperatura al contacto y una prensa plana Cuisinart CSBP-100 si buscas uniformar el grosor inicial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué sabe la carne de alpaca en hamburguesa?",
+      "answer": "Ofrece un perfil suave, limpio y levemente dulce, cercano a un lomo fino de res tierna sin notas salvajes. Con 20% de grasa noble resulta sedosa y muy equilibrada."
+    },
+    {
+      "question": "¿Puedo servirla en término medio?",
+      "answer": "Sí, si la mezclas con grasa de res y usas carne fresca confiable (60–62 °C). Si incorporas panceta de cerdo debes llevar el centro hasta 70 °C."
+    },
+    {
+      "question": "¿Qué queso reemplaza al queso paria fuera de Perú?",
+      "answer": "Un gouda joven, edam tierno o havarti de curación media funden rápido y aportan el punto lácteo salino adecuado sin tapar la carne."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

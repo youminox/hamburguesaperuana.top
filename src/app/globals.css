@@ -1,0 +1,452 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #110E09;
+  --bg-elevated: #1A150E;
+  --bg-card: #211B12;
+  --ink: #F6EEDC;
+  --ink-muted: rgba(246, 238, 220, 0.78);
+  --mus: #E3B23C;
+  --ember: #C83E2B;
+  --paper: #F7F1E5;
+  --paper-ink: #17130F;
+  --u: 1px;
+}
+
+@theme inline {
+  --font-serif: var(--font-castoro), Georgia, serif;
+  --font-sans: var(--font-jost), system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-jost), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-castoro), Georgia, serif;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .wrap {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* ==================== EMBER & BUN CINEMA STORY STYLES ==================== */
+.ember-story {
+  position: relative;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-castoro), Georgia, serif;
+}
+
+.ember-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.ember-cv,
+.ember-plate {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.ember-cv {
+  width: 100%;
+  height: 100%;
+}
+
+.ember-plate {
+  opacity: 0;
+  will-change: opacity;
+  pointer-events: none;
+}
+
+.ember-ui {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ember-ui .ember-hit {
+  pointer-events: auto;
+}
+
+.ember-c {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+
+.ember-eb {
+  font-family: var(--font-jost), system-ui, sans-serif;
+  font-weight: 600;
+  color: var(--mus);
+  letter-spacing: 0.16em;
+  font-size: calc(16 * var(--u));
+  line-height: 1.1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ember-h {
+  font-family: var(--font-castoro), Georgia, serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: calc(52 * var(--u));
+  line-height: 1.03;
+  letter-spacing: -0.008em;
+  -webkit-text-stroke: 0.2px currentColor;
+  color: var(--ink);
+}
+
+.ember-p {
+  font-family: var(--font-castoro), Georgia, serif;
+  font-size: calc(22 * var(--u));
+  line-height: 1.38;
+  color: rgba(246, 238, 220, 0.86);
+}
+
+.ember-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--mus);
+  color: var(--mus);
+  border-radius: 999px;
+  font-family: var(--font-jost), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.ember-pill:hover {
+  background: var(--mus);
+  color: #17130F;
+  transform: translateY(-2px);
+}
+
+.ember-pill.fill {
+  background: var(--mus);
+  color: #17130F;
+  border-color: var(--mus);
+}
+
+.ember-pill.fill:hover {
+  background: #f2c652;
+}
+
+.ember-btn {
+  height: calc(52 * var(--u));
+  padding: 0 calc(26 * var(--u));
+  font-size: calc(14 * var(--u));
+  gap: calc(14 * var(--u));
+}
+
+.ember-btn svg {
+  width: calc(20 * var(--u));
+  height: calc(12 * var(--u));
+}
+
+#s1a {
+  transform: translate(calc(-640 * var(--u)), calc(-190 * var(--u)));
+}
+#s1a .ember-h {
+  margin-top: calc(22 * var(--u));
+  font-size: calc(48 * var(--u));
+  line-height: 1.06;
+}
+#s1a .ember-btn {
+  margin-top: calc(24 * var(--u));
+}
+
+#s1b {
+  transform: translate(calc(262 * var(--u)), calc(-150 * var(--u)));
+}
+#s1b .ember-h {
+  font-size: calc(48 * var(--u));
+  line-height: 1.06;
+  letter-spacing: 0.06em;
+}
+#s1b .ember-p {
+  margin-top: calc(18 * var(--u));
+  width: calc(380 * var(--u));
+}
+
+#s2t {
+  transform: translate(-50%, calc(-340 * var(--u)));
+  text-align: center;
+  width: 100vw;
+}
+#s2t .ember-h {
+  margin-top: calc(20 * var(--u));
+  font-size: calc(52 * var(--u));
+  letter-spacing: 0.04em;
+}
+
+.ember-lab {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  font-family: var(--font-jost), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  font-size: calc(16.5 * var(--u));
+  white-space: nowrap;
+  opacity: 0;
+  color: var(--ink);
+}
+.ember-lab b {
+  display: block;
+  height: 1.5px;
+  background: var(--mus);
+  opacity: 0.95;
+  margin-right: calc(12 * var(--u));
+}
+
+.ember-arr {
+  position: absolute;
+  top: calc(50% + 47 * var(--u));
+  width: calc(20 * var(--u));
+  height: calc(40 * var(--u));
+  color: var(--ink);
+  opacity: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.ember-arr svg {
+  width: 100%;
+  height: 100%;
+}
+#al {
+  left: calc(28 * var(--u));
+}
+#ar {
+  right: calc(28 * var(--u));
+}
+
+.ember-dash {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 365 * var(--u));
+  transform: translateX(-50%);
+  display: flex;
+  gap: calc(16 * var(--u));
+}
+.ember-dash i {
+  display: block;
+  width: calc(44 * var(--u));
+  height: 2.5px;
+  background: var(--ink);
+  opacity: 0.45;
+  transition: background 0.4s, opacity 0.4s;
+}
+.ember-dash i.on {
+  background: var(--mus);
+  opacity: 1;
+}
+
+#s3t {
+  transform: translate(calc(-640 * var(--u)), calc(-315 * var(--u)));
+}
+#s3t .ember-h {
+  font-size: calc(50 * var(--u));
+  letter-spacing: 0.03em;
+}
+#s3t .ember-sub {
+  font-style: italic;
+  font-size: calc(28 * var(--u));
+  line-height: 1.25;
+  margin-top: calc(6 * var(--u));
+  color: var(--mus);
+}
+#s3t .ember-btn {
+  margin-top: calc(22 * var(--u));
+}
+
+.ember-tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-jost), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  font-size: calc(15 * var(--u));
+  opacity: 0;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.ember-tag b {
+  display: block;
+  width: 1.5px;
+  background: var(--mus);
+  margin-top: calc(8 * var(--u));
+}
+
+@media (max-width: 820px) {
+  .ember-h,
+  #s1a .ember-h,
+  #s1b .ember-h,
+  #s2t .ember-h,
+  #s3t .ember-h {
+    font-size: clamp(26px, 6.4vw, 44px);
+    line-height: 1.08;
+    letter-spacing: 0;
+  }
+  .ember-eb {
+    font-size: 10.5px;
+    white-space: normal;
+  }
+  .ember-p {
+    font-size: clamp(14.5px, 3.6vw, 18px);
+    line-height: 1.4;
+  }
+  .ember-btn {
+    height: 40px;
+    padding: 0 18px;
+    font-size: 11px;
+  }
+  #s1a {
+    left: 20px;
+    right: 20px;
+    top: 84px;
+    transform: none;
+  }
+  #s1a .ember-h {
+    margin-top: 10px;
+  }
+  #s1a .ember-btn {
+    display: none;
+  }
+  #s1b {
+    left: 20px;
+    right: 20px;
+    top: auto;
+    bottom: 66px;
+    transform: none;
+  }
+  #s1b .ember-h {
+    display: none;
+  }
+  #s1b .ember-p {
+    margin-top: 0;
+    width: auto;
+    max-width: 340px;
+  }
+  #s1b .ember-mobile-cta {
+    display: inline-flex !important;
+    margin-top: 14px;
+  }
+  #s2t {
+    top: 84px;
+    transform: translateX(-50%);
+    padding: 0 16px;
+  }
+  #s2t .ember-h {
+    margin-top: 8px;
+    font-size: clamp(22px, 5.6vw, 38px);
+  }
+  .ember-lab {
+    font-size: 10px;
+  }
+  .ember-lab b {
+    margin-right: 6px;
+  }
+  .ember-arr {
+    display: none;
+  }
+  .ember-dash {
+    top: auto;
+    bottom: 22px;
+  }
+  .ember-dash i {
+    width: 28px;
+  }
+  #s3t {
+    left: 20px;
+    right: 20px;
+    top: 84px;
+    transform: none;
+  }
+  #s3t .ember-sub {
+    font-size: 17px;
+    margin-top: 4px;
+  }
+  #s3t .ember-btn {
+    margin-top: 12px;
+  }
+  .ember-tag {
+    font-size: 9px;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* ==================== GPU-ACCELERATED SCROLL REVEALS ==================== */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Flame SVG helper */
+.hp-flame {
+  display: inline-block;
+  width: 0.34em;
+  height: 0.44em;
+  color: var(--mus);
+  vertical-align: top;
+  margin-top: -0.22em;
+}

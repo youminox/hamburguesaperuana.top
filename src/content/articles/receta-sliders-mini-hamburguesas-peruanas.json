@@ -1,0 +1,251 @@
+{
+  "id": 263,
+  "slug": "receta-sliders-mini-hamburguesas-peruanas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Mini Hamburguesas (Sliders) Peruanas para Parrilladas",
+  "metaDescription": "Prepara receta mini hamburguesas peruanas sliders con pesos en gramos y técnica paso a paso: Trío de sliders en 30 minutos: Royal, Anticuchera y Huancaína para eventos. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mini hamburguesas peruanas sliders",
+  "secondaryKeywords": [
+    "como hacer mini hamburguesas peruanas sliders",
+    "receta mini hamburguesas peruanas sliders casera",
+    "receta mini hamburguesas peruanas sliders paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mini hamburguesas peruanas sliders: Trío de sliders en 30 minutos: Royal, Anticuchera y Huancaína para eventos",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta mini hamburguesas peruanas sliders en 30 minutos (12 piezas), porciona 12 bolas de 55 g de res 80/20 fría y aplástalas sobre hierro fundido a 235 °C hasta alcanzar 68 °C internos. Arma cuatro sliders Royal con Edam y huevo de codorniz, cuatro Anticucheras con laca de ají panca y chalaca, y cuatro Huancaínas con crema espesa y papa al hilo.",
+  "recipeMeta": {
+    "prepMinutes": 18,
+    "cookMinutes": 12,
+    "servings": 12,
+    "difficulty": "Media",
+    "pattyWeight": "55 g por slider",
+    "ingredients": [
+      "660 g de carne molida 80/20 (330 g aguja + 330 g pecho frío)",
+      "12 mini panes brioche o de papa (35 g c/u, 6–7 cm)",
+      "80 g de queso Edam laminado y 4 huevos de codorniz (Royal)",
+      "60 g de papa al hilo crocante (Royal y Huancaína)",
+      "35 g de pasta de ají panca + 15 ml vinagre tinto + comino + ajo",
+      "120 g de salsa huancaína espesa (ají amarillo, queso fresco, leche y galleta)",
+      "120 g de cebolla roja en pluma + 20 ml limón + culantro (chalaca)",
+      "30 g de mantequilla, 8 g de sal fina y 3 g de pimienta negra"
+    ]
+  },
+  "comparisonTable": {
+    "caption": "Desglose por pieza del trío de sliders peruanos (Royal, Anticuchera y Huancaína)",
+    "headers": [
+      "Variante",
+      "Carne y sellado",
+      "Queso / salsa clave",
+      "Topping final"
+    ],
+    "rows": [
+      [
+        "Slider Royal",
+        "55 g 80/20 smash a 235 °C",
+        "20 g Edam + 10 g mayo al limón",
+        "1 huevo de codorniz + 10 g papa al hilo"
+      ],
+      [
+        "Slider Anticuchera",
+        "55 g 80/20 pincelada al voltear",
+        "10 g laca de ají panca y vinagre",
+        "25 g chalaca fresca y seca"
+      ],
+      [
+        "Slider Huancaína",
+        "55 g 80/20 costra Maillard",
+        "25 g crema huancaína espesa",
+        "10 g papa al hilo + tocino crocante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Calor parejo",
+      "bestFor": "Sellar 3 o 4 mini medallones de 55 g por tanda sin perder calor",
+      "priceRange": "32 € – 45 € / $25 – $35",
+      "keySpecs": [
+        "Base plana de hierro macizo de 20,5 cm (26 cm superior)",
+        "Apta para cocina, horno y rejilla de parrilla"
+      ],
+      "pros": [
+        "Mantiene 235–245 °C entre tandas rápidas",
+        "Evita llamaradas sobre brasas al contener la grasa"
+      ],
+      "cons": [
+        "Cabida de 3–4 sliders por tanda",
+        "Secado manual tras lavado"
+      ],
+      "analysis": "Cocinar discos delgados de 55 g directo sobre la rejilla de parrilla suele resecarlos en dos minutos. Poner la Lodge L10SK3 sobre las brasas o hornalla entrega calor continuo para caramelizar la carne sin perder jugos hacia el fuego.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa Smash de Hierro Fundido",
+      "badge": "Aplastado uniforme",
+      "bestFor": "Compactar bolitas de 55 g en discos parejos de 7 mm",
+      "priceRange": "22 € – 32 € / $18 – $26",
+      "keySpecs": [
+        "Base circular lisa de 16,5 cm (1,15 kg)",
+        "Mango remachado resistente al calor"
+      ],
+      "pros": [
+        "Aplana 1 o 2 sliders en una sola bajada",
+        "Superficie lisa para costra continua"
+      ],
+      "cons": [
+        "Requiere papel manteca para no adherir",
+        "Mango tibio en uso prolongado"
+      ],
+      "analysis": "Sin prensa, un slider de 55 g se encoge como albóndiga y baila dentro del mini pan. Con la Cuisinart CSBP-100 presionas 10 segundos sobre papel manteca y logras discos anchos de 7 cm exactos para pan cóctel.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto exacto",
+      "bestFor": "Evitar sobrecocer mini medallones delgados",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 s (±0,5 °C) hasta 300 °C",
+        "Cuerpo IP65 con sonda fina plegable"
+      ],
+      "pros": [
+        "Confirma 68 °C internos pinchando de costado",
+        "Resistente a salpicaduras de parrilla"
+      ],
+      "cons": [
+        "Requiere inserción lateral en carnes finas",
+        "Usa pila AAA"
+      ],
+      "analysis": "Un medallón de 55 g pasa de jugoso a seco en apenas veinte segundos de descuido. El ThermoPro TP19H verifica en tres segundos el centro antes de retirar del hierro.",
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H instant read meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Gramaje de carne, blend 80/20 y tamaño exacto del mini pan",
+      "paragraphs": [
+        "La proporción entre bollo y carne define la mordida de un slider. Para mini panes brioche o de papa de 6 a 7 cm de diámetro (35 g), forma 12 bolitas exactas de 55 g de res 80/20 (aguja y pecho en molienda simple).",
+        "Mantén la carne refrigerada a 4 °C sin amasar ni salar hasta el momento de aplastarla. Tuesta previamente los 12 panes cortados con mantequilla a 170 °C para agilizar el montaje final."
+      ]
+    },
+    {
+      "heading": "Preparación paralela de las tres salsas peruanas en 10 minutos",
+      "paragraphs": [
+        "Ten listas las bases antes de encender la plancha fuerte. Para la laca anticuchera, mezcla 35 g de pasta de ají panca, 15 ml de vinagre tinto, ajo, comino, pimienta y 10 ml de aceite; úsala solo en los últimos 20 segundos para que no amargue.",
+        "Para la huancaína espesa, licúa ají amarillo salteado con 60 g de queso fresco escurrido, 30 ml de leche evaporada, galleta de soda y 15 ml de aceite hasta lograr consistencia napante. Completa con una mayonesa al limón para los Royal."
+      ],
+      "callout": {
+        "label": "Chalaca siempre crocante",
+        "text": "Lava y escurre bien la cebolla roja en pluma antes de aderezarla con limón, sal y culantro justo al servir; evitarás que suelte agua sobre el mini brioche."
+      }
+    },
+    {
+      "heading": "Cocción smash por tandas y huevos de codorniz",
+      "paragraphs": [
+        "Precalienta la sartén o plancha de hierro a 235–245 °C. Coloca 3 o 4 bolas de 55 g bien separadas, cubre con papel manteca y aplasta firme 8 a 10 segundos hasta dejar 7 mm de grosor. Sala la superficie arriba.",
+        "Al cabo de 75–90 segundos raspa toda la costra con espátula rígida y voltea. Funde el Edam en los 4 Royal, pincela ají panca en las 4 Anticucheras por 30 segundos y fríe aparte los 4 huevos de codorniz a 150 °C."
+      ],
+      "bullets": [
+        "Orden inteligente: cocina primero Royal y Huancaína antes de ensuciar el hierro con el panca.",
+        "No aprietes la carne después de voltear para conservar jugosidad."
+      ]
+    },
+    {
+      "heading": "Armado estratégico y cronograma de 30 minutos",
+      "paragraphs": [
+        "En piezas pequeñas la humedad ablanda rápido la miga. Coloca siempre la carne sellada sobre la base tostada y aplica la crema huancaína espesa o la chalaca encima de la carne, coronando con papa al hilo y un palillo de bambú.",
+        "Seguir este orden mantiene las bases crocantes desde el minuto uno hasta el último bocado en la mesa."
+      ],
+      "table": {
+        "caption": "Plan de trabajo de 30 minutos para 12 sliders calientes",
+        "headers": [
+          "Tiempo",
+          "Acción",
+          "Temperatura"
+        ],
+        "rows": [
+          [
+            "Min 0–10",
+            "Preparar huancaína espesa, laca panca y chalaca",
+            "Ambiente"
+          ],
+          [
+            "Min 10–18",
+            "Porcionar 12 bolas de 55 g y tostar 12 mini panes",
+            "Carne 4 °C / Pan 170 °C"
+          ],
+          [
+            "Min 18–24",
+            "Freír huevos de codorniz y sellar Royal + Huancaína",
+            "Huevos 150 °C / Hierro 235 °C"
+          ],
+          [
+            "Min 24–30",
+            "Sellar Anticucheras con laca y montar bandeja",
+            "Centro cárnico 68 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo servir tandas grandes sin ablandar el pan",
+      "paragraphs": [
+        "No guardes sliders ya armados en horno caliente: el vapor marchita las papas al hilo y recoce los huevos.",
+        "Conserva solo las carnes en fuente tibia a 65 °C y arma bandejas de doce unidades al momento de servir."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué equipo agiliza una parrillada de sliders",
+    "paragraphs": [
+      "Una plancha o sartén de hierro fundido sostiene 235 °C entre tandas rápidas sin hervir la carne.",
+      "Suma una prensa plana y un termómetro rápido para asegurar punto jugoso en piezas de 55 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar carne 90/10 magra para sliders?",
+      "answer": "No conviene para smash en plancha porque se seca en segundos; usa 80/20 o añade mantequilla clarificada al hierro."
+    },
+    {
+      "question": "¿Con qué reemplazo los huevos de codorniz?",
+      "answer": "Fríe 2 huevos de gallina en plancha y córtalos con aro de 5 cm para sacar cuatro porciones parejas."
+    },
+    {
+      "question": "¿Se pueden formar las bolitas el día anterior?",
+      "answer": "Sí, guárdalas tapadas a 3–4 °C sobre papel manteca y agrega la sal recién sobre la plancha caliente."
+    },
+    {
+      "question": "¿Cómo evitar que la huancaína quede líquida?",
+      "answer": "Escurre bien el queso fresco y ajusta la textura añadiendo galleta de soda molida mientras emulsionas el aceite."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

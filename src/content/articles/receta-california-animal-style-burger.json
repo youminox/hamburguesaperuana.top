@@ -1,0 +1,215 @@
+{
+  "id": 55,
+  "slug": "receta-california-animal-style-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de California Animal Style Burger Casera (Mostaza y Spread)",
+  "metaDescription": "Prepara receta hamburguesa animal style casera con pesos en gramos y técnica paso a paso: Carne sellada con mostaza amarilla en la plancha, cebolla grillada y spread. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa animal style casera",
+  "secondaryKeywords": [
+    "como hacer hamburguesa animal style casera",
+    "receta hamburguesa animal style casera casera",
+    "receta hamburguesa animal style casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa animal style casera: Carne sellada con mostaza amarilla en la plancha, cebolla grillada y spread",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 35,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "130 g por burger (2 discos smash de 65 g)",
+    "ingredients": [
+      "260 g de carne molida de res 80/20 dividida en 4 bolas frías de 65 g",
+      "80 g de queso cheddar americano real en 4 lonjas finas",
+      "30 g de mostaza amarilla americana (15 g para untar la cara cruda de la carne al sellar)",
+      "220 g de cebolla blanca o amarilla cortada en cubitos de 5 mm para grillar",
+      "10 g de aceite neutro o mantequilla + 30 ml de agua para desglasar la cebolla",
+      "70 g de mayonesa, 30 g de kétchup y 25 g de pepinillos dill picados finos para el spread",
+      "10 ml de vinagre de manzana o salmuera de pepinillos + 4 g de azúcar para el spread",
+      "60 g de lechuga iceberg crocante en hojas frescas y 2 rodajas firmes de tomate (60 g)",
+      "20 g de pepinillos dill en láminas adicionales",
+      "2 panes tipo sponge bun o brioche suave (70 g c/u) + 15 g de mantequilla para tostar",
+      "5 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr la receta hamburguesa animal style casera californiana, carameliza 220 g de cebolla picada con chorritos de agua durante 25 minutos hasta obtener tono ámbar. Aplasta discos 80/20 de 65 g en hierro fundido a 240 °C, pinta la cara cruda con mostaza amarilla antes de voltear, funde doble queso americano y monta con spread, pepinillos, lechuga iceberg y tomate.",
+  "comparisonTable": {
+    "caption": "Parámetros exactos de la técnica Animal Style de California",
+    "headers": [
+      "Elemento",
+      "Peso / Medida por ración",
+      "Temperatura / Fuego",
+      "Clave de ejecución"
+    ],
+    "rows": [
+      [
+        "Cebolla grillada (grilled onions)",
+        "110 g en crudo (~45 g cocida)",
+        "155 °C – 165 °C fuego medio-bajo",
+        "Desglasar con 10 ml de agua cada 5 min hasta dorar sin quemar"
+      ],
+      [
+        "Salsa spread californiana",
+        "45 g por burger",
+        "Reposo en frío (4 °C)",
+        "Preparar 30 min antes para integrar acidez y pepinillo"
+      ],
+      [
+        "Discos mustard-fried",
+        "2 × 65 g carne 80/20",
+        "235 °C – 245 °C plancha seca",
+        "65 s por lado; untar 7 g de mostaza antes del volteo"
+      ],
+      [
+        "Doble cheddar americano",
+        "40 g (2 lonjas)",
+        "70 °C calor residual",
+        "Colocar al instante tras voltear sobre la mostaza sellada"
+      ],
+      [
+        "Pan + vegetales fríos",
+        "Pan 70 g + 30 g iceberg + 30 g tomate",
+        "Pan tostado a 175 °C",
+        "Vegetales bien fríos en la base para proteger la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Calor de plancha",
+      "bestFor": "Caramelizar cebolla en tandas lentas y sellar discos con costra de mostaza",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base plana de 20,5 cm útil con excelente inercia térmica",
+        "Resiste desglasados frecuentes con agua para la cebolla sin deformarse",
+        "Superficie apta para raspar costras de mostaza con espátula metálica",
+        "Funciona en gas, vitrocerámica, inducción y parrilla"
+      ],
+      "pros": [
+        "Recupera los 240 °C rápido tras retirar la cebolla y subir el fuego",
+        "Permite raspar sin miedo a dañar recubrimientos antiadherentes",
+        "Mantiene calor parejo en todo el disco de carne"
+      ],
+      "cons": [
+        "Requiere extracción de humo activa al sellar mostaza a alta temperatura",
+        "Sus 2,4 kg demandan agarre firme con guante térmico"
+      ],
+      "analysis": "La técnica mustard-fried que define al estilo Animal Style pone a prueba cualquier sartén doméstica. Al voltear un disco de carne untado con mostaza amarilla sobre metal ardiente, los azúcares, el vinagre y las especias de la mostaza caramelizan casi al instante formando una pátina adherida al fondo. En sartenes de teflón esa costra se pierde o estropea el recubrimiento al intentar rasparla con espátula rígida. La Lodge L10SK3 de 26 cm ofrece la masa de hierro fundido necesaria para ejecutar todo el flujo en un mismo recipiente: primero trabajas a fuego medio-bajo caramelizando lentamente la cebolla con pequeños toques de agua sin deformar la base; luego subes la potencia hasta 240 °C para sellar dos bolas de 65 gramos por tanda. Cuando volteas sobre la mostaza, el hierro no cae de golpe de temperatura, evitando que el vinagre hierva la carne, y al final te deja raspar cada milímetro de sabor tostado con tu espátula de acero.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-unica-animal-style",
+      "heading": "Los tres pilares de la California Animal Style Burger",
+      "level": 2,
+      "paragraphs": [
+        "Popularizada en California, la Animal Style combina cebolla dulce cocinada sin prisa, carne sellada sobre mostaza amarilla y salsa spread cremosa con acidez de pepinillo.",
+        "La lechuga iceberg y el tomate van bien fríos en la base para contrastar con el queso fundido."
+      ],
+      "bullets": [
+        "Discos de 65 g para equilibrar carne, queso y vegetales.",
+        "Mostaza amarilla clásica estadounidense para caramelizar en el hierro.",
+        "Spread casero equilibrado con pepinillos picados."
+      ]
+    },
+    {
+      "id": "cebolla-grillada-y-spread",
+      "heading": "Paso 1: Cebolla grillada con desglasado y salsa spread",
+      "level": 2,
+      "paragraphs": [
+        "Pica 220 g de cebolla blanca en cubitos de 5 mm y cocina en la Lodge L10SK3 con 10 g de aceite a 160 °C. Agrega 10 ml de agua cada pocos minutos para desglasar durante 25 minutos hasta lograr color ámbar.",
+        "Mezcla 70 g de mayonesa, 30 g de kétchup, 25 g de pepinillos picados, 10 ml de su salmuera y 4 g de azúcar; refrigera 30 minutos."
+      ],
+      "callout": {
+        "label": "Secreción de azúcares sin aceite extra",
+        "text": "Desglasar la cebolla con cucharaditas de agua sustituye el exceso de mantequilla o aceite y logra el color marrón parejo de plancha de diner californiano."
+      }
+    },
+    {
+      "id": "tecnica-mustard-fried-plancha",
+      "heading": "Paso 2: Técnica mustard-fried en sartén de hierro ardiente",
+      "level": 2,
+      "paragraphs": [
+        "Limpia la sartén, tuesta los panes con 15 g de mantequilla y precalienta la Lodge L10SK3 seca a 240 °C. Aplasta dos bolas frías de 65 g con papel manteca hasta 5 mm.",
+        "Salpimienta y pinta arriba con 7 g de mostaza amarilla por disco. A los 65 segundos raspa, voltea sobre la mostaza, pon queso americano y cocina 45 segundos. Valida con el ThermoPro TP19H a 68 °C."
+      ]
+    },
+    {
+      "id": "montaje-orden-californiano",
+      "heading": "Paso 3: Orden exacto de montaje para que no resbale",
+      "level": 2,
+      "paragraphs": [
+        "Unta 25 g de spread en la base tostada, acomoda pepinillos dill, lechuga iceberg crocante y tomate firme sazonado.",
+        "Apoya la torre doble con queso, reparte cebolla grillada tibia, suma 20 g de spread en la tapa y cierra."
+      ],
+      "bullets": [
+        "Seca el tomate con papel para proteger el pan.",
+        "Sirve al instante para mantener el contraste frío-caliente."
+      ]
+    },
+    {
+      "id": "guiño-peruano-y-ajustes",
+      "heading": "Cómo adaptarla con ingredientes fáciles de hallar en Perú",
+      "level": 2,
+      "paragraphs": [
+        "En Perú usa cebolla blanca arequipeña en lugar de roja para evitar amargor al caramelizar, junto a pan de papa o brioche suave.",
+        "Un toque opcional de 5 g de pasta de ají amarillo en el spread aporta color dorado y picor sutil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo práctico para ejecutar la técnica mustard-fried",
+    "paragraphs": [
+      "La Lodge L10SK3 soporta el paso de fuego bajo para la cebolla al sellado seco de 240 °C con mostaza.",
+      "Un termómetro ThermoPro TP19H valida los discos y el moldeador Cuisinart CSBP-100 facilita porciones uniformes en frío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La mostaza sabe muy fuerte al cocinarla directamente en la plancha?",
+      "answer": "No. El calor de 240 °C evapora gran parte del ácido acético del vinagre y carameliza las especias de la mostaza amarilla, dejando un sabor tostado, salado y ligeramente picante que potencia el gusto de la carne."
+    },
+    {
+      "question": "¿Puedo usar mostaza Dijon en lugar de mostaza amarilla americana?",
+      "answer": "Puedes hacerlo, pero cambia el perfil: la Dijon es más intensa y tiene semillas o vino blanco, mientras que la receta original californiana depende de la suavidad y acidez ligera de la mostaza amarilla clásica."
+    },
+    {
+      "question": "¿Por qué se le echa agua a la cebolla en vez de más aceite?",
+      "answer": "Porque el agua disuelve los azúcares caramelizados adheridos al hierro y los redistribuye por toda la cebolla, logrando una textura melosa y color uniforme sin dejar la mezcla grasienta."
+    },
+    {
+      "question": "¿Cuánto dura el spread casero en el refrigerador?",
+      "answer": "Guardado en frasco hermético entre 2 °C y 4 °C, el spread se conserva en perfecto estado hasta 5 días y su sabor incluso mejora tras las primeras 12 horas de reposo."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

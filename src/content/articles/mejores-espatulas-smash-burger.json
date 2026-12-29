@@ -1,0 +1,302 @@
+{
+  "id": 17,
+  "slug": "mejores-espatulas-smash-burger",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "contentFormat": "transactional",
+  "cluster": "utensilios-y-termometros",
+  "title": "Mejores Espátulas para Smash Burger: Acero Rígido y Filo Biselado",
+  "metaDescription": "Comparamos las espátulas profesionales Mercer, Dexter-Russell y OXO en Amazon que raspan el 100% de la costra Maillard sin doblarse.",
+  "primaryKeyword": "mejores espatulas smash burger",
+  "secondaryKeywords": [
+    "mejores espatulas smash burger amazon",
+    "mejores espatulas smash burger opiniones",
+    "mejores espatulas smash burger calidad precio",
+    "Mercer Hell's Handle M18290"
+  ],
+  "searchIntentSummary": "Comparativa comercial y análisis técnico de mejores espatulas smash burger en Amazon.es y Amazon.com",
+  "amazonBrandsModels": [
+    "Mercer Hell's Handle M18290",
+    "Dexter-Russell S172½",
+    "OXO Good Grips Griddle Turner",
+    "Blackstone Spatula"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1606,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-espatulas-smash-burger.webp",
+  "imageAlt": "Espátula profesional rígida de acero inoxidable biselado raspando la costra dorada de una doble smash burger sobre plancha de hierro",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La mejor espátula para smash burger es la Mercer Culinary Hell's Handle M18290 gracias a su hoja rígida de acero japonés con filo frontal biselado y mango resistente hasta 232 °C. Como rival clásica de diner estadounidense, la Dexter-Russell S172½ iguala esa rigidez extrema; en cambio, modelos flexibles como la OXO sirven para voltear huevos o burgers gruesas, pero dejan parte de la costra pegada.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las mejores espátulas de plancha para smash burgers en Amazon",
+    "headers": [
+      "Modelo",
+      "Hoja",
+      "Rigidez",
+      "Filo frontal",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Mercer Hell's Handle M18290",
+        "12,7 x 10,2 cm",
+        "Muy alta",
+        "Biselado afilado",
+        "Raspar costra Maillard en sartén o plancha"
+      ],
+      [
+        "Dexter-Russell S172½",
+        "12,7 x 10,2 cm",
+        "Muy alta",
+        "Recto biselado fino",
+        "Uso intenso de diner y doble burger"
+      ],
+      [
+        "Blackstone Spatula",
+        "15–20 x 7,6 cm",
+        "Media-alta",
+        "Biselado estándar",
+        "Planchas exteriores grandes"
+      ],
+      [
+        "OXO Good Grips Turner",
+        "14 x 8,5 cm",
+        "Media-flexible",
+        "Fino redondeado",
+        "Uso doméstico mixto suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mercer Culinary Hell's Handle M18290 Turner",
+      "badge": "Ganadora absoluta",
+      "bestFor": "Despegar el 100 % de la costra caramelizada sin doblar la pala",
+      "category": "Espátula profesional de plancha",
+      "materialSpec": "Acero japonés de alto carbono resistente a manchas",
+      "originSpec": "Diseño EE. UU. / Acero japonés",
+      "priceRange": "24 € – 35 € / $20 – $29",
+      "keySpecs": [
+        "Hoja sólida rígida de 12,7 x 10,2 cm (5\" x 4\")",
+        "Filo delantero biselado para deslizarse bajo bordes finos",
+        "Mango Hell's Handle resistente hasta 232 °C (450 °F)"
+      ],
+      "pros": [
+        "Cero flexión al hacer palanca contra hierro fundido o acero al carbono",
+        "Recoge una smash doble entera en una sola pasada sin romperla",
+        "El mango no se derrite si roza el borde caliente de la sartén"
+      ],
+      "cons": [
+        "Raya sartenes antiadherentes de teflón o cerámica",
+        "Longitud compacta pensada más para sartén que para plancha XL"
+      ],
+      "analysis": "En una smash burger auténtica, gran parte del sabor vive en esa costra oscura que se adhiere al metal caliente mediante la reacción de Maillard. Si intentas voltearla con una espátula doméstica flexible o ranurada, la chapa se arquea y deja la mejor parte pegada en la sartén. La Mercer Hell's Handle M18290 resuelve ese fallo con precisión profesional: su hoja cuadrada y sin agujeros transmite toda la fuerza de la muñeca al filo biselado delantero, entrando casi paralela a la superficie en un solo empuje seco. Además, sus 10,2 cm de ancho sostienen sin problema una doble cheeseburger ya montada, y su mango sellado soporta hasta 232 °C sin reblandecerse si apoya brevemente contra el borde ardiente de la sartén.",
+      "queryES": "Mercer Culinary Hell's Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hell's Handle M18290 heavy duty turner"
+    },
+    {
+      "name": "Dexter-Russell S172½ Hamburger Turner",
+      "badge": "Clásica de diner EE. UU.",
+      "bestFor": "Quienes buscan máxima robustez y acero DEXSTEEL estadounidense",
+      "category": "Espátula rígida de plancha",
+      "materialSpec": "Acero DEXSTEEL alto carbono",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "26 € – 38 € / $18 – $28",
+      "keySpecs": [
+        "Hoja rígida de 5\" x 4\" (12,7 x 10,2 cm) sin ranuras",
+        "Acero DEXSTEEL con borde frontal finamente rectificado",
+        "Cuello soldado reforzado para raspado continuo"
+      ],
+      "pros": [
+        "Sensación de tanque indestructible en la mano",
+        "Admite repaso suave con piedra si se mella tras años de uso",
+        "Precio excelente en Amazon.com para compradores en EE. UU."
+      ],
+      "cons": [
+        "En Amazon España suele subir de precio por importación",
+        "El mango estándar tolera menos calor directo que el de Mercer"
+      ],
+      "analysis": "Si viste alguna vez a los plancheros de hamburgueserías clásicas estadounidenses raspar bolas aplastadas con cebolla en un segundo, probablemente llevaban una Dexter-Russell. La S172½ comparte las dimensiones ideales de 5 por 4 pulgadas con la Mercer M18290, sumando una sensación aún más contundente en la unión entre hoja y cuello. Su acero DEXSTEEL de alto carbono ofrece un bisel frontal impecable para cortar el agarre proteico contra planchas de hierro o acero al carbono. Pierde ligeramente frente a la Mercer en resistencia térmica del mango plástico estándar y suele ser más cara en Europa, pero en Amazon.com ronda los veinte dólares y es una compra para toda la vida.",
+      "queryES": "Dexter Russell S172 1/2 espatula hamburguesas",
+      "queryUS": "Dexter-Russell S172 1/2 hamburger turner"
+    },
+    {
+      "name": "Blackstone Professional Griddle Spatula",
+      "badge": "Mejor para planchas XL",
+      "bestFor": "Cocinar en planchas de jardín de 22 a 36 pulgadas",
+      "category": "Espátula larga de barbacoa",
+      "materialSpec": "Acero inoxidable cepillado con mango de polímero",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 32 € / $15 – $25",
+      "keySpecs": [
+        "Hoja larga de acero inoxidable con ángulo cómodo",
+        "Brazo extendido para alejar la mano del calor radiante",
+        "Bisel delantero apto para raspar entre tandas"
+      ],
+      "pros": [
+        "Alcance ideal en planchas grandes de gas sin quemarse el antebrazo",
+        "Capacidad para mover dos hamburguesas seguidas",
+        "Fácil de conseguir en kits junto a rasqueta y prensa"
+      ],
+      "cons": [
+        "Incómoda dentro de sartenes redondas de 26 o 28 cm",
+        "Algo menos rígida en la punta que una Mercer o Dexter"
+      ],
+      "analysis": "La espátula larga de Blackstone está pensada para otra escala de trabajo. Mientras una Mercer compacta brilla dentro de una sartén doméstica de hierro fundido, intentar alcanzar el fondo de una plancha exterior de 22 o 36 pulgadas con una pala corta termina quemándote los nudillos. La hoja larga de Blackstone aleja la mano del foco de vapor, permite levantar dos piezas al mismo tiempo y ayuda a limpiar el exceso de grasa hacia el canal trasero. A cambio, su brazo más largo y chapa algo más fina ceden un poco más que la Dexter-Russell cuando raspas costras muy pegadas, y resulta torpe dentro de sartenes pequeñas con pared alta.",
+      "queryES": "Blackstone espatula plancha acero inoxidable",
+      "queryUS": "Blackstone stainless steel griddle spatula"
+    },
+    {
+      "name": "OXO Good Grips Stainless Steel Griddle Turner",
+      "badge": "Uso doméstico versátil",
+      "bestFor": "Cocinas cotidianas para panqueques, huevos y burgers suaves",
+      "category": "Espátula doméstica de acero",
+      "materialSpec": "Acero inoxidable cepillado con mango de elastómero",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "14 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Hoja sólida estrecha de acero inoxidable",
+        "Mango antideslizante muy cómodo incluso con manos mojadas",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Ergonomía excelente y precio accesible en Amazon",
+        "Ligera y maniobrable en sartenes pequeñas",
+        "Trata con suavidad la pátina de sartenes recién curadas"
+      ],
+      "cons": [
+        "Flexa demasiado en la punta para raspar una smash muy adherida",
+        "Pala más estrecha que recoge peor burgers anchas"
+      ],
+      "analysis": "La OXO Good Grips es una herramienta cotidiana muy cómoda, pero conviene ubicarla con honestidad frente a las espátulas smash profesionales. Su mango acolchado antideslizante y su acero inoxidable apto para lavavajillas la hacen genial para desayunos, panqueques o filetes de pescado. Sin embargo, cuando aplastas carne 80/20 sobre acero al carbono a 240 °C sin apenas aceite, la costra se adhiere con fuerza al metal. Al empujar con la OXO, su lámina cede hacia arriba y tiende a cortar la carne por la mitad dejando trozos dorados pegados a la sartén. Es recomendable como segunda espátula de cocina general, no como arma principal para smash burgers.",
+      "queryES": "OXO Good Grips espatula plancha acero inoxidable",
+      "queryUS": "OXO Good Grips stainless steel griddle turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-espatula-smash-perfecta",
+      "heading": "Anatomía de la espátula smash: rigidez, bisel y cero ranuras",
+      "level": 2,
+      "paragraphs": [
+        "Una espátula para smash burger trabaja casi como un formón sobre la plancha caliente: debe cortar el vínculo proteico entre la costra caramelizada y el metal sin doblarse.",
+        "Para conseguirlo hacen falta tres detalles clave: hoja sólida sin ranuras que debiliten la chapa, filo frontal biselado muy fino y acero suficientemente grueso para no flexar al hacer palanca."
+      ],
+      "bullets": [
+        "Sin agujeros ni ranuras: mantiene firme toda la anchura de ataque.",
+        "Bisel afilado: se cuela bajo bordes de apenas 3 mm de espesor.",
+        "Ancho de 10 cm (4 pulgadas): sostiene la burger completa al voltear."
+      ],
+      "callout": {
+        "label": "Regla rápida",
+        "text": "Si puedes doblar la hoja con dos dedos contra la encimera, es demasiado blanda para hacer smash burgers."
+      }
+    },
+    {
+      "id": "por-que-importa-el-mango-termico",
+      "heading": "Resistencia térmica del mango cerca de la sartén",
+      "level": 2,
+      "paragraphs": [
+        "Al cocinar varias hamburguesas seguidas es habitual apoyar la espátula contra el borde de la sartén o cerca del fuego. Un mango plástico común empieza a deformarse por encima de los 120 °C.",
+        "Modelos profesionales como la Mercer Hell's Handle soportan hasta 232 °C y elevan el cuello en ángulo pronunciado para proteger los nudillos de salpicaduras."
+      ]
+    },
+    {
+      "id": "espatula-corta-vs-espatula-larga",
+      "heading": "Espátula corta (13 cm) frente a espátula larga de barbacoa",
+      "level": 2,
+      "paragraphs": [
+        "Los kits largos de barbacoa parecen más vistosos, pero dentro de una sartén doméstica de 26 o 28 cm una pala larga tropieza con las paredes y resta control a la muñeca.",
+        "Reserva las espátulas largas de Blackstone para planchas abiertas de patio y usa hojas cortas de 12,7 x 10,2 cm en cocina interior."
+      ],
+      "table": {
+        "caption": "Formato de espátula según tu superficie de cocción",
+        "headers": [
+          "Superficie",
+          "Largo de hoja",
+          "Ángulo",
+          "Modelo recomendado"
+        ],
+        "rows": [
+          [
+            "Sartén hierro / acero (26–30 cm)",
+            "10 – 13 cm",
+            "Alto (40–45°)",
+            "Mercer Hell's Handle M18290"
+          ],
+          [
+            "Plancha doméstica gas/inducción",
+            "12 – 14 cm",
+            "Medio-alto",
+            "Dexter-Russell S172½"
+          ],
+          [
+            "Plancha exterior XL",
+            "15 – 20 cm",
+            "Medio (30°)",
+            "Blackstone Spatula XL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-de-raspado-para-voltear",
+      "heading": "Cómo raspar y voltear sin perder la costra Maillard",
+      "level": 2,
+      "paragraphs": [
+        "Nunca levantes una smash burger con suavidad antes de raspar su base. Espera unos 60–75 segundos hasta ver bordes dorados y grasa burbujeando.",
+        "Apoya el bisel delantero en ángulo bajo (~15°), empuja con un golpe seco de muñeca pegado al hierro para despegar toda la pieza y voltea de inmediato antes de poner el queso."
+      ],
+      "bullets": [
+        "Si sientes mucha resistencia, entra primero desde las 12 y luego desde las 6 del reloj.",
+        "No uses estas hojas rígidas sobre recubrimientos antiadherentes porque los levantarán."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-afilado-del-bisel",
+      "heading": "Cuidado del filo biselado tras meses de plancha",
+      "level": 2,
+      "paragraphs": [
+        "Evita usar el borde afilado de tu espátula buena para golpear restos carbonizados en los rincones de la parrilla; para limpiar la plancha usa una rasqueta independiente.",
+        "Si aparece alguna microrebaba tras meses de uso en hierro fundido, unas pasadas suaves sobre lija al agua grano 600 en tabla plana devuelven el deslizamiento original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál espátula elegir en Amazon",
+    "paragraphs": [
+      "Si cocinas en sartén de hierro fundido, acero al carbono o plancha de cocina, la Mercer Culinary Hell's Handle M18290 es la compra más completa por rigidez, anchura y resistencia térmica del mango.",
+      "Elige la Dexter-Russell S172½ si compras en Amazon.com a precio estadounidense, o ve a por la Blackstone Spatula si trabajas sobre una plancha grande de jardín. Deja las opciones flexibles tipo OXO para tareas suaves."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no sirven las espátulas de silicona para smash burgers?",
+      "answer": "Son demasiado gruesas y flexibles en el borde delantero; en lugar de raspar debajo de la costra caramelizada sobre metal a 240 °C, arrancan la carne por arriba."
+    },
+    {
+      "question": "¿Sirve una espátula con ranuras para hacer smash?",
+      "answer": "No es recomendable. Las ranuras restan rigidez al empujar contra la plancha y facilitan que una smash fina de 3 mm se parta al voltear."
+    },
+    {
+      "question": "¿Puedo usar la Mercer M18290 en sartén antiadherente?",
+      "answer": "No. Su filo metálico rígido rayará el teflón o la cerámica al primer uso. Úsala solo en hierro fundido, acero al carbono o acero inoxidable."
+    },
+    {
+      "question": "¿Es mejor una espátula ancha de 10 cm o una estrecha?",
+      "answer": "Ancha de 10 cm (4 pulgadas): recoge todo el diámetro de una smash burger en un solo golpe limpio sin que los bordes crujientes se quiebren."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-digitales-carne",
+    "mejores-campanas-fundir-queso-hamburguesa",
+    "mercer-culinary-hells-handle-espatula-smash",
+    "mejores-prensas-smash-burger"
+  ]
+}

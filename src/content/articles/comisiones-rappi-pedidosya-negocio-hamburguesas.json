@@ -1,0 +1,222 @@
+{
+  "id": 87,
+  "slug": "comisiones-rappi-pedidosya-negocio-hamburguesas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Márgenes en Apps de Delivery (Rappi y PedidosYa) para Hamburgueserías",
+  "metaDescription": "Guía técnica completa sobre rentabilidad hamburguesas rappi pedidosya peru: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "rentabilidad hamburguesas rappi pedidosya peru",
+  "secondaryKeywords": [
+    "rentabilidad hamburguesas rappi pedidosya peru guia",
+    "rentabilidad hamburguesas rappi pedidosya peru peru",
+    "rentabilidad hamburguesas rappi pedidosya peru consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo rentabilidad hamburguesas rappi pedidosya peru con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1253,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La rentabilidad de hamburguesas en Rappi y PedidosYa en Perú exige fijar un precio de carta entre 25 % y 35 % mayor al salón y mantener el food cost debajo del 28 %. Con comisiones efectivas del 24 % al 32 % más IGV sobre la comisión y descuentos de campaña, un combo mal costeado deja menos de S/ 3,00 netos por pedido.",
+  "comparisonTable": {
+    "caption": "Simulación de margen neto por combo doble smash en Perú (Soles)",
+    "headers": [
+      "Concepto financiero",
+      "Canal propio (WhatsApp)",
+      "Rappi (Comisión 28 %)",
+      "PedidosYa (Comisión 26 %)"
+    ],
+    "rows": [
+      [
+        "Precio de venta combo (con IGV)",
+        "S/ 34,00",
+        "S/ 43,00",
+        "S/ 42,00"
+      ],
+      [
+        "Venta neta sin IGV (18 %)",
+        "S/ 28,81",
+        "S/ 36,44",
+        "S/ 35,59"
+      ],
+      [
+        "Food cost insumos + papas (26 % base)",
+        "S/ 8,85",
+        "S/ 8,85",
+        "S/ 8,85"
+      ],
+      [
+        "Packaging térmico anti-humedad",
+        "S/ 1,90",
+        "S/ 2,10",
+        "S/ 2,10"
+      ],
+      [
+        "Comisión app + IGV de comisión + pasarela",
+        "S/ 1,35 (solo Yape/POS)",
+        "S/ 14,20 (inc. IGV com.)",
+        "S/ 12,88 (inc. IGV com.)"
+      ],
+      [
+        "Margen de contribución antes de fijos",
+        "S/ 16,71 (58,0 %)",
+        "S/ 11,29 (31,0 %)",
+        "S/ 11,76 (33,0 %)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica 2000 W",
+      "badge": "Control de food cost",
+      "bestFor": "Hamburgueserías y dark kitchens que buscan bajar el costo por gramo de carne moliendo su propio blend",
+      "priceRange": "140 € – 185 € / $155 – $210",
+      "keySpecs": [
+        "Motor de 700 W nominales y hasta 2000 W de bloqueo",
+        "Rendimiento continuo de 3,5 kg por minuto",
+        "Tres discos de acero inoxidable de 3 mm, 4,8 mm y 8 mm"
+      ],
+      "pros": [
+        "Reduce entre 18 % y 24 % el costo cárnico frente a discos preformados",
+        "Permite ajustar proporción exacta 80/20 con cortes peruanos de mercado mayorista",
+        "Asegura trazabilidad sanitaria y textura suelta ideal para costra Maillard"
+      ],
+      "cons": [
+        "Exige cadena de frío estricta en el cabezal antes de moler",
+        "Pensada para lotes de 10 a 30 kg diarios, no para planta industrial"
+      ],
+      "analysis": "Cuando Rappi o PedidosYa retienen casi un tercio de cada ticket, la mejor palanca para defender tu margen está en la eficiencia de cocina. La picadora Bosch ProPower MFW67440 permite procesar asado de tira, aguja y pecho entero en frío con el disco de 4,8 mm a razón de 3,5 kg por minuto. Comprar cortes enteros recorta entre S/ 4,50 y S/ 7,00 por kilo frente a discos congelados de proveedor, ahorrando casi S/ 1,10 en cada burger doble vendida por app. Con cuarenta combos diarios, se amortiza en menos de un mes.",
+      "queryES": "Bosch ProPower MFW67440 picadora de carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-real-comisiones-peru",
+      "heading": "Cómo se calculan realmente las comisiones de Rappi y PedidosYa en Perú",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al evaluar la rentabilidad en Rappi y PedidosYa es fijarse solo en la tasa base del contrato. Aunque figure un 24 % o 28 %, en Perú el cobro aplica sobre el total pagado incluido el IGV, y además la plataforma factura 18 % de IGV sobre su propia comisión.",
+        "Si sumamos comisión de pasarela, penalidades por demora y cofinanciamiento de cupones, una tasa nominal del 26 % termina restando entre 30,6 % y 32,5 % del ingreso bruto antes de insumos."
+      ],
+      "bullets": [
+        "Tasa base de marketplace: entre 22 % (cadenas con volumen) y 30 % (locales nuevos).",
+        "IGV sobre la comisión: agrega 4,5 a 5,4 puntos porcentuales reales de caja si no compensas crédito fiscal.",
+        "Promociones cofinanciadas: un 2x1 o 30 % de descuento suele absorberlo en un 70 % a 100 % el restaurante."
+      ]
+    },
+    {
+      "id": "ingenieria-menu-y-markup",
+      "heading": "Ingeniería de menú: markup diferenciado y combos de ticket alto",
+      "level": 2,
+      "paragraphs": [
+        "Vender una smash burger suelta de S/ 22,00 en aplicativo destruye la utilidad porque el costo fijo de envases, servilletas y salsas pesa demasiado frente al ticket. Conviene impulsar combos con papas, bebida y adicionales rentables (tocino o doble queso) para superar S/ 42,00 de ticket promedio.",
+        "Aplicar un sobreprecio del 25 % al 32 % en plataformas respecto al salón o WhatsApp propio traslada la comisión sin frenar la conversión."
+      ],
+      "callout": {
+        "label": "Dato operativo clave",
+        "text": "Evita los descuentos porcentuales abiertos en toda la carta; concentra las ofertas de app en combos con bebida o doble proteína cuyo costo marginal apenas suma S/ 3,20 pero sube el ticket en S/ 11,00."
+      }
+    },
+    {
+      "id": "mermas-packaging-y-tiempos",
+      "heading": "Control de mermas, temperatura de entrega y packaging anti-humedad",
+      "level": 2,
+      "paragraphs": [
+        "Un pedido calificado con una estrella por pan aguado cuesta doble: pierdes el insumo y baja tu visibilidad en el algoritmo. Usar papel antigrasa respirable y caja microcorrugada ventilada suma S/ 0,60, pero mantiene el brioche firme durante veinte minutos.",
+        "En cocina, pesar bolas exactas de 80 g, medir 65 °C internos con el termómetro ThermoPro TP19H y sellar en la plancha Lodge LDP3 recorta mermas hasta un 8 %."
+      ],
+      "table": {
+        "headers": [
+          "Fuga de margen oculta",
+          "Impacto mensual (600 pedidos)",
+          "Solución técnica en cocina"
+        ],
+        "rows": [
+          [
+            "Exceso de +12 g de carne por disco",
+            "S/ 420 – S/ 580 perdidos",
+            "Porcionamiento estricto con balanza de precisión"
+          ],
+          [
+            "Sobre-cocción y encogimiento (>74 °C)",
+            "S/ 310 en reclamos y merma",
+            "Control térmico con sonda ThermoPro TP19H"
+          ],
+          [
+            "Error en armado o faltante de salsas",
+            "S/ 260 en reembolsos de app",
+            "Doble verificación por comanda impresa y sello"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "migracion-clientes-canal-propio",
+      "heading": "Cómo convertir pedidos de aplicativos en recompra directa sin comisiones",
+      "level": 2,
+      "paragraphs": [
+        "Usa las apps como vitrina de captación, no como único canal. El objetivo es que el segundo pedido llegue por tu web o WhatsApp propio con motorizado directo.",
+        "Incluir un volante con QR en la bolsa —ofreciendo papas gratis o S/ 5,00 menos en la primera compra directa— cuesta S/ 0,15 y baja la comisión efectiva al 5 %."
+      ],
+      "bullets": [
+        "Mantén el precio de tu canal propio 20 % más económico que en apps para premiar la recompra.",
+        "Usa sellos de seguridad inviolables con el logotipo y el WhatsApp de pedidos directos visible.",
+        "Mide mensualmente qué porcentaje de tus ventas totales proviene de canal propio (meta saludable: >= 35 %)."
+      ]
+    },
+    {
+      "id": "regimen-tributario-y-flujo-caja",
+      "heading": "Flujo de caja, liquidaciones semanales e impacto del IGV",
+      "level": 2,
+      "paragraphs": [
+        "Operar en el Régimen MYPE Tributario permite aprovechar el IGV de las facturas de comisión de apps y tus compras formales como crédito fiscal, mejorando la caja frente al Nuevo RUS.",
+        "Recuerda que Rappi y PedidosYa liquidan semanal o quincenalmente, mientras proveedores de carne y pan cobran contra entrega o a siete días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento de cocina que protege tu margen por pedido",
+    "paragraphs": [
+      "Con comisiones de terceros altas, cada segundo y gramo cuentan. Unir la picadora Bosch ProPower MFW67440 con la plancha reversible Lodge LDP3 agiliza el despacho por debajo de seis minutos con costra pareja.",
+      "Sumar el termómetro ThermoPro TP19H evita carne reseca en horas pico y protege tu calificación dentro de las aplicaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la comisión promedio de Rappi y PedidosYa en Perú para hamburgueserías?",
+      "answer": "En Perú las comisiones estándar oscilan entre 23 % y 30 % del valor total del pedido según exclusividad, volumen mensual y tipo de reparto (delivery propio de la app o flota del local), más el 18 % de IGV aplicado sobre dicha comisión."
+    },
+    {
+      "question": "¿Cuánto debo subir los precios en apps de delivery frente a mi carta presencial?",
+      "answer": "Lo recomendable es aplicar un incremento de entre 25 % y 32 % sobre el precio de salón o canal propio, priorizando combos cerrados para absorber el costo de empaque térmico y la comisión del marketplace sin perder margen."
+    },
+    {
+      "question": "¿Es rentable vender hamburguesas solo por Rappi y PedidosYa desde casa?",
+      "answer": "Puede ser rentable únicamente si controlas el food cost debajo del 28 %, operas con ticket promedio superior a S/ 40,00 mediante combos y utilizas los aplicativos para captar clientes que luego migren a tu canal directo de WhatsApp."
+    },
+    {
+      "question": "¿Qué porcentaje de food cost ideal debe tener una smash burger para delivery?",
+      "answer": "Para sostener utilidad neta tras comisiones, empaques y gastos fijos, el costo de materia prima (carne, pan, queso, vegetales y salsas) no debe superar el 26 % al 28 % del precio neto de venta sin IGV."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

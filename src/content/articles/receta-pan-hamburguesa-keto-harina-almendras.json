@@ -1,0 +1,205 @@
+{
+  "id": 374,
+  "slug": "receta-pan-hamburguesa-keto-harina-almendras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Pan de Hamburguesa Keto de Harina de Almendras (15 min)",
+  "metaDescription": "Prepara receta pan hamburguesa keto con pesos en gramos y técnica paso a paso: Bajo en carbohidratos, firme para sostener salsas y listo al horno o microondas. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta pan hamburguesa keto",
+  "secondaryKeywords": [
+    "como hacer pan hamburguesa keto",
+    "receta pan hamburguesa keto casera",
+    "receta pan hamburguesa keto paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta pan hamburguesa keto: Bajo en carbohidratos, firme para sostener salsas y listo al horno o microondas",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "90 g de harina de almendras extrafina blanqueada",
+      "2 huevos medianos (110 g) a temperatura ambiente",
+      "30 g de mantequilla derretida o aceite de coco neutro",
+      "45 g de queso crema firme (o 50 g mozzarella fundida)",
+      "6 g de polvo de hornear sin aluminio",
+      "5 g de cáscara de psyllium molida",
+      "2 g de sal fina",
+      "4 g de sésamo blanco y negro"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar pan de hamburguesa keto firme en 15 minutos, bate 90 g de harina de almendras blanqueada con 2 huevos, 30 g de mantequilla derretida, 45 g de queso crema, 6 g de polvo de hornear y 5 g de psyllium. Divide en dos moldes de 10 cm, hornea 12 minutos a 190 °C (o 90 segundos en microondas) y sella en hierro fundido.",
+  "comparisonTable": {
+    "caption": "Métodos de cocción y macros aproximados por pan keto (1 unidad)",
+    "headers": [
+      "Método",
+      "Temperatura / Potencia",
+      "Tiempo",
+      "Resultado y macros"
+    ],
+    "rows": [
+      [
+        "Horno o Airfryer",
+        "190 °C",
+        "11 – 13 min",
+        "Corteza dorada; ~2,8 g carbohidratos netos"
+      ],
+      [
+        "Microondas en molde 10 cm",
+        "800 W",
+        "90 segundos",
+        "Miga rápida húmeda; exige sellado en sartén"
+      ],
+      [
+        "Tostado en hierro fundido",
+        "175 °C con 5 g mantequilla",
+        "45 s por cara",
+        "Costra crujiente resistente a salsas"
+      ],
+      [
+        "Versión con mozzarella",
+        "190 °C en horno",
+        "12 – 14 min",
+        "Elasticidad firme para doble smash burger"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado crujiente",
+      "bestFor": "Tostar el pan keto y sellar discos smash en la misma superficie",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido de 26 cm precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie amplia para tostar mitades y sellar carne",
+        "Retención térmica estable entre 170 °C y 240 °C",
+        "Compatible con gas, inducción, vitrocerámica y horno"
+      ],
+      "pros": [
+        "Elimina la humedad y el aroma a huevo del pan en microondas",
+        "Permite hornear o sellar con mantequilla al momento",
+        "Base sólida para prensar discos smash sin deformarse"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, requiere manopla al manipularla",
+        "Debe secarse al fuego bajo tras lavarla"
+      ],
+      "analysis": "El problema habitual del pan keto exprés de harina de almendras es quedar con miga húmeda o recuerdo a tortilla francesa si se sirve directo del microondas sin pasar por plancha. La solución técnica no está en añadir más ingredientes secos que resequen la mezcla, sino en aplicar un tostado firme sobre hierro fundido caliente. La Lodge L10SK3 entrega calor constante a 175 °C sin caídas térmicas, evaporando en 45 segundos la humedad superficial de la cara cortada y caramelizando la mantequilla junto a la almendra tostada. Ese sellado transforma un pan bajo en carbohidratos en una estructura sólida que aguanta queso Cheddar fundido, mayonesa casera de sanguchería y doble disco de carne prensada con la prensa Cuisinart CSBP-100 sin desarmarse en las manos. Al terminar de tostar el pan, simplemente subes el fuego de la hornilla y doras tus burgers en la misma sartén aprovechando su excelente retención calórica y sellado uniforme.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rompe-pan-keto",
+      "heading": "Por qué falla el pan keto tradicional y cómo hacerlo resistente",
+      "level": 2,
+      "paragraphs": [
+        "Sin gluten ni almidones tradicionales, muchas variantes de receta pan hamburguesa keto quedan frágiles o con sabor excesivo a huevo cocido.",
+        "Combinar harina de almendras blanqueada, queso crema o mozzarella fundida y 5 g de psyllium molido genera cohesión real: la fibra retiene líquidos, el queso da mordida y el tostado final impermeabiliza la cara interna."
+      ],
+      "bullets": [
+        "Usa almendra blanqueada extrafina para miga suave y sin grumos.",
+        "Los 5 g de psyllium evitan que el pan se desmorone al morder.",
+        "Huevos a temperatura ambiente para emulsionar la mantequilla sin cortes."
+      ]
+    },
+    {
+      "id": "preparacion-masa-rapida-5-minutos",
+      "heading": "Paso 1: Mezcla emulsionada en 5 minutos sin grumos",
+      "level": 2,
+      "paragraphs": [
+        "Bate los 2 huevos con 45 g de queso crema suave (o 50 g de mozzarella recién fundida) y 30 g de mantequilla derretida tibia hasta obtener crema lisa.",
+        "Integra los 90 g de harina de almendras, polvo de hornear, psyllium y sal. Reposa 3 minutos exactos para que la almendra y la fibra absorban humedad antes de cocinar."
+      ],
+      "callout": {
+        "label": "Versión ultra firme",
+        "text": "Para hamburguesas dobles con mucha salsa, cambia el queso crema por 50 g de mozzarella rallada fundida 20 segundos y 10 g de crema de leche."
+      }
+    },
+    {
+      "id": "coccion-horno-vs-microondas",
+      "heading": "Paso 2: Cocción en horno en 12 minutos o microondas en 90 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Al horno: reparte en dos aros o moldes de 10 cm engrasados, espolvorea sésamo y hornea a 190 °C de 11 a 13 minutos hasta marcar 94 °C internos con el ThermoPro TP19H.",
+        "En microondas: divide en dos recipientes redondos de 10 cm ligeramente aceitados y cocina 90 segundos a 800 W. Desmolda de inmediato sobre rejilla para liberar vapor."
+      ]
+    },
+    {
+      "id": "tostado-en-sarten-y-smash-burger",
+      "heading": "Paso 3: El tostado obligatorio en sartén Lodge L10SK3",
+      "level": 2,
+      "paragraphs": [
+        "Entibia 3 minutos, rebana por la mitad y tuesta las caras interiores en la Lodge L10SK3 a 175 °C con 5 g de mantequilla por 45 segundos presionando suave.",
+        "Luego sube a 230 °C, aplasta discos 80/20 de 80 g con la prensa Cuisinart CSBP-100 y verifica 64 °C internos con el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "El sellado neutraliza el aroma a huevo del microondas.",
+        "Aporta nota tostada de fruto seco cercana al pan tradicional.",
+        "Evita que salsas y jugos reblandezcan la base."
+      ]
+    },
+    {
+      "id": "toppings-keto-peruanos-compatibles",
+      "heading": "Ideas de rellenos peruanos bajos en carbohidratos para tu pan keto",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta pan hamburguesa keto casera soporta rellenos criollos sin azúcares añadidos: prueba una burger Royal keto con huevo a la inglesa, queso Edam y láminas de palta.",
+        "También combina excelente con crema pura de ají amarillo en mayonesa casera, tocino crocante y cebolla blanca dorada en hierro fundido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento recomendado para lograr un pan keto con mordida real",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 resulta decisiva para sellar la cara interna en mantequilla a 175 °C y lograr corteza crocante en menos de un minuto.",
+      "Apóyate en el termómetro ThermoPro TP19H para confirmar 94 °C internos en horno y en la prensa Cuisinart CSBP-100 para discos smash parejos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos carbohidratos netos tiene cada pan keto?",
+      "answer": "Dividida en 2 panes completos, cada unidad aporta entre 2,8 g y 3,2 g de carbohidratos netos frente a los 28 g de un brioche clásico."
+    },
+    {
+      "question": "¿Puedo cambiar la harina de almendras por harina de coco?",
+      "answer": "No en el mismo peso porque el coco absorbe triple líquido. Requeriría solo 30 g de harina de coco, 3 huevos y 45 g de crema."
+    },
+    {
+      "question": "¿Cómo elimino el sabor a huevo en la versión de microondas?",
+      "answer": "No excedas 90 segundos a 800 W, usa harina blanqueada y tuesta siempre 45 segundos en mantequilla sobre sartén caliente."
+    },
+    {
+      "question": "¿Se puede hacer este pan keto sin lácteos?",
+      "answer": "Sí, reemplaza la mantequilla por aceite de coco neutro y el queso crema por 30 g de crema de coco espesa o 15 g de tahini blanco."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

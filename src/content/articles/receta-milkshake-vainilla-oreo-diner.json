@@ -1,0 +1,209 @@
+{
+  "id": 400,
+  "slug": "receta-milkshake-vainilla-oreo-diner",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Milkshake Clásico de Vainilla y Oreo Estilo Fuente de Soda",
+  "metaDescription": "Prepara receta milkshake diner hamburguesas con pesos en gramos y técnica paso a paso: Proporción exacta de helado y leche fría para el maridaje clásico limeño. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta milkshake diner hamburguesas",
+  "secondaryKeywords": [
+    "como hacer milkshake diner hamburguesas",
+    "receta milkshake diner hamburguesas casera",
+    "receta milkshake diner hamburguesas paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta milkshake diner hamburguesas: Proporción exacta de helado y leche fría para el maridaje clásico limeño",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 8,
+    "cookMinutes": 0,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "420 g de helado artesanal de vainilla con alto contenido de crema (mínimo 12 % grasa láctea)",
+      "120 g de leche entera bien fría (a 2 °C – 4 °C, nunca a temperatura ambiente)",
+      "75 g de galletas Oreo clásicas (aprox. 7 unidades enteras con su relleno)",
+      "3 g de extracto puro de vainilla o pasta de vainilla",
+      "1 g de sal fina (pizca exacta para realzar el cacao y el caramelo)",
+      "40 g de crema chantilly fresca montada para coronar (opcional)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta milkshake diner hamburguesas espesa y sin hielo aguado, usa la proporción de 3,5 partes de helado por 1 de leche: licúa 420 g de helado de vainilla denso (-10 °C) con 120 g de leche fría a 3 °C y 1 g de sal durante 18 segundos. Pulsa 60 g de Oreo al final solo 4 segundos en vaso helado.",
+  "comparisonTable": {
+    "caption": "Proporciones exactas y control térmico para milkshake denso estilo diner y fuente de soda",
+    "headers": [
+      "Variable técnica",
+      "Proporción / temperatura",
+      "Tiempo",
+      "Impacto en densidad y textura"
+    ],
+    "rows": [
+      [
+        "Proporción helado / leche",
+        "420 g helado : 120 g leche (3,5:1)",
+        "Base pesada",
+        "Cuerpo aterciopelado que se bebe con sorbete ancho"
+      ],
+      [
+        "Temperatura del helado",
+        "-10 °C a -12 °C (atemp. 5 min)",
+        "5 min fuera del freezer",
+        "Licúa uniforme sin forzar aspas ni exigir leche extra"
+      ],
+      [
+        "Temperatura de leche y vasos",
+        "2 °C – 4 °C / vasos a -18 °C",
+        "15 min en congelador",
+        "Evita derretimiento rápido y mantiene espuma estable"
+      ],
+      [
+        "Licuado base vainilla",
+        "Velocidad media-baja",
+        "15 – 20 s",
+        "Integra aire fino sin licuar demasiado la grasa"
+      ],
+      [
+        "Pulsado final de Oreo",
+        "60 g en trozos + 15 g tope",
+        "3 – 4 pulsos cortos",
+        "Mantiene contraste crocante sin teñir gris uniforme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo Impermeable",
+      "badge": "Frío y calor exactos",
+      "bestFor": "Verificar temperaturas de leche fría, helado atemperado y burgers del maridaje",
+      "category": "Termómetro digital de sonda",
+      "materialSpec": "Sonda fina de acero inoxidable con rango de -50 °C a 300 °C",
+      "originSpec": "Precisión ±0,5 °C",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Rango amplio desde -50 °C hasta 300 °C en una sola sonda",
+        "Lectura digital en 3 segundos con pantalla giratoria",
+        "Cuerpo impermeable lavable bajo el grifo",
+        "Imán trasero para colgar en el refrigerador o campana"
+      ],
+      "pros": [
+        "Mide con precisión si el helado está a -10 °C listos para batir",
+        "Sirve en el mismo servicio para clavar 65 °C en tus smash burgers",
+        "Lectura instantánea con números grandes retroiluminados"
+      ],
+      "cons": [
+        "No sumergir completamente el cuerpo de plástico",
+        "Requiere limpiar la sonda al pasar de dulce a carne"
+      ],
+      "analysis": "Pocos cocineros caseros asocian un termómetro de cocina con un milkshake, pero el rango bajo cero del ThermoPro TP19H marca la diferencia entre un batido de fuente de soda espeso y una leche con sabor a vainilla aguada. Cuando el helado sale del congelador doméstico a -20 °C, las cuchillas de la licuadora giran en vacío y obligan a añadir demasiada leche para despegarlo; al comprobar en tres segundos que el centro del pote atemperó a -10 °C y que la leche reposó en el fondo de la nevera a 3 °C, logras la emulsión densa exacta en 18 segundos sin dilución alguna. Además, en una noche completa de diner en casa, la misma sonda impermeable verifica al instante los 65 °C internos de tus hamburguesas selladas en hierro fundido. Su imán trasero lo mantiene siempre visible y accesible en la puerta del refrigerador, listo tanto para bebidas heladas como para parrilla.",
+      "queryES": "ThermoPro TP19H termometro cocina digital lectura instantanea",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "proporcion-dorada-helado-y-leche",
+      "heading": "La proporción 3,5:1 que distingue un milkshake de diner de un batido aguado",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente en casa es añadir hielo o leche a ojo para mover las cuchillas. El hielo deja microcristales aguados y el exceso de leche arruina la densidad de las fuentes de soda limeñas y diners clásicos.",
+        "La fórmula exacta para dos vasos consiste en 420 g de helado de vainilla denso con 120 g de leche entera fría; evita helados económicos muy aireados porque colapsan al batirse."
+      ],
+      "bullets": [
+        "Elige helado de al menos 450 g por envase de 500 ml.",
+        "Atempera el helado 5 minutos hasta -10 °C antes de licuar.",
+        "Añade 1 g de sal fina para realzar vainilla y cacao."
+      ]
+    },
+    {
+      "id": "enfriado-de-vasos-y-preparacion-galletas",
+      "heading": "Paso 1: Enfriado previo de vasos, jarra y troceado de Oreo",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el helado sube de -18 °C a -10 °C, enfría dos vasos de 350 ml y la jarra de la licuadora 15 minutos en el congelador para evitar que el batido se derrita al contacto.",
+        "Trocea a mano 60 g de Oreo en cuartos gruesos y tritura 15 g en migas para decorar. Comprueba con el ThermoPro TP19H que la leche repose entre 2 °C y 4 °C."
+      ],
+      "callout": {
+        "label": "Sin licuar las galletas desde el inicio",
+        "text": "Si trituras todas las Oreo junto con el helado durante 20 segundos, el batido se vuelve de color gris uniforme y pierde toda textura crocante."
+      }
+    },
+    {
+      "id": "tecnica-de-licuado-en-dos-tiempos",
+      "heading": "Paso 2: Licuado base en dos tiempos para conservar cuerpo y trocitos",
+      "level": 2,
+      "paragraphs": [
+        "Vierte primero los 120 g de leche fría para lubricar las aspas, añade los 420 g de helado, la vainilla y el gramo de sal. Bate a velocidad media-baja entre 15 y 20 segundos hasta lograr textura lisa.",
+        "Agrega los 60 g de Oreo en cuartos y da apenas 3 o 4 pulsos de 1 segundo para repartir trozos oscuros sin pulverizarlos."
+      ]
+    },
+    {
+      "id": "servicio-diner-y-variante-limena",
+      "heading": "Paso 3: Servido en vaso escarchado y guiño de fuente de soda peruana",
+      "level": 2,
+      "paragraphs": [
+        "Sirve en los vasos congelados, corona con 20 g de crema chantilly y las migas reservadas, y acompaña con sorbete ancho de 8 mm.",
+        "Para un perfil de fuente de soda limeña tradicional, sustituye 10 g de leche entera por leche evaporada bien fría."
+      ],
+      "bullets": [
+        "Sirve dentro de los 2 minutos posteriores al licuado.",
+        "Versión adultos: reemplaza 25 g de leche por ron añejo o bourbon frío."
+      ]
+    },
+    {
+      "id": "maridaje-con-smash-burgers-saladas",
+      "heading": "El maridaje exacto con smash burgers y papas fritas crocantes",
+      "level": 2,
+      "paragraphs": [
+        "El contraste entre un milkshake helado y una smash burger doble recién salida del hierro fundido limpia el paladar entre bocados salados de carne sellada en una sartén Lodge L10SK3 con prensa Cuisinart CSBP-100.",
+        "Marida especialmente bien con hamburguesas con tocino caramelizado, cheddar maduro o papas fritas con burger rub."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "El dúo de temperatura perfecta para noche de diner en casa",
+    "paragraphs": [
+      "En una cena completa de diner americano o fuente de soda en casa, prepara los vasos helados antes de encender la hornilla y usa el termómetro ThermoPro TP19H tanto para chequear los -10 °C del helado y los 3 °C de la leche como para asegurar 65 °C en tus hamburguesas.",
+      "Mientras la licuadora termina los pulsos de Oreo en 20 segundos, la sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100 mantienen tus discos smash listos y crujientes para servir todo al unísono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi milkshake casero queda líquido aunque use poca leche?",
+      "answer": "Suele ocurrir por licuar más de 30 segundos, usar leche tibia o elegir un helado comercial con demasiada aireación."
+    },
+    {
+      "question": "¿Se puede hacer este milkshake con leche evaporada peruana?",
+      "answer": "Sí. Sustituir 20 g a 30 g de la leche entera por leche evaporada fría aporta un perfil clásico de fuente de soda limeña."
+    },
+    {
+      "question": "¿Sirve una licuadora común en lugar de batidora vertical?",
+      "answer": "Sí, funciona igual de bien si atemperas el helado a -10 °C y bates máximo 20 segundos a velocidad media-baja."
+    },
+    {
+      "question": "¿Cuándo se agregan las galletas Oreo para mantenerlas crocantes?",
+      "answer": "Siempre al final con 3 o 4 pulsos cortos de un segundo sobre la base ya cremosa, y se sirve de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

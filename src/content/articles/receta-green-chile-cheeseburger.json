@@ -1,0 +1,211 @@
+{
+  "id": 292,
+  "slug": "receta-green-chile-cheeseburger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Green Chile Cheeseburger con Chiles Verdes Asados",
+  "metaDescription": "Prepara receta green chile cheeseburger con pesos en gramos y técnica paso a paso: Chiles asados y pelados al fuego sobre doble cheddar y carne jugosa. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta green chile cheeseburger",
+  "secondaryKeywords": [
+    "como hacer green chile cheeseburger",
+    "receta green chile cheeseburger casera",
+    "receta green chile cheeseburger paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta green chile cheeseburger: Chiles asados y pelados al fuego sobre doble cheddar y carne jugosa",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "170 g (2 discos de 85 g) por hamburguesa",
+    "ingredients": [
+      "340 g de carne molida de res 80/20 fría (pecho y asado de tira o aguja)",
+      "180 g de chiles verdes frescos Hatch, Anaheim o ají verde dulce (3 a 4 piezas)",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "80 g de queso Cheddar maduro o Pepper Jack en 4 láminas (40 g por burger)",
+      "30 g de mantequilla sin sal para tostar el pan",
+      "45 g de mayonesa con 10 g de cebolla blanca picada y 5 ml de jugo de limón",
+      "5 g de aceite neutro para pincelar los chiles",
+      "4 g de sal fina marina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1190,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una green chile cheeseburger auténtica asa 180 g de chiles verdes tipo Hatch o Anaheim a fuego alto hasta ampollar la piel, súdalos 10 minutos tapados, pélalos en seco y pícalos. Sella dos discos de 85 g de carne 80/20 en sartén de hierro a 230 °C, funde doble cheddar encima y corona con el chile tibio y pan brioche tostado.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos de la Green Chile Cheeseburger",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura objetivo",
+      "Tiempo y punto culinario"
+    ],
+    "rows": [
+      [
+        "Chiles verdes (Hatch / Anaheim)",
+        "90 g crudos (~55 g pelados)",
+        "260 °C – 290 °C llama o hierro seco",
+        "6 a 8 min rotando + 10 min reposo tapado"
+      ],
+      [
+        "Carne de res 80/20",
+        "170 g (2 bolas de 85 g)",
+        "225 °C – 240 °C en hierro fundido",
+        "90 s por cara + 30 s con queso (63 °C – 66 °C internos)"
+      ],
+      [
+        "Doble queso Cheddar / Jack",
+        "40 g (2 láminas)",
+        "Calor residual con tapa metálica",
+        "30 s sobre la carne recién volteada"
+      ],
+      [
+        "Pan brioche o papa",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 – 60 s hasta sellar la miga dorada"
+      ],
+      [
+        "Salsa mayo-limón y cebolla",
+        "25 g",
+        "En frío (4 °C – 8 °C)",
+        "Untar en base y corona para equilibrar humo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado y tatemado",
+      "bestFor": "Ampollar chiles verdes en seco y sellar dos discos de 85 g con costra Maillard",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso precurado con aceite vegetal",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie de 26 cm para asar 3 chiles o sellar dos discos juntos",
+        "Paredes de 4,8 cm que retienen calor radiante",
+        "Apta para gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "Soporta 280 °C en seco para tatemar chiles sin dañar recubrimientos",
+        "Estabilidad térmica al apoyar carne fría",
+        "Permite raspar costra crujiente con espátula metálica"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige manopla térmica",
+        "Requiere secado inmediato tras lavar"
+      ],
+      "analysis": "La Green Chile Cheeseburger depende de dos choques térmicos intensos: primero ampollar la piel de los chiles verdes en segundos sin recocer la pulpa, y luego sellar discos de carne 80/20 hasta lograr costra tostada. Una sartén antiadherente se degrada sobre 230 °C en seco. La Lodge L10SK3 resuelve ambas fases: su masa térmica de 2,4 kg carboniza la piel del chile por contacto directo y mantiene 230 °C estables al prensar la carne fría.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-y-perfil-sabor",
+      "heading": "Qué define a la auténtica Green Chile Cheeseburger de Nuevo México",
+      "level": 2,
+      "paragraphs": [
+        "Clásico del suroeste estadounidense —especialmente de Nuevo México—, la Green Chile Cheeseburger sustituye el exceso de salsas dulces por el aroma ahumado y ligeramente picante del chile verde asado al fuego.",
+        "Si cocinas desde Perú o España sin chile Hatch de temporada, usa chile Anaheim, pimiento verde italiano con medio jalapeño o ají verde dulce con una pizca de ají limo verde desvenado."
+      ],
+      "bullets": [
+        "Proporción justa: 50–60 g de chile limpio por hamburguesa doble.",
+        "Doble queso Cheddar maduro o Monterey Jack para abrazar el chile.",
+        "Pan suave de papa o brioche tostado para contener los jugos."
+      ]
+    },
+    {
+      "id": "tatemado-pelado-chiles",
+      "heading": "Paso 1: Cómo asar, sudar y pelar los chiles verdes sin lavarlos bajo el caño",
+      "level": 2,
+      "paragraphs": [
+        "Pincela los 180 g de chiles con 5 g de aceite neutro y ásalos sobre la Lodge L10SK3 seca a fuego alto o directo en hornilla, rotando cada 90 segundos hasta ampollar toda la piel.",
+        "Guárdalos 10 minutos en recipiente tapado para que el vapor suelte la piel quemada. Pélalos con papel absorbente y retira semillas sin enjuagar bajo el grifo para no lavar los aceites esenciales."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Picar los chiles asados en tiras de 1 cm y sazonarlos con 1 g de sal antes de montar evita bocados sosos y evita que resbalen enteros."
+      }
+    },
+    {
+      "id": "blend-y-prensado-carne",
+      "heading": "Paso 2: Preparación del blend 80/20 y técnica de doble disco",
+      "level": 2,
+      "paragraphs": [
+        "Divide los 340 g de carne molida 80/20 fría en cuatro bolas sueltas de 85 g y mantenlas refrigeradas a 2 °C–4 °C hasta tocar la sartén caliente.",
+        "Mezcla la mayonesa con la cebolla blanca picada y el limón. Tuesta los panes brioche en la Lodge L10SK3 con mantequilla a 170 °C por 50 segundos."
+      ],
+      "bullets": [
+        "Sala la carne solo por arriba justo al apoyarla en el hierro.",
+        "Interpone papel manteca entre la carne y la prensa Cuisinart CSBP-100."
+      ]
+    },
+    {
+      "id": "sellado-queso-y-termometro",
+      "heading": "Paso 3: Sellado a 230 °C, doble cheddar y control de punto interno",
+      "level": 2,
+      "paragraphs": [
+        "Sube la Lodge L10SK3 a 225 °C–240 °C, apoya dos bolas de 85 g y prénsalas 10 segundos con la Cuisinart CSBP-100 hasta dejar discos de 5 mm.",
+        "Sella 90 segundos hasta ver bordes marrones crujientes, voltea con espátula rígida, cubre con cheddar y tapa 30 segundos. Retira cuando el ThermoPro TP19H marque 63 °C–66 °C internos."
+      ]
+    },
+    {
+      "id": "montaje-y-maridaje",
+      "heading": "Paso 4: Ensamblaje estratégico para retener el calor y el jugo",
+      "level": 2,
+      "paragraphs": [
+        "Unta mayonesa en la base tostada para impermeabilizar la miga. Coloca el primer disco con queso, reparte la mitad de los chiles tibios encima, apoya el segundo disco y corona con el chile restante.",
+        "Añade un toque de salsa en la corona y reposa 60 segundos antes de servir con papas fritas rústicas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para dominar el tatemado y el smash en casa",
+    "paragraphs": [
+      "Combinar la sartén Lodge L10SK3 con la prensa Cuisinart CSBP-100 permite asar chiles a alta temperatura y sellar discos uniformes en el mismo fuego.",
+      "Para no pasarte de cocción en discos finos, el termómetro ThermoPro TP19H lee la temperatura interna en 3 segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué chile puedo reemplazar el chile Hatch en Perú o España?",
+      "answer": "En España funcionan los chiles Anaheim o pimientos verdes italianos con medio jalapeño sin venas; en Perú usa ají verde suave sin venas o pimiento verde asado con una pizca de ají limo verde."
+    },
+    {
+      "question": "¿Por qué no se deben lavar los chiles asados bajo el grifo?",
+      "answer": "El agua arrastra los compuestos ahumados del tatemado y deja el chile aguado. Basta sudarlos 10 minutos tapados y retirar la piel con papel o los dedos."
+    },
+    {
+      "question": "¿Qué queso derrite mejor sobre los chiles verdes calientes?",
+      "answer": "El Cheddar joven, Monterey Jack y Pepper Jack funden entre 55 °C y 65 °C con textura cremosa sin soltar exceso de grasa."
+    },
+    {
+      "question": "¿A qué temperatura interna debo retirar las hamburguesas de 85 g?",
+      "answer": "Retira entre 63 °C y 66 °C medidos con termómetro digital para conservar jugosidad y borde crujiente."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

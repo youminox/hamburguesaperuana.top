@@ -1,0 +1,164 @@
+{
+  "id": 49,
+  "slug": "receta-hamburguesa-amazonica-cecina-cocona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Amazónica con Cecina, Chorizo y Ají de Cocona",
+  "metaDescription": "Prepara receta hamburguesa amazonica cecina cocona con pesos en gramos y técnica paso a paso: Cecina ahumada picada en el blend, plátano maduro y salsa fresca de cocona. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa amazonica cecina cocona",
+  "secondaryKeywords": [
+    "como hacer hamburguesa amazonica cecina cocona",
+    "receta hamburguesa amazonica cecina cocona casera",
+    "receta hamburguesa amazonica cecina cocona paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa amazonica cecina cocona: Cecina ahumada picada en el blend, plátano maduro y salsa fresca de cocona",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1175,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "150 g (blend triple)",
+    "ingredients": [
+      "400 g de aguja o asado de tira de res molida (80/20)",
+      "100 g de cecina de cerdo ahumada amazónica picada a cuchillo",
+      "100 g de chorizo regional amazónico sin tripa",
+      "180 g de pulpa de cocona fresca",
+      "12 g de ají charapita fresco (o 25 g de ají amarillo)",
+      "220 g de plátano bellaco maduro en láminas",
+      "120 g de queso fresco amazónico o edam en 4 lonjas",
+      "20 g de cebolla roja en brunoise",
+      "10 g de sacha culantro o cilantro picado",
+      "15 ml de jugo de limón sutil",
+      "20 g de mantequilla sin sal",
+      "4 panes brioche de 75 g cada uno",
+      "4 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "directAnswer": "Para preparar una receta hamburguesa amazonica cecina cocona jugosa y equilibrada, combina 400 g de aguja de res con 100 g de cecina ahumada picada fina y 100 g de chorizo amazónico en discos de 150 g. Sella en hierro fundido a 220 °C hasta alcanzar 71 °C internos, corona con queso fundido, plátano maduro dorado y salsa fresca de cocona con ají charapita.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos del blend amazónico y guarniciones",
+    "headers": ["Componente", "Peso (4 raciones)", "Temperatura objetivo", "Función gastronómica"],
+    "rows": [
+      ["Blend res + cecina + chorizo", "600 g (4 × 150 g)", "71 °C centro térmico", "Jugosidad ahumada y mordida firme"],
+      ["Sartén hierro fundido", "Precalentado 6 min", "215 – 225 °C superficie", "Sellado parejo sin quemar el ahumado"],
+      ["Plátano bellaco maduro", "220 g en láminas", "175 °C aceite", "Dulzor caramelizado frente al picante"],
+      ["Ají de cocona fresca", "230 g salsa total", "10 – 14 °C (fría)", "Acidez cítrica y frescor tropical"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Calor uniforme",
+      "bestFor": "Sellado controlado de blends con embutido ahumado",
+      "priceRange": "€28 – €38 / $20 – $30",
+      "keySpecs": [
+        "Diámetro útil de 26 cm (10.25 pulgadas)",
+        "Hierro fundido precurado en fábrica con aceite vegetal",
+        "Peso de 2.4 kg para alta estabilidad térmica"
+      ],
+      "pros": [
+        "Mantiene la temperatura estable al apoyar discos fríos",
+        "Sirve para dorar el plátano maduro y tostar el brioche",
+        "Evita puntos calientes donde se queme la cecina"
+      ],
+      "cons": [
+        "Requiere secado inmediato tras el lavado",
+        "El mango se calienta y necesita protector térmico"
+      ],
+      "analysis": "Al trabajar una mezcla que incorpora cecina curada y chorizo regional, el mayor riesgo técnico es arrebatar la superficie por calor irregular o quemar las especias antes de cocinar el centro. La sartén Lodge L10SK3 evita este problema gracias a su masa térmica de 2.4 kg, que almacena y reparte energía de forma homogénea en toda su base de 26 cm. Cuando apoyas discos de 150 g refrigerados a 4 °C, la caída térmica es mínima y consigues una reacción de Maillard uniforme a 220 °C sin carbonizar el achiote del chorizo ni resecar los cubos de cecina. Su pared de 5 cm contiene las salpicaduras de grasa y permite cubrir con campana para fundir el queso en 45 segundos. Al terminar la carne, la grasa ahumada residual del fondo aromatiza el tostado del pan brioche en menos de un minuto, unificando los sabores amazónicos en una pieza de hierro casi indestructible.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet 10.25 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Proporción exacta del blend con cecina y chorizo amazónico",
+      "paragraphs": [
+        "El equilibrio de esta hamburguesa nace de la fórmula 66/17/17: 400 g de aguja de res con 20% de grasa, 100 g de cecina de cerdo ahumada y 100 g de chorizo regional fresco sin tripa. Así logras estructura bovina firme, nota de leña y grasa especiada con achiote.",
+        "Nunca pases la cecina por la picadora junto con la res porque pierde textura. Pícala a cuchillo en cubos de 3 a 4 mm e intégrala suavemente con el chorizo desmenuzado y la carne fría sin amasar."
+      ],
+      "bullets": [
+        "Mantén las tres proteínas entre 2 °C y 4 °C al armar los 4 discos de 150 g",
+        "Forma patties de 11 cm de diámetro con ligera hendidura central",
+        "Refrigera 20 minutos antes de sellar para consolidar la grasa"
+      ],
+      "callout": {
+        "label": "Regla de salado",
+        "text": "Como la cecina y el chorizo aportan sal del curado, sazona solo por fuera justo antes de la plancha (1 g por cara)."
+      }
+    },
+    {
+      "heading": "Preparación del ají de cocona fresco sin astringencia",
+      "paragraphs": [
+        "La cocona corta la untuosidad del cerdo con una acidez cítrica limpia. Pela 180 g de cocona madura amarilla, retira parte de las semillas centrales y licúa con golpes cortos junto a 12 g de ají charapita limpio, 15 ml de limón sutil y 3 g de sal.",
+        "Pasa por colador grueso si prefieres una crema lisa y mezcla al final a mano 20 g de cebolla roja en brunoise y 10 g de sacha culantro picado para conservar frescura crujiente."
+      ]
+    },
+    {
+      "heading": "Sellado en hierro fundido, temperatura segura y plátano maduro",
+      "paragraphs": [
+        "Calienta la Lodge L10SK3 durante 6 minutos hasta 215–225 °C. Mientras tanto, fríe 220 g de plátano bellaco maduro en láminas diagonales a 175 °C por 90 segundos por lado hasta caramelizar sus bordes.",
+        "Sella los discos sazonados presionando apenas 3 segundos con la prensa Cuisinart CSBP-100 para asegurar contacto sin aplastar. Cocina 3 minutos por lado, verifica 70 °C internos con el termómetro ThermoPro TP19H, funde el queso bajo tapa 45 segundos y deja reposar 2 minutos para llegar a 71 °C seguros."
+      ]
+    },
+    {
+      "heading": "Tostado del brioche y montaje en capas funcionales",
+      "paragraphs": [
+        "Unta las caras internas de los 4 panes brioche con 20 g de mantequilla y tuéstalos 45 segundos sobre la sartén caliente para crear una barrera impermeable frente a la salsa.",
+        "Arma en orden: base tostada, una cucharada de ají de cocona, el disco de 150 g cubierto de queso fundido, tres láminas superpuestas de plátano maduro dulce, otra porción de ají de cocona y corona superior."
+      ]
+    },
+    {
+      "heading": "Errores comunes al cocinar cecina y chorizo en burger",
+      "paragraphs": [
+        "Cocinar por encima de 255 °C quema las especias del chorizo y vuelve dura la cecina antes de que el centro supere los 70 °C. Mantén el fuego medio-alto constante en lugar de llevar la plancha al máximo.",
+        "Otro fallo frecuente es usar plátano poco maduro: necesita cáscara pecosa y pulpa blanda para aportar dulzor caramelizado frente a la acidez de la cocona."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento recomendado para esta receta amazónica",
+    "paragraphs": [
+      "Una sartén pesada de hierro fundido como la Lodge L10SK3 entrega calor constante sin arrebatar el ahumado de la cecina, algo difícil de lograr en sartenes finas de aluminio.",
+      "Completa el proceso con el termómetro digital ThermoPro TP19H para confirmar los 71 °C seguros del cerdo sin resecar la res, y usa una prensa plana Cuisinart CSBP-100 para nivelar suavemente los discos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede preparar en formato smash burger aplastada a 3 mm?",
+      "answer": "No conviene aplastarla tanto: los cubos de cecina y el chorizo rompen la cohesión de un disco ultra fino al rasparlo. Un patty de 150 g y 1.6 cm conserva mejor la jugosidad."
+    },
+    {
+      "question": "¿Cómo sustituyo el chorizo amazónico fuera de Perú?",
+      "answer": "Usa 100 g de chorizo fresco de cerdo mezclado con 2 g de achiote o pimentón dulce, 1 g de comino y 1 g de ajo en polvo, evitando embutidos muy curados."
+    },
+    {
+      "question": "¿Cuánto tiempo se conserva el ají de cocona en la nevera?",
+      "answer": "En frasco hermético a 4 °C dura hasta 3 días, añadiendo la cebolla y el sacha culantro el mismo día para mantenerlos crocantes."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 385,
+  "slug": "receta-chimichurri-parrillero-hamburguesas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Chimichurri Parrillero Reposado para Hamburguesas a la Brasa",
+  "metaDescription": "Prepara receta chimichurri parrillero con pesos en gramos y técnica paso a paso: Perejil fresco, orégano, ají molido, ajo y vinagre de vino tinto. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta chimichurri parrillero",
+  "secondaryKeywords": [
+    "como hacer chimichurri parrillero",
+    "receta chimichurri parrillero casera",
+    "receta chimichurri parrillero paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta chimichurri parrillero: Perejil fresco, orégano, ají molido, ajo y vinagre de vino tinto",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "servings": 10,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "60 g de hojas de perejil fresco liso lavadas, secas y picadas a cuchillo",
+      "12 g de orégano seco de hoja entera (ideal andino)",
+      "12 g de ajo fresco picado muy fino sin germen central",
+      "8 g de ají molido en hojuelas o rocoto deshidratado triturado",
+      "45 g de vinagre de vino tinto",
+      "140 g de mezcla 50 % aceite de oliva suave y 50 % aceite de girasol",
+      "30 g de agua tibia (45 °C – 55 °C) para salmuera",
+      "7 g de sal de maras o gruesa y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de chimichurri parrillero reposado, hidrata 12 g de orégano seco, 8 g de ají molido y 7 g de sal en 30 g de agua tibia (50 °C) durante 10 minutos. Luego mezcla a cuchillo con 60 g de perejil fresco picado, 12 g de ajo, 45 g de vinagre de vino tinto y 140 g de aceite, reposando 24 horas en frasco de vidrio.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas según método de corte y tiempo de reposo",
+    "headers": [
+      "Variable",
+      "Picado a cuchillo + 24 h reposo",
+      "Licuado o sin reposo"
+    ],
+    "rows": [
+      [
+        "Textura y color",
+        "Hojas verdes nítidas suspendidas en aceite limpio",
+        "Pasta opaca con aire atrapado"
+      ],
+      [
+        "Orégano seco",
+        "Hidratado en salmuera tibia y suave en boca",
+        "Duro y seco sobre la carne"
+      ],
+      [
+        "Ajo y vinagre",
+        "Aroma redondo sin mordida cruda agresiva",
+        "Acidez punzante que tapa la brasa"
+      ],
+      [
+        "Comportamiento en burger",
+        "Se adhiere al queso sin escurrir al pan",
+        "Escurre rápido y humedece la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Braseado y sellado",
+      "bestFor": "Tostar en seco el orégano andino y sellar burgers a la brasa o en cocina",
+      "priceRange": "€35 – €48 / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido de 26 cm con 5 mm de espesor",
+        "Apta para brasas directas, parrilla y gas o inducción",
+        "Alta retención térmica para costra Maillard"
+      ],
+      "pros": [
+        "Despierta aceites del orégano en 30 segundos en seco",
+        "Replica el sellado de parrilla en cocina interior a 230 °C",
+        "Resiste carbón y leña sin deformarse"
+      ],
+      "cons": [
+        "No usar para guardar salsas ácidas con vinagre",
+        "Pesa 2,4 kg"
+      ],
+      "analysis": "El chimichurri parrillero exige una carne sellada con vigor para crear contraste entre grasa tostada y hierbas ácidas. Si preparas hamburguesas en casa sin parrilla de carbón, la sartén Lodge L10SK3 alcanza los 230 °C necesarios para dorar carne 80/20 o entraña molida con costra firme, y sirve además para tostar en seco el orégano durante treinta segundos antes de hidratarlo en la salmuera tibia de 50 °C.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "secreto-salmuera-tibia-reposo",
+      "heading": "Por qué la salmuera tibia y el reposo definen el chimichurri",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en una receta chimichurri parrillero es juntar hierbas, aceite frío y vinagre minutos antes de comer. El orégano seco necesita humedad previa para liberar sus aceites; sin hidratación flota duro en el bocado.",
+        "La técnica tradicional prepara primero una salmuera tibia con 30 g de agua entre 45 °C y 55 °C y 7 g de sal. Al sumergir ahí el orégano y el ají molido durante 10 minutos, ambos despiertan antes de recibir el aceite."
+      ],
+      "bullets": [
+        "No uses agua hirviendo porque cocina el perejil y amarga el ajo.",
+        "El vinagre de vino tinto macera el ajo suavizando su picor crudo durante el reposo.",
+        "La mezcla 50/50 de oliva y girasol evita que el aderezo se solidifique en frío."
+      ]
+    },
+    {
+      "id": "como-hacer-chimichurri-parrillero-paso-a-paso",
+      "heading": "Cómo hacer chimichurri parrillero casero paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para aprender cómo hacer chimichurri parrillero auténtico, deja la licuadora guardada y trabaja con cuchillo afilado. Seca por completo las hojas de perejil tras lavarlas para alargar su conservación.",
+        "Pica los 60 g de hojas limpias en cortes firmes sin machacarlas y reduce los 12 g de ajo a brunoise fina retirando el brote central."
+      ],
+      "bullets": [
+        "Paso 1: Disuelve 7 g de sal en 30 g de agua a 50 °C (comprueba con el ThermoPro TP19H) e hidrata orégano y ají 10 minutos.",
+        "Paso 2: Cuando entibie a temperatura ambiente, agrega los 45 g de vinagre de vino tinto.",
+        "Paso 3: Pasa a un frasco de vidrio, suma perejil, ajo y pimienta negra.",
+        "Paso 4: Cubre con los 140 g de aceite, mezcla y deja reposar tapado 24 horas."
+      ],
+      "callout": {
+        "label": "Corte limpio",
+        "text": "Licuar perejil con aceite rompe la clorofila y crea una salsa opaca parecida al pesto, nunca un chimichurri suelto."
+      }
+    },
+    {
+      "id": "como-usarlo-en-hamburguesas-sin-mojar-pan",
+      "heading": "Cómo poner chimichurri en hamburguesas sin mojar el pan",
+      "level": 2,
+      "paragraphs": [
+        "El aceite puede ablandar el pan brioche en segundos. Para armar tu burger, funde queso provolone o Edam sobre la carne sellada en la Lodge L10SK3 (o aplastada con Cuisinart CSBP-100) y coloca 20 g de chimichurri escurrido sobre el queso caliente.",
+        "Saca la carne a 64 °C internos medidos con el ThermoPro TP19H y unta una capa fina de mayonesa en la base del pan como barrera impermeable."
+      ]
+    },
+    {
+      "id": "adaptaciones-peruanas-con-aji",
+      "heading": "Variantes peruanas con huacatay y rocoto molido",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta chimichurri parrillero casera acepta matices peruanos extraordinarios: reemplaza 10 g de perejil por huacatay picado fino o usa rocoto seco triturado en lugar de ají molido común.",
+        "Funciona de maravilla junto a chorizo parrillero abierto en mariposa o papas nativas doradas."
+      ]
+    },
+    {
+      "id": "conservacion-y-rendimiento",
+      "heading": "Conservación, rendimiento y servicio a temperatura ideal",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta chimichurri parrillero paso a paso rinde cerca de 300 g (10 raciones de 30 g). Gracias al vinagre, la sal y la capa protectora de aceite, dura hasta 3 semanas en frasco cerrado entre 2 °C y 4 °C.",
+        "Retíralo del refrigerador 20 minutos antes de servir para que los aromas herbales se expresen por completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para hamburguesas a la brasa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 concentra calor intenso en parrilla o estufa para crear costra donde el adobo se adhiere, y la prensa Cuisinart CSBP-100 uniforma discos finos en segundos.",
+      "Completa con el termómetro ThermoPro TP19H para verificar los 50 °C de la salmuera y el punto jugoso de 64 °C en la carne."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué conviene mezclar aceite de oliva y girasol?",
+      "answer": "El aceite de oliva puro se solidifica por debajo de 8 °C en la refrigeradora y su sabor intenso puede tapar al orégano. La mezcla 50/50 mantiene fluidez y equilibrio."
+    },
+    {
+      "question": "¿Se puede usar el chimichurri sin esperar 24 horas?",
+      "answer": "Sí, tras un mínimo de 2 horas de reposo, aunque con 24 horas el vinagre suaviza el ajo crudo y el resultado mejora notablemente."
+    },
+    {
+      "question": "¿Cómo corrijo un chimichurri demasiado ácido o picante?",
+      "answer": "Añade 20 g más de aceite neutro, 10 g de perejil fresco picado y apenas 2 g de miel o azúcar para redondear."
+    },
+    {
+      "question": "¿Debo mezclar el chimichurri dentro de la carne molida cruda?",
+      "answer": "No: el vinagre desnaturaliza las proteínas antes de tiempo y vuelve densa la hamburguesa. Aplícalo siempre sobre la carne ya cocida."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": 39,
+  "slug": "ruta-21-burger-arequipa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Ruta 21 Arequipa: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Ruta 21 Arequipa en Yanahuara, Arequipa: prueba su Monster Triple y Bacon BBQ, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "ruta 21 arequipa carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas yanahuara, arequipa",
+    "ruta 21 arequipa mejores hamburguesas",
+    "como llegar ruta 21 arequipa"
+  ],
+  "searchIntentSummary": "Guía verificada de Ruta 21 Arequipa (Yanahuara, Arequipa): carta, precios en soles, dirección Google Maps y cómo replicar su Monster Triple y Bacon BBQ en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Ruta 21 — Arequipa",
+    "city": "Arequipa",
+    "district": "Cayma / Yanahuara",
+    "address": "Av. Ejército 710, Yanahuara, Arequipa",
+    "lat": -16.3912,
+    "lng": -71.5452,
+    "priceRange": "S/ 24 – S/ 35",
+    "signatureBurger": "Monster Triple & Bacon BBQ",
+    "styleTag": "Artesanal Arequipa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ruta 21 Burger Bar en Arequipa destaca por sus hamburguesas artesanales contundentes en el eje de Yanahuara y Cayma, con precios entre S/ 24.00 y S/ 35.00. Sus dos opciones más pedidas son la Monster Triple (S/ 35.00), armada con tres carnes, triple queso, tocino y huevo frito, y la Bacon BBQ (S/ 28.00), equilibrada con cebolla caramelizada, tocino crujiente y salsa BBQ casera.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Ruta 21 Arequipa",
+    "headers": [
+      "Hamburguesa",
+      "Ingredientes principales",
+      "Perfil de sabor",
+      "Precio referencial"
+    ],
+    "rows": [
+      [
+        "Monster Triple",
+        "Tres discos de carne, triple cheddar, tocino, huevo frito, lechuga, tomate y salsa de la casa",
+        "Contundente y proteica",
+        "S/ 35.00"
+      ],
+      [
+        "Bacon BBQ",
+        "Carne a la parrilla, tocino crocante, queso cheddar, cebolla caramelizada y salsa BBQ casera",
+        "Ahumado y dulce",
+        "S/ 28.00"
+      ],
+      [
+        "Hawaiian Burger",
+        "Carne de res, piña asada a la parrilla, jamón, queso suizo y salsa tropical",
+        "Agridulce tropical",
+        "S/ 28.00"
+      ],
+      [
+        "Mexicana",
+        "Carne especiada, jalapeños, queso pepper jack, guacamole, pico de gallo y crema agria",
+        "Picante y fresca",
+        "S/ 27.00"
+      ],
+      [
+        "Smash Burger Original",
+        "Carne prensada a la plancha con costra crujiente, queso, cebolla caramelizada y salsa smash",
+        "Crujiente y directa",
+        "S/ 26.00"
+      ],
+      [
+        "Chicken Buffalo / Crispy",
+        "Pollo crocante con salsa búfalo o aderezo ranch",
+        "Crujiente especiado",
+        "S/ 26.00 – S/ 27.00"
+      ],
+      [
+        "Hamburguesa Clásica",
+        "Carne jugosa, lechuga, tomate, cebolla y salsa especial",
+        "Equilibrio tradicional",
+        "S/ 25.00"
+      ],
+      [
+        "Vegetariana",
+        "Medallón de quinua y vegetales, queso vegano y palta",
+        "Ligera y vegetal",
+        "S/ 24.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido para Smash Burger",
+      "badge": "Control de grosor",
+      "bestFor": "Prensar discos finos estilo Smash Burger Original o sellar tocino plano",
+      "category": "Prensa de hierro fundido",
+      "materialSpec": "Hierro fundido pesado de 16 cm con base lisa",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "22 € – 32 € / $20 – $28",
+      "keySpecs": [
+        "Diámetro de 16,5 cm apto para sartenes y planchas",
+        "Peso de 1,3 kg que evita que la carne se encoja",
+        "Base lisa para costra uniforme sin marcas",
+        "Mango ergonómico alejado de salpicaduras"
+      ],
+      "pros": [
+        "Aplana la carne en segundos con reacción de Maillard pareja",
+        "Mantiene el tocino plano y extra crocante",
+        "Retiene calor al precalentarse en plancha"
+      ],
+      "cons": [
+        "Necesita papel manteca para no adherirse",
+        "Requiere secado inmediato tras lavarla"
+      ],
+      "analysis": "Cuando intentas replicar la Smash Burger Original o preparar los tres discos finos de una Monster Triple en casa, aplastar la carne con una espátula doméstica termina en discos torcidos y jugos escapando sin control. La Cuisinart CSBP-100 aporta la masa necesaria para ejercer presión vertical estable en una sola pasada durante diez segundos. Al ser hierro fundido de base lisa, maximiza el contacto entre la proteína y una plancha reversible como la Lodge LDP3, formando esa costra tostada que retiene la humedad interna. También mejora el tocino de la Bacon BBQ: al colocar la prensa encima mientras se fríe, las tiras quedan planas, crujientes y sin bordes quemados.",
+      "queryES": "Cuisinart CSBP-100 prensa hierro fundido hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 cast iron burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-ruta-21-arequipa",
+      "heading": "Propuesta gastronómica de Ruta 21 en la escena burger arequipeña",
+      "level": 2,
+      "paragraphs": [
+        "Arequipa ha consolidado un circuito sólido de hamburgueserías artesanales entre Yanahuara, Cayma y el Cercado, y Ruta 21 Burger Bar destaca por sus raciones generosas y salsas de carácter propio. Su carta combina hamburguesas altas a la parrilla con versiones prensadas a la plancha.",
+        "El ticket promedio se mantiene entre S/ 24.00 y S/ 35.00 por hamburguesa, una franja competitiva en la Ciudad Blanca. Además, suma opciones de pollo crispy estilo búfalo y alternativas vegetarianas con quinua."
+      ],
+      "bullets": [
+        "Precios claros entre S/ 24.00 y S/ 35.00 por pieza principal.",
+        "Convivencia de sellado a la parrilla y smash crujiente.",
+        "Pedidos activos por Rappi y WhatsApp (+51 945 848 193)."
+      ]
+    },
+    {
+      "id": "monster-triple-y-bacon-bbq",
+      "heading": "Monster Triple y Bacon BBQ: qué pedir según tu apetito",
+      "level": 2,
+      "paragraphs": [
+        "La Monster Triple (S/ 35.00) es el plato bandera para apetitos exigentes: tres carnes, triple queso cheddar, tocino, huevo frito, lechuga, tomate y salsa especial. El huevo frito de yema tierna suaviza la potencia salada del triple queso y el tocino.",
+        "Si prefieres una hamburguesa más manejable, la Bacon BBQ (S/ 28.00) equilibra cebolla caramelizada y salsa BBQ casera ahumada. Como alternativas, la Mexicana (S/ 27.00) aporta frescura picante y la Smash Burger Original (S/ 26.00) ofrece bordes crujientes."
+      ],
+      "callout": {
+        "label": "Consejo de pedido",
+        "text": "Si pides la Monster Triple por delivery, solicita las cremas aparte para que el pan llegue firme."
+      }
+    },
+    {
+      "id": "ubicacion-yanahuara-y-delivery",
+      "heading": "Cómo llegar, cobertura en Yanahuara y canales de pedido",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el eje comercial de Av. Ejército entre Yanahuara y Cayma, Ruta 21 atiende a un público constante en el corredor gastronómico de la zona, con cobertura hacia el centro-norte de Arequipa y el distrito de Yanahuara mediante reparto propio y apps.",
+        "Antes de desplazarte en horas pico nocturnas, conviene verificar disponibilidad por WhatsApp (+51 945 848 193) o Rappi, especialmente entre las 19:00 y 22:30 horas de fin de semana."
+      ],
+      "bullets": [
+        "Zona referencial: corredor Av. Ejército / Yanahuara – Cayma, Arequipa.",
+        "Delivery activo en Rappi y mensajería directa (+51 945 848 193).",
+        "Horario pico: viernes y sábado después de las 20:00 horas."
+      ]
+    },
+    {
+      "id": "como-replicar-ruta-21-en-casa",
+      "heading": "Cómo replicar la Monster Triple y Bacon BBQ en tu cocina",
+      "level": 2,
+      "paragraphs": [
+        "Para reproducir una Monster Triple manejable, divide 270 g de carne molida 80/20 en tres bolas de 90 g y prénsalas sobre una plancha de hierro Lodge LDP3 bien caliente usando la prensa Cuisinart CSBP-100.",
+        "Para la Bacon BBQ, carameliza cebolla blanca 20 minutos a fuego bajo. Voltea la carne con la espátula rígida Mercer Hell's Handle M18290 para conservar la costra, funde el cheddar y glasea con BBQ casera y un toque de vinagre de manzana."
+      ],
+      "bullets": [
+        "Tuesta el pan brioche con mantequilla por dentro para resistir yema y salsas.",
+        "Precalienta la Lodge LDP3 entre 220 °C y 240 °C antes de apoyar la carne.",
+        "Usa la lechuga como barrera inferior y coloca tocino y huevo arriba."
+      ]
+    },
+    {
+      "id": "balance-final-ruta-21",
+      "heading": "Balance y perfil de comensal para Ruta 21 Arequipa",
+      "level": 2,
+      "paragraphs": [
+        "Ruta 21 Arequipa destaca como propuesta abundante: porciones generosas, precios entre S/ 24.00 y S/ 35.00 y variedad entre triples con huevo y smash crujientes.",
+        "Es una opción fiable en el eje Yanahuara – Arequipa cuando buscas hamburguesas jugosas y contundentes sin formalidades."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave de equipo si vas a replicar estas burgers en casa",
+    "paragraphs": [
+      "Una plancha reversible como la Lodge LDP3 mantiene el calor estable al sellar tres discos fríos a la vez, evitando que la carne suelte agua.",
+      "Completa el set con la prensa Cuisinart CSBP-100 para uniformar espesores y la espátula biselada Mercer Hell's Handle M18290 para despegar el queso y el dorado sin desgarrar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto cuestan las hamburguesas en Ruta 21 Arequipa?",
+      "answer": "Los precios referenciales van desde S/ 24.00 en la opción vegetariana de quinua y S/ 25.00 en la clásica, hasta S/ 28.00 en la Bacon BBQ y S/ 35.00 en la Monster Triple."
+    },
+    {
+      "question": "¿Qué lleva la hamburguesa Monster Triple de Ruta 21?",
+      "answer": "Incluye tres carnes a la plancha o parrilla, triple queso cheddar, tocino crujiente, huevo frito, lechuga, tomate y salsa especial de la casa."
+    },
+    {
+      "question": "¿Cómo hacer pedidos o confirmar ubicación en Ruta 21 Arequipa?",
+      "answer": "Puedes pedir por aplicaciones de reparto como Rappi en Arequipa o contactar directamente por su línea de WhatsApp (+51 945 848 193) para confirmar cobertura y local disponible en tu zona."
+    },
+    {
+      "question": "¿Qué peso de carne conviene usar para hacer una Monster Triple en casa?",
+      "answer": "Lo ideal es usar tres bolas de 85 g a 90 g de carne 80/20 prensadas finas; así obtienes tres capas con mucho borde tostado sin crear una torre imposible de morder."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

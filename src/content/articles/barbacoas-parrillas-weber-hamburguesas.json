@@ -1,0 +1,278 @@
+{
+  "id": 155,
+  "slug": "barbacoas-parrillas-weber-hamburguesas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "contentFormat": "transactional",
+  "cluster": "planchas-y-parrillas",
+  "title": "Mejores Parrillas y Barbacoas Weber para Hamburguesas: Guía",
+  "metaDescription": "De la mítica Weber Original Kettle de carbón a la Q1200 de gas y la eléctrica Lumin: qué modelo Weber elegir según tu terraza o balcón.",
+  "primaryKeyword": "weber parrilla hamburguesas",
+  "secondaryKeywords": [
+    "weber parrilla hamburguesas amazon",
+    "weber parrilla hamburguesas opiniones",
+    "weber parrilla hamburguesas calidad precio",
+    "Weber Original Kettle 57"
+  ],
+  "searchIntentSummary": "Comparativa comercial y análisis técnico de weber parrilla hamburguesas en Amazon.es y Amazon.com",
+  "amazonBrandsModels": [
+    "Weber Original Kettle 57",
+    "Weber Q1200",
+    "Weber Lumin",
+    "Weber Traveler"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1424,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer hamburguesas con aroma auténtico de brasa en jardín, la mejor opción es la Weber Original Kettle de 57 cm por su cocción a dos zonas. En balcones urbanos conviene la Weber Q1200 de gas o la eléctrica Weber Lumin (supera los 315 °C), mientras la Weber Traveler destaca por su carro plegable para terraza y salidas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de parrillas Weber para hamburguesas en Amazon",
+    "headers": [
+      "Modelo Weber",
+      "Combustible",
+      "Potencia / Área",
+      "Control térmico",
+      "Entorno ideal"
+    ],
+    "rows": [
+      [
+        "Weber Original Kettle 57",
+        "Carbón o briquetas",
+        "57 cm (~2.550 cm²)",
+        "Tiro superior + One-Touch",
+        "Jardín o patio amplio con 8–10 burgers"
+      ],
+      [
+        "Weber Q1200",
+        "Gas propano / butano",
+        "8.500 BTU (43 × 32 cm)",
+        "Encendido electrónico + termómetro",
+        "Balcón ventilado o terraza de 2–4 personas"
+      ],
+      [
+        "Weber Lumin",
+        "Eléctrica (2.200 W EU / 1.560 W US)",
+        "43 × 28 / 49 × 33 cm",
+        "Más de 315 °C + modo ahumado",
+        "Balcones con prohibición de gas y carbón"
+      ],
+      [
+        "Weber Traveler",
+        "Gas propano / cartucho",
+        "13.000 BTU (63,5 × 34,5 cm)",
+        "Regulador continuo + carro tijera",
+        "Camping y terrazas con tandas de 10 burgers"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Weber Original Kettle 57 cm (Carbón One-Touch)",
+      "badge": "Reina del carbón",
+      "bestFor": "Hamburguesas gruesas a la brasa con humo natural en jardín",
+      "priceRange": "210 € – 269 € / $139 – $219",
+      "keySpecs": [
+        "Cuba y tapa de acero vitrificado de 57 cm de diámetro",
+        "Sistema One-Touch de limpieza y regulación de aire inferior",
+        "Termómetro en tapa para controlar zonas directa e indirecta"
+      ],
+      "pros": [
+        "Aroma a brasa y madera imposible de replicar con gas",
+        "Admite sartén o plancha de hierro encima para smash burgers",
+        "Esmaltado vitrificado duradero resistente a la intemperie"
+      ],
+      "cons": [
+        "Requiere unos 25 minutos con chimenea para encender el carbón",
+        "Demasiado humo para balcones cerrados o edificios estrictos"
+      ],
+      "analysis": "La Weber Original Kettle de 57 cm es el referente indiscutible para hamburguesas a la brasa. Su amplitud supera claramente al modelo de 47 cm porque permite apilar el carbón en media luna: sellas medallones de 180 g sobre fuego directo y los pasas al lado frío con la tapa cerrada para fundir el queso sin resecar el centro. Además, su rejilla soporta una sartén Lodge L10SK3 o plancha redonda para preparar smash burgers en el jardín sin llenar la cocina de humo.",
+      "queryES": "Weber Original Kettle 57 cm barbacoa carbon",
+      "queryUS": "Weber Original Kettle 22 inch charcoal grill"
+    },
+    {
+      "name": "Weber Q1200 Parrilla Portátil de Gas",
+      "badge": "Favorita de balcón",
+      "bestFor": "Encender en 10 minutos entre semana en terraza pequeña",
+      "priceRange": "289 € – 349 € / $239 – $279",
+      "keySpecs": [
+        "Quemador inox de 8.500 BTU con encendido electrónico",
+        "Dos rejillas de hierro fundido vitrificado (43 × 32 cm)",
+        "Mesas laterales plegables y termómetro en tapa"
+      ],
+      "pros": [
+        "Lista para sellar en unos 10 minutos girando la perilla",
+        "Rejillas de hierro gruesas que marcan bien la carne",
+        "Tamaño contenido para terrazas o balcones urbanos"
+      ],
+      "cons": [
+        "Un solo quemador ovalado limita separar dos temperaturas",
+        "Requiere media plancha opcional para hacer smash"
+      ],
+      "analysis": "La Weber Q1200 resuelve cenas rápidas entre semana donde encender carbón da pereza. Su tapa baja de aluminio fundido concentra el calor de los 8.500 BTU y lleva las rejillas de hierro vitrificado por encima de 250 °C en pocos minutos, con espacio para seis medallones y sus panes. Si sustituyes una de las dos rejillas por la media plancha lisa oficial de Weber Q, obtienes un lado de parrilla y otro de plancha para smash burgers o cebolla caramelizada.",
+      "queryES": "Weber Q1200 barbacoa gas portatil",
+      "queryUS": "Weber Q1200 liquid propane grill"
+    },
+    {
+      "name": "Weber Lumin Parrilla Eléctrica de Alta Temperatura",
+      "badge": "Cero gas, 315 °C",
+      "bestFor": "Departamentos donde prohíben bombonas de gas y carbón",
+      "priceRange": "449 € – 599 € / $479 – $599",
+      "keySpecs": [
+        "Resistencia potente (2.200 W en Europa / 1.560 W en EE. UU.)",
+        "Supera los 315 °C (600 °F) con tapa cerrada",
+        "Modos para sellar, ahumar con astillas y mantener caliente"
+      ],
+      "pros": [
+        "Supera en temperatura real a parrillas eléctricas domésticas",
+        "Bandeja para astillas que aporta un toque sutil de humo",
+        "Cumple con reglamentos vecinales que vetan el fuego vivo"
+      ],
+      "cons": [
+        "Precio alto frente a modelos de gas y carbón",
+        "Necesita toma eléctrica directa de buena amperaje"
+      ],
+      "analysis": "A diferencia de las barbacoas eléctricas lentas que cuecen la carne en su jugo, la Weber Lumin combina una resistencia cerrada de alta densidad con tapa aislante para superar los 315 °C tras 15 minutos de precalentamiento. Al apoyar carne 80/20 sobre sus rejillas de hierro vitrificado marca líneas definidas y sella de inmediato. Incluso incorpora depósito lateral para astillas de madera humedecidas, siendo la única opción viable en balcones con prohibición total de gas y carbón.",
+      "queryES": "Weber Lumin barbacoa electrica",
+      "queryUS": "Weber Lumin electric grill"
+    },
+    {
+      "name": "Weber Traveler Parrilla Plegable con Carro",
+      "badge": "Más versátil",
+      "bestFor": "Alternar entre patio, balcón amplio y viajes con gran capacidad",
+      "priceRange": "399 € – 479 € / $399 – $449",
+      "keySpecs": [
+        "Quemador de 13.000 BTU y rejilla de 63,5 × 34,5 cm",
+        "Carro de tijera integrado plegable con una mano",
+        "Bloqueo automático de tapa y mesa auxiliar fija"
+      ],
+      "pros": [
+        "Casi 40% más grande que la Q1200: entran hasta 10 burgers",
+        "Potencia de 13.000 BTU con rápida recuperación térmica",
+        "Incluye altura cómoda de trabajo sin mesas extra"
+      ],
+      "cons": [
+        "Pesa cerca de 22 kg al subirla al maletero",
+        "Tapa baja poco apta para piezas muy altas"
+      ],
+      "analysis": "La Weber Traveler une la comodidad de una barbacoa de pie con la portabilidad de maleta plegable. Con 13.000 BTU y una superficie alargada donde caben diez hamburguesas simultáneas, supera con holgura a la Q1200 en reuniones de fin de semana. Admite media plancha de hierro opcional para smash burgers y se guarda plegada en vertical ocupando poco fondo en casa.",
+      "queryES": "Weber Traveler barbacoa gas plegable",
+      "queryUS": "Weber Traveler portable gas grill"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Carbón, gas o eléctrica: sabor frente a rapidez semanal",
+      "paragraphs": [
+        "Todas las líneas Weber comparten hierro fundido vitrificado o acero esmaltado muy resistente, por lo que la elección depende del tiempo disponible y la normativa de tu edificio.",
+        "La Original Kettle 57 ofrece la mayor amplitud térmica y ese aroma de brasa irremplazable en hamburguesas gruesas de 180 g. La Q1200 y la Traveler cambian parte del humo por encendido instantáneo, mientras la Lumin resuelve restricciones estrictas en balcones."
+      ],
+      "bullets": [
+        "Kettle 57: máxima profundidad de sabor en jardín o patio.",
+        "Q1200 / Traveler: cenas rápidas en 20 minutos entre semana.",
+        "Lumin: solución eléctrica de más de 315 °C sin bombonas."
+      ],
+      "callout": {
+        "label": "Regla para smash burgers en Weber",
+        "text": "Nunca aplastes carne molida directamente sobre rejilla abierta porque se colará entre los barrotes. Coloca siempre una plancha lisa de hierro fundido encima antes de prensar."
+      }
+    },
+    {
+      "heading": "Superficie útil y cocción a dos zonas",
+      "paragraphs": [
+        "Cuando sumas cuatro o seis hamburguesas, sus panes brioche, tiras de tocino y cebollas asadas, las parrillas pequeñas obligan a cocinar por turnos. Saltar a la Kettle 57 o a la Traveler permite mantener una zona suave para tostar el pan en 40 segundos sin quemarlo."
+      ],
+      "table": {
+        "headers": [
+          "Modelo",
+          "Burgers a la vez",
+          "Admite plancha lisa",
+          "Peso aprox."
+        ],
+        "rows": [
+          [
+            "Original Kettle 57",
+            "10 – 12 uds",
+            "Sí (redonda / Lodge)",
+            "14 – 17 kg"
+          ],
+          [
+            "Q1200",
+            "5 – 6 uds",
+            "Sí (media plancha Q)",
+            "11 kg"
+          ],
+          [
+            "Lumin",
+            "6 – 8 uds",
+            "Sí (accesorio Lumin)",
+            "16,5 kg"
+          ],
+          [
+            "Traveler",
+            "10 – 12 uds",
+            "Sí (media plancha)",
+            "22 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Rejillas vitrificadas e inercia térmica",
+      "paragraphs": [
+        "Las gamas Q1200, Lumin y Traveler montan hierro fundido recubierto en porcelana que retiene calor constante cuando apoyas carne fría de golpe, logrando marcas definidas en menos de cuatro minutos por cara.",
+        "La Kettle 57 trae rejilla cromada o articulada de acero según edición, calentando muy rápido sobre el carbón vivo y facilitando añadir brasas por sus laterales."
+      ]
+    },
+    {
+      "heading": "Control de grasas y adaptadores de gas",
+      "paragraphs": [
+        "Todas canalizan la grasa fundida de cortes 80/20 hacia bandejas desechables inferiores para reducir llamaradas. Si compras modelos de gas en Amazon, verifica siempre si incluyen regulador europeo o americano (cartucho EN417 frente a manguera doméstica de 30 mbar)."
+      ]
+    },
+    {
+      "heading": "Accesorios clave desde el primer día",
+      "paragraphs": [
+        "Para la Kettle 57, la chimenea Rapidfire enciende el carbón en 18 minutos sin líquidos químicos. En las opciones de gas y eléctrica, la media plancha lisa de hierro fundido duplica las recetas disponibles desde la primera semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Weber elegir según tu espacio y presupuesto",
+    "paragraphs": [
+      "Con patio o jardín propio, la Weber Original Kettle 57 cm ofrece el mejor rendimiento por euro invertido y dura décadas.",
+      "Para terrazas urbanas con uso frecuente, la Weber Traveler da mucha más capacidad y potencia que la Q1200 por poca diferencia; y si tu edificio prohíbe fuego y gas, la Weber Lumin es la única eléctrica que sella de verdad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden hacer smash burgers en una Weber?",
+      "answer": "Sí, colocando encima de la rejilla una media plancha lisa de hierro fundido oficial de Weber o una sartén Lodge L10SK3."
+    },
+    {
+      "question": "¿Compensa la Kettle de 57 cm frente a la de 47 cm?",
+      "answer": "Totalmente: los 57 cm permiten cocción a dos zonas (brasa a un lado y reposo indirecto al otro) con espacio real para panes."
+    },
+    {
+      "question": "¿Hace mucho humo la Weber Lumin eléctrica?",
+      "answer": "Mucho menos que el carbón; solo genera el vapor natural de la grasa sobre el difusor caliente salvo que uses astillas de madera."
+    },
+    {
+      "question": "¿Cuánto dura un cartucho pequeño en la Q1200 o Traveler?",
+      "answer": "Un cartucho de 450 g dura entre 90 y 120 minutos a fuego medio-alto; para uso semanal compensa añadir manguera a bombona grande."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-planchas-para-hamburguesas",
+    "mejores-parrillas-para-hamburguesas",
+    "mejores-parrillas-electricas-sin-humo",
+    "mejores-prensas-smash-burger"
+  ]
+}

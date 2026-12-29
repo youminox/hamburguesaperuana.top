@@ -1,0 +1,264 @@
+{
+  "id": 157,
+  "slug": "grasa-rinonada-tuetano-tocino-blend-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Grasa de Pecho, Riñonada, Tuétano o Tocino: Qué Cambia en tu Blend",
+  "metaDescription": "Guía técnica completa sobre que grasa agregar a la carne molida para hamburguesas: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "que grasa agregar a la carne molida para hamburguesas",
+  "secondaryKeywords": [
+    "que grasa agregar a la carne molida para hamburguesas guia",
+    "que grasa agregar a la carne molida para hamburguesas peru",
+    "que grasa agregar a la carne molida para hamburguesas consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo que grasa agregar a la carne molida para hamburguesas con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor respuesta sobre qué grasa agregar a la carne molida para hamburguesas es la grasa firme de pecho de res (tapapecho), pues funde entre 35 °C y 39 °C y emulsiona sin escapar de golpe. El tuétano debe limitarse al 10 % por su fluidez extrema, el tocino aporta humo pero libera agua y la riñonada deja textura cerosa.",
+  "comparisonTable": {
+    "caption": "Comportamiento térmico y sensorial de las grasas más usadas en hamburguesas",
+    "headers": [
+      "Tipo de grasa",
+      "Punto de fusión",
+      "Dosis óptima",
+      "Sensación en boca",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Grasa de pecho (Tapapecho)",
+        "35 °C – 39 °C",
+        "15 % – 25 %",
+        "Jugosa y limpia",
+        "Smash burgers y 80/20"
+      ],
+      [
+        "Riñonada (Sebo)",
+        "45 °C – 50 °C",
+        "Máx. 5 % – 8 %",
+        "Cerosa al enfriar",
+        "Solo refuerzo mínimo"
+      ],
+      [
+        "Tuétano de res",
+        "28 °C – 34 °C",
+        "8 % – 12 %",
+        "Sedosa y umami",
+        "Burgers gruesas en plancha"
+      ],
+      [
+        "Tocino / Panceta",
+        "28 °C – 33 °C",
+        "10 % – 15 %",
+        "Ahumada y blanda",
+        "Parrilla de autor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Molienda fría",
+      "bestFor": "Moler cortes magros de pastoreo con grasa de pecho fría sin formar pasta",
+      "priceRange": "135 € – 175 € / $190 – $240",
+      "keySpecs": [
+        "Motor 2000 W bloqueo y caudal de 3,5 kg/min",
+        "Discos inox de 3 mm, 4,8 mm y 8 mm",
+        "Compatible con 220–240 V en Perú"
+      ],
+      "pros": [
+        "Corta grasa dura en limpio sin derretirla",
+        "Mantiene hebras sueltas para smash burger",
+        "Función Reverse ante fibras"
+      ],
+      "cons": [
+        "Ruido elevado en carga máxima",
+        "Cabezal no apto para lavavajillas"
+      ],
+      "analysis": "Al añadir grasa externa a cortes magros como huachalomo, una picadora débil frota los cubos y funde los lípidos antes de tocar la plancha. La Bosch MFW67440 pica pecho frío y aguja en una pasada limpia por el disco de 4,8 mm.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Rápido",
+      "badge": "Control térmico",
+      "bestFor": "Vigilar que el blend no supere 2 °C al picar y controlar el centro de cocción",
+      "priceRange": "20 € – 28 € / $16 – $22",
+      "keySpecs": [
+        "Lectura en 2–3 segundos (±0,5 °C)",
+        "Resistencia IP65 y pantalla rotatoria",
+        "Rango de -50 °C a 300 °C"
+      ],
+      "pros": [
+        "Previene derretir grasa en el bowl",
+        "Evita sobrecocinar blends con tuétano"
+      ],
+      "cons": [
+        "No sirve para dejar dentro del asador",
+        "Usa pila AAA"
+      ],
+      "analysis": "Con el ThermoPro TP19H verificas en dos segundos si la mezcla cruda subió de 4 °C antes de moler y clavas el punto exacto a 65 °C en burgers enriquecidas con tuétano o tocino.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro",
+      "badge": "Retención de jugos",
+      "bestFor": "Cocinar blends con tuétano o tocino aprovechando su propia grasa",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Hierro fundido precurado 42,5 x 24,1 cm",
+        "Cara lisa continua de 4,2 kg"
+      ],
+      "pros": [
+        "Evita llamaradas y pérdidas por goteo",
+        "Forma costra Maillard pareja"
+      ],
+      "cons": [
+        "Pesada para una mano",
+        "Precalentado de 8 minutos"
+      ],
+      "analysis": "Asar blends con tuétano sobre rejilla abierta desperdicia lípidos en las brasas. La cara lisa de la Lodge LDP3 retiene esa grasa bajo la carne para lograr un borde crujiente uniforme.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el punto de fusión decide qué grasa agregar a la carne molida",
+      "paragraphs": [
+        "Saber qué grasa agregar a la carne molida para hamburguesas no se reduce a cumplir el 80/20 en la báscula. Dos mezclas con idéntico porcentaje graso responden distinto en la plancha según sus ácidos grasos y su punto de fusión.",
+        "Buscas una grasa que permanezca sólida a 2 °C durante el molido y funda limpiamente bajo los 40 °C en boca. Si licua demasiado pronto escapa a la plancha; si funde muy arriba deja sensación pesada."
+      ],
+      "bullets": [
+        "Grasas saturadas altas (riñonada): funden sobre 45 °C y endurecen apenas entibia el plato.",
+        "Equilibrio ideal (pecho): funde hacia 36 °C y se integra con las fibras cárnicas.",
+        "Grasas oleicas (tuétano y cerdo): funden cerca de 30 °C con alto goteo si se abusa."
+      ],
+      "callout": {
+        "label": "Regla práctica",
+        "text": "Si la grasa recién salida de nevera a 4 °C cede como mantequilla tibia al presionarla, perderá mucho volumen líquido en cocción."
+      }
+    },
+    {
+      "heading": "Grasa de pecho y tapapecho: el estándar para blends 80/20",
+      "paragraphs": [
+        "La grasa blanca de pecho o tapapecho —y la cobertura firme del asado de tira— equilibra cortes magros peruanos como huachalomo, aguja limpia o bola de lomo. Aporta sabor limpio a vacuno sin notas extrañas.",
+        "Al enfriarse a 0 °C queda firme y se corta en hebras definidas dentro de la picadora. Al aplastar una smash burger, se reparte parejo y mantiene el interior jugoso."
+      ],
+      "bullets": [
+        "Fórmula base: 800 g de aguja limpia + 200 g de grasa firme de pecho.",
+        "En mercados de Surquillo o carnicerías de barrio pide cobertura blanca de pecho sin membranas gruesas."
+      ]
+    },
+    {
+      "heading": "Grasa de riñonada: por qué deja textura cerosa",
+      "paragraphs": [
+        "En muchas carnicerías entregan sebo de riñonada cuando pides grasa suelta porque abunda y cuesta poco. Aunque sirve para frituras tradicionales, usarla como base en hamburguesas empeora el bocado al enfriarse.",
+        "Al fundir por encima de 45 °C, el sebo perirrenal solidifica en el paladar tres minutos después de salir de la plancha, dejando una película cerosa sobre el queso."
+      ],
+      "bullets": [
+        "No superes el 5 % de riñonada en tu mezcla total.",
+        "Descarta sebo amarillento duro cercano al riñón con aroma intenso."
+      ]
+    },
+    {
+      "heading": "Tuétano y tocino: potenciadores con dosis máxima",
+      "paragraphs": [
+        "El tuétano de hueso manzano aporta profundidad umami única a hamburguesas gruesas. Sin embargo, superar el 10–12 % provoca un charco líquido en la sartén y reduce el diámetro del medallón.",
+        "El tocino ahumado aporta sal curada y humo, pero suelta humedad y dulzor que frenan el dorado fino de una smash burger. Funciona mejor picado fino en hamburguesas gruesas de parrilla."
+      ],
+      "bullets": [
+        "Tuétano: congela los cilindros extraídos y pica máximo 100 g por kilo total.",
+        "Tocino: elige panceta curada seca sin salmuera inyectada."
+      ],
+      "table": {
+        "caption": "Fórmulas rápidas por kilo según estilo de burger",
+        "headers": [
+          "Estilo",
+          "Carne magra",
+          "Grasa añadida",
+          "Disco"
+        ],
+        "rows": [
+          [
+            "Smash 80/20",
+            "800 g aguja",
+            "200 g pecho firme",
+            "4,8 mm"
+          ],
+          [
+            "Burger gruesa",
+            "750 g bife ancho",
+            "150 g pecho + 100 g tuétano",
+            "6–8 mm"
+          ],
+          [
+            "Mixta parrilla",
+            "850 g huachalomo",
+            "150 g tocino seco",
+            "5 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo incorporar la grasa en frío sin formar pasta",
+      "paragraphs": [
+        "Mezclar cubos tibios de grasa con las manos derrite los lípidos y compacta las proteínas, generando una textura elástica similar a una albóndiga. Trabaja siempre por debajo de 2 °C.",
+        "Corta carne y grasa en dados de 2 cm, congélalos 20 minutos hasta endurecer bordes y muele alternando ambos en la tolva. Sazona con sal solo por fuera al ir al fuego."
+      ],
+      "bullets": [
+        "Si compraste carne molida 95/5 comercial, ralla grasa de pecho congelada e intégrala con tenedor.",
+        "Si ves pasta blanca en el disco de la picadora, enfría todo 15 minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pedir al carnicero antes de moler tu blend",
+    "paragraphs": [
+      "Busca grasa firme, seca al tacto y libre de ganglios. En ganado de pastoreo peruano de Oxapampa o Cajamarca el tono amarillo dorado proviene de betacarotenos naturales y aporta gran sabor.",
+      "Pide recorte de tapapecho o cobertura de bife ancho, pesa músculo y grasa por separado en báscula digital y evita mezclas molidas a ciegas en mostrador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo agregar mantequilla o aceite a carne muy magra?",
+      "answer": "La mantequilla fría rallada rescata una carne 95/5 en emergencia (unos 15 g por porción), pero el aceite líquido escurre al instante. La grasa sólida de pecho siempre emulsiona mejor."
+    },
+    {
+      "question": "¿Qué proporción sirve mejor para smash burgers?",
+      "answer": "Un blend 80/20 o 78/22 con grasa firme de pecho forma encaje crujiente en plancha muy caliente sin secar el interior."
+    },
+    {
+      "question": "¿La grasa amarilla de sierra o selva sirve para hamburguesas?",
+      "answer": "Sí, completamente. Ese color indica alimentación a pasto rica en betacarotenos y entrega sabor limpio excelente si proviene de pecho o cobertura."
+    },
+    {
+      "question": "¿Conviene moler tuétano crudo o cocido?",
+      "answer": "Muele el tuétano crudo y casi congelado hasta un máximo del 10 %. El tuétano asado pierde grasa en la bandeja y funciona mejor untado encima al final."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

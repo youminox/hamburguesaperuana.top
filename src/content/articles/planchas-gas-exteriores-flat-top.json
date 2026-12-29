@@ -1,0 +1,289 @@
+{
+  "id": 119,
+  "slug": "planchas-gas-exteriores-flat-top",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "contentFormat": "transactional",
+  "cluster": "planchas-y-parrillas",
+  "title": "Planchas de Gas Exteriores (Flat-Top Griddle) para Smash Burgers",
+  "metaDescription": "Domina reuniones de 15 a 30 hamburguesas a la vez con las mejores planchas de gas flat-top portátiles y de terraza en Amazon.",
+  "primaryKeyword": "plancha gas exterior hamburguesas",
+  "secondaryKeywords": [
+    "plancha gas exterior hamburguesas amazon",
+    "plancha gas exterior hamburguesas opiniones",
+    "plancha gas exterior hamburguesas calidad precio",
+    "Blackstone 1814 22"
+  ],
+  "searchIntentSummary": "Comparativa comercial y análisis técnico de plancha gas exterior hamburguesas en Amazon.es y Amazon.com",
+  "amazonBrandsModels": [
+    "Blackstone 1814 22",
+    "Blackstone 1650 17",
+    "Pit Boss Ultimate Griddle",
+    "Weber Slate Griddle"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores planchas de gas exteriores (flat-top griddle) para smash burgers combinan quemadores independientes y placas gruesas que recuperan rápido los 240 °C al aplastar carne fría. Para terrazas medianas destaca la Blackstone 1814 de 22 pulgadas (dos zonas), mientras que para eventos de 15 a 30 hamburguesas lideran la Weber Slate Griddle antioxidante y la Pit Boss Ultimate Griddle cerámica.",
+  "comparisonTable": {
+    "caption": "Comparativa de planchas de gas exteriores flat-top para smash burgers",
+    "headers": [
+      "Modelo",
+      "Potencia",
+      "Superficie",
+      "Placa",
+      "Capacidad por tanda"
+    ],
+    "rows": [
+      [
+        "Blackstone 1814 (22\")",
+        "24,000 BTU (2 en H)",
+        "~56 × 41,5 cm",
+        "Acero laminado en frío",
+        "4 a 6 burgers + panes"
+      ],
+      [
+        "Blackstone 1650 (17\")",
+        "12,500 BTU (1 en H)",
+        "~43 × 38 cm",
+        "Acero laminado en frío",
+        "2 a 3 burgers compactas"
+      ],
+      [
+        "Pit Boss Ultimate (30\")",
+        "36,000 BTU (3 quem.)",
+        "~76 × 45 cm",
+        "Cerámica armada sin curado",
+        "10 a 14 burgers"
+      ],
+      [
+        "Weber Slate (28\" / 30\")",
+        "36,000 BTU (3 quem.)",
+        "~71 × 45 cm+",
+        "Acero al carbono endurecido",
+        "10 a 16 burgers"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Blackstone 1814 Plancha Portátil a Gas de 22\" (2 Quemadores)",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Terrazas familiares y tandas de 4 a 10 comensales con doble temperatura",
+      "category": "Flat-top portátil",
+      "materialSpec": "Acero laminado en frío + 2 quemadores en H",
+      "originSpec": "EE. UU.",
+      "priceRange": "240 € – 320 € / $160 – $220",
+      "keySpecs": [
+        "24,000 BTU totales en dos zonas independientes",
+        "Superficie de 56 × 41,5 cm con drenaje trasero de grasa",
+        "Encendido piezoeléctrico y uso con bombona de 1 lb o adaptador"
+      ],
+      "pros": [
+        "Sella carne a 250 °C a un lado y tuesta pan suave al otro",
+        "Frente despejado para raspar con dos espátulas",
+        "Excelente relación potencia-tamaño"
+      ],
+      "cons": [
+        "Versiones US requieren adaptador de gas local",
+        "Exige curado y aceite protector tras limpiar"
+      ],
+      "analysis": "La Blackstone 1814 de 22 pulgadas marca el salto desde la cocina casera hacia una estación real de smash burgers. Sus dos quemadores en H evitan esquinas frías y te permiten trabajar el flujo exacto de hamburguesería: aplastas seis bolas de 80 g en la mitad ardiente mientras doras brioche con mantequilla en el lado suave. Para fiestas de veinte personas tocará hacer tres tandas seguidas de cinco minutos, pero su equilibrio de precio, portabilidad y agarre Maillard sigue siendo imbatible.",
+      "queryES": "Blackstone plancha gas 22 pulgadas 1814",
+      "queryUS": "Blackstone 1814 22 inch tabletop griddle"
+    },
+    {
+      "name": "Weber Slate Griddle 28\" / 30\" Rust-Resistant (3 Quemadores)",
+      "badge": "Gama alta antioxidante",
+      "bestFor": "Reuniones grandes con calor homogéneo hasta los bordes y mínima corrosión",
+      "category": "Estación flat-top fija",
+      "materialSpec": "Acero al carbono endurecido precurado",
+      "originSpec": "EE. UU.",
+      "priceRange": "720 € – 950 € / $649 – $799",
+      "keySpecs": [
+        "Tres quemadores de acero inoxidable (36,000 BTU) con encendido Snap-Jet",
+        "Supera 260 °C de borde a borde sin puntos muertos",
+        "Bandeja frontal de grasa, mesas laterales y tapa con bisagra"
+      ],
+      "pros": [
+        "Resiste humedad costera mucho mejor que el acero común",
+        "Admite raspado duro metálico sin recubrimientos frágiles",
+        "Precurada de fábrica lista para estrenar"
+      ],
+      "cons": [
+        "Precio elevado frente a rivales portátiles",
+        "Equipo pesado pensado para quedar fijo en patio"
+      ],
+      "analysis": "En ciudades húmedas como Lima o zonas de costa, el mayor enemigo de una plancha tradicional es el óxido entre fines de semana. La Weber Slate lo frena con acero al carbono endurecido que mantiene el agarre físico del metal desnudo frente a espátulas de acero pero resiste muchísimo mejor la corrosión. Sus 36,000 BTU mantienen las esquinas por encima de 235 °C, permitiéndote alinear diez o doce smash burgers a la vez en eventos de treinta invitados.",
+      "queryES": "Weber Slate plancha gas griddle",
+      "queryUS": "Weber Slate Rust-Resistant Griddle 30 inch"
+    },
+    {
+      "name": "Pit Boss Ultimate Griddle 30\" (3 Quemadores Cerámica)",
+      "badge": "Limpieza ultrarrápida",
+      "bestFor": "Grupos grandes donde priorizas cero curado previo y lavado en minutos",
+      "category": "Flat-top desmontable",
+      "materialSpec": "Acero con recubrimiento cerámico armado",
+      "originSpec": "EE. UU.",
+      "priceRange": "460 € – 640 € / $399 – $549",
+      "keySpecs": [
+        "36,000 BTU en tres quemadores con 3,450 cm² útiles",
+        "Sistema Lift-Off desmontable del carro para llevar de viaje",
+        "Superficie antiadherente cerámica sin proceso de curado"
+      ],
+      "pros": [
+        "Limpia con agua tibia y paño tras eventos largos",
+        "Desmontable para llevar solo la plancha en coche",
+        "Amplio espacio para panes, tocino y carne"
+      ],
+      "cons": [
+        "Exige espátulas sin cantos afilados para cuidar la cerámica",
+        "Agarre Maillard algo menor que acero desnudo"
+      ],
+      "analysis": "La Pit Boss Ultimate elimina las dos horas de curado inicial con aceite gracias a su placa cerámica armada. Para tandas de quince a veinticinco hamburguesas destaca por su comodidad tras terminar: en lugar de raspar grasa quemada, pasas un paño húmedo y queda lista. Además, su diseño Lift-Off deja el carro en casa si sales de campamento. Solo recuerda ejercer presión firme diez segundos al aplastar para compensar la menor fricción cerámica.",
+      "queryES": "Pit Boss Ultimate Griddle plancha gas",
+      "queryUS": "Pit Boss Ultimate 3-Burner Lift-Off Griddle"
+    },
+    {
+      "name": "Blackstone 1650 Adventure Ready 17\" (1 Quemador)",
+      "badge": "Compacta",
+      "bestFor": "Balcones pequeños, salidas en furgoneta y tandas para una o dos personas",
+      "category": "Plancha 1 fuego",
+      "materialSpec": "Acero laminado en frío (11,3 kg)",
+      "originSpec": "EE. UU.",
+      "priceRange": "170 € – 230 € / $115 – $155",
+      "keySpecs": [
+        "Un quemador en H de 12,500 BTU sobre 43 × 38 cm",
+        "Peso contenido de 11,3 kg fácil de guardar",
+        "Misma salida trasera de grasa que el modelo de 22\""
+      ],
+      "pros": [
+        "Calienta en siete minutos gastando poco propano",
+        "Cabe en mesas auxiliares reducidas",
+        "Mismo grosor de placa que las hermanas mayores"
+      ],
+      "cons": [
+        "Un solo mando impide tener zona tibia para pan",
+        "Justa para más de tres invitados"
+      ],
+      "analysis": "La Blackstone 1650 lleva la potencia del acero laminado a espacios mínimos. Sus 12,500 BTU bastan para dorar dos o tres smash burgers dobles crujientes sin llenar la cocina de humo. Su única limitación es compartir una sola temperatura: tendrás que tostar los panes primero a fuego medio, retirarlos y luego subir al máximo para sellar la carne.",
+      "queryES": "Blackstone 1650 plancha gas 17 pulgadas",
+      "queryUS": "Blackstone 1650 17 inch tabletop griddle"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una flat-top a gas supera a la barbacoa de rejilla",
+      "paragraphs": [
+        "En una parrilla abierta de carbón o gas, aplastar carne molida hace que se incruste entre los barrotes y provoca llamaradas de grasa quemada. Una plancha lisa flat-top garantiza contacto completo del metal a 240 °C sobre toda la cara del disco.",
+        "Así multiplicas la reacción de Maillard, generas encaje tostado en sesenta segundos y sacas el humo de fritura fuera de casa."
+      ],
+      "bullets": [
+        "Cada disco smash de 80 g ocupa unos 12 cm de diámetro.",
+        "Sin paredes altas, la espátula entra rasa a 10° y recupera toda la costra."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Reserva siempre un lateral al mínimo (130 °C) para tostar brioche y estacionar hamburguesas terminadas sin resecarlas."
+      }
+    },
+    {
+      "heading": "Acero laminado vs. acero endurecido vs. cerámica armada",
+      "paragraphs": [
+        "El acero laminado de Blackstone ofrece el mejor agarre para costra smash y admite raspado duro a cambio de curado periódico. La cerámica de Pit Boss apuesta por limpieza exprés sin curar, mientras el acero al carbono endurecido de Weber Slate combina raspado metálico real con alta resistencia al óxido."
+      ]
+    },
+    {
+      "heading": "Cálculo real para eventos de 15 a 30 hamburguesas",
+      "paragraphs": [
+        "Para despachar treinta hamburguesas en menos de veinticinco minutos necesitas tres quemadores independientes y más de 3,200 cm² útiles. En 30 pulgadas trabajas por tercios: aplastas ocho discos a la izquierda, fundes queso al centro bajo campana y tuestas seis panes a la derecha cada noventa segundos."
+      ]
+    },
+    {
+      "heading": "Conexiones de gas y reguladores en España y Perú",
+      "paragraphs": [
+        "Las planchas importadas de Amazon.com traen rosca estadounidense para cartuchos de 1 lb o cilindros QCC1 de 20 lb. En España (regulador de 30 mbar) y Perú (balón doméstico de 10 kg), instala siempre un adaptador homologado de baja presión o compra la versión europea directa en Amazon.es."
+      ]
+    },
+    {
+      "heading": "Accesorios imprescindibles para operar una plancha exterior",
+      "paragraphs": [
+        "El rendimiento de la plancha se multiplica con cuatro herramientas pensadas para ritmo rápido."
+      ],
+      "table": {
+        "caption": "Equipo básico de trabajo sobre plancha flat-top",
+        "headers": [
+          "Herramienta",
+          "Especificación",
+          "Función",
+          "Referencia"
+        ],
+        "rows": [
+          [
+            "Prensa smash",
+            "Hierro o acero liso 15 cm",
+            "Aplastar 6 bolas en segundos",
+            "Cuisinart CSBK-400"
+          ],
+          [
+            "2 espátulas rígidas",
+            "Acero biselado 10 × 12 cm",
+            "Raspar costra y voltear doble",
+            "Mercer M18290"
+          ],
+          [
+            "Campana vapor",
+            "Acero 30,5 cm",
+            "Fundir 4 quesos en 15 s",
+            "Cuisinart CMBD-12"
+          ],
+          [
+            "Biberones + rasqueta",
+            "Aceite, agua y hoja plana",
+            "Limpiar grasa entre rondas",
+            "Kit flat-top"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre 22 pulgadas portátil o carro fijo de 30 pulgadas",
+    "paragraphs": [
+      "Si cocinas normalmente para cuatro a ocho personas o quieres guardar el equipo bajo techo, la Blackstone 1814 de 22 pulgadas entrega dos zonas reales en formato manejable y precio contenido.",
+      "Si organizas fiestas frecuentes de quince a treinta comensales, dar el salto a tres quemadores (Weber Slate en climas húmedos o Pit Boss Ultimate si priorizas limpieza rápida) reduce a la mitad el tiempo frente al fuego."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en calentar una plancha flat-top a gas?",
+      "answer": "Entre 8 y 12 minutos a potencia media-alta hasta alcanzar 235–250 °C en la placa."
+    },
+    {
+      "question": "¿Se puede usar una Blackstone o Weber Slate en interior?",
+      "answer": "No. Las planchas de propano generan monóxido de carbono y deben operar exclusivamente en terrazas o patios abiertos."
+    },
+    {
+      "question": "¿Cuántas burgers caben en 22 pulgadas frente a 30 pulgadas?",
+      "answer": "En 22 pulgadas caben 4 a 6 discos con zona pequeña de pan; en 30 pulgadas trabajas de 10 a 14 discos simultáneos."
+    },
+    {
+      "question": "¿Cómo se limpia el acero laminado tras cocinar?",
+      "answer": "Raspa residuos en tibio hacia la trampa de grasa, pasa papel absorbente y aplica una capa fina de aceite neutro para proteger contra la humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-planchas-para-hamburguesas",
+    "mejores-parrillas-para-hamburguesas",
+    "mejores-parrillas-electricas-sin-humo",
+    "mejores-prensas-smash-burger"
+  ]
+}

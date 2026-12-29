@@ -1,0 +1,210 @@
+{
+  "id": 59,
+  "slug": "receta-hamburguesa-de-lentejas-que-no-se-desarma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Lentejas Tradicional que No se Desarma",
+  "metaDescription": "Prepara receta hamburguesa de lentejas con pesos en gramos y técnica paso a paso: Truco del secado al horno y sofrito concentrado para textura firme y crocante. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de lentejas",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de lentejas",
+    "receta hamburguesa de lentejas casera",
+    "receta hamburguesa de lentejas paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de lentejas: Truco del secado al horno y sofrito concentrado para textura firme y crocante",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 25,
+    "servings": 4,
+    "difficulty": "Fácil-Media",
+    "pattyWeight": "135 g por disco (4 hamburguesas)",
+    "ingredients": [
+      "220 g de lentejas marrones o castellanas secas (rinden aprox. 460 g ya cocidas y escurridas)",
+      "120 g de cebolla roja picada en brunoise fina",
+      "80 g de champiñones portobello o crimini picados muy fino",
+      "45 g de zanahoria rallada fina",
+      "12 g de ajo molido o picado (3 dientes)",
+      "15 g de pasta de ají panca sin picante (o 5 g de pimentón ahumado)",
+      "65 g de avena en hojuelas molida o pan rallado tostado",
+      "1 huevo mediano batido (55 g) o 15 g de linaza molida hidratada en 45 ml de agua",
+      "20 ml de aceite de oliva o vegetal + 15 g de salsa de soya (sillao)",
+      "4 g de sal fina, 2 g de comino molido y 2 g de pimienta negra",
+      "4 panes de hamburguesa, 80 g de queso Edam o Cheddar y salsa de tu elección"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa de lentejas que no se desarme, cocina 220 g de lentejas secas al dente, escúrrelas y sécalas al horno a 140 °C durante 15 minutos hasta eliminar la humedad libre. Combínalas con un sofrito bien reducido de cebolla, champiñones, ají panca, 65 g de avena molida y 1 huevo. Reposa la masa 30 minutos en frío antes de sellarla en hierro fundido a 205 °C.",
+  "comparisonTable": {
+    "caption": "Control de humedad, tiempos y temperaturas para discos de lentejas firmes",
+    "headers": [
+      "Fase del proceso",
+      "Peso / Medida",
+      "Temperatura clave",
+      "Tiempo y objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Cocción de lentejas",
+        "220 g secas en 900 ml agua",
+        "92 °C – 96 °C (hervor suave)",
+        "18 – 20 min: grano tierno con piel intacta, sin puré"
+      ],
+      [
+        "Secado en horno",
+        "460 g lentejas escurridas",
+        "140 °C calor arriba/abajo",
+        "15 – 18 min: superficie mate y pérdida del 12 % de agua"
+      ],
+      [
+        "Sofrito concentrado",
+        "257 g vegetales y aderezo",
+        "165 °C fuego medio",
+        "10 – 12 min hasta evaporar todo el líquido del hongo"
+      ],
+      [
+        "Reposo de hidratación",
+        "Masa total (~550 g)",
+        "4 °C en refrigeración",
+        "30 min para que la avena y el almidón liguen la mezcla"
+      ],
+      [
+        "Sellado en sartén",
+        "4 discos de 135 g",
+        "205 °C – 215 °C en hierro",
+        "3 min por lado hasta alcanzar 74 °C internos y costra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Costra crocante",
+      "bestFor": "Sellar hamburguesas vegetales de lentejas sin que se peguen ni suelten agua",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm precurado con aceite vegetal",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base de 26 cm con espacio para 2 discos de 135 g a la vez",
+        "Retención térmica superior para evitar caída de calor",
+        "Compatible con inducción, gas, vitrocerámica y horno"
+      ],
+      "pros": [
+        "Forma corteza crocante en segundos sobre masa de legumbres",
+        "Permite hacer el sofrito y luego sellar los discos en una pieza",
+        "Superficie antiadherente natural cuando se precalienta bien"
+      ],
+      "cons": [
+        "Sus 2,4 kg exigen sujetar el mango con agarradera térmica",
+        "Requiere secado inmediato tras el lavado para evitar óxido"
+      ],
+      "analysis": "Quien busca cómo hacer hamburguesa de lentejas suele culpar a la receta cuando el disco se pega y se rompe al voltearlo, pero el verdadero culpable casi siempre es una sartén delgada que pierde temperatura al recibir la masa fría. La Lodge L10SK3 de 26 cm resuelve este fallo gracias a la alta masa térmica de su hierro fundido de pared gruesa. Al estabilizarse a 205 °C con una película mínima de aceite, coagula de inmediato las proteínas de la superficie del medallón y tuesta la avena molida en tres minutos, creando una costra firme que permite deslizar la espátula por debajo sin fracturar el centro. Además, su profundidad de 4,8 cm te permite preparar primero el sofrito concentrado de champiñones y cebolla roja, y luego sellar dos hamburguesas de 135 g al mismo tiempo antes de tostar los panes con mantequilla, simplificando todo el proceso en una sola pieza indestructible compatible con gas, inducción y horno.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-desarman-las-hamburguesas-de-lentejas",
+      "heading": "Por qué se desarma una hamburguesa de lentejas y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "El agua libre es el enemigo número uno de cualquier receta hamburguesa de lentejas casera. Si procesas legumbres recién hervidas con cebolla cruda, la humedad impide que el aglutinante trabaje y deja un medallón blando.",
+        "La solución combina tres barreras: cocer la lenteja entera sin reventar la piel, secarla en horno y evaporar el agua del sofrito antes de mezclar."
+      ],
+      "bullets": [
+        "Usa lenteja marrón o castellana en lugar de lenteja roja partida.",
+        "Tritura solo el 70 % del grano y deja un 30 % entero para dar mordida.",
+        "Sustituye líquidos extra por avena molida fina que absorbe jugos durante el reposo."
+      ]
+    },
+    {
+      "id": "paso-1-coccion-y-secado-al-horno",
+      "heading": "Paso 1: Cocción controlada y el truco del secado al horno a 140 °C",
+      "level": 2,
+      "paragraphs": [
+        "Enjuaga 220 g de lentejas y cuécelas en 900 ml de agua con laurel durante 18 a 20 minutos a fuego suave. Escúrrelas cinco minutos en colador metálico.",
+        "Extiéndelas en una bandeja e introdúcelas al horno a 140 °C por 15 a 18 minutos, removiendo una vez, hasta que pierdan el brillo húmedo."
+      ],
+      "callout": {
+        "label": "Dato técnico de humedad",
+        "text": "Este secado evapora 50 a 60 g de agua residual, multiplicando la firmeza sin añadir harina en exceso."
+      }
+    },
+    {
+      "id": "paso-2-sofrito-concentrado-umami",
+      "heading": "Paso 2: Sofrito concentrado con champiñones, ají panca y sillao",
+      "level": 2,
+      "paragraphs": [
+        "Para aprender cómo hacer hamburguesa de lentejas con sabor profundo, saltea en la Lodge L10SK3 a 165 °C los 120 g de cebolla roja, 45 g de zanahoria rallada y sal durante 6 minutos.",
+        "Suma 80 g de champiñones picados, 12 g de ajo y 15 g de ají panca. Cocina 5 minutos hasta secar el fondo y añade 15 g de sillao con 2 g de comino."
+      ]
+    },
+    {
+      "id": "paso-3-mezcla-formado-y-reposo",
+      "heading": "Paso 3: Amasado, formado con prensa y reposo en frío",
+      "level": 2,
+      "paragraphs": [
+        "Pisa el 70 % de las lentejas tibias y mézclalas con el resto entero, el sofrito frío, 65 g de avena molida y 1 huevo batido (o linaza hidratada).",
+        "Refrigera 30 minutos a 4 °C, divide en cuatro bolas de 135 g y compáctalas con la prensa Cuisinart CSBP-100 a 1,5 cm de grosor sobre papel manteca."
+      ]
+    },
+    {
+      "id": "paso-4-sellado-en-hierro-y-armado",
+      "heading": "Paso 4: Sellado crocante en hierro fundido y temperatura interna",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la Lodge L10SK3 a 205 °C con aceite mínimo y sella 3 minutos sin mover. Voltea con espátula ancha, agrega queso Edam y cocina 3 minutos más.",
+        "Mide con el ThermoPro TP19H hasta alcanzar 74 °C internos y arma en pan tostado con lechuga, tomate y crema de ají amarillo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para hamburguesas vegetales perfectas",
+    "paragraphs": [
+      "Una receta hamburguesa de lentejas paso a paso se vuelve predecible cuando controlas compresión y sellado. La sartén Lodge L10SK3 entrega calor parejo sin secar el interior, mientras la prensa Cuisinart CSBP-100 compacta cada disco de 135 g con grosor uniforme.",
+      "Medir el centro con el termómetro instantáneo ThermoPro TP19H asegura que tanto el huevo ligante como la lenteja lleguen a 74 °C exactos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede congelar la hamburguesa de lentejas casera sin que se rompa después?",
+      "answer": "Sí. Forma los discos crudos separados por papel manteca y congélalos hasta 3 meses. Cocínalos directo del congelador a fuego medio-bajo (175 °C) unos 5 minutos por lado hasta 74 °C internos."
+    },
+    {
+      "question": "¿Cómo hacer hamburguesa de lentejas 100 % vegana con la misma firmeza?",
+      "answer": "Reemplaza el huevo por 15 g de linaza molida hidratada 10 minutos en 45 ml de agua tibia; ese gel vegetal liga igual que la albúmina."
+    },
+    {
+      "question": "¿Qué hago si mi masa sigue sintiéndose húmeda tras el reposo?",
+      "answer": "Añade 10 g extra de avena molida o pan rallado tostado, mezcla 30 segundos y reposa 10 minutos más antes de formar."
+    },
+    {
+      "question": "¿Puedo usar lentejas de bote o conserva en esta receta?",
+      "answer": "Sí, usa 460 g bien lavados y escurridos, y prolonga el secado en horno a 140 °C durante 20 a 22 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

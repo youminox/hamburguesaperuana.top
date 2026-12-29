@@ -1,0 +1,194 @@
+{
+  "id": 350,
+  "slug": "receta-hamburguesa-soja-texturizada-parrilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Soja Texturizada con Sabor a Parrilla",
+  "metaDescription": "Prepara receta hamburguesa soja texturizada con pesos en gramos y técnica paso a paso: Cómo eliminar el sabor plano con caldo umami, pimentón ahumado y remolacha. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa soja texturizada",
+  "secondaryKeywords": [
+    "como hacer hamburguesa soja texturizada",
+    "receta hamburguesa soja texturizada casera",
+    "receta hamburguesa soja texturizada paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa soja texturizada: Cómo eliminar el sabor plano con caldo umami, pimentón ahumado y remolacha",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "135 g por disco (4 hamburguesas)",
+    "ingredients": [
+      "150 g de soja texturizada fina en seco",
+      "300 ml de caldo concentrado de hongos o verduras caliente",
+      "25 ml de salsa de soja (sillao) + 15 g de pasta de tomate",
+      "8 ml de salsa inglesa vegana (o vinagre balsámico) y 2 ml de humo líquido (opcional)",
+      "65 g de remolacha (beterraga) cruda rallada muy fina para color y jugosidad",
+      "70 g de cebolla blanca picada fina y dorada en 10 ml de aceite",
+      "55 g de harina de avena o pan rallado + 15 g de fécula de maíz (maicena)",
+      "5 g de pimentón ahumado de la Vera, 4 g de ajo en polvo y 4 g de comino molido",
+      "20 ml de aceite vegetal de alto punto de humo para la plancha",
+      "4 panes brioche (75 g c/u), pepinillos en láminas, cebolla morada y salsa barbacoa o mayo-mostaza"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa soja texturizada con sabor a parrilla, hidrata 150 g de soja fina en 300 ml de caldo caliente con 25 ml de sillao, 15 g de pasta de tomate y pimentón ahumado. Escurre firme, mezcla con 65 g de remolacha rallada y 55 g de harina de avena, y sella discos de 135 g a 215 °C por 3,5 minutos por lado.",
+  "comparisonTable": {
+    "caption": "Protocolo de hidratación umami, ligazón y sellado a alta temperatura",
+    "headers": [
+      "Fase de preparación",
+      "Proporción exacta",
+      "Temperatura",
+      "Tiempo y objetivo sensorial"
+    ],
+    "rows": [
+      [
+        "Hidratación umami",
+        "150 g soja + 300 ml caldo + aderezos",
+        "85 °C – 90 °C",
+        "12 min hasta hidratar el centro sin dejar sobrante"
+      ],
+      [
+        "Exprimido en colador",
+        "Masa hidratada (~360 g finales)",
+        "40 °C (tibia al tacto)",
+        "Presionar 60 s hasta extraer el líquido libre"
+      ],
+      [
+        "Sellado tipo parrilla",
+        "135 g por medallón (1,5 cm)",
+        "210 °C – 220 °C en hierro",
+        "3,5 min por lado (75 °C internos y costra oscura)"
+      ],
+      [
+        "Glaseado final (opcional)",
+        "10 g salsa BBQ o anticuchera",
+        "Calor residual en sartén",
+        "20 s al voltear para caramelizar bordes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sabor a brasa",
+      "bestFor": "Lograr reacción Maillard intensa y bordes tostados en proteínas vegetales hidratadas",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie de hierro fundido de 26 cm capaz de trabajar a 220 °C",
+        "Precurado vegetal listo para sellar con mínima película de aceite",
+        "Distribución radial pareja sin puntos fríos en cocinas domésticas"
+      ],
+      "pros": [
+        "Carameliza la pasta de tomate y el pimentón ahumado formando costra de parrilla",
+        "Evapora al instante el vapor residual de la soja hidratada",
+        "Resiste perfectamente utensilios metálicos planos al raspar la base"
+      ],
+      "cons": [
+        "Genera humo ligero al sellar a 215 °C; conviene encender la campana",
+        "Su mango toma temperatura alta en cocciones superiores a cinco minutos"
+      ],
+      "analysis": "El mayor reto de cualquier receta hamburguesa soja texturizada es reproducir la mordida exterior tostada de una burger a la parrilla sin que la proteína esponjosa quede hervida o gomosa. Las sartenes ligeras no soportan el impacto húmedo de la soja hidratada y la remolacha rallada, cayendo rápidamente por debajo de 160 °C y soltando líquido. En cambio, la Lodge L10SK3 de 26 cm almacena suficiente energía calórica en sus paredes gruesas para sostener 215 °C constantes al apoyar los discos de 135 g. Esa temperatura alta carameliza al instante los azúcares naturales de la remolacha, la cebolla dorada y la pasta de tomate disuelta en el caldo, creando una corteza oscura, sabrosa y ligeramente crujiente que imita el sellado de brasa en plena cocina doméstica. Además, tolera perfectamente el glaseado final con salsa barbacoa o anticuchera y el raspado con espátula metálica rígida sin rayarse ni perder su capa antiadherente natural.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo eliminar el sabor neutro de la soja texturizada desde el minuto uno",
+      "paragraphs": [
+        "La proteína de soja deshidratada tiene un gusto plano si solo se remoja en agua con sal. Hidratarla en un caldo oscuro cargado de hongos, salsa de soja (sillao), pasta de tomate y vinagre balsámico impregna cada gránulo desde el núcleo.",
+        "El pimentón ahumado y una mínima gota de humo líquido completan el perfil de parrilla sin encender carbón."
+      ],
+      "bullets": [
+        "Usa soja texturizada fina o mediana para lograr discos compactos.",
+        "Disuelve la pasta de tomate y el sillao en el caldo hirviendo antes de verterlo.",
+        "La remolacha rallada cruda aporta color jugoso y azúcares para caramelizar."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si omites el humo líquido, tuesta 2 g extra de pimentón ahumado junto con la cebolla en los últimos 20 segundos."
+      }
+    },
+    {
+      "heading": "Paso 1: Hidratación concentrada y prensado de humedad sobrante",
+      "paragraphs": [
+        "Hierve los 300 ml de caldo con 25 ml de salsa de soja, 15 g de pasta de tomate, salsa inglesa y humo líquido. Vierte sobre los 150 g de soja fina, mezcla y tapa 12 minutos.",
+        "Escurre en colador presionando un minuto con un cucharón hasta retirar el líquido libre; la soja pesará entre 350 g y 370 g."
+      ]
+    },
+    {
+      "heading": "Paso 2: Mezcla con remolacha, cebolla dorada y amasado firme",
+      "paragraphs": [
+        "Dora 70 g de cebolla en 10 ml de aceite cinco minutos hasta volverla dulce y entibia. Mezcla la soja escurrida con la cebolla, 65 g de remolacha rallada muy fina, pimentón, ajo y comino.",
+        "Suma 55 g de harina de avena y 15 g de maicena, amasando un minuto entero con la mano para entrelazar las fibras con el almidón."
+      ],
+      "bullets": [
+        "Si la mezcla está muy húmeda, ajusta con 10 g extra de harina de avena.",
+        "Ralla la remolacha por el lado fino para integrarla como marmolado."
+      ]
+    },
+    {
+      "heading": "Paso 3: Formado con prensa y reposo en frío",
+      "paragraphs": [
+        "Divide en cuatro porciones de 135 g entre papel manteca y compáctalas con la prensa Cuisinart CSBP-100 a 1,5 cm de espesor.",
+        "Refrigera 20 minutos para que la maicena y la avena hidraten en frío con el jugo de la remolacha antes de sellar."
+      ]
+    },
+    {
+      "heading": "Paso 4: Sellado de alta temperatura y control con sonda",
+      "paragraphs": [
+        "Calienta la Lodge L10SK3 a 215 °C con 20 ml de aceite y sella tres minutos y medio por lado sin presionar en exceso.",
+        "Pincela salsa barbacoa o anticuchera los últimos 20 segundos si gustas y verifica 75 °C – 78 °C internos con el termómetro ThermoPro TP19H antes de montar en pan brioche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo indispensable para lograr textura firme en soja texturizada",
+    "paragraphs": [
+      "Dominar cómo hacer hamburguesa soja texturizada con verdadera mordida cárnica exige alta densidad térmica y compactación uniforme. La sartén Lodge L10SK3 entrega el choque de calor de 215 °C necesario para crear costra de parrilla en minutos.",
+      "Complementa el proceso con la prensa Cuisinart CSBP-100 para compactar las fibras sin aire atrapado y el termómetro digital ThermoPro TP19H para verificar que el almidón de unión superó los 75 °C en el centro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se me rompe la hamburguesa de soja texturizada al darla la vuelta?",
+      "answer": "Casi siempre ocurre por no exprimir bien el caldo sobrante tras hidratar la soja o por omitir el amasado de un minuto junto a la harina de avena y la maicena."
+    },
+    {
+      "question": "¿Se puede usar soja texturizada gruesa en lugar de fina?",
+      "answer": "Sí, pero tras hidratarla y exprimirla debes darle tres o cuatro pulsos breves en procesador de alimentos hasta dejarla en gránulos pequeños antes de amasar."
+    },
+    {
+      "question": "¿La remolacha deja sabor dulce o terroso en la burger?",
+      "answer": "Con solo 65 g rallados finos para cuatro hamburguesas no predomina su sabor terroso; queda oculto bajo el sillao, el ajo y el pimentón ahumado mientras aporta humedad y color."
+    },
+    {
+      "question": "¿Puedo hacer esta receta en parrilla de carbón o gas?",
+      "answer": "Sí, aunque conviene pincelar bien los discos con aceite y usar una plancha o sartén Lodge L10SK3 sobre la rejilla si las barras están muy separadas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 376,
+  "slug": "receta-mayonesa-casera-sangucheria-peruana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Mayonesa Casera de Sanguchería Peruana Segura y Cremosa",
+  "metaDescription": "Prepara receta mayonesa sangucheria peruana con pesos en gramos y técnica paso a paso: Emulsión estable con toque de limón sutil y técnica segura anti-Salmonella. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mayonesa sangucheria peruana",
+  "secondaryKeywords": [
+    "como hacer mayonesa sangucheria peruana",
+    "receta mayonesa sangucheria peruana casera",
+    "receta mayonesa sangucheria peruana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mayonesa sangucheria peruana: Emulsión estable con toque de limón sutil y técnica segura anti-Salmonella",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 5,
+    "servings": 12,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "2 huevos medianos (110 g) pasteurizados en casa a 60 °C",
+      "280 g de aceite vegetal neutro de soya o girasol",
+      "22 g de jugo de limón sutil peruano colado",
+      "8 g de vinagre blanco o manzana",
+      "10 g de mostaza americana suave",
+      "6 g de sal fina",
+      "3 g de azúcar blanca",
+      "2 g de ajo sin germen (opcional)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1088,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer mayonesa de sanguchería peruana segura y cremosa, pasteuriza 2 huevos en baño de agua a 60 °C durante 4 minutos medidos con termómetro y enfríalos rápido. Emulsiona con 22 g de limón sutil peruano, 8 g de vinagre, 10 g de mostaza, 6 g de sal y 3 g de azúcar, vertiendo 280 g de aceite neutro en hilo fino para biberón.",
+  "comparisonTable": {
+    "caption": "Control térmico de pasteurización casera y proporción de emulsión",
+    "headers": [
+      "Parámetro",
+      "Valor / Dosis",
+      "Tiempo",
+      "Efecto técnico"
+    ],
+    "rows": [
+      [
+        "Pasteurización en olla",
+        "59 °C – 61 °C constantes",
+        "3,5 – 4 min",
+        "Inactiva Salmonella sin cuajar clara ni yema"
+      ],
+      [
+        "Base ácida cítrica",
+        "30 g totales (pH < 4,1)",
+        "Reposo 30 min",
+        "Sabor limeño fresco y barrera bacteriana"
+      ],
+      [
+        "Relación huevo-aceite",
+        "110 g huevo / 280 g aceite",
+        "45 – 60 s batido",
+        "Cuerpo sedoso fluido para biberón"
+      ],
+      [
+        "Conservación fría",
+        "2 °C – 4 °C tapado",
+        "Hasta 4 – 5 días",
+        "Mantiene emulsión estable sin separarse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Seguridad alimentaria",
+      "bestFor": "Mantener el baño de agua a 60 °C exactos para pasteurizar huevos sin cocinarlos",
+      "category": "Termómetro digital de sonda",
+      "materialSpec": "Sonda de acero inoxidable con sellado IP65",
+      "originSpec": "Precisión ±0,5 °C",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura rápida en 2 a 3 segundos en agua tibia",
+        "Imán trasero y pantalla retroiluminada",
+        "Cuerpo lavable resistente a salpicaduras"
+      ],
+      "pros": [
+        "Permite pasteurizar huevos enteros sin equipo sous-vide",
+        "Evita que el agua supere 63 °C y coagule la clara",
+        "Controla también temperatura de carnes y aceite"
+      ],
+      "cons": [
+        "Exige vigilar el fuego mínimo los 4 minutos del baño",
+        "Requiere lavar siempre la cáscara antes de cascar"
+      ],
+      "analysis": "Preparar mayonesa casera con el auténtico sabor ácido y cremoso de una sanguchería limeña planteaba históricamente un riesgo microbiológico real por trabajar con huevo crudo sin tratamiento térmico previo. La pasteurización doméstica en olla elimina ese peligro frente a la Salmonella sin alterar el sabor fresco ni recurrir a conservantes industriales, pero trabaja dentro de una ventana térmica muy estrecha: por debajo de 57 °C no reduce patógenos con rapidez y por encima de 63 °C la clara comienza a coagularse y pierde capacidad emulsionante. El ThermoPro TP19H resuelve este control crítico entregando lecturas precisas cada dos segundos directamente dentro del baño de agua. Basta regular el fuego mínimo para sostener 60 °C durante cuatro minutos y enfriar enseguida los huevos en agua con hielo para obtener materia prima segura y fluida. Además, su cuerpo impermeable IP65 resiste salpicaduras diarias de cocina y luego controla la temperatura interna de tus hamburguesas en plancha.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital kitchen thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-mayonesa-sangucheria-limena",
+      "heading": "Qué diferencia a la mayonesa de sanguchería peruana de la comercial",
+      "level": 2,
+      "paragraphs": [
+        "Quien disfruta una hamburguesa royal o un pan con chicharrón en Lima reconoce esa crema amarillo pálido, ligera pero sedosa, que baña las papas al hilo sin empalagar. Esta receta mayonesa sangucheria peruana logra su perfil con limón sutil aromático, una pizca de azúcar blanca y un toque discreto de ajo.",
+        "Usar huevo entero en lugar de solo yema aporta una fluidez ideal para dosificar con biberón sobre carne caliente y pan tostado."
+      ],
+      "bullets": [
+        "El limón sutil entrega acidez vibrante y aceites cítricos.",
+        "Los 3 g de azúcar redondean el ácido sin volver dulce la salsa.",
+        "La mostaza americana estabiliza la emulsión y da tono crema."
+      ]
+    },
+    {
+      "id": "tecnica-pasteurizacion-anti-salmonella",
+      "heading": "Paso 1: Pasteurización casera de huevos en 4 minutos contra Salmonella",
+      "level": 2,
+      "paragraphs": [
+        "Lava los huevos con agua fría justo antes de empezar y cúbrelos con agua en una olla pequeña. Sube a fuego mínimo midiendo continuamente con el ThermoPro TP19H hasta alcanzar 60 °C.",
+        "Sostén entre 59 °C y 61 °C durante 4 minutos moviendo suave la olla si sube un grado, y pasa enseguida los huevos a baño con agua y hielo por 2 minutos."
+      ],
+      "callout": {
+        "label": "Seguridad por acidez",
+        "text": "Reposar la mayonesa terminada 30 minutos a temperatura ambiente antes de refrigerar permite que el limón y el vinagre acidifiquen el medio por debajo de pH 4,1."
+      }
+    },
+    {
+      "id": "emulsion-en-vaso-paso-a-paso",
+      "heading": "Paso 2: Cómo emulsionar paso a paso sin que se corte la mezcla",
+      "level": 2,
+      "paragraphs": [
+        "Casca los 2 huevos pasteurizados en el vaso estrecho de una batidora de brazo o licuadora seca junto con limón sutil colado, vinagre, mostaza, sal, azúcar y ajo sin germen.",
+        "Tritura 10 segundos. Con batidora de mano, vierte los 280 g de aceite de soya o girasol encima, apoya el cabezal en el fondo 12 segundos sin mover y sube lento en 20 segundos; en licuadora, añade el aceite en hilo fino."
+      ]
+    },
+    {
+      "id": "rescate-si-se-corta-y-biberon",
+      "heading": "Paso 3: Ajuste de densidad para biberón y rescate si la mayo se corta",
+      "level": 2,
+      "paragraphs": [
+        "Para textura de biberón sanguchero, bate 15 segundos extra con 10 g de agua fría hervida o gotas de limón para blanquear y aligerar la crema.",
+        "Si la emulsión se separa, coloca 15 g de agua tibia o una yema pasteurizada limpia en otro vaso, bate y añade la mezcla cortada en hilo lento hasta recomponerla."
+      ],
+      "bullets": [
+        "Evita aceite de oliva virgen extra intenso porque amarga al licuar.",
+        "Envasa en biberón limpio y conserva entre 2 °C y 4 °C.",
+        "Consume dentro de un plazo máximo de 4 a 5 días."
+      ]
+    },
+    {
+      "id": "combinacion-con-burgers-peruanas",
+      "heading": "Paso 4: Cómo usar tu mayonesa sanguchera en smash burgers peruanas",
+      "level": 2,
+      "paragraphs": [
+        "Esta base sirve para todas las salsas de carretilla: mezcla un lote con 20 % de pasta de ají amarillo y queso fresco, o haz salsa golf con kétchup y gotas de salsa inglesa.",
+        "Sirve abundante sobre pan tostado en la sartén Lodge L10SK3 cubriendo discos prensados con la Cuisinart CSBP-100 y papas al hilo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo clave para salsas seguras y hamburguesas de sanguchería",
+    "paragraphs": [
+      "El termómetro ThermoPro TP19H vuelve accesible la pasteurización a 60 °C en casa, logrando huevos seguros con cremosidad de sanguchería.",
+      "En la plancha, combínalo con la sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100 para lograr bordes crujientes que atrapen la salsa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sabe igual la mayonesa con huevo pasteurizado en casa?",
+      "answer": "Sí, a 60 °C durante 4 minutos no se cuaja el huevo ni aparece sabor cocido, conservando toda la frescura tradicional."
+    },
+    {
+      "question": "¿Qué aceite da el sabor real de sanguchería peruana?",
+      "answer": "Aceite vegetal refinado neutro de soya, girasol o maíz; nunca oliva virgen extra intenso porque amarga la emulsión."
+    },
+    {
+      "question": "¿Puedo omitir el ajo en esta receta?",
+      "answer": "Claro, el ajo es opcional; sin él obtienes una mayonesa clásica de fuente de soda ideal para hamburguesa royal."
+    },
+    {
+      "question": "¿Cuánto dura refrigerada esta mayonesa casera?",
+      "answer": "Bien tapada entre 2 °C y 4 °C conserva su textura y seguridad durante 4 a 5 días."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

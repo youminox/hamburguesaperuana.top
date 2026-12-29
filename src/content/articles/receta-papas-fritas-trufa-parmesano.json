@@ -1,0 +1,232 @@
+{
+  "id": 394,
+  "slug": "receta-papas-fritas-trufa-parmesano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Papas Fritas con Aceite de Trufa, Parmesano y Perejil",
+  "metaDescription": "Prepara receta papas fritas trufa parmesano con pesos en gramos y técnica paso a paso: Guarnición de hamburguesería gourmet lista al salir de la segunda fritura. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta papas fritas trufa parmesano",
+  "secondaryKeywords": [
+    "como hacer papas fritas trufa parmesano",
+    "receta papas fritas trufa parmesano casera",
+    "receta papas fritas trufa parmesano paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta papas fritas trufa parmesano: Guarnición de hamburguesería gourmet lista al salir de la segunda fritura",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 10,
+    "servings": 3,
+    "difficulty": "Media",
+    "ingredients": [
+      "700 g de papa blanca firme (Canchan, Única o Russet) pelada",
+      "1,000 ml de aceite vegetal neutro para freír",
+      "10 ml (9 g) de aceite de trufa blanca o negra",
+      "45 g de Parmigiano Reggiano rallado ultrafino",
+      "8 g de hojas de perejil fresco picadas y secas",
+      "6 g de sal fina + 1 g de pimienta negra molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1061,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar papas fritas con aceite de trufa y parmesano como en hamburguesería gourmet, corta 700 g de papa en bastones de 9 mm, lava el almidón, seca bien y haz doble fritura (5 min a 145 °C y reposo, luego 2,5 min a 190 °C). Escurre y mezcla en bol tibio con 10 ml de aceite de trufa, 45 g de parmesano fino, perejil y sal.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de la doble fritura y el acabado aromático",
+    "headers": [
+      "Fase",
+      "Temperatura",
+      "Tiempo",
+      "Objetivo"
+    ],
+    "rows": [
+      [
+        "Remojo en agua fría",
+        "15 °C–20 °C",
+        "20 min",
+        "Quitar almidón libre superficial"
+      ],
+      [
+        "Primera fritura",
+        "145 °C",
+        "5 min",
+        "Cocer interior sin dorar corteza"
+      ],
+      [
+        "Reposo en rejilla",
+        "Ambiente",
+        "15–30 min",
+        "Fijar película exterior seca"
+      ],
+      [
+        "Segunda fritura",
+        "190 °C",
+        "2,5–3 min",
+        "Ampollar corteza dorada crocante"
+      ],
+      [
+        "Boleado aromático",
+        "65 °C–70 °C",
+        "20 s",
+        "Integrar trufa sin volatilizarla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Doble fritura exacta",
+      "bestFor": "Clavar los 145 °C del pochado y los 190 °C del dorado final",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura instantánea en 2 a 3 segundos hasta 300 °C",
+        "Pantalla retroiluminada giratoria apta para ambas manos",
+        "Protección IP65 contra salpicaduras e imán integrado"
+      ],
+      "pros": [
+        "Impide que el pochado pase de 150 °C y dore antes de tiempo",
+        "Garantiza entrada exacta a 190 °C en el segundo baño",
+        "Precisión de ±0,5 °C reutilizable en carnes y salsas"
+      ],
+      "cons": [
+        "No incluye pinza para fijarse al borde de la olla",
+        "Exige limpiar la sonda tras medir aceite"
+      ],
+      "analysis": "La diferencia entre unas papas caseras blandas y unas papas de hamburguesería gourmet radica en separar con rigor el pochado a 145 °C del golpe crujiente a 190 °C. A simple vista es imposible distinguir un aceite a 145 °C de otro a 170 °C. Si la primera fritura está demasiado caliente, los bastones se doran por fuera antes de cocerse por dentro y terminan quemados en el segundo baño. Con el ThermoPro TP19H compruebas ambos umbrales térmicos en dos segundos y obtienes una cáscara rígida capaz de recibir el aceite de trufa y el queso parmesano sin doblarse. Su sonda fina mantiene la mano lejos de las burbujas, su pantalla giratoria se lee sin esfuerzo bajo campana y su cuerpo sellado IP65 facilita la limpieza antes de pasar a medir tus smash burgers.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Corte de 9 mm y lavado del almidón libre",
+      "paragraphs": [
+        "Corta 700 g de papa blanca firme (Canchan o Única en Perú) en bastones regulares de 9 mm. Tiras muy delgadas se doblan bajo el queso; bastones muy gruesos pierden superficie crocante.",
+        "Remoja 20 minutos en agua fría cambiando el agua una vez para arrastrar azúcares superficiales y seca por completo con un paño limpio antes de freír."
+      ],
+      "bullets": [
+        "Secar bien evita salpicaduras violentas al bajar las papas al aceite.",
+        "Mantén grosores uniformes para lograr cocción pareja."
+      ]
+    },
+    {
+      "heading": "Doble fritura: pochado a 145 °C y sellado a 190 °C",
+      "paragraphs": [
+        "Calienta un litro de aceite neutro en olla honda o sartén gruesa como la Lodge L10SK3 hasta 145 °C medidos con el ThermoPro TP19H. Fríe 5 minutos en dos tandas hasta que queden blandas y pálidas.",
+        "Escurre sobre rejilla al menos 15 minutos, sube el aceite a 190 °C y fríe 2,5 a 3 minutos más hasta lograr dorado claro y sonido hueco."
+      ],
+      "callout": {
+        "label": "Por qué reposar entre frituras",
+        "text": "Al enfriarse tras el pochado, el almidón superficial forma una película firme que explota en burbujas crocantes en el segundo baño."
+      }
+    },
+    {
+      "heading": "Por qué el aceite de trufa se añade fuera del fuego",
+      "paragraphs": [
+        "Los compuestos aromáticos del aceite de trufa son muy volátiles y se evaporan al instante sobre fuego directo o aceite a 180 °C.",
+        "Escurre las papas 30 segundos sobre rejilla hasta que su superficie ronde los 65–70 °C y pásalas a un bol metálico amplio y seco."
+      ],
+      "table": {
+        "headers": [
+          "Condimento",
+          "Cantidad",
+          "Aplicación",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "Aceite de trufa",
+            "10 ml",
+            "En hilo por el borde del bol",
+            "Perfume parejo sin charcos"
+          ],
+          [
+            "Parmigiano Reggiano",
+            "45 g",
+            "Rallado fino tipo nieve",
+            "Adhesión ligera sin apelmazar"
+          ],
+          [
+            "Perejil fresco",
+            "8 g",
+            "Hojas secas picadas finas",
+            "Frescor herbal y color"
+          ],
+          [
+            "Sal y pimienta",
+            "6 g + 1 g",
+            "Lluvia durante el boleado",
+            "Potencia el umami del queso"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Emulsión seca con Parmigiano Reggiano y perejil",
+      "paragraphs": [
+        "Vierte los 10 ml de aceite de trufa por las paredes del bol y sacude cinco segundos para cubrir cada bastón con una bruma aromática.",
+        "Suma los 45 g de Parmigiano rallado fino, sal, pimienta y 8 g de perejil seco; bolea diez segundos más y sirve al instante."
+      ],
+      "bullets": [
+        "Ralla el queso al momento; los sobres comerciales con celulosa quedan arenosos.",
+        "Acompaña estas papas con smash burgers de queso cheddar o suizo sin salsas muy ácidas."
+      ]
+    },
+    {
+      "heading": "Errores clásicos que arruinan las papas trufadas",
+      "paragraphs": [
+        "Exceder los 15 ml de aceite de trufa para 700 g de papa genera un perfume artificial que satura antes de acabar la comida.",
+        "Picar perejil húmedo pega el polvo de queso parmesano en grumos pastosos en el fondo del bol."
+      ],
+      "bullets": [
+        "Mide los 10 ml con cuchara medidora, nunca a ojo desde la botella.",
+        "Seca el perejil entre papel absorbente antes de picarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo para servir papas y smash burgers sincronizadas",
+    "paragraphs": [
+      "Clavar los 145 °C y 190 °C con el ThermoPro TP19H marca la diferencia entre una fritura pesada y bastones crocantes que sostienen el queso sin doblarse.",
+      "Mientras las papas reposan tras la primera fritura, calienta tu sartén Lodge L10SK3 y prensa tus burgers con la Cuisinart CSBP-100 para servir todo caliente a la vez."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor aceite de trufa blanca o negra para papas fritas?",
+      "answer": "El de trufa blanca ofrece un aroma más penetrante para dosis pequeñas como 10 ml; el de trufa negra es más suave y terroso."
+    },
+    {
+      "question": "¿Puedo adelantar la primera fritura horas antes?",
+      "answer": "Sí, tras el pochado a 145 °C puedes refrigerar las papas extendidas hasta 4 horas antes del golpe final a 190 °C."
+    },
+    {
+      "question": "¿Qué queso reemplaza bien al Parmigiano Reggiano?",
+      "answer": "Grana Padano o un queso parmesano maduro en trozo recién rallado, evitando quesos en bolsa con antiaglomerantes."
+    },
+    {
+      "question": "¿Funciona esta receta en freidora de aire?",
+      "answer": "Sí: cocina los bastones rociados con aceite neutro 18 minutos a 200 °C y mezcla fuera con 8 ml de aceite de trufa."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

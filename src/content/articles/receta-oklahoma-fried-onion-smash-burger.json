@@ -1,0 +1,159 @@
+{
+  "id": 53,
+  "slug": "receta-oklahoma-fried-onion-smash-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Oklahoma Fried Onion Smash Burger Original",
+  "metaDescription": "Prepara receta oklahoma onion smash burger con pesos en gramos y técnica paso a paso: Cebolla blanca laminada a mandolina prensada directamente en la carne. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta oklahoma onion smash burger",
+  "secondaryKeywords": [
+    "como hacer oklahoma onion smash burger",
+    "receta oklahoma onion smash burger casera",
+    "receta oklahoma onion smash burger paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta oklahoma onion smash burger: Cebolla blanca laminada a mandolina prensada directamente en la carne",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1056,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "2 × 75 g res + 40 g cebolla c/u",
+    "ingredients": [
+      "600 g de carne de res molida 80/20 (aguja y pecho)",
+      "320 g de cebolla blanca dulce laminada a 1 mm en mandolina",
+      "160 g de queso cheddar americano real en 8 lonjas de 20 g",
+      "60 g de pepinillos dill en láminas",
+      "30 g de mostaza amarilla clásica",
+      "15 g de mantequilla sin sal",
+      "4 panes tipo potato roll o brioche suave de 70 g",
+      "10 g de sal kosher y 3 g de pimienta negra molida"
+    ]
+  },
+  "directAnswer": "Para preparar una receta oklahoma onion smash burger fiel al clásico de El Reno, lamina 320 g de cebolla blanca a 1 mm exacto en mandolina y sécala ligeramente. Corona cada bola fría de 75 g con 40 g de cebolla sobre plancha seca a 245 °C, aplasta con prensa para incrustarla en la carne, voltea y vaporiza el pan encima.",
+  "comparisonTable": {
+    "caption": "Parámetros críticos del prensado con cebolla laminada estilo Oklahoma",
+    "headers": ["Elemento", "Medida / Grosor", "Por qué es decisivo", "Fallo si no se cumple"],
+    "rows": [
+      ["Laminado de cebolla", "1.0 – 1.5 mm en mandolina", "Se incrusta y carameliza en 60 s", "Tiras gruesas rompen el disco"],
+      ["Ratio cebolla / carne", "40 g cebolla por 75 g res", "Equilibrio entre dulzor y costra", "Exceso de agua hierve el patty"],
+      ["Temperatura plancha", "240 – 250 °C en seco", "Evapora agua rápido sin quemar", "Sobre 270 °C amarga la cebolla"],
+      ["Vaporizado del pan", "30 s sobre queso y carne", "Absorbe aroma dulce de cebolla", "Pan frío resta cohesión clásica"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Acero Inoxidable",
+      "badge": "Incrustado limpio",
+      "bestFor": "Fusionar las láminas de cebolla dentro de la carne cruda",
+      "priceRange": "€32 – €42 / $22 – $32",
+      "keySpecs": [
+        "Superficie lisa de acero inoxidable de 16.5 cm",
+        "Peso de 1.3 kg con asa ergonómica soldada",
+        "Material no reactivo que no retiene olores de cebolla"
+      ],
+      "pros": [
+        "Empuja la cebolla dentro de la carne sin rasgar el disco",
+        "Cubre por completo el montículo de 40 g de cebolla",
+        "Fácil desinfección y limpieza tras cocinar"
+      ],
+      "cons": [
+        "Requiere papel manteca para evitar adherencia",
+        "Necesita agarre firme en presión rápida"
+      ],
+      "analysis": "La esencia visual y aromática de la Oklahoma fried onion burger sucede en los diez primeros segundos sobre el hierro caliente: las fibras crudas de la res deben abrirse bajo presión para atrapar las finas hebras de cebolla blanca en una sola pieza inseparable. Con una espátula convencional, las láminas resbalan hacia los lados, se separan de la carne y terminan quemándose sueltas por la sartén. La prensa Cuisinart CSBP-100 concentra 1.3 kg de acero inoxidable sólido sobre un disco liso de 16.5 cm que encierra la montaña completa de 40 g de cebolla sobre cada bola fría de 75 g. Al interponer un cuadro de papel manteca y presionar verticalmente con firmeza, incrustas la cebolla de forma homogénea sin dejar huecos. Cuando retiras el papel con cuidado, la cebolla permanece anclada dentro de la carne lista para freírse en la grasa propia de la res al voltear el disco.",
+      "queryES": "Cuisinart CSBP-100 prensa acero smash burger",
+      "queryUS": "Cuisinart CSBP-100 cast stainless smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El corte a mandolina: por qué 1 mm es innegociable",
+      "paragraphs": [
+        "Originada en El Reno, Oklahoma, para rendir la carne con cebolla económica, esta técnica solo funciona si la cebolla blanca se corta casi transparente, entre 1 y 1.5 mm. Tiras gruesas a cuchillo fracturan el disco al aplastar y sueltan agua lenta que cuece la res al vapor.",
+        "Pasa 320 g de cebolla blanca por mandolina a 1 mm formando medios aros finos. Extiéndelos 5 minutos sobre papel absorbente presionando suave para retirar la humedad libre superficial."
+      ],
+      "bullets": [
+        "Calcula 40 g de cebolla laminada por cada bola fría de 75 g",
+        "Elige cebolla blanca dulce; evita variedades moradas muy gruesas",
+        "Divide los 600 g de res 80/20 en 8 bolas a 4 °C sin apretar"
+      ],
+      "callout": {
+        "label": "Regla de humedad",
+        "text": "Secar levemente la cebolla laminada impide que el choque térmico genere vapor excesivo que despegue la costra de Maillard."
+      }
+    },
+    {
+      "heading": "Prensado invertido y primera cara de sellado",
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 seca a 240–250 °C. Apoya dos bolas de 75 g separadas, salpimienta y corona cada una con 40 g de cebolla laminada.",
+        "Cubre con papel manteca y aplasta verticalmente 10 segundos con la Cuisinart CSBP-100 hasta lograr 3 mm de espesor con la cebolla incrustada. Cocina 75 segundos sin tocar hasta dorar la base y tostar las puntas de cebolla."
+      ]
+    },
+    {
+      "heading": "Volteo sobre la cebolla y vaporizado del pan",
+      "paragraphs": [
+        "Raspa firme al ras del hierro con espátula rígida y voltea el disco. Ahora la cama de cebolla queda abajo friéndose directamente en la grasa liberada por la carne.",
+        "Coloca al instante 20 g de cheddar americano sobre cada patty y apoya la tapa superior del pan encima del queso durante los últimos 30 segundos para que absorba el vapor dulce de la cebolla frita."
+      ]
+    },
+    {
+      "heading": "Montaje minimalista fiel al clásico de El Reno",
+      "paragraphs": [
+        "La cebolla caramelizada en grasa de res aporta tanta dulzura y jugosidad junto al queso que cualquier salsa con mayonesa resultaría pesada.",
+        "Unta la base del pan con una línea fina de mostaza amarilla, reparte láminas de pepinillos dill para cortar la grasa, apila los dos patties con cebolla y cierra con la tapa tibia vaporizada."
+      ]
+    },
+    {
+      "heading": "Calibración térmica y errores frecuentes",
+      "paragraphs": [
+        "Si hueles cebolla amarga antes del minuto, reduce un 15% el fuego para la tanda siguiente: las hebras finas se queman sobre 265 °C. Si sale pálida y cocida, faltó temperatura o secado previo de la cebolla.",
+        "Para verificar consistencia en piezas dobles, comprueba puntualmente con el ThermoPro TP19H que el contacto central ronde los 70–72 °C sin secar los bordes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios clave para una Oklahoma burger auténtica",
+    "paragraphs": [
+      "Además de una mandolina calibrada a 1 mm, necesitas una prensa pesada plana como la Cuisinart CSBP-100 que incruste las hebras de cebolla dentro de la carne cruda sin empujarlas fuera.",
+      "Combínala con la sartén Lodge L10SK3 para sostener los 245 °C que fríen la cebolla en grasa propia y apóyate en el ThermoPro TP19H si ajustas porciones mayores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar la cebolla picada dentro de la carne cruda?",
+      "answer": "No funciona igual: la cebolla mezclada suelta jugo en reposo, agrieta la burger y cuece el centro al vapor. Debe prensarse laminada por fuera."
+    },
+    {
+      "question": "¿Sirve usar cebolla morada peruana en esta receta?",
+      "answer": "La cebolla blanca dulce da el resultado tradicional más suave; si usas morada peruana, lávala brevemente y sécala muy bien en papel."
+    },
+    {
+      "question": "¿Es obligatorio vaporizar la tapa del pan sobre el queso?",
+      "answer": "No es obligatorio si prefieres pan tostado crujiente, pero esos 30 segundos sobre el vapor de cebolla son la firma aromática del estilo Oklahoma."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

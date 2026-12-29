@@ -1,0 +1,214 @@
+{
+  "id": 58,
+  "slug": "receta-hamburguesa-salmon-fresco-eneldo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Salmón Fresco al Eneldo, Limón y Alcaparras",
+  "metaDescription": "Prepara receta hamburguesa de salmon fresco con pesos en gramos y técnica paso a paso: Salmón picado a cuchillo en dos texturas sin huevo para máxima jugosidad. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de salmon fresco",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de salmon fresco",
+    "receta hamburguesa de salmon fresco casera",
+    "receta hamburguesa de salmon fresco paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de salmon fresco: Salmón picado a cuchillo en dos texturas sin huevo para máxima jugosidad",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 8,
+    "servings": 3,
+    "difficulty": "Media",
+    "pattyWeight": "150 g por hamburguesa",
+    "ingredients": [
+      "450 g de filete de salmón fresco sin piel ni espinas (dividido en 350 g picados a cuchillo y 100 g procesados en pasta)",
+      "15 g de cebolla roja o chalota picada en brunoise muy fina (2 mm)",
+      "12 g de alcaparras escurridas picadas groseramente",
+      "6 g de eneldo fresco picado fino + 4 g de ralladura de limón amarillo o sutil",
+      "15 g de mostaza Dijon suave",
+      "20 g de panko o pan rallado crujiente (solo para estabilizar humedad sin secar)",
+      "3 panes brioche suaves (aprox. 75 g c/u) + 15 g de mantequilla para tostar",
+      "80 g de yogur griego natural + 30 g de mayonesa + 10 ml de jugo de limón para la salsa tártara ligera",
+      "45 g de pepino sin semillas en láminas finas y 30 g de rúcula o lechuga fresca",
+      "10 ml de aceite de oliva suave para sellar en sartén",
+      "5 g de sal fina y 2 g de pimienta blanca o negra recién molida"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de una receta hamburguesa de salmon fresco jugosa sin huevo es la doble textura: procesa 100 g de salmón con mostaza Dijon en pasta aglutinante y únela a 350 g picados a cuchillo en cubos de 6 mm con eneldo, alcaparras, ralladura de limón y 20 g de panko. Sella 3 minutos por lado hasta 54 °C – 56 °C internos.",
+  "comparisonTable": {
+    "caption": "Guía de doble textura, temperaturas y armado del salmón fresco",
+    "headers": [
+      "Fase / Componente",
+      "Gramaje exacto",
+      "Temperatura objetivo",
+      "Función técnica en el bocado"
+    ],
+    "rows": [
+      [
+        "Pasta aglutinante (emulsión)",
+        "100 g salmón + 15 g Dijon",
+        "4 °C (en frío)",
+        "Libera proteínas miosínicas que unen la pieza sin usar huevo"
+      ],
+      [
+        "Salmón picado a cuchillo",
+        "350 g en cubos de 6 mm",
+        "4 °C antes de armar",
+        "Conserva las láminas naturales y evita textura pastosa"
+      ],
+      [
+        "Reposo de cohesión",
+        "3 discos de 150 g",
+        "2 °C – 4 °C en nevera",
+        "20 min sobre papel manteca para hidratar el panko y fijar forma"
+      ],
+      [
+        "Sellado en sartén",
+        "10 ml aceite suave",
+        "205 °C – 215 °C superficie",
+        "3 min cara 1 + 2,5 min cara 2 hasta 54 °C – 56 °C internos"
+      ],
+      [
+        "Salsa de yogur y eneldo",
+        "40 g por burger",
+        "En frío",
+        "Aporta acidez láctica ligera que equilibra la grasa omega-3 del salmón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Cero salmón seco",
+      "bestFor": "Detectar el punto jugoso exacto de 54 °C a 56 °C antes de que el salmón coagule",
+      "category": "Termómetro digital instantáneo",
+      "materialSpec": "Carcasa sellada IP65 + sonda fina de 1,6 mm en acero 304",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "18 € – 26 € / $17 – $23",
+      "keySpecs": [
+        "Respuesta rápida en 2 a 3 segundos vital en pescados delicados",
+        "Punta fina que penetra el medallón sin desmenuzar los cubos de salmón",
+        "Precisión de ±0,5 °C con pantalla giratoria de lectura inmediata",
+        "Resistente al agua IP65 para lavar tras manipular pescado crudo"
+      ],
+      "pros": [
+        "Evita pasarse de 60 °C, donde el salmón suelta albúmina blanca y se seca",
+        "Tamaño compacto ideal para chequear 3 piezas en segundos",
+        "Imán trasero para tenerlo siempre a mano junto a los fogones"
+      ],
+      "cons": [
+        "Utiliza una pila AAA estándar",
+        "La sonda requiere limpiarse bien entre piezas si mides distintos puntos"
+      ],
+      "analysis": "Cocinar hamburguesas de pescado a ojo es la vía más rápida hacia una textura seca y astillosa. A diferencia de la carne vacuna, el músculo del salmón tiene muy poco tejido conectivo y cambia de tierno y brillante a seco y harinoso en una ventana térmica diminuta: apenas cinco grados entre los 55 °C jugosos y los 62 °C sobrecocidos. Ahí es donde el ThermoPro TP19H marca una diferencia definitiva en cocina. Su sonda de apenas 1,6 milímetros entra con suavidad en el lateral del disco de 150 gramos sin romper la unión lograda con la pasta natural de salmón, entregando la lectura exacta en dos segundos. Al retirar la pieza de la sartén Lodge L10SK3 cuando marca 54 °C, el calor residual la lleva a unos 56 °C suaves en el plato, conservando todo el brillo rosado en el núcleo sin exudación de albúmina blanca ni necesidad de enmascarar resequedad con exceso de mayonesa.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sin-huevo-ni-procesadora-total",
+      "heading": "Por qué evitar el huevo y la picadora total en el salmón",
+      "level": 2,
+      "paragraphs": [
+        "Triturar todo el salmón y añadir huevo batido produce una textura de pastel esponjoso en vez de filete jugoso.",
+        "Al procesar solo 100 g con mostaza Dijon, sus proteínas forman una liga natural para abrazar los otros 350 g picados a cuchillo."
+      ],
+      "bullets": [
+        "Elige salmón fresco con grasa ventral, nunca descongelado acuoso.",
+        "Solo 20 g de panko absorben humedad superficial sin resecar."
+      ]
+    },
+    {
+      "id": "doble-textura-y-aromaticos",
+      "heading": "Paso 1: Picado en dos texturas con eneldo, limón y alcaparras",
+      "level": 2,
+      "paragraphs": [
+        "Seca los 450 g de salmón y retira espinas. Procesa 100 g con 15 g de Dijon por 10 segundos hasta formar una crema rosada lisa.",
+        "Pica 350 g a cuchillo en cubos de 6 mm y mezcla en frío con la pasta, cebolla roja, alcaparras, eneldo, ralladura de limón, panko, sal y pimienta. Forma 3 discos de 150 g y refrigera 20 minutos."
+      ],
+      "callout": {
+        "label": "Moldeado suave en frío",
+        "text": "Puedes usar el aro del moldeador Cuisinart CSBP-100 con papel manteca debajo para formar discos de 10 cm uniformes sin aplastar los cubitos con el calor de las manos."
+      }
+    },
+    {
+      "id": "sellado-delicado-en-sarten",
+      "heading": "Paso 2: Sellado dorado sin romper el medallón y punto de 55 °C",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes con 15 g de mantequilla y mezcla yogur griego, mayonesa, jugo de limón y eneldo para la salsa.",
+        "Calienta la Lodge L10SK3 con 10 ml de aceite a 210 °C. Cocina 3 minutos sin mover, voltea y sella 2,5 minutos hasta que el ThermoPro TP19H marque 54 °C – 56 °C."
+      ],
+      "bullets": [
+        "Baja un punto el fuego si humea para no quemar el eneldo.",
+        "Reposa 2 minutos antes de armar."
+      ]
+    },
+    {
+      "id": "montaje-fresco-y-crujiente",
+      "heading": "Paso 3: Montaje fresco para realzar la grasa del salmón",
+      "level": 2,
+      "paragraphs": [
+        "Unta salsa de yogur y limón en la base tostada y coloca láminas de pepino fresco con rúcula.",
+        "Apoya el disco dorado de salmón, suma unas alcaparras o aro fino de cebolla y cierra con más salsa."
+      ]
+    },
+    {
+      "id": "toque-peruano-nikkei-salmon",
+      "heading": "Variación nikkei limeña: ají limo, sillao y palta",
+      "level": 2,
+      "paragraphs": [
+        "En clave limeña nikkei, cambia alcaparras y eneldo por culantro, limón sutil, 5 g de kion rallado y un chorrito de sillao claro.",
+        "Monta con láminas de palta fuerte y mayonesa acevichada suave con gotas de ají limo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para cocinar hamburguesas de pescado perfectas",
+    "paragraphs": [
+      "El ThermoPro TP19H evita pasarse de 56 °C en el salmón, conservando su centro jugoso.",
+      "La sartén Lodge L10SK3 aporta sellado uniforme y el moldeador Cuisinart CSBP-100 forma discos simétricos en frío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro servir la hamburguesa de salmón a 55 °C internos?",
+      "answer": "Sí, siempre que compres salmón fresco de calidad comprobada o previamente ultracongelado según normativa sanitaria. Si prefieres cocción completa estándar (alrededor de 63 °C), cocina 1 minuto extra por lado sabiendo que quedará algo más firme."
+    },
+    {
+      "question": "¿Se desarma la hamburguesa de salmón si no lleva huevo?",
+      "answer": "No se desarma gracias al 22 % de salmón triturado con mostaza Dijon, que crea una liga proteica natural mucho más elástica y sabrosa que el huevo cocido, y al reposo de 20 minutos en nevera."
+    },
+    {
+      "question": "¿Puedo preparar los medallones de salmón el día anterior?",
+      "answer": "Puedes dejarlos formados y cubiertos con film entre 2 °C y 4 °C hasta 12 horas antes de cocinar; más tiempo haría que el limón rallado y la sal empiecen a curar ligeramente la superficie del pescado."
+    },
+    {
+      "question": "¿Con qué guarnición combina mejor esta hamburguesa?",
+      "answer": "Funciona de maravilla con camotes fritos crocantes al estilo limeño, papas nativas horneadas con romero o una ensalada fresca de pepino, palta y limón."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

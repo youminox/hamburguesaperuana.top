@@ -1,0 +1,206 @@
+{
+  "id": 386,
+  "slug": "receta-cebolla-caramelizada-sin-azucar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Cebolla Caramelizada Perfecta Sin Azúcar Añadida",
+  "metaDescription": "Prepara receta cebolla caramelizada sin azucar con pesos en gramos y técnica paso a paso: Paciencia a fuego bajo durante 40 minutos desglasando con agua o cerveza. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta cebolla caramelizada sin azucar",
+  "secondaryKeywords": [
+    "como hacer cebolla caramelizada sin azucar",
+    "receta cebolla caramelizada sin azucar casera",
+    "receta cebolla caramelizada sin azucar paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta cebolla caramelizada sin azucar: Paciencia a fuego bajo durante 40 minutos desglasando con agua o cerveza",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 42,
+    "servings": 8,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "800 g de cebolla blanca o amarilla dulce cortada en pluma uniforme de 4 mm",
+      "15 g de mantequilla sin sal + 10 g de aceite neutro",
+      "4 g de sal fina de cocina (desde el minuto 2)",
+      "60 g de agua filtrada, caldo de res o cerveza negra/amber ale (en 3 tandas de 20 g)",
+      "5 g de vinagre balsámico o de Jerez (opcional al minuto final)",
+      "1 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1099,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de cebolla caramelizada sin azúcar, cocina 800 g de cebolla blanca o amarilla en pluma de 4 mm con 15 g de mantequilla, 10 g de aceite y 4 g de sal a fuego bajo (125 °C – 140 °C) durante 40 minutos. Remueve cada 5 minutos y desglasa el fondo tres veces con 20 g de agua o cerveza hasta lograr color ámbar.",
+  "comparisonTable": {
+    "caption": "Evolución minuto a minuto de 800 g de cebolla sin azúcar añadida",
+    "headers": [
+      "Fase",
+      "Tiempo",
+      "Temperatura en sartén",
+      "Punto visual y acción"
+    ],
+    "rows": [
+      [
+        "Sudado inicial",
+        "0 – 12 min",
+        "140 °C – 150 °C",
+        "Cebolla traslúcida soltando agua con los 4 g de sal"
+      ],
+      [
+        "Evaporación y dorado",
+        "13 – 24 min",
+        "130 °C – 140 °C",
+        "Tono paja claro; primer desglasado de 20 g"
+      ],
+      [
+        "Maillard profundo",
+        "25 – 35 min",
+        "125 °C – 135 °C",
+        "Color cobrizo; segundo desglasado raspando fondo"
+      ],
+      [
+        "Caramelización final",
+        "36 – 42 min",
+        "120 °C – 130 °C",
+        "240 g ámbar oscuros; último desglasado y vinagre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Calor estable",
+      "bestFor": "Caramelizar 800 g de cebolla a fuego mínimo sin quemar el centro",
+      "priceRange": "€35 – €48 / $25 – $35",
+      "keySpecs": [
+        "Base gruesa de hierro fundido de 26 cm",
+        "Retención uniforme de calor a fuego bajo durante 45 min",
+        "Superficie amplia para evaporación rápida"
+      ],
+      "pros": [
+        "Reparte el calor evitando puntos quemados en el centro",
+        "Crea una película tostada ideal para desglasar con cerveza o agua",
+        "Sirve después para dorar las burgers sobre los restos dulces"
+      ],
+      "cons": [
+        "Añadir el vinagre al final fuera de sartén si el curado es nuevo",
+        "Exige fuego realmente bajo tras el minuto 10"
+      ],
+      "analysis": "Caramelizar cebollas sin azúcar es una prueba de estabilidad térmica: en una sartén delgada el centro se quema mientras los bordes quedan crudos. La Lodge L10SK3 de 26 cm almacena el calor en su base gruesa y lo distribuye de pared a pared a fuego bajo, permitiéndote llevar 800 g de cebolla hasta un tono ámbar parejo en 40 minutos. Su diámetro amplio acelera la evaporación del líquido inicial para dorar la cebolla en lugar de cocerla al vapor.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-caramelizacion-sin-azucar",
+      "heading": "Por qué no necesitas azúcar ni bicarbonato para caramelizar cebolla",
+      "level": 2,
+      "paragraphs": [
+        "Una cebolla blanca o amarilla contiene de manera natural entre 4 % y 6 % de azúcares propios. Echar azúcar refinada no carameliza la cebolla: forma un almíbar superficial que se quema en diez minutos dejando el interior aún picante.",
+        "Durante una auténtica receta cebolla caramelizada sin azucar, la cocción lenta entre 120 °C y 145 °C evapora más del 70 % de agua y genera reacciones de Maillard limpias con notas de caldo tostado."
+      ],
+      "bullets": [
+        "800 g de cebolla cruda se reducen a unos 240 g finales tras 40 minutos.",
+        "La cebolla amarilla o blanca dulce da mejor perfil para hamburguesas.",
+        "Evita el bicarbonato: oscurece rápido pero vuelve la textura pastosa y jabonosa."
+      ]
+    },
+    {
+      "id": "como-hacer-cebolla-caramelizada-paso-a-paso",
+      "heading": "Cómo hacer cebolla caramelizada sin azúcar paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El corte parejo define el resultado: pica los 800 g de cebolla en pluma de 4 mm para que todas las láminas maduren al mismo ritmo.",
+        "Usa una sartén amplia como la Lodge L10SK3 y mezcla mantequilla con aceite neutro para subir el punto de humo durante los 40 minutos."
+      ],
+      "bullets": [
+        "Paso 1: Derrite 15 g de mantequilla y 10 g de aceite a 145 °C, suma la cebolla y los 4 g de sal.",
+        "Paso 2: Tapa solo 5 minutos al inicio si buscas ablandar rápido; luego cocina destapado.",
+        "Paso 3: Baja a fuego mínimo (125 °C – 135 °C) y remueve cada 4 a 5 minutos.",
+        "Paso 4: Desde el minuto 20, cuando el fondo dore, desglasa tres veces con 20 g de agua o cerveza."
+      ],
+      "callout": {
+        "label": "Función del desglasado",
+        "text": "Esos 20 g de líquido disuelven los azúcares tostados pegados a la sartén y tiñen toda la cebolla sin amargor."
+      }
+    },
+    {
+      "id": "temperatura-y-errores-frecuentes",
+      "heading": "Control de temperatura y errores que arruinan la cocción",
+      "level": 2,
+      "paragraphs": [
+        "La prisa es el mayor error cuando aprendes cómo hacer cebolla caramelizada sin azucar casera. Superar los 165 °C para terminar en 15 minutos solo fríe y quema las puntas.",
+        "Si percibes olor tostado agresivo, retira la sartén 30 segundos del quemador, baja la llama al mínimo y desglasa enseguida con 20 g de agua."
+      ],
+      "bullets": [
+        "Remover demasiado seguido enfría la base y retrasa el dorado.",
+        "Agrega los 5 g de vinagre solo en el último minuto para no frenar el ablandado.",
+        "Puedes duplicar la tanda a 1,6 kg en olla amplia sumando apenas 10 minutos."
+      ]
+    },
+    {
+      "id": "maridaje-con-smash-burgers-y-quesos",
+      "heading": "Cómo usarla en smash burgers y qué quesos combinan mejor",
+      "level": 2,
+      "paragraphs": [
+        "Pon 25 g a 30 g de cebolla tibia entre dos discos smash sellados con la prensa Cuisinart CSBP-100 y medidos a 65 °C internos con el termómetro ThermoPro TP19H. Atrapada junto a Cheddar maduro o Gruyère, suma dulzor sin humedecer el pan.",
+        "En clave peruana funciona espectacular sobre carne 80/20 con queso paria grillado y una pizca de pasta de rocoto."
+      ]
+    },
+    {
+      "id": "conservacion-y-congelacion",
+      "heading": "Conservación, rendimiento y congelación por raciones",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta cebolla caramelizada sin azucar paso a paso rinde unos 240 g finales, suficiente para 8 hamburguesas generosas. En frasco hermético a 4 °C dura hasta 7 días.",
+        "También se congela excelente en cubiteras de silicona en porciones de 30 g hasta por 3 meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios clave para caramelizar y sellar burgers",
+    "paragraphs": [
+      "La sartén de hierro Lodge L10SK3 ofrece la inercia necesaria para 40 minutos de cocción lenta sin puntos quemados.",
+      "Combínala con la prensa Cuisinart CSBP-100 y el termómetro ThermoPro TP19H para lograr discos crujientes a 65 °C internos listos para coronar con esta cebolla ámbar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda realmente caramelizar cebolla sin azúcar?",
+      "answer": "Para 800 g de cebolla cruda necesitas entre 38 y 45 minutos a fuego bajo. Prometer cebolla caramelizada sin azúcar en 10 minutos solo produce cebolla pochada o quemada."
+    },
+    {
+      "question": "¿Conviene desglasar con agua, caldo o cerveza?",
+      "answer": "El agua mantiene el dulzor más puro de la cebolla. La cerveza negra o amber ale aporta matices tostados geniales para burgers con Cheddar y tocino."
+    },
+    {
+      "question": "¿Sirve la cebolla roja peruana para esta receta?",
+      "answer": "Sí, adquiere un color vino oscuro atractivo, aunque la cebolla blanca o amarilla carameliza con sabor más dulce y limpio."
+    },
+    {
+      "question": "¿Por qué no usar bicarbonato de sodio para acelerar?",
+      "answer": "Porque deshace las paredes celulares de la cebolla en exceso, dejando una pasta blanda con ligero sabor jabonoso."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

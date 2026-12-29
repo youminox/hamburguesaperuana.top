@@ -1,0 +1,238 @@
+{
+  "id": 344,
+  "slug": "receta-hamburguesa-pato-cebolla-vino-tinto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Magret de Pato con Cebolla al Vino Tinto",
+  "metaDescription": "Prepara receta hamburguesa de pato gourmet con pesos en gramos y técnica paso a paso: Opción gourmet con reducción de vino tinto, queso de cabra y rúcula. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de pato gourmet",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de pato gourmet",
+    "receta hamburguesa de pato gourmet casera",
+    "receta hamburguesa de pato gourmet paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de pato gourmet: Opción gourmet con reducción de vino tinto, queso de cabra y rúcula",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 25,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g de pato picado a cuchillo por hamburguesa (320 g totales)",
+    "ingredients": [
+      "340 g de magret de pato con piel (rinde ~260 g magro y 60 g de piel/grasa limpia)",
+      "2 panes brioche tostados de 80 g",
+      "220 g de cebolla roja en pluma fina + 10 g de azúcar rubia",
+      "120 ml de vino tinto seco (Malbec o Cabernet) + 15 ml de vinagre balsámico",
+      "60 g de queso de cabra cremoso en dos rodajas gruesas",
+      "30 g de rúcula bebé + 20 g de mayonesa con ralladura de naranja",
+      "5 g de sal marina + 2 g de pimienta negra + 1 g de tomillo fresco"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa de pato gourmet equilibrada, separa la piel del magret para fundir su grasa aparte y pica a cuchillo 260 g de carne magra con 60 g de grasa fría. Sella los medallones de 160 g en hierro fundido a 215 °C hasta lograr 60 °C internos, acompaña con cebolla reducida en vino tinto, queso de cabra y rúcula.",
+  "comparisonTable": {
+    "caption": "Balance de pesos, grasas y temperaturas en la hamburguesa de magret de pato",
+    "headers": [
+      "Ingrediente clave",
+      "Peso / Volumen",
+      "Temperatura / técnica",
+      "Función en boca"
+    ],
+    "rows": [
+      [
+        "Magret picado + grasa",
+        "260 g magro + 60 g grasa",
+        "Picado a 5 mm bien frío",
+        "Textura jugosa tipo steak tartare sellado"
+      ],
+      [
+        "Reducción de cebolla",
+        "220 g cebolla + 120 ml vino",
+        "Fuego medio-bajo 20 min",
+        "Acidez frutal que limpia la grasa del pato"
+      ],
+      [
+        "Queso de cabra",
+        "60 g (30 g por burger)",
+        "Templado fuera de frío",
+        "Cremosidad láctica y contraste salino"
+      ],
+      [
+        "Sellado en Lodge",
+        "2 medallones de 160 g",
+        "215 °C hasta 60 °C internos",
+        "Costra dorada sin resecar el ave"
+      ],
+      [
+        "Rúcula + mayo cítrica",
+        "30 g + 20 g",
+        "En frío al montar",
+        "Nota amarga fresca y aroma cítrico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 30,5 cm",
+      "badge": "Cocción de precisión",
+      "bestFor": "Caramelizar la cebolla al vino y sellar el magret de pato en la misma pieza",
+      "priceRange": "38 € – 52 € / $25 – $35",
+      "keySpecs": [
+        "Base gruesa de 30,5 cm que distribuye el calor sin puntos quemados",
+        "Curado natural que mejora al fundir grasa de pato",
+        "Apta para gas, inducción, horno y brasa"
+      ],
+      "pros": [
+        "Permite desgrasar primero la piel del pato y pochar ahí la cebolla",
+        "Mantiene estables los 215 °C sin quemar la grasa delicada del ave",
+        "Desglasa limpio al añadir vino tinto y balsámico"
+      ],
+      "cons": [
+        "Conviene dejarla templar tras la reducción antes de sellar el pato",
+        "Sus 3,6 kg no están pensados para saltear al aire"
+      ],
+      "analysis": "El magret de pato posee una grasa exquisita que se quema por encima de 235 °C pero rinde oro líquido sobre hierro grueso. La Lodge L10SK3 permite arrancar en frío para extraer la grasa de la piel, reducir la cebolla morada al vino tinto y sellar finalmente los medallones a 215 °C sin caídas bruscas de temperatura, formando una costra pareja alrededor de una carne mucho más tierna que la res.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet 12 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto del magret: picado a cuchillo y piel aprovechada",
+      "paragraphs": [
+        "Evita pasar la pechuga de pato por molino fino; la fricción convierte su fibra sedosa en pasta blanda. Separa la piel con cuchillo afilado reservando 60 g de grasa limpia firme para la mezcla y corta el resto en tiras para fundir en sartén fría.",
+        "Lleva carne y grasa al congelador 20 minutos para endurecerlas y pica a cuchillo en cubos de 4 a 5 mm. Mezcla suave con tomillo fresco, sal marina y pimienta."
+      ],
+      "bullets": [
+        "Usa 15 g de grasa líquida de la piel para dorar la cebolla y tostar el pan.",
+        "Los chicharrones crujientes de la piel sirven como topping crocante adicional."
+      ],
+      "callout": {
+        "label": "Proporción justa",
+        "text": "Mantén alrededor de 20 % de grasa en la mezcla; un exceso de piel sin fundir hace que el medallón se encoja demasiado."
+      }
+    },
+    {
+      "heading": "Reducción de cebolla morada al vino tinto paso a paso",
+      "paragraphs": [
+        "En la Lodge L10SK3 a fuego medio-bajo, sofríe los 220 g de cebolla en pluma con 15 g de grasa de pato y pizca de sal por 12 minutos hasta ablandar. Añade el azúcar rubia y remueve dos minutos para caramelizar.",
+        "Vierte 120 ml de vino tinto seco y 15 ml de balsámico. Reduce destapado unos 8 minutos hasta lograr una mermelada brillante, espesa y sin rastro alcohólico."
+      ],
+      "bullets": [
+        "Evita vinos dulces de cocina; chocan con la acidez del queso de cabra.",
+        "Retira la reducción y limpia la sartén con papel antes de sellar."
+      ]
+    },
+    {
+      "heading": "Sellado del medallón de pato sin resecar el centro",
+      "paragraphs": [
+        "Forma dos discos de 160 g y 2,5 cm de alto. Precalienta la sartén a 215 °C, un punto más moderado que en res smash para respetar la grasa del ave.",
+        "Sella 3 minutos por lado sin presionar con la espátula Cuisinart CSBP-100. Comprueba con el ThermoPro TP19H y retira al alcanzar 60 °C en el núcleo."
+      ],
+      "table": {
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "Duración",
+          "Resultado"
+        ],
+        "rows": [
+          [
+            "Desgrasado de piel",
+            "Inicio frío hasta 165 °C",
+            "7 min",
+            "Grasa clara + piel crocante"
+          ],
+          [
+            "Caramelizado + vino",
+            "145–155 °C medio-bajo",
+            "20 min",
+            "Cebolla melosa rojo oscuro"
+          ],
+          [
+            "Sellado cara A",
+            "215 °C en hierro",
+            "3 min",
+            "Costra dorada aromática"
+          ],
+          [
+            "Cara B + reposo",
+            "60 °C internos al salir",
+            "3 min + 3 min reposo",
+            "Centro rosado jugoso"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Armado gourmet con queso de cabra, rúcula y nota cítrica",
+      "paragraphs": [
+        "Mezcla 20 g de mayonesa con media cucharadita de ralladura fina de naranja fresca. Tuesta los panes brioche en los restos de grasa durante 30 segundos.",
+        "Unta la base con mayo cítrica, coloca rúcula fresca, apoya el medallón caliente, corona con 30 g de queso de cabra templado y termina con cebolla al vino tinto."
+      ],
+      "callout": {
+        "label": "No fundas el queso en sartén",
+        "text": "El queso de cabra pierde humedad si se calienta directo; apóyalo sobre la carne recién salida para lograr textura cremosa."
+      }
+    },
+    {
+      "heading": "Maridaje, errores comunes y guiño peruano",
+      "paragraphs": [
+        "Cocinar el pato por encima de 74 °C por precaución excesiva lo deja fibroso y seco. Si picas magret fresco en casa con higiene, los 60 °C ofrecen terneza excepcional.",
+        "Para un toque peruano sutil, sustituye el azúcar rubia de la cebolla por 10 g de chancaca rallada o añade media cucharadita de pasta de ají mirasol a la reducción."
+      ],
+      "bullets": [
+        "Acompaña con papas nativas crocantes al romero.",
+        "Sirve con el mismo Malbec usado en la sartén."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo que marca la diferencia en recetas de autor",
+    "paragraphs": [
+      "Trabajar ingredientes delicados como el magret exige pasar del fuego suave de una reducción al sellado estable de la carne. La Lodge L10SK3 cumple ambos papeles sin puntos calientes.",
+      "Un termómetro rápido como el ThermoPro TP19H protege un corte costoso clavando los 60 °C exactos, mientras la pala rígida Cuisinart CSBP-100 voltea medallones picados a cuchillo sin desarmarlos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro comer hamburguesa de pato en punto rosado a 60 °C?",
+      "answer": "El magret de granja controlada tiene fibra roja distinta al pollo. Picado limpio en casa al momento, 60 °C ofrece máxima jugosidad; para embarazadas o niños llévala a 71–74 °C."
+    },
+    {
+      "question": "¿Puedo usar pierna confitada o carne molida de pato comprada?",
+      "answer": "La molida industrial suele traer exceso de piel y nervios. Picar magret entero te deja controlar la proporción 80/20 y el calibre exacto."
+    },
+    {
+      "question": "¿Qué hago si no encuentro queso de cabra cremoso?",
+      "answer": "Un brie joven o un queso paria artesanal suave funcionan bien, aunque aportan menos acidez láctica."
+    },
+    {
+      "question": "¿Se puede preparar la cebolla al vino tinto el día anterior?",
+      "answer": "Sí, incluso gana profundidad tras reposar en frío; entíbiala con una cucharadita de agua antes de armar."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

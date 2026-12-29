@@ -1,0 +1,202 @@
+{
+  "id": 45,
+  "slug": "receta-hamburguesa-anticuchera-peruana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Anticuchera con Ají Panca y Choclo Salteado",
+  "metaDescription": "Prepara receta hamburguesa anticuchera con pesos en gramos y técnica paso a paso: Glaseado de ají panca, comino, vinagre tinto y chimichurri andino. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa anticuchera",
+  "secondaryKeywords": [
+    "como hacer hamburguesa anticuchera",
+    "receta hamburguesa anticuchera casera",
+    "receta hamburguesa anticuchera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa anticuchera: Glaseado de ají panca, comino, vinagre tinto y chimichurri andino",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1170,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa anticuchera sin quemar el ají, sella discos de 150 g de res 80/20 en hierro a 235 °C y pincela al voltear un glaseado reducido de 60 g de pasta de ají panca, 25 ml de vinagre tinto, ajo y comino. Sirve con 180 g de choclo salteado en mantequilla, queso Edam fundido y chimichurri andino de huacatay.",
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "600 g de carne molida 80/20 (50 % asado de tira + 50 % aguja)",
+      "60 g de pasta de ají panca + 25 ml de vinagre tinto + 10 g de ajo molido",
+      "3 g de comino tostado, 2 g de orégano seco y 15 ml de aceite vegetal",
+      "180 g de choclo peruano cocido + 20 g de mantequilla sin sal",
+      "140 g de queso Edam o queso fresco serrano laminado (35 g c/u)",
+      "4 panes brioche tostados (80 g c/u)",
+      "30 g de perejil + 10 g de huacatay + 10 g de ají limo + 30 ml de aceite + 12 ml de vinagre",
+      "8 g de sal fina y 3 g de pimienta negra"
+    ]
+  },
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y rol sensorial de la hamburguesa anticuchera",
+    "headers": [
+      "Elemento",
+      "Cantidad (4 u.)",
+      "Temperatura clave",
+      "Aporte en boca"
+    ],
+    "rows": [
+      [
+        "Medallón de res 80/20",
+        "4 x 150 g",
+        "Plancha 235 °C / Centro 64 °C",
+        "Jugo intenso y costra firme"
+      ],
+      [
+        "Glaseado anticuchero",
+        "110 g totales",
+        "Pincelado al voltear (200 °C)",
+        "Ahumado de panca, vinagre y comino"
+      ],
+      [
+        "Choclo salteado",
+        "180 g granos",
+        "Sartén a 200 °C (3 min)",
+        "Dulzor tierno y nota tostada"
+      ],
+      [
+        "Chimichurri andino",
+        "95 g totales",
+        "Servido en frío",
+        "Frescura de huacatay y ají limo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Sartén recomendada",
+      "bestFor": "Sellar carne desnuda primero, pincelar el ají panca y desglasar el choclo",
+      "priceRange": "€28 – €38 / $20 – $30",
+      "keySpecs": [
+        "Hierro fundido de 26 cm con retención térmica estable",
+        "Superficie pre-curada apta para sellados intensos y glaseados",
+        "Compatible con gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "Sostiene el calor alto para dorar primero la res y luego saltear el choclo",
+        "Permite desglasar el fondo anticuchero con mantequilla sin dañar teflón",
+        "No libera compuestos sintéticos a 235–245 °C"
+      ],
+      "cons": [
+        "El panca caramelizado requiere limpieza con agua tibia apenas enfríe",
+        "Pesa 2,4 kg, menos ágil para saltear a pulso"
+      ],
+      "analysis": "Preparar una hamburguesa anticuchera presenta un reto claro: la pasta de ají panca contiene azúcares naturales y sólidos vegetales que se queman con facilidad si la plancha pierde estabilidad térmica o si intentas sellar carne marinada desde el primer segundo. Con la Lodge L10SK3 logras calor parejo en toda la base de 26 cm para formar primero la costra de Maillard limpia sobre la carne desnuda y luego pincelar el glaseado reducido al dar la vuelta sin hervir la pieza. Su pared lateral de 5 cm contiene el vapor aromático del vinagre tinto mientras fundes el queso bajo tapa. Al retirar los medallones, aprovechas los jugos tostados de panca, ajo y comino en el mismo hierro para saltear el choclo con mantequilla durante tres minutos sin ensuciar otra sartén ni dañar recubrimientos antiadherentes.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "secreto-glaseado-panca",
+      "heading": "Cómo hacer el glaseado anticuchero sin amargar el ají panca",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al preparar una receta hamburguesa anticuchera casera es amasar el aderezo dentro de la carne cruda. Esa humedad extra impide el sellado seco en sartén y quema los azúcares del ají panca antes de cocinar el centro.",
+        "La técnica limpia consiste en reducir 3 minutos en ollita el ají panca con ajo, comino tostado, orégano, aceite y vinagre tinto hasta obtener una laca brillante. Reserva ese glaseado aparte y pincela solo al dar la vuelta en la plancha."
+      ],
+      "bullets": [
+        "Elige pasta de ají panca pura sin harinas añadidas.",
+        "El vinagre tinto aporta acidez redonda que corta la grasa 80/20.",
+        "Tuesta el comino 20 segundos en seco antes de incorporarlo."
+      ]
+    },
+    {
+      "id": "chimichurri-andino-y-choclo",
+      "heading": "Chimichurri andino de huacatay y choclo salteado en mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "Pica a cuchillo perejil liso, hojas de huacatay y ají limo sin venas en cubos diminutos. Mezcla con aceite neutro, vinagre tinto y sal, dejando reposar 15 minutos en frío.",
+        "Para el choclo, seca bien los granos cocidos antes de llevarlos a la sartén caliente con mantequilla y media cucharadita de aderezo anticuchero durante 3 minutos a 200 °C."
+      ],
+      "callout": {
+        "label": "Toque de carretilla",
+        "text": "Sube el fuego los últimos 40 segundos del salteado para dorar algunos granos de choclo con un matiz levemente ahumado."
+      }
+    },
+    {
+      "id": "blend-y-moldeado",
+      "heading": "Blend ideal para especias intensas y formado uniforme",
+      "level": 2,
+      "paragraphs": [
+        "Un glaseado de ají panca y comino pide carne con personalidad: combina 50 % asado de tira sin hueso y 50 % aguja en molienda única media.",
+        "Forma cuatro discos de 150 g y 1,8 cm de grosor. Si usas un moldeador en frío como el Cuisinart CSBP-100 en mesa de trabajo, puedes incluso encapsular un dado de queso Edam en el centro antes de retirar el molde plástico y llevar la carne al fuego."
+      ]
+    },
+    {
+      "id": "sellado-y-glaseado-en-plancha",
+      "heading": "Sellado en hierro, pincelado y control interno a 64 °C",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la Lodge L10SK3 a 235 °C y tuesta los panes con mantequilla. Sella la carne salpimentada 3 minutos por la primera cara sin moverla.",
+        "Voltea, pincela generosamente el glaseado anticuchero, cocina 2 minutos, añade el queso laminado y tapa 40 segundos. Como el color oscuro del panca engaña a la vista, comprueba 64–65 °C internos con un termómetro digital ThermoPro TP19H y da una vuelta relámpago de 10 segundos antes de retirar."
+      ]
+    },
+    {
+      "id": "montaje-hamburguesa-anticuchera",
+      "heading": "Armado práctico para que el choclo no ruede al morder",
+      "level": 2,
+      "paragraphs": [
+        "Unta la base del pan con una cucharada de mayonesa ligera para fijar la carne. Presiona el choclo salteado tibio directamente sobre el queso recién fundido para que quede adherido sin escaparse.",
+        "Corona con dos cucharaditas de chimichurri andino fresco y cierra con la tapa superior."
+      ],
+      "bullets": [
+        "El queso fundido actúa como anclaje para los granos de choclo.",
+        "Escurre el exceso de aceite del chimichurri para proteger la miga.",
+        "Sirve al instante con papas nativas crocantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios recomendados para recetas glaseadas en casa",
+    "paragraphs": [
+      "Las salsas con ají panca y vinagre requieren hierro fundido robusto como la Lodge L10SK3, capaz de sellar a 235 °C y desglasar después el choclo sin dañar recubrimientos frágiles.",
+      "El termómetro ThermoPro TP19H evita pasarse de cocción cuando el color rojo oscuro del aderezo oculta el punto real de la carne."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar ají panca en polvo si vivo fuera de Perú?",
+      "answer": "Sí, hidrata 25 g de ají panca en polvo en 40 ml de agua tibia durante 10 minutos antes de reducirlo con el vinagre y el ajo."
+    },
+    {
+      "question": "¿Qué sustituye al huacatay en el chimichurri andino?",
+      "answer": "Mezcla perejil liso con una cuarta parte de cilantro fresco y una hoja pequeña de menta o albahaca para acercarte a su nota herbal."
+    },
+    {
+      "question": "¿Por qué no marinar la carne molida horas antes en vinagre?",
+      "answer": "El ácido cocina superficialmente las proteínas en crudo, vuelve firme el disco antes de planchar y suelta agua que impide dorar."
+    },
+    {
+      "question": "¿Funciona esta receta sobre parrilla de carbón?",
+      "answer": "Sí: apoya la Lodge L10SK3 directo sobre las brasas o sella en rejilla pincelando el glaseado en zona de calor indirecto."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-huachana-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": 127,
+  "slug": "receta-hamburguesa-chifera-oriental-peruana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Chifera con Salsa Hoisin y Wantán Crocante",
+  "metaDescription": "Prepara receta hamburguesa chifera con pesos en gramos y técnica paso a paso: Toque de kion, cebolla china, salsa de ostión y tiras de wantán frito. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa chifera",
+  "secondaryKeywords": [
+    "como hacer hamburguesa chifera",
+    "receta hamburguesa chifera casera",
+    "receta hamburguesa chifera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa chifera: Toque de kion, cebolla china, salsa de ostión y tiras de wantán frito",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g) por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 (mitad asado de tira, mitad aguja o paleta)",
+      "2 panes brioche o pan de papa suave (75 g cada uno)",
+      "20 g de salsa hoisin para el glaseado final",
+      "16 g de salsa de ostión (ostra) espesa para el laqueado umami",
+      "8 g de sillao (salsa de soya clara peruana)",
+      "8 g de kion (jengibre fresco) rallado fino sin fibra",
+      "25 g de cebolla china (parte blanca y verde) picada en aros de 2 mm",
+      "4 láminas de masa wantán (aprox. 32 g) cortadas en tiras de 5 mm",
+      "40 g de queso Edam o Mozzarella en láminas finas",
+      "30 g de mayonesa japonesa o casera mezclada con 4 ml de aceite de ajonjolí tostado",
+      "150 ml de aceite vegetal neutro para freír el wantán",
+      "4 g de sal fina marina y 2 g de pimienta blanca molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa chifera auténtica, forma dos discos smash de 80 g por porción con res 80/20, séllalos en hierro a 230 °C y pincélalos al final con un glaseado de 20 g de salsa hoisin, 16 g de salsa de ostión y 8 g de kion rallado. Corona con cebolla china fresca, mayonesa de ajonjolí y tiras de wantán frito a 180 °C.",
+  "comparisonTable": {
+    "caption": "Control de gramajes, temperaturas y tiempos para la hamburguesa chifera",
+    "headers": [
+      "Componente",
+      "Cantidad por porción",
+      "Temperatura objetivo",
+      "Tiempo y textura buscada"
+    ],
+    "rows": [
+      [
+        "Discos smash 80/20",
+        "160 g (2 bolas de 80 g)",
+        "225 °C – 240 °C en plancha",
+        "75 s lado A + 45 s lado B (65 °C internos)"
+      ],
+      [
+        "Glaseado hoisin-ostión",
+        "22 g de mezcla reducida",
+        "95 °C – 105 °C en sartén pequeña",
+        "90 s de reducción hasta textura napante brillante"
+      ],
+      [
+        "Tiras de wantán frito",
+        "16 g (2 láminas en tiras)",
+        "180 °C en aceite neutro",
+        "35 – 45 s hasta tono dorado pálido y crocante"
+      ],
+      [
+        "Cebolla china + kion",
+        "12 g cebolla + 4 g kion",
+        "Cebolla cruda / kion en salsa",
+        "Corte fino de 2 mm para frescor aromático"
+      ],
+      [
+        "Queso Edam",
+        "20 g (2 láminas finas)",
+        "Calor residual sobre disco",
+        "25 – 30 s fundido suave sin tapar el glaseado"
+      ],
+      [
+        "Pan brioche con ajonjolí",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s tostado para resistir humedad de la salsa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Calor estable",
+      "bestFor": "Sellar carne 80/20 a 235 °C sin quemar las salsas orientales",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido macizo precurado con aceite vegetal",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm para dos discos smash",
+        "Paredes de 4,8 cm antisalpicaduras",
+        "Apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Mantiene calor constante al apoyar carne fría",
+        "Facilita el raspado limpio de la costra Maillard"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige manopla térmica",
+        "Requiere secado manual tras lavar"
+      ],
+      "analysis": "La Lodge L10SK3 aporta la masa térmica que le falta a una sartén liviana: al apoyar bolas frías de 80 g, la temperatura cae poco y forma costra antes de pincelar el glaseado hoisin-ostión.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger de Hierro Fundido",
+      "badge": "Prensado uniforme",
+      "bestFor": "Aplastar discos de 80 g con presión vertical homogénea",
+      "category": "Prensa smash",
+      "materialSpec": "Hierro fundido de 15 cm con espátula inox y papel",
+      "originSpec": "Cuisinart EE. UU.",
+      "priceRange": "30 € – 44 € / $24 – $36",
+      "keySpecs": [
+        "Base plana de hierro de ~1,3 kg",
+        "Incluye espátula rígida y hojas enceradas"
+      ],
+      "pros": [
+        "Expande cada bola a 4 mm en 8 segundos",
+        "Incluye todo el kit de prensado"
+      ],
+      "cons": [
+        "El diámetro de 15 cm exige centrar el disco",
+        "Limpiar restos de salsa al terminar"
+      ],
+      "analysis": "Con la prensa Cuisinart CSBP-100 logras una superficie ancha de bordes finos y crocantes que atrapa el glaseado de ostión y hoisin sin dejar la hamburguesa gomosa.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smash burger press kit"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control térmico",
+      "bestFor": "Medir los 180 °C del aceite para el wantán y el centro de la carne",
+      "category": "Termómetro de cocina",
+      "materialSpec": "Sonda de acero inoxidable con lectura en 3–4 s",
+      "originSpec": "ThermoPro",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Rango -50 °C a 300 °C con precisión ±0,5 °C",
+        "Pantalla giratoria IP65 resistente al agua"
+      ],
+      "pros": [
+        "Evita quemar las tiras de wantán en el aceite",
+        "Lectura casi instantánea al pinchar el disco"
+      ],
+      "cons": [
+        "Funciona con pila AAA no recargable",
+        "No dejar dentro de sartén tapada"
+      ],
+      "analysis": "La masa wantán tiene un milímetro de espesor: a 155 °C absorbe aceite y a 200 °C se amarga. El ThermoPro TP19H clava los 180 °C exactos y verifica los 65 °C internos de la carne.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la técnica smash potencia los sabores del chifa",
+      "paragraphs": [
+        "El chifa peruano combina proteína sellada a fuego vivo, umami fermentado, frescor de kion y un remate crujiente. Cuando preparas una hamburguesa chifera con medallón grueso de 180 g y mezclas salsa dentro de la carne cruda, el exceso de humedad impide el pardeamiento y cuece la carne al vapor.",
+        "Separar el líquido hasta el último instante resuelve el problema: dos discos smash de 80 g (80/20 de asado de tira y aguja) crean costra Maillard capaz de sostener el laqueado sin soltar agua."
+      ],
+      "bullets": [
+        "No mezcles sillao ni kion en la carne cruda: la sal endurece el disco.",
+        "Mantén las bolas a 2 °C – 4 °C antes de apoyarlas en la plancha."
+      ]
+    },
+    {
+      "heading": "Glaseado de hoisin, salsa de ostión y kion sin quemar azúcares",
+      "paragraphs": [
+        "Las salsas hoisin y de ostión queman sus azúcares por encima de 165 °C. Reduce el glaseado aparte 90 segundos a fuego bajo mezclando 20 g de hoisin, 16 g de salsa de ostión, 8 g de sillao claro, 8 g de kion rallado fino y 15 ml de agua hasta formar un jarabe brillante.",
+        "Reserva tibio y pincela únicamente sobre la cara superior ya sellada."
+      ],
+      "callout": {
+        "label": "Dato de cocinero",
+        "text": "Exprime el kion rallado contra un colador para usar su jugo aromático sin hebras fibrosas."
+      }
+    },
+    {
+      "heading": "Fritura exacta del wantán crocante y mayonesa de ajonjolí",
+      "paragraphs": [
+        "Corta 4 láminas de masa wantán en tiras de 5 mm, sacude el exceso de maicena y fríe en 150 ml de aceite neutro a 180 °C durante 35–45 segundos hasta dorar parejo. Escurre sobre papel y sala apenas. Emulsiona aparte 30 g de mayonesa con 4 ml de aceite de ajonjolí tostado y pimienta blanca."
+      ]
+    },
+    {
+      "heading": "Sellado en plancha de hierro fundido paso a paso",
+      "paragraphs": [
+        "Precalienta la sartén Lodge L10SK3 a 230 °C en seco. Tuesta el pan brioche 45 segundos con mantequilla y retíralo. Apoya dos bolas de 80 g, cubre con papel manteca y aplasta firme 8 segundos con la prensa hasta 4 mm de espesor; sazona con sal y pimienta blanca.",
+        "A los 75 segundos, raspa al ras con espátula rígida, voltea, añade una lámina de queso Edam sobre el disco inferior y pincela ambos con el glaseado durante los últimos 20 segundos."
+      ]
+    },
+    {
+      "heading": "Montaje equilibrado y errores que humedecen el pan",
+      "paragraphs": [
+        "Unta la base tostada con mayonesa de ajonjolí para impermeabilizar la miga, coloca el doble disco glaseado, esparce los aros finos de cebolla china fresca y corona con el wantán crocante justo antes de cerrar. Sirve sin envolver en aluminio para que el vapor no ablande el wantán."
+      ],
+      "bullets": [
+        "Evita superar 5 ml de aceite de ajonjolí tostado: amarga la mayonesa.",
+        "Añade el wantán al final y nunca con el glaseado todavía goteando líquido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué utensilios marcan diferencia en burgers de fusión oriental",
+    "paragraphs": [
+      "Necesitas control térmico en dos frentes: hierro fundido grueso que forme costra rápida antes de glasear, y un termómetro digital de lectura instantánea para clavar los 180 °C del aceite del wantán."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo reemplazar la salsa hoisin si no la consigo?",
+      "answer": "Sí: mezcla 15 g de salsa de ostión, 5 g de miel o chancaca disuelta, 5 g de sillao y una pizca de cinco especias chinas."
+    },
+    {
+      "question": "¿Se puede mezclar carne de cerdo con res?",
+      "answer": "Sí, un blend 70 % asado de tira de res y 30 % panceta de cerdo recuerda al chancho asado de chifa; llévalo a 71 °C internos."
+    },
+    {
+      "question": "¿Qué queso combina mejor con salsa de ostión y kion?",
+      "answer": "Edam suave en lámina fina o mozzarella baja humedad: funden cremosos sin competir con el sillao ni el hoisin."
+    },
+    {
+      "question": "¿Cómo conservar crujiente el wantán si lo frío antes?",
+      "answer": "Enfríalo sobre rejilla y guárdalo en envase hermético seco hasta 24 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

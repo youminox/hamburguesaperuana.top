@@ -1,0 +1,245 @@
+{
+  "id": 193,
+  "slug": "cuantas-veces-dar-vuelta-hamburguesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Cuántas Veces Dar Vuelta a una Hamburguesa en Plancha o Parrilla",
+  "metaDescription": "Guía técnica completa sobre cuantas veces dar vuelta a una hamburguesa: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "cuantas veces dar vuelta a una hamburguesa",
+  "secondaryKeywords": [
+    "cuantas veces dar vuelta a una hamburguesa guia",
+    "cuantas veces dar vuelta a una hamburguesa peru",
+    "cuantas veces dar vuelta a una hamburguesa consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo cuantas veces dar vuelta a una hamburguesa con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1101,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una smash burger de 80 a 100 gramos se da la vuelta una sola vez cuando los bordes están dorados y brotan jugos arriba. En hamburguesas gruesas de parrilla de 150 a 200 gramos conviene voltearlas tres o cuatro veces (cada 45–60 segundos) para lograr una cocción pareja y reducir la banda gris sobrecocida.",
+  "comparisonTable": {
+    "caption": "Número óptimo de vueltas según grosor, peso y método de cocción",
+    "headers": [
+      "Tipo de hamburguesa",
+      "Peso y grosor",
+      "Vueltas óptimas",
+      "Frecuencia / Señal"
+    ],
+    "rows": [
+      [
+        "Smash burger (plancha)",
+        "70–95 g / 4–6 mm",
+        "1 sola vuelta",
+        "Al dorar bordes (90–120 seg)"
+      ],
+      [
+        "Clásica mediana (sartén)",
+        "120–140 g / 1,5 cm",
+        "1 a 2 vueltas",
+        "Cada 2 min tras sellar"
+      ],
+      [
+        "Gourmet gruesa (parrilla)",
+        "160–200 g / 2,5 cm",
+        "3 a 4 vueltas",
+        "Cada 45–60 seg"
+      ],
+      [
+        "Congelada o rellena",
+        "150–180 g / 2–2,5 cm",
+        "4+ vueltas suaves",
+        "Fuego medio y termómetro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control exacto",
+      "bestFor": "Medir la temperatura interna sin cortar ni aplastar la carne",
+      "category": "Termómetro digital",
+      "materialSpec": "Sonda inox con cuerpo impermeable IP65",
+      "originSpec": "ThermoPro",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura rápida de 3 a 4 segundos",
+        "Pantalla retroiluminada giratoria 180°",
+        "Precisión de ±0,5 °C con función lock"
+      ],
+      "pros": [
+        "Evita secar la carne al retirar en el grado justo",
+        "Imán trasero y resistencia a salpicaduras"
+      ],
+      "cons": [
+        "Usa pila AAA reemplazable",
+        "Algo más lento que termopares de gama alta"
+      ],
+      "analysis": "Acertar el número de vueltas sirve de poco si sacas la burger pasada por calcular el punto a ojo. El ThermoPro TP19H mide el núcleo por el lateral en segundos y te permite retirar a 68–71 °C con seguridad y máxima jugosidad, sin apretar la carne.",
+      "queryES": "ThermoPro TP19H termometro carne",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Sellado estable",
+      "bestFor": "Lograr reacción Maillard en una sola vuelta para smash burgers",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 42,5 x 24 cm",
+      "originSpec": "EE. UU. (Lodge)",
+      "priceRange": "48 € – 72 € / $39 – $55",
+      "keySpecs": [
+        "Cara lisa para smash y cara grill",
+        "Supera 230 °C sin caídas bruscas",
+        "Cubre dos quemadores domésticos"
+      ],
+      "pros": [
+        "Crea costra firme que no se pega al voltear",
+        "Espacio para tostar panes y sellar 4 discos"
+      ],
+      "cons": [
+        "Pesa cerca de 5 kg",
+        "Exige 7 minutos de precalentado"
+      ],
+      "analysis": "La técnica de una sola vuelta en smash burgers exige una plancha con gran masa térmica. La Lodge LDP3 retiene calor suficiente al recibir la carne fría para caramelizar al instante y despegar limpio con espátula rígida.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne",
+      "badge": "Corte suelto",
+      "bestFor": "Moler blends 80/20 aireados que no se rompen al voltear",
+      "category": "Picadora eléctrica",
+      "materialSpec": "Cabezal metálico con discos 3 / 4,8 / 8 mm",
+      "originSpec": "UE (Bosch)",
+      "priceRange": "135 € – 175 € / $190 – $240",
+      "keySpecs": [
+        "Motor 2000 W bloqueo (700 W nominales)",
+        "Caudal continuo de 3,5 kg/min",
+        "Función reverse y ventosas firmes"
+      ],
+      "pros": [
+        "El disco de 4,8 mm entrega hebras limpias para smash",
+        "No calienta la grasa al procesar cortes peruanos"
+      ],
+      "cons": [
+        "Ruido elevado bajo carga",
+        "Lavado manual obligatorio del cabezal"
+      ],
+      "analysis": "Una carne molida aplastada se encoge y se quiebra al primer movimiento de espátula. Con la Bosch ProPower MFW67440 y cubos fríos a 2 °C obtienes hebras sueltas de asado de tira y aguja que resisten una o varias vueltas sin perder jugos.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El mito de dar la vuelta una sola vez frente a la ciencia térmica",
+      "paragraphs": [
+        "Durante décadas se repitió que una hamburguesa solo debía girarse una vez para no perder jugos. Las pruebas de transferencia térmica demuestran que esa regla depende por completo del grosor del disco y la intensidad del fuego.",
+        "Al voltear una hamburguesa gruesa cada 45 o 60 segundos, el calor entra alternado por ambas caras mientras el lado superior respira. Eso reduce la banda gris reseca junto a la costra y mantiene el centro más jugoso."
+      ],
+      "bullets": [
+        "Las smash burgers finas buscan costra rápida: una vuelta basta.",
+        "Las burgers gruesas de parrilla (>2 cm) ganan uniformidad con 3 a 4 giros.",
+        "El jugo se pierde al aplastar la carne tras sellarla, no por voltearla."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Prensa únicamente durante los primeros 10 segundos en smash burgers. Después de formar la costra o tras la primera vuelta, jamás aplastes el medallón con la espátula."
+      }
+    },
+    {
+      "heading": "Cuándo basta una sola vuelta: el caso de la smash burger",
+      "paragraphs": [
+        "Con bolas de 75 a 95 gramos prensadas a menos de 5 milímetros sobre hierro ardiente, la cocción total toma menos de tres minutos. Girar varias veces rompería los bordes encaje antes de caramelizar.",
+        "La señal exacta llega entre los 90 y 120 segundos: el contorno luce marrón oscuro y brotan gotas rojizas arriba. Desliza una espátula biselada pegada al hierro, gira una sola vez, coloca el queso y retira 45 segundos después."
+      ]
+    },
+    {
+      "heading": "Cuándo girar varias veces: parrilla de carbón y burgers gruesas",
+      "paragraphs": [
+        "En piezas de 160 a 200 gramos sobre carbón o sartén gruesa, dejar una cara fija cuatro minutos quema la grasa externa antes de templar el centro. Voltear cada 45–60 segundos equilibra la energía térmica.",
+        "Además, este método acorta el tiempo total en parrilla cerca de un 20% y logra un interior parejo de borde a borde hasta alcanzar la temperatura objetivo."
+      ]
+    },
+    {
+      "heading": "Temperatura interna segura y puntos de cocción recomendados",
+      "paragraphs": [
+        "Contar giros ordena el ritmo, pero la temperatura interna es el dato decisivo. La carne picada comercial requiere 71 °C en el centro por seguridad alimentaria.",
+        "Cuando mueles cortes enteros frescos en casa bajo refrigeración, puedes retirar entre 63 °C y 68 °C según el punto deseado antes de que las fibras expulsen su agua."
+      ],
+      "table": {
+        "caption": "Temperaturas internas de retiro al cocinar hamburguesas",
+        "headers": [
+          "Punto deseado",
+          "Temperatura de retiro",
+          "Resultado en boca",
+          "Condición de higiene"
+        ],
+        "rows": [
+          [
+            "Medio jugoso",
+            "60–63 °C (sube a 65 °C)",
+            "Centro rosado y muy jugoso",
+            "Solo carne fresca molida en casa"
+          ],
+          [
+            "Tres cuartos",
+            "66–68 °C",
+            "Apenas rosado, mordida firme",
+            "Ideal para blend 80/20 artesanal"
+          ],
+          [
+            "Bien cocida / Smash",
+            "71–74 °C",
+            "Sin zonas rosadas, costra intensa",
+            "Obligatorio en carne preenvasada"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores al voltear que arruinan la costra y secan el blend",
+      "paragraphs": [
+        "El fallo más común es intentar despegar la carne antes de que complete la reacción de Maillard: la proteína aún cruda se pega al metal y la costra se desgarra. Espera unos segundos extra hasta que el borde suelte solo.",
+        "Evita también pinchar con tenedor o presionar tras añadir el queso, ya que abres fugas por donde escapa la grasa fundida hacia la brasa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas veces se voltea una hamburguesa en sartén?",
+      "answer": "En piezas medianas de 120–140 g bastan una o dos vueltas tras sellar 2 minutos. En burgers gruesas de más de 180 g conviene girar cada minuto (3 o 4 veces)."
+    },
+    {
+      "question": "¿Por qué no se debe aplastar la hamburguesa después de voltear?",
+      "answer": "Porque al superar los 55 °C la grasa ya está fundida y presionar exprime los jugos hacia la plancha, dejando la carne seca."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda una smash burger por cada lado?",
+      "answer": "Sobre plancha a 220–240 °C tarda entre 90 y 120 segundos en el primer lado y solo 45 a 60 segundos tras la única vuelta con queso."
+    },
+    {
+      "question": "¿Se voltea más veces una hamburguesa congelada?",
+      "answer": "Sí, conviene cocinarla a fuego medio y voltearla cada 90 segundos (3 o 4 giros) para que el exterior no se queme mientras el centro llega a 71 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

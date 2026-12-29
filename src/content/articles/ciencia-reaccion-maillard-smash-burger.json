@@ -1,0 +1,205 @@
+{
+  "id": 67,
+  "slug": "ciencia-reaccion-maillard-smash-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "La Reacción de Maillard en Smash Burgers: Temperatura y Química",
+  "metaDescription": "Guía técnica completa sobre reaccion de maillard en hamburguesas smash: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "reaccion de maillard en hamburguesas smash",
+  "secondaryKeywords": [
+    "reaccion de maillard en hamburguesas smash guia",
+    "reaccion de maillard en hamburguesas smash peru",
+    "reaccion de maillard en hamburguesas smash consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo reaccion de maillard en hamburguesas smash con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1176,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La reacción de Maillard en hamburguesas smash ocurre cuando los aminoácidos de la carne y sus azúcares naturales reaccionan entre 140 °C y 175 °C tras evaporarse el agua superficial. Para lograrla sin secar el disco de 80 g, precalienta una plancha de hierro fundido a 235 °C – 260 °C totalmente seca, aplasta firme 10 segundos y raspa con espátula rígida al voltear.",
+  "comparisonTable": {
+    "caption": "Fases térmicas de la carne en plancha durante una smash burger",
+    "headers": [
+      "Rango de temperatura superficial",
+      "Fenómeno físico-químico",
+      "Color y aroma resultante",
+      "Impacto en el resultado"
+    ],
+    "rows": [
+      [
+        "Menos de 100 °C",
+        "Evaporación lenta de humedad superficial",
+        "Grisáceo pálido, olor a carne hervida",
+        "Sin costra; el disco suelta líquido y se cuece al vapor"
+      ],
+      [
+        "100 °C – 135 °C",
+        "Deshidratación acelerada de la capa externa",
+        "Beige opaco, inicio de desprendimiento graso",
+        "Transición necesaria antes del pardeamiento rápido"
+      ],
+      [
+        "140 °C – 175 °C",
+        "Reacción de Maillard plena entre proteínas y azúcares",
+        "Marrón caoba profundo, notas tostadas y umami",
+        "Costra crocante y bordes calados llenos de sabor"
+      ],
+      [
+        "180 °C – 200 °C+",
+        "Pirólisis y carbonización excesiva",
+        "Negro amargo con humo acre",
+        "Sabor quemado que tapa el gusto natural de la res"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Masa térmica ideal",
+      "bestFor": "Sostener 240 °C – 260 °C sin desplomarse al aplastar carne fría de 4 °C",
+      "priceRange": "55 € – 75 € / $40 – $55",
+      "keySpecs": [
+        "Construcción maciza en hierro fundido de 42,5 x 24 cm",
+        "Cara completamente plana optimizada para raspado con espátula",
+        "Retención calórica superior frente a sartenes antiadherentes finas"
+      ],
+      "pros": [
+        "Evapora la humedad instantáneamente al hacer contacto con la bola",
+        "Permite prensar cuatro discos smash con total estabilidad",
+        "No desprende recubrimientos químicos a 260 °C"
+      ],
+      "cons": [
+        "Necesita 8 a 10 minutos de precalentamiento previo",
+        "No debe lavarse con detergente agresivo ni sumergirse caliente"
+      ],
+      "analysis": "La química de Maillard castiga a las sartenes livianas: al apoyar una bola fría de 85 g a 4 °C, el aluminio delgado cae bajo 110 °C y hierve la carne en su propio jugo. La plancha Lodge LDP3 supera ese obstáculo gracias a más de seis kilos de hierro fundido actuando como batería térmica. Su cara plana permite aplastar firme con prensa o espátula y raspar al ras para rescatar toda la costra caramelizada adherida al metal.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible grill griddle"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es realmente la reacción de Maillard (y por qué no es caramelización)",
+      "paragraphs": [
+        "Llamamos coloquialmente 'caramelizar' a dorar carne, pero ese proceso aplica solo a azúcares puros sobre 160 °C. En una smash burger ocurre la reacción de Maillard, descrita por Louis-Camille Maillard en 1912.",
+        "Es la unión térmica entre aminoácidos proteicos y azúcares reductores naturales del músculo, generando cientos de compuestos volátiles responsables del aroma tostado y umami."
+      ],
+      "bullets": [
+        "No requiere azúcar añadido: la carne de res contiene suficientes azúcares reductores.",
+        "Genera sabor complejo incluso con un solo ingrediente añadido: sal.",
+        "Su velocidad se dispara exponencialmente a partir de los 145 °C superficiales."
+      ]
+    },
+    {
+      "heading": "El mayor enemigo químico de la costra: la barrera de los 100 °C",
+      "paragraphs": [
+        "Mientras exista agua líquida sobre la carne, la interfase carne-metal queda atrapada en 100 °C. Es físicamente imposible iniciar Maillard hasta evaporar esa película húmeda.",
+        "Por eso fallan las sartenes tibias, los discos amontonados o el aceite en frío que frena el agarre microscópico necesario para transferir calor."
+      ],
+      "callout": {
+        "label": "Por qué se aplasta sobre plancha seca",
+        "text": "Una bola 80/20 necesita adherirse ligeramente al hierro desnudo para transferir calor al máximo y formar costra continua; nunca uses sartén antiadherente de teflón si buscas verdadero borde smash."
+      }
+    },
+    {
+      "heading": "Presión, espesor de 3 mm y el secreto del raspado con espátula",
+      "paragraphs": [
+        "Al aplastar la bola de 80 a 90 g durante 8 a 10 segundos sobre la Lodge LDP3 a 245 °C multiplicas el área de contacto y expulsas bolsas de vapor.",
+        "Cuando brotan jugos arriba y el borde luce marrón intenso (70–80 s), raspa el metal con una espátula biselada de acero rígido para despegar intacta toda la costra."
+      ],
+      "table": {
+        "headers": [
+          "Variable de proceso",
+          "Valor recomendado",
+          "Qué ocurre si fallas"
+        ],
+        "rows": [
+          [
+            "Temperatura de plancha",
+            "235 °C – 260 °C",
+            "Debajo de 200 °C cuece gris; sobre 290 °C carboniza antes de fundir grasa"
+          ],
+          [
+            "Peso de cada bola",
+            "75 g – 90 g",
+            "Bolas de 150 g no se aplastan fino sin secar el centro antes de dorar"
+          ],
+          [
+            "Tiempo antes de voltear",
+            "65 – 85 segundos",
+            "Voltear a los 30 s rompe la película proteica y arruina el sellado"
+          ],
+          [
+            "Espátula de volteo",
+            "Acero rígido filo biselado",
+            "Espátula flexible deja la costra adherida a la plancha"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué se busca costra intensa en un solo lado por disco",
+      "paragraphs": [
+        "Tras voltear un disco de 3 mm solo se cocina 30 a 40 segundos porque el calor ya atravesó casi toda la carne.",
+        "Forzar otros 80 segundos en el segundo lado reseca las fibras; por eso se apilan dos discos con queso fundido en medio."
+      ],
+      "bullets": [
+        "Caras exteriores: máxima reacción de Maillard y textura crocante.",
+        "Caras interiores con queso: humedad protegida y emulsión grasa-láctea.",
+        "Apilar en la plancha funde el queso en apenas 20 segundos finales."
+      ]
+    },
+    {
+      "heading": "Cómo influyen el tipo de carne y el molido en la química del dorado",
+      "paragraphs": [
+        "Las hebras sueltas obtenidas en casa con una picadora como la Bosch ProPower MFW67440 y disco de 4,8 mm dejan microcavidades al formar bolas sin apretar. Al aplastarlas, las puntas salientes se fríen en el sebo del blend 80/20 creando ese borde fino tipo encaje.",
+        "Incluso puedes acelerar ligeramente la coloración aplicando sal fina justo segundos antes de aplastar, manteniendo la superficie seca y lista para el choque térmico inmediato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material necesario para dominar la química de Maillard en casa",
+    "paragraphs": [
+      "Sin masa térmica suficiente es imposible sostener la ventana de 140 °C a 175 °C bajo una bola fría. Una plancha pesada de hierro fundido como la Lodge LDP3 —o una sartén gruesa de acero al carbono— es la inversión principal.",
+      "Complementa el equipo con el termómetro rápido ThermoPro TP19H para trabajar siempre con carne fría de refrigerador y una picadora fiable como la Bosch ProPower MFW67440 si quieres textura aireada capaz de formar encaje crujiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué temperatura exacta empieza la reacción de Maillard en la carne?",
+      "answer": "Comienza a apreciarse alrededor de los 140 °C y alcanza su ritmo ideal entre 150 °C y 175 °C en la superficie de la carne, siempre después de que el agua libre se haya evaporado."
+    },
+    {
+      "question": "¿Por qué mi sartén echa mucho humo pero la hamburguesa sigue quedando gris?",
+      "answer": "Seguramente añadiste aceite con punto de humo bajo que arde antes de tiempo, o la carne soltó demasiada agua al estar muy molida o apretada, creando una capa de vapor que impide el contacto con el metal."
+    },
+    {
+      "question": "¿Funciona la reacción de Maillard en una sartén antiadherente común?",
+      "answer": "De forma muy limitada. La mayoría de sartenes antiadherentes tienen aluminio delgado que pierde calor al instante y además impiden que la carne se adhiera lo mínimo necesario para raspar una costra completa; además el PTFE se degrada por encima de 260 °C."
+    },
+    {
+      "question": "¿Aplastar la carne durante la cocción seca la hamburguesa?",
+      "answer": "Solo la seca si la aplastas cuando ya lleva tiempo cocinándose y su grasa empezó a fundirse. En la smash burger se aplasta en los primeros 10 segundos con la carne todavía fría y la grasa en estado sólido."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "cuando-salar-carne-hamburguesa",
+    "mejores-prensas-smash-burger"
+  ]
+}

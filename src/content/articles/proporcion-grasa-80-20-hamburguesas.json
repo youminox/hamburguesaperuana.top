@@ -1,0 +1,216 @@
+{
+  "id": 66,
+  "slug": "proporcion-grasa-80-20-hamburguesas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Porcentaje de Grasa Ideal en Hamburguesas: 80/20 vs 75/25 vs 90/10",
+  "metaDescription": "Guía técnica completa sobre porcentaje de grasa ideal para hamburguesas: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "porcentaje de grasa ideal para hamburguesas",
+  "secondaryKeywords": [
+    "porcentaje de grasa ideal para hamburguesas guia",
+    "porcentaje de grasa ideal para hamburguesas peru",
+    "porcentaje de grasa ideal para hamburguesas consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo porcentaje de grasa ideal para hamburguesas con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El porcentaje de grasa ideal para hamburguesas clásicas y smash burgers es 80/20 (80% carne magra y 20% grasa). Esta proporción mantiene jugosidad incluso al cocinarse a término bien cocido, conduce el calor para crear costra crujiente en plancha y no encoge en exceso. Para smash burgers ultrafinas de restaurante también funciona el 75/25, mientras que 90/10 resulta seco.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de proporciones magro/grasa según método de cocción",
+    "headers": [
+      "Proporción magro/grasa",
+      "Jugosidad a 70 °C",
+      "Encogimiento promedio",
+      "Mejor uso culinario"
+    ],
+    "rows": [
+      [
+        "90/10 (muy magra)",
+        "Baja / seca al morder",
+        "10% – 14%",
+        "Solo cocción breve término medio o uso dietético con salsas húmedas"
+      ],
+      [
+        "85/15 (equilibrio ligero)",
+        "Media",
+        "14% – 18%",
+        "Hamburguesas gruesas a la parrilla con queso fundido abundante"
+      ],
+      [
+        "80/20 (estándar de oro)",
+        "Alta y sedosa",
+        "18% – 22%",
+        "Smash burgers, plancha de hierro y hamburguesas clásicas dobles"
+      ],
+      [
+        "75/25 (alta indulgencia)",
+        "Muy alta (untuosa)",
+        "24% – 28%",
+        "Discos smash de 70–85 g aplastados al ras para bordes calados"
+      ],
+      [
+        "70/30 (extrema)",
+        "Excesiva (grasa suelta)",
+        "30% – 35%",
+        "No recomendada en discos gruesos; genera llamaradas y se desarma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Precisión de blend",
+      "bestFor": "Pesar y moler exactamente proporciones 80/20 o 75/25 sin depender del carnicero",
+      "priceRange": "135 € – 175 € / $190 – $240",
+      "keySpecs": [
+        "Motor de 2000 W de bloqueo para picar músculo y grasa firme",
+        "Disco de 4,8 mm óptimo para distribución homogénea de sebo",
+        "Caudal de hasta 3,5 kg/min con función inversa antibloqueo"
+      ],
+      "pros": [
+        "Permite calibrar al gramo el peso de carne magra frente a grasa",
+        "No recalienta ni derrite el sebo al procesar trozos fríos",
+        "Entrega hebras sueltas con mejor retención de jugos"
+      ],
+      "cons": [
+        "Requiere enfriar carne y cabezal antes de usar para mejor corte",
+        "Ocupa más espacio que un procesador pequeño"
+      ],
+      "analysis": "Calcular a ojo si un corte tiene 15% o 25% de grasa suele fallar con molida comercial. Con una balanza y la Bosch ProPower MFW67440 calibras exactamente tu blend: por ejemplo, 800 g de aguja magra limpia más 200 g de pecho o grasa firme de res entregan un 80/20 real repetible. La fuerza de su motor evita que el sebo se funda contra el sinfín, logrando partículas separadas entre fibras rojas que doran rápido en plancha.",
+      "queryES": "Bosch ProPower MFW67440 picadora de carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La ciencia detrás de la grasa en una hamburguesa",
+      "paragraphs": [
+        "Muchos asocian la jugosidad solo al agua del músculo, pero sobre 60 °C las fibras se contraen y expulsan vapor. La jugosidad real en boca proviene de grasa fundida que recubre el paladar y libera aroma.",
+        "Además, la grasa molida actúa como lubricante entre fibras, impidiendo que las proteínas magras se suelden en un bloque duro."
+      ],
+      "bullets": [
+        "La grasa vacuna empieza a ablandarse sobre los 40 °C y fluye libremente desde los 55 °C.",
+        "El sabor característico de res reside en ácidos grasos, no en la fibra magra pura.",
+        "En plancha plana, esa grasa liberada fríe la superficie inferior acelerando el dorado."
+      ]
+    },
+    {
+      "heading": "Por qué el 80/20 es el estándar indiscutible en smash y clásicas",
+      "paragraphs": [
+        "La proporción 80/20 logra el punto de equilibrio perfecto entre estructura y untuosidad. Tiene suficiente proteína para formar discos que no se desarman al voltearlos con espátula ni dejan charcos aceitosos dentro del pan brioche, pero contiene el 20% necesario para aguantar cocción completa a 71 °C sin resecarse.",
+        "En hamburgueserías limeñas de estilo smash, el 80/20 permite prensar bolas de 80 a 90 g sobre hierro a 240 °C obteniendo bordes crocantes sin que la mitad del peso se evapore en la campana extractora."
+      ],
+      "callout": {
+        "label": "Dato técnico de merma",
+        "text": "Una bola de 100 g al 80/20 suele rendir unos 78 a 82 g tras el sellado completo; esa merma es normal y se compensa usando discos dobles."
+      }
+    },
+    {
+      "heading": "75/25 vs 90/10: cuándo elegir los extremos y qué riesgos tienen",
+      "paragraphs": [
+        "El blend 75/25 brilla en smash burgers ultrafinas sobre plancha lisa como la Lodge LDP3: su grasa fríe los bordes creando encaje crocante. En parrilla de carbón, en cambio, provoca llamaradas y hollín amargo.",
+        "La mezcla 90/10 sella más lento y exige cocción breve en discos gruesos (58 °C – 60 °C) con queso y salsas para no resecarse."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro práctico",
+          "Blend 75/25",
+          "Blend 80/20",
+          "Blend 90/10"
+        ],
+        "rows": [
+          [
+            "Temperatura ideal en plancha",
+            "240 °C – 260 °C",
+            "225 °C – 250 °C",
+            "200 °C – 220 °C"
+          ],
+          [
+            "Apto para parrilla a carbón",
+            "Riesgo alto de llamarada",
+            "Óptimo con control de brasa",
+            "Seguro, sin goteo excesivo"
+          ],
+          [
+            "Textura de borde smash",
+            "Encaje muy fino y crocante",
+            "Costra firme y uniforme",
+            "Borde pálido y rígido"
+          ],
+          [
+            "Estabilidad del pan",
+            "Exige tostar bien con mantequilla",
+            "Equilibrado",
+            "No humedece la base"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo calcular el 80/20 en casa sin laboratorio",
+      "paragraphs": [
+        "No necesitas analizar muestras químicas para clavar un 80/20 consistente. Parte de un corte cuya composición visual conoces bien: un asado de tira deshuesado tiene entre 25% y 30% de grasa, mientras una aguja limpia ronda el 15% y un cuadril magro apenas alcanza el 7%.",
+        "Si mezclas 500 g de aguja con 350 g de asado de tira sin hueso y 150 g de pecho graso, el promedio matemático aterriza justo en el rango del 20% al 22% de materia grasa total."
+      ],
+      "bullets": [
+        "Mantén siempre la grasa bien fría antes de moler para que quede en gránulos y no en crema.",
+        "Si notas la mezcla muy blanca tras moler, añade un corte magro picado antes de formar bolas.",
+        "No agregues mantequilla ni aceite vegetal a la carne cruda; la grasa externa se escapa antes de sellar."
+      ]
+    },
+    {
+      "heading": "Ajustes según el tipo de pan y los toppings peruanos",
+      "paragraphs": [
+        "El porcentaje ideal también dialoga con el resto de la hamburguesa. Si preparas una hamburguesa a lo pobre con huevo frito de yema líquida y plátano caramelizado, un 80/20 clásico resulta más limpio en boca que un 75/25 demasiado grasiento.",
+        "Por el contrario, una burger minimalista con solo queso cheddar, cebolla encurtida y pepinillos luce todo el potencial untuoso de un blend 75/25 bien dorado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para controlar grasa y temperatura con precisión",
+    "paragraphs": [
+      "Controlar el porcentaje de grasa empieza por elegir los cortes y molerlos en frío con un equipo capaz como la picadora Bosch ProPower MFW67440, que evita aplastar el sebo y garantiza mezcla uniforme.",
+      "Sobre el fuego, una plancha amplia de hierro fundido como la Lodge LDP3 drena el exceso de líquido sin bajar de temperatura, mientras el termómetro ThermoPro TP19H protege las mezclas más magras de pasarse de cocción."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor porcentaje de grasa para smash burgers?",
+      "answer": "Entre 80/20 y 75/25. El 80/20 es más versátil y fácil de manejar en casa, mientras que el 75/25 produce bordes de encaje todavía más crocantes si tuestas bien el pan."
+    },
+    {
+      "question": "¿Puedo agregar grasa de cerdo o tocino para subir el porcentaje de una carne magra?",
+      "answer": "Puedes añadir entre 10% y 15% de tocino ahumado frío al moler una carne magra, pero cambia el perfil de sabor hacia charcutería; para sabor puro de hamburguesa clásica, usa grasa de pecho o asado de tira bovino."
+    },
+    {
+      "question": "¿La carne con 20% de grasa hace que la hamburguesa quede aceitosa?",
+      "answer": "No si se cocina a la temperatura correcta (más de 225 °C). Gran parte de la grasa rinde sobre la plancha para crear costra y el resto queda emulsionada entre las fibras, dejando una sensación jugosa sin pesadez."
+    },
+    {
+      "question": "¿Qué hago si solo consigo carne molida 90/10 en el supermercado?",
+      "answer": "Pide al carnicero un poco de grasa dura limpia de res o añade 150 g de asado de tira picado fino por cada kilo de 90/10; así subes la mezcla cerca del 18% – 20% sin complicarte."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "cuando-salar-carne-hamburguesa",
+    "mejores-prensas-smash-burger"
+  ]
+}

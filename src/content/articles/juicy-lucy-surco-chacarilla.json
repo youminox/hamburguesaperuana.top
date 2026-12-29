@@ -1,0 +1,267 @@
+{
+  "id": 33,
+  "slug": "juicy-lucy-surco-chacarilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Juicy Lucy Surco Chacarilla: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Juicy Lucy Surco Chacarilla en Surco, Lima: prueba su Original Juicy Lucy rellena, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "juicy lucy surco chacarilla carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas surco, lima",
+    "juicy lucy surco chacarilla mejores hamburguesas",
+    "como llegar juicy lucy surco chacarilla"
+  ],
+  "searchIntentSummary": "Guía verificada de Juicy Lucy Surco Chacarilla (Surco, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Original Juicy Lucy rellena en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Juicy Lucy Prime Burgers",
+    "city": "Lima",
+    "district": "Santiago de Surco",
+    "address": "Av. Primavera 1067, Chacarilla, Santiago de Surco, Lima",
+    "lat": -12.1105,
+    "lng": -76.9835,
+    "priceRange": "S/ 23.90 – S/ 40.90",
+    "signatureBurger": "Original Juicy Lucy (Rellena de Cheddar)",
+    "styleTag": "Stuffed Burger & Angus"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1219,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Juicy Lucy Surco Chacarilla está ubicada en Av. Primavera 1067, Chacarilla del Estanque, Santiago de Surco, Lima. Su carta incluye desde su línea Smash económica (desde S/ 23.90) hasta hamburguesas Prime Angus entre S/ 31.90 y S/ 40.90. La insignia es la Original Juicy Lucy (S/ 35.90): carne Angus rellena por dentro con queso cheddar fundido, cubierta de queso suizo, aros de cebolla, tomate y lechuga.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Juicy Lucy Chacarilla, Surco",
+    "headers": [
+      "Hamburguesa / Acompañamiento",
+      "Ingredientes principales",
+      "Precio carta",
+      "Categoría"
+    ],
+    "rows": [
+      [
+        "Juicy Lucy Burger (Original)",
+        "Carne Angus rellena de cheddar derretido, cubierta de queso suizo, onion rings, lechuga y tomate",
+        "S/ 35.90",
+        "Insignia rellena de la casa"
+      ],
+      [
+        "Oklahoma Burger",
+        "Doble smash, cebolla caramelizada a la plancha, pickles, queso cheddar y Lucy mayo",
+        "S/ 32.90",
+        "Prime / Smash doble"
+      ],
+      [
+        "Classic Angus Burger",
+        "Carne Angus, queso cheddar (opcional), lechuga, tomate, cebolla, pickles y Lucy mayo",
+        "S/ 31.90",
+        "Prime clásica"
+      ],
+      [
+        "Korean Burger",
+        "Carne Angus, BBQ oriental, kimchi slaw, mayo de ajo picante, kiuri y ajonjolí",
+        "S/ 34.90",
+        "Fusión asiática"
+      ],
+      [
+        "Just Juicy (Wagyu)",
+        "195 g de carne Wagyu, cebolla, queso cheddar y pickles",
+        "S/ 40.90",
+        "Edición premium Wagyu"
+      ],
+      [
+        "Smash / Cheese Smash / Smash Melt",
+        "Versión smash ligera con cheddar o queso fundido",
+        "S/ 23.90 – S/ 25.90",
+        "Línea Smash económica"
+      ],
+      [
+        "Salchipapas Lucy / Milkshakes",
+        "Salchipapas de la casa (S/ 24.90) / Milkshakes Oreo, chocolate o vainilla (S/ 17.90)",
+        "S/ 17.90 – S/ 24.90",
+        "Piqueos y bebidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Cocción pareja sin fugas",
+      "bestFor": "Sellar hamburguesas rellenas gruesas y freír aros de cebolla o tocino",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de calor constante",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Placa de 42,5 x 24,1 cm para cocinar varias piezas",
+        "4,2 kg de hierro con temperatura constante",
+        "Cara lisa para burgers y cara estriada"
+      ],
+      "pros": [
+        "Sella bordes rápido evitando fugas de queso",
+        "Ideal también para la línea Oklahoma smash"
+      ],
+      "cons": [
+        "Peso robusto para limpieza manual",
+        "Secar completamente tras lavar"
+      ],
+      "analysis": "Cocinar una Juicy Lucy rellena pide calor uniforme para fundir el cheddar central sin quemar el exterior. La Lodge LDP3 reparte la temperatura parejo, evitando grietas y fugas de queso.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger",
+      "badge": "Doble uso: rellena y Oklahoma",
+      "bestFor": "Formar los dos discos finos para sellar el relleno o aplastar la Oklahoma Burger",
+      "category": "Prensa smash burger",
+      "materialSpec": "Hierro fundido pesado con mango resistente",
+      "originSpec": "EE. UU. (Cuisinart)",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Base circular lisa de ~15 cm",
+        "Peso óptimo para discos simétricos"
+      ],
+      "pros": [
+        "Moldea en frío dos tapas iguales para rellenar",
+        "Lista para ejecutar también la Oklahoma Burger"
+      ],
+      "cons": [
+        "Nunca aplastar la rellena ya armada en plancha",
+        "Secado inmediato tras lavar"
+      ],
+      "analysis": "Aunque jamás debes prensar una Juicy Lucy rellena al cocinarla, la Cuisinart CSBP-100 es muy práctica en frío: entre papel vegetal moldeas dos discos exactos de 85 g para encapsular el queso sin bordes gruesos.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smash burger press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Cero roturas al girar",
+      "bestFor": "Voltear hamburguesas rellenas pesadas sin perforar la bolsa de queso fundido",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable rígido con mango termorresistente a 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de 10 x 12,7 cm",
+        "Mango texturizado antideslizante"
+      ],
+      "pros": [
+        "Sostiene piezas rellenas de 200 g sin ceder",
+        "Desliza plano sin rasgar la carne"
+      ],
+      "cons": [
+        "No apta para sartenes de teflón",
+        "Lavar a mano"
+      ],
+      "analysis": "Si perforas una Juicy Lucy por debajo con una espátula angosta, el cheddar fundido se derrama en segundos. La Mercer Hell's Handle M18290 entra plana y gira la pieza en un movimiento limpio.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-juicy-lucy-chacarilla",
+      "heading": "Juicy Lucy en Chacarilla: el clásico de Minneapolis adaptado al gusto de Surco",
+      "level": 2,
+      "paragraphs": [
+        "Juicy Lucy popularizó en Lima el clásico de Minneapolis: la hamburguesa rellena de queso fundido en el centro. Su local de Chacarilla destaca por un salón amplio y una carta que cubre piezas Prime Angus y línea smash.",
+        "También suman guiños locales y asiáticos, desde la Korean Burger con kimchi slaw hasta salchipapas y milkshakes espesos."
+      ],
+      "bullets": [
+        "Carnes Prime Angus y opción Wagyu de 195 g (Just Juicy).",
+        "Línea Smash económica (S/ 23.90 – S/ 25.90) para formato ligero.",
+        "Complementos populares: cheese fries (S/ 18.90) y brownie cheesecake."
+      ]
+    },
+    {
+      "id": "original-juicy-lucy-y-oklahoma",
+      "heading": "Original Juicy Lucy rellena, Oklahoma Burger y las estrellas de su carta",
+      "level": 2,
+      "paragraphs": [
+        "La cita obligatoria es la Original Juicy Lucy (S/ 35.90): por fuera lleva queso suizo, onion rings, lechuga y tomate; por dentro guarda un corazón líquido de cheddar caliente.",
+        "Si prefieres evitar el relleno, la Oklahoma Burger (S/ 32.90) ofrece doble smash con cebolla planchada y Lucy mayo; la Hickory (S/ 35.90) suma tocino y BBQ, y la Smash Melt (S/ 25.90) cuida el presupuesto."
+      ],
+      "callout": {
+        "label": "Advertencia clave al comer la Original",
+        "text": "Espera siempre un par de minutos antes de dar el primer mordisco a la Juicy Lucy original: el queso cheddar atrapado dentro de la carne sale a altísima temperatura."
+      }
+    },
+    {
+      "id": "ubicacion-av-primavera-chacarilla",
+      "heading": "Ubicación exacta en Av. Primavera 1067, Chacarilla (Surco) y cómo llegar",
+      "level": 2,
+      "paragraphs": [
+        "El local está en Av. Primavera 1067, Santiago de Surco, cerca de Caminos del Inca y el núcleo comercial de Chacarilla. Tiene acceso directo desde San Borja, Surco o Panamericana Sur por el puente Primavera.",
+        "En fines de semana hay alta demanda; puedes reservar por Mesa 24/7 o pedir mediante apps y web propia."
+      ],
+      "bullets": [
+        "Dirección Google Maps: Av. Primavera 1067, Chacarilla, Santiago de Surco, Lima.",
+        "Complementos: Wings x6 (S/ 35.90) y Milkshakes clásicos (S/ 17.90)."
+      ]
+    },
+    {
+      "id": "como-replicar-original-juicy-lucy",
+      "heading": "Cómo replicar la Original Juicy Lucy rellena en casa sin fugas de queso",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar fugas de queso, divide 180 g de carne 80/20 en dos bolas de 90 g y aplánalas en frío entre papel vegetal con la base de la Cuisinart CSBP-100 en discos de 11–12 cm.",
+        "Pon cheddar americano doblado al centro dejando 1,5 cm de borde libre, tapa y pellizca sellando sin grietas. Cocina en la Lodge LDP3 a fuego medio-alto 4 minutos por lado sin presionar, gira con la Mercer M18290, cubre con queso suizo y monta con onion rings."
+      ],
+      "bullets": [
+        "Usa queso cheddar americano en lámina cortado en cuartos: funde cremoso sin soltar suero acuoso.",
+        "Sella bien los bordes con dedos ligeramente húmedos para soldar ambos discos antes de llevar al calor."
+      ]
+    },
+    {
+      "id": "veredicto-juicy-lucy-chacarilla",
+      "heading": "Veredicto final: por qué Juicy Lucy manda en Chacarilla",
+      "level": 2,
+      "paragraphs": [
+        "Juicy Lucy Chacarilla destaca por haber mantenido vigencia en Surco combinando un concepto lúdico —la burger rellena de cheddar— con carne Angus consistente y precios que compiten bien incluso frente a aperturas smash más nuevas.",
+        "Ya sea que vayas por la Original Juicy Lucy con aros de cebolla o por una Oklahoma doble rápida, es una de las paradas más confiables de la zona."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas indispensables para preparar burgers rellenas y smash",
+    "paragraphs": [
+      "Las burgers rellenas exigen calor estable de hierro fundido para fundir el núcleo sin resecar la carne. Combina la Lodge LDP3 con una espátula rígida como la Mercer M18290 para girar sin rasgar bordes, y usa la prensa Cuisinart en frío para moldear tapas gemelas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección de Juicy Lucy en Chacarilla, Surco?",
+      "answer": "Está ubicado en Av. Primavera 1067, Chacarilla, Santiago de Surco, Lima, muy cerca del cruce con Av. Caminos del Inca."
+    },
+    {
+      "question": "¿Qué trae la hamburguesa Original Juicy Lucy?",
+      "answer": "Es una hamburguesa de carne Angus rellena de queso cheddar derretido en su interior, cubierta por fuera con queso suizo, aros de cebolla crocantes, tomate y lechuga."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Juicy Lucy Surco?",
+      "answer": "Las opciones de la línea Smash van de S/ 23.90 a S/ 25.90, mientras que las Prime Angus (como la Original Juicy Lucy o Oklahoma) cuestan entre S/ 31.90 y S/ 36.90, y la Wagyu alcanza S/ 40.90."
+    },
+    {
+      "question": "¿Cómo evitar que se salga el queso al hacer una Juicy Lucy en casa?",
+      "answer": "Moldea dos discos finos iguales, deja 1,5 cm de borde libre alrededor del queso, sella el perímetro pellizcando con los dedos ligeramente húmedos y no presiones la burger mientras se cocina."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

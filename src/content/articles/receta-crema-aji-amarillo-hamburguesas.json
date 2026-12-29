@@ -1,0 +1,199 @@
+{
+  "id": 377,
+  "slug": "receta-crema-aji-amarillo-hamburguesas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Crema de Ají Amarillo de Sanguchería y Pollería Limeña",
+  "metaDescription": "Prepara receta crema aji amarillo polleria con pesos en gramos y técnica paso a paso: Salsa amarilla intensa con huacatay, ajo soasado y queso fresco opcional. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta crema aji amarillo polleria",
+  "secondaryKeywords": [
+    "como hacer crema aji amarillo polleria",
+    "receta crema aji amarillo polleria casera",
+    "receta crema aji amarillo polleria paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta crema aji amarillo polleria: Salsa amarilla intensa con huacatay, ajo soasado y queso fresco opcional",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "servings": 8,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "220 g de ají amarillo fresco limpio (sin venas ni pepas)",
+      "60 g de cebolla roja o blanca en trozos",
+      "18 g de ajo pelado (4 dientes grandes)",
+      "8 g de hojas frescas de huacatay",
+      "45 g de queso fresco peruano (opcional)",
+      "160 g de aceite vegetal neutro",
+      "45 g de leche evaporada entera",
+      "25 g de galleta de soda molida",
+      "12 g de zumo de limón sutil",
+      "7 g de sal fina y 1 g de pimienta blanca"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1063,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta crema aji amarillo polleria, soasa 220 g de ají amarillo limpio, 60 g de cebolla y 18 g de ajo en hierro fundido a 190 °C durante 6 minutos hasta dorar los bordes. Licúa con 8 g de huacatay, 45 g de leche evaporada, 25 g de galleta de soda y 45 g de queso fresco opcional, emulsionando en hilo con 160 g de aceite.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos para controlar picor, color y emulsión de la crema de ají amarillo",
+    "headers": [
+      "Fase",
+      "Proporción / temperatura",
+      "Tiempo",
+      "Efecto en textura y sabor"
+    ],
+    "rows": [
+      [
+        "Limpieza del ají",
+        "220 g sin venas ni semillas",
+        "5 min",
+        "Aroma frutal intenso con picor regulado"
+      ],
+      [
+        "Soasado en hierro",
+        "185 °C – 195 °C",
+        "6 min",
+        "Carameliza azúcares y quita el gusto crudo"
+      ],
+      [
+        "Licuado base",
+        "45 g leche + 25 g galleta",
+        "60 s",
+        "Crea pasta densa estable para emulsionar"
+      ],
+      [
+        "Emulsión continua",
+        "160 g de aceite en hilo",
+        "45 s",
+        "Brillo satinado y cuerpo firme en pan"
+      ],
+      [
+        "Reposo frío",
+        "4 °C en biberón tapado",
+        "30 min",
+        "Espesa 15 % e integra el huacatay"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Soasado uniforme",
+      "bestFor": "Soasar ají amarillo, cebolla y ajo sin agua antes de licuar y sellar hamburguesas smash",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm en hierro fundido de alta masa térmica",
+        "Retención constante entre 190 °C y 240 °C",
+        "Apta para gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Dora la piel del ají en seco sin hervirlo ni aguadar la salsa",
+        "Sella discos smash con costra Maillard marcada",
+        "Antiadherencia que mejora con cada uso"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige manopla al manipularla",
+        "Requiere secado al fuego tras lavar"
+      ],
+      "analysis": "El fallo típico al preparar una crema de ají amarillo de sanguchería limeña ocurre al hervir el ají en agua: el líquido diluye sus aceites esenciales, apaga el tono naranja brillante y obliga a corregir después con demasiada galleta. Con la sartén Lodge L10SK3 precalentada a 190 °C, las tiras de ají amarillo limpio, los trozos de cebolla y los dientes de ajo se soasan en apenas 15 g de aceite hasta formar ligeras ampollas doradas sin soltar agua. Esa reacción de Maillard concentra el dulzor frutal del ají y suaviza el ardor crudo del ajo en seis minutos exactos. Además, su base gruesa evita puntos ardientes que amarguen las especias. Una vez licuada la crema, basta limpiar la sartén con papel, subir la llama a 230 °C y usarla junto a la prensa Cuisinart CSBP-100 para sellar discos de carne 80/20 crujientes que contrasten con la frescura picante del huacatay.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la crema de ají amarillo de pollería funciona en hamburguesas",
+      "paragraphs": [
+        "En las sangucherías y pollerías de Lima, el ají amarillo aporta untuosidad cítrica, perfume herbal de huacatay y un contraste vivo frente a carnes grasas y quesos fundidos como el Edam o el Cheddar.",
+        "Sobre una hamburguesa smash, su emulsión densa evita que el pan brioche se humedezca y mantiene la estructura del bocado hasta el final."
+      ],
+      "bullets": [
+        "Color naranja natural sin colorantes.",
+        "Picor regulable según la cantidad de venas.",
+        "Textura estable tanto en frío como sobre carne caliente."
+      ]
+    },
+    {
+      "heading": "Paso 1: Limpieza precisa y control del nivel de picor",
+      "paragraphs": [
+        "Para dominar cómo hacer crema ají amarillo polleria sin exceso de picor, abre los ajíes a lo largo, retira las semillas y raspa las venas blancas con cuchara. Si buscas mayor intensidad, conserva la cuarta parte de las venas de un ají.",
+        "Pesa 220 g de ají limpio junto con 60 g de cebolla y 18 g de ajo pelado antes de encender el fuego."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Usa guantes de nitrilo al limpiar ajíes frescos; la capsaicina permanece adherida a la piel durante horas."
+      }
+    },
+    {
+      "heading": "Paso 2: Técnica de soasado en hierro fundido sin agua",
+      "paragraphs": [
+        "Calienta la Lodge L10SK3 a 190 °C, agrega 15 g del aceite medido y saltea ají, cebolla y ajo durante 6 minutos removiendo cada minuto hasta dorar bordes sin quemar el ajo.",
+        "Retira del fuego y deja templar dos minutos antes de licuar para proteger la emulsión."
+      ],
+      "bullets": [
+        "Temperatura ideal: 185 °C a 195 °C.",
+        "El huacatay (8 g) va crudo al vaso para conservar su aroma."
+      ]
+    },
+    {
+      "heading": "Paso 3: Licuado paso a paso y emulsión satinada",
+      "paragraphs": [
+        "Licúa el soasado tibio con 45 g de leche evaporada, 25 g de galleta de soda, 8 g de huacatay, 45 g de queso fresco opcional, 7 g de sal y 1 g de pimienta blanca por 60 segundos hasta lograr una pasta lisa.",
+        "A velocidad media, vierte los 145 g de aceite restantes en hilo fino por 45 segundos y cierra con 12 g de limón sutil."
+      ]
+    },
+    {
+      "heading": "Servicio en hamburguesas limeñas y conservación segura",
+      "paragraphs": [
+        "Unta 20 g en la base tostada y 15 g bajo la corona sobre discos prensados con la Cuisinart CSBP-100 y cocinados a 64 °C internos medidos con el ThermoPro TP19H.",
+        "Refrigerada a 4 °C dura 5 días con queso fresco y leche, o hasta 8 días si sustituyes la leche por 35 g de agua hervida fría."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para la salsa y la hamburguesa perfecta",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 soasa el ají sin diluir aromas y sella la carne, mientras la prensa Cuisinart CSBP-100 logra discos finos de 80 g en diez segundos.",
+      "Completa el proceso con el termómetro rápido ThermoPro TP19H para comprobar 63 °C – 66 °C internos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer crema de ají amarillo sin queso fresco?",
+      "answer": "Sí. Aumenta la galleta de soda de 25 g a 35 g para mantener el cuerpo espeso y alargar su duración en frío."
+    },
+    {
+      "question": "¿Sirve la pasta de ají amarillo en frasco?",
+      "answer": "Usa 150 g de pasta escurrida y saltéala dos minutos con la cebolla y el ajo para suavizar el conservante."
+    },
+    {
+      "question": "¿Por qué se corta la crema al añadir el aceite?",
+      "answer": "Suele ocurrir por verter el aceite de golpe o licuar la mezcla demasiado caliente por encima de 65 °C."
+    },
+    {
+      "question": "¿Cuánta crema lleva cada hamburguesa?",
+      "answer": "Entre 30 g y 35 g por hamburguesa doble aportan sabor intenso sin humedecer el pan."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

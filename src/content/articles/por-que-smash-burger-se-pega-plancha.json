@@ -1,0 +1,247 @@
+{
+  "id": 237,
+  "slug": "por-que-smash-burger-se-pega-plancha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Por Qué tu Smash Burger se Pega a la Plancha y Pierde la Costra",
+  "metaDescription": "Guía técnica completa sobre por que se pega la smash burger a la plancha: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "por que se pega la smash burger a la plancha",
+  "secondaryKeywords": [
+    "por que se pega la smash burger a la plancha guia",
+    "por que se pega la smash burger a la plancha peru",
+    "por que se pega la smash burger a la plancha consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo por que se pega la smash burger a la plancha con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu smash burger se pega a la plancha y pierde la costra por cuatro causas concretas: temperatura inferior a 215 °C, volteo prematuro antes de los 70 segundos, uso de espátula blanda en vez de rasqueta rígida biselada, o carne muy magra o salada antes de moler. Paradójicamente, una smash debe adherirse al inicio para completar la reacción de Maillard.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: por qué se pega la smash burger y cómo corregirlo",
+    "headers": [
+      "Causa técnica",
+      "Qué ocurre en la plancha",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Plancha tibia (< 200 °C)",
+        "Proteínas enlazan sin sellar y la carne hierve gris",
+        "Precalentar hierro o acero entre 230 °C y 255 °C"
+      ],
+      [
+        "Volteo prematuro (< 50 s)",
+        "La humedad impide el autodespegue y rompe la costra",
+        "Esperar 70–90 s hasta ver bordes dorados encajados"
+      ],
+      [
+        "Espátula gruesa o nylon",
+        "Resbala por encima de la costra y la arranca",
+        "Usar rasqueta rígida biselada en ángulo de 15°"
+      ],
+      [
+        "Carne muy magra (90/10)",
+        "Falta grasa que lubrique el hierro durante el sellado",
+        "Moler blend 80/20 (asado de tira + aguja o pecho)"
+      ],
+      [
+        "Salado previo o prensa recta",
+        "La sal extrae miosina pegajosa; la prensa crea vacío",
+        "Salar ya aplastada y deslizar la prensa de lado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Superficie ideal Maillard",
+      "bestFor": "Mantener 235–255 °C estables y raspar costra con espátula de acero",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa de 42,5 x 24,1 cm en hierro fundido precurado",
+        "Soporta raspado firme con espátula metálica biselada"
+      ],
+      "pros": [
+        "Alta masa térmica que no cae al aplastar bolas frías",
+        "Sin teflón: admite 260 °C aprovechando la grasa 80/20"
+      ],
+      "cons": [
+        "Exige secado rápido tras lavar",
+        "Pesa más de 4 kg"
+      ],
+      "analysis": "La cara lisa de la Lodge LDP3 evita caídas térmicas al aplastar bolas frías a 4 °C, permitiendo que la reacción de Maillard avance rápido y la costra ceda entera bajo la rasqueta.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de punto",
+      "bestFor": "Confirmar 63–68 °C internos sin voltear la carne antes de tiempo",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 segundos hasta 300 °C (±0,5 °C)",
+        "Cuerpo impermeable IP65 con pantalla giratoria"
+      ],
+      "pros": [
+        "Da seguridad para aguantar los 80 s del primer lado",
+        "Sonda fina que conserva jugos en dobles smash"
+      ],
+      "cons": [
+        "Mide centro de la carne, no superficie de plancha",
+        "Usa pila AAA"
+      ],
+      "analysis": "Quienes temen secar la hamburguesa suelen voltear a los 30 segundos y dejan la costra pegada. Con el ThermoPro TP19H compruebas el punto exacto tras el giro.",
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Molienda 80/20 exacta",
+      "bestFor": "Preparar blends sueltos con 20 % de grasa que no se sueldan al hierro",
+      "priceRange": "130 € – 170 € / $145 – $185",
+      "keySpecs": [
+        "Motor de 700 W (2000 W bloqueo) y discos de 3, 4,8 y 8 mm",
+        "Caudal de 3,5 kg/min sin recalentar la grasa"
+      ],
+      "pros": [
+        "Corta asado de tira y aguja en hebras aireadas",
+        "Evita pasta compactada que se pega al aplastar"
+      ],
+      "cons": [
+        "Requiere lavado manual del cabezal metálico",
+        "Ocupa espacio en encimera"
+      ],
+      "analysis": "Con la Bosch ProPower MFW67440 y disco de 4,8 mm obtienes carne molida fresca al 80/20 cuya grasa intramuscular lubrica el despegue limpio.",
+      "queryES": "Bosch ProPower MFW67440 picadora de carne",
+      "queryUS": "Bosch ProPower meat grinder MFW67440"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La paradoja del smash: por qué debe pegarse antes de soltar",
+      "paragraphs": [
+        "En técnica smash, el contacto firme entre proteína cruda y hierro caliente es obligatorio. Al aplastar la bola sobre una superficie seca entre 230 °C y 255 °C, las fibras se anclan al metal, evitan encogerse hacia el centro y disparan la reacción de Maillard por encima de 150 °C.",
+        "El fallo no es que la carne agarre al inicio, sino perder el despegue por plancha tibia, poco tiempo de sellado o una herramienta incapaz de cortar por debajo de la costra."
+      ],
+      "bullets": [
+        "Evita sartenes de teflón: no resisten 250 °C ni admiten rasqueta metálica.",
+        "No inundes la plancha en aceite: hace patinar la bola y genera vapor blando."
+      ],
+      "callout": {
+        "label": "Regla física de la costra",
+        "text": "Si puedes empujar la burger a los 20 segundos sin resistencia, la plancha estaba fría o con exceso de aceite y no formará encaje crocante."
+      }
+    },
+    {
+      "heading": "Temperatura real de la plancha y por qué el frío rompe la carne",
+      "paragraphs": [
+        "Por debajo de 200 °C, la actina y miosina forman enlaces estables con el metal antes de deshidratarse. La carne suda jugo y queda adherida en parches grises.",
+        "Colocar cuatro bolas frías a 4 °C sobre una sartén delgada desploma el calor a 160 °C; el hierro fundido grueso evita esa caída."
+      ],
+      "table": {
+        "caption": "Rango térmico de superficie y comportamiento de la carne 80/20",
+        "headers": [
+          "Temperatura",
+          "Reacción física",
+          "Tiempo lado 1",
+          "Resultado"
+        ],
+        "rows": [
+          [
+            "170 °C – 195 °C",
+            "Cocción húmeda sin sellado",
+            "120+ s",
+            "Se pega en parches y sale gris"
+          ],
+          [
+            "230 °C – 255 °C",
+            "Maillard rápida y evaporación",
+            "70 – 90 s",
+            "Costra limpia bajo rasqueta"
+          ],
+          [
+            "Más de 275 °C",
+            "Carbonización prematura",
+            "45 – 55 s",
+            "Exterior quemado antes de fundir"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El error invisible: carne magra, sal temprana y agua libre",
+      "paragraphs": [
+        "Mezclas magras 90/10 carecen de sebo suficiente para lubricar el despegue final. En carnicerías peruanas, combinar asado de tira con aguja entrega un 80/20 ideal.",
+        "Salar la carne molida antes de formar bolas disuelve miosina y crea un gel adhesivo; forma bolas frías sin apretar y sala únicamente tras aplastar."
+      ],
+      "bullets": [
+        "Usa blend 80/20 fresco entre 2 °C y 5 °C sin agua de descongelación.",
+        "Nunca amases la bola como albóndiga."
+      ]
+    },
+    {
+      "heading": "Técnica de aplastado y raspado con espátula biselada",
+      "paragraphs": [
+        "Levantar la prensa recto hacia arriba genera succión y arranca carne cruda. Mantén presión 8 segundos y desliza la prensa de lado, o usa papel manteca.",
+        "Al girar, apoya una espátula rígida de acero con filo biselado a 15° respecto al hierro y empuja rasante en un golpe corto y firme."
+      ],
+      "callout": {
+        "label": "Señal visual para voltear",
+        "text": "Cuando el borde fino esté marrón crujiente y la grasa burbujee alrededor, la costra ya formó lámina sólida lista para raspar."
+      }
+    },
+    {
+      "heading": "Limpieza de la plancha entre tandas para evitar agarres",
+      "paragraphs": [
+        "Restos carbonizados de queso o carne de la tanda anterior actúan como velcro para las bolas siguientes. Pasa la rasqueta limpia entre lotes y retira migas hacia el canal recogegrasa.",
+        "Deja recuperar el hierro 25–30 segundos hasta volver a 240 °C y nunca lances hielo sobre metal ardiendo porque agrieta el curado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en tu equipo antes de volver a hacer smash burgers",
+    "paragraphs": [
+      "Audita tres elementos clave: masa térmica de la plancha, rigidez biselada de tu espátula y temperatura real de precalentado. Una superficie gruesa como la Lodge LDP3 combinada con molienda fresca 80/20 elimina el 90 % de los desgarros.",
+      "Completa la estación con papel manteca precortado para la prensa y un termómetro rápido como el ThermoPro TP19H para verificar el punto interno sin prisas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Debo poner aceite en la plancha para que no se pegue la smash burger?",
+      "answer": "No en cantidad. Sobre hierro curado y carne 80/20 se aplasta casi en seco; en acero inox limpio basta frotar una película mínima de aceite de palta o canola."
+    },
+    {
+      "question": "¿Cuánto esperar antes de despegar una smash burger?",
+      "answer": "Entre 70 y 90 segundos para bolas de 80 g sobre plancha a 235–250 °C, hasta ver encaje dorado en los bordes."
+    },
+    {
+      "question": "¿Por qué la carne se queda pegada a la prensa?",
+      "answer": "Por succión al levantar en vertical. Desliza la prensa lateralmente tras aplastar o intercala un cuadrado de papel manteca."
+    },
+    {
+      "question": "¿Sirve una sartén antiadherente para que no se pegue?",
+      "answer": "No es recomendable: impide formar costra Maillard auténtica, no tolera rasqueta metálica y se degrada a más de 250 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

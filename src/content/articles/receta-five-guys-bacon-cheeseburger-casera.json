@@ -1,0 +1,210 @@
+{
+  "id": 280,
+  "slug": "receta-five-guys-bacon-cheeseburger-casera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Five Guys Bacon Cheeseburger y Truco del Papel Aluminio",
+  "metaDescription": "Prepara receta five guys hamburguesa casera con pesos en gramos y técnica paso a paso: Doble carne bien sellada, tocino crujiente y vapor controlado en aluminio. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta five guys hamburguesa casera",
+  "secondaryKeywords": [
+    "como hacer five guys hamburguesa casera",
+    "receta five guys hamburguesa casera casera",
+    "receta five guys hamburguesa casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta five guys hamburguesa casera: Doble carne bien sellada, tocino crujiente y vapor controlado en aluminio",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "180 g por burger (2 medallones de 90 g)",
+    "ingredients": [
+      "360 g de carne molida fresca 80/20 (nunca congelada) en 4 bolas de 90 g",
+      "80 g de tocino ahumado en 4 tiras gruesas para dorar crujiente",
+      "80 g de queso cheddar americano real en 4 lonjas + 2 panes con ajonjolí (75 g c/u)",
+      "120 g de cebolla blanca en cubitos + 80 g de champiñones laminados + 10 g de aceite",
+      "30 g de mayonesa + 24 g de kétchup + 16 g de mostaza amarilla",
+      "40 g de lechuga iceberg + 60 g de tomate firme + 30 g de pepinillos dill",
+      "2 láminas de papel aluminio resistente (35 × 35 cm) + 1 g de sal para vegetales"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta five guys hamburguesa casera fiel al original, sella dos medallones frescos 80/20 de 90 g sin sal añadida a 220 °C hasta alcanzar 72 °C internos sin perder jugosidad. Arma sobre pan con ajonjolí tostado en seco con doble queso americano, tocino extra crujiente y toppings All The Way, y envuélvela 3 minutos en papel aluminio para integrar vapor, queso y jugos.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de la Five Guys Bacon Cheeseburger casera",
+    "headers": [
+      "Elemento",
+      "Peso por burger doble",
+      "Temperatura / Punto",
+      "Clave técnica del estilo"
+    ],
+    "rows": [
+      [
+        "Doble carne fresca 80/20",
+        "2 × 90 g (180 g total)",
+        "Plancha a 220 °C / Centro 72 °C",
+        "Prensado plano uniforme de 9 mm; cocida por completo sin borde quemado"
+      ],
+      [
+        "Tocino crocante",
+        "40 g (2 tiras partidas)",
+        "175 °C cocción lenta",
+        "Escurrir grasa hasta lograr textura quebradiza que cruja bajo el queso"
+      ],
+      [
+        "Doble queso americano",
+        "40 g (2 lonjas)",
+        "70 °C calor residual",
+        "Intercalar entre discos y bajo el tocino para fundido pegajoso"
+      ],
+      [
+        "Pan con ajonjolí",
+        "75 g sin mantequilla",
+        "Tostado en seco a 180 °C",
+        "Tostar solo 30 s para soportar la humedad posterior del papel aluminio"
+      ],
+      [
+        "Reposo en papel aluminio",
+        "3 minutos envuelta",
+        "Vapor suave retenido",
+        "Ablanda el pan exterior y funde todas las capas en un bloque compacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado uniforme",
+      "bestFor": "Dorar tocino crujiente, grillar champiñones y sellar dobles de 90 g a 220 °C",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie útil de 20,5 cm que acomoda dos medallones de 90 g en paralelo",
+        "Inercia térmica estable para cocer hasta 72 °C sin arrebatar la superficie",
+        "Libre de teflón, perfecta para prensado metálico y desglasado"
+      ],
+      "pros": [
+        "Aprovecha la grasa renderizada del tocino para saltear cebolla y champiñones",
+        "Mantiene calor parejo para cocer bien el centro sin quemar el exterior",
+        "Dura décadas con mantenimiento mínimo"
+      ],
+      "cons": [
+        "Requiere controlar la llama para no subir de 225 °C en este estilo",
+        "Peso de 2,4 kg exige toma firme con agarradera térmica"
+      ],
+      "analysis": "A diferencia de una smash burger extrema de bordes de encaje, la Five Guys Bacon Cheeseburger se cocina en plancha a una temperatura algo más moderada (215–225 °C) para llevar dos discos de 90 gramos hasta cocción completa (72 °C medidos con termómetro ThermoPro TP19H) conservando toda su grasa intramuscular intacta. En sartenes ligeras, mantener ese equilibrio sin resecar ni quemar el exterior resulta muy complicado porque el metal fino oscila entre frío y ardiente tras cada volteo. La sartén de hierro fundido Lodge L10SK3 permite ejecutar toda la secuencia en orden lógico sobre la misma base: empiezas tostando en seco los panes de ajonjolí, continúas renderizando el tocino a fuego medio hasta dejarlo quebradizo, aprovechas una cucharadita de esa grasa para grillar cebolla y champiñones, y terminas prensando los dos medallones con la Cuisinart CSBP-100 bajo calor estable que garantiza sellado parejo sin secar el centro antes de envolver en papel aluminio.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-five-guys-no-es-smash",
+      "heading": "Por qué una Five Guys no es una smash burger de bordes finos",
+      "level": 2,
+      "paragraphs": [
+        "Five Guys emplea carne fresca nunca congelada 80/20 en discos de 90 g prensados parejos a unos 9 mm de grosor, sin bordes rotos de encaje.",
+        "No salpimientan la carne en plancha para no perder agua prematura; la sazón viene del tocino, queso americano, pepinillos y salsas."
+      ],
+      "bullets": [
+        "Discos de 90 g prensados uniformes con la Cuisinart CSBP-100.",
+        "Cocción completa jugosa gracias al 20 % de grasa.",
+        "Pan con ajonjolí tostado en seco sin mantequilla."
+      ]
+    },
+    {
+      "id": "tocino-toppings-all-the-way",
+      "heading": "Paso 1: Tocino crujiente, champiñones, cebolla grillada y pan",
+      "level": 2,
+      "paragraphs": [
+        "En la Lodge L10SK3 seca a 180 °C tuesta los panes 30 segundos. Baja el fuego y cocina el tocino 8–10 minutos hasta dejarlo quebradizo; escúrrelo en papel y pártelo a la mitad.",
+        "Saltea 120 g de cebolla y 80 g de champiñones en 10 g de grasa hasta evaporar humedad y dorar. Limpia la sartén."
+      ],
+      "callout": {
+        "label": "Por qué tostar el pan en seco",
+        "text": "Como la burger irá envuelta en papel aluminio y lleva doble carne grasosa con salsas, evitar mantequilla extra en el pan mantiene el equilibrio calórico y da firmeza inicial."
+      }
+    },
+    {
+      "id": "sellado-doble-carne-sin-sal",
+      "heading": "Paso 2: Sellado de doble carne a 220 °C y montaje All The Way",
+      "level": 2,
+      "paragraphs": [
+        "Sube a 220 °C, presiona dos bolas de 90 g con la Cuisinart CSBP-100 hasta 9 mm y cocina 2 minutos por lado sin quemar.",
+        "Voltea, cubre con cheddar americano y tocino entre discos y valida 71–73 °C con el ThermoPro TP19H. Monta con mayonesa, lechuga y tomate en la tapa; kétchup, mostaza, pepinillos, cebolla y champiñones en la base."
+      ]
+    },
+    {
+      "id": "truco-papel-aluminio-vapor",
+      "heading": "Paso 3: El truco del papel aluminio para fundir texturas",
+      "level": 2,
+      "paragraphs": [
+        "Envuelve la burger armada en papel aluminio de 35 × 35 cm doblando los bordes sin aplastar y deja reposar 3 minutos.",
+        "El vapor suave ablanda la corteza del pan de ajonjolí, funde por completo el queso americano sobre el tocino y amalgama las salsas."
+      ],
+      "bullets": [
+        "No pases de 4 minutos envuelta o el pan empezará a humedecerse demasiado.",
+        "Usa el propio papel aluminio abierto como soporte para comer sin que caigan los toppings."
+      ]
+    },
+    {
+      "id": "ajustes-ingredientes-peru",
+      "heading": "Cómo adaptarla fácilmente con insumos de mercado peruano",
+      "level": 2,
+      "paragraphs": [
+        "En Perú pide asado de tira o aguja molida fresca 80/20 del día junto con tocino ahumado de corte grueso.",
+        "Puedes sumar rodajas de jalapeño encurtido o ají amarillo fresco sobre los champiñones antes de cerrar el aluminio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo ideal para lograr el sellado uniforme y control de punto",
+    "paragraphs": [
+      "La combinación de sartén Lodge L10SK3, prensa Cuisinart CSBP-100 y termómetro ThermoPro TP19H reproduce con precisión el control térmico de una plancha comercial.",
+      "Prensar a 9 mm uniformes asegura que ambos discos se cocinen al mismo ritmo hasta 72 °C mientras el tocino crujiente queda intacto en el centro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no se le echa sal ni pimienta a la carne estilo Five Guys?",
+      "answer": "La marca omite la sal directa sobre el disco para evitar alterar la retención de humedad y mantiene un sabor cárnico puro; toda la sazón final proviene del tocino ahumado, el queso americano, los pepinillos y los condimentos."
+    },
+    {
+      "question": "¿El papel aluminio no deja aguado el pan de la hamburguesa?",
+      "answer": "No si tostaste el pan en seco durante 30 segundos y limitas el reposo en aluminio a 2 o 3 minutos; el sellado del tostado frena el exceso de líquido mientras el vapor exterior suaviza la corteza."
+    },
+    {
+      "question": "¿Puedo usar pan brioche en lugar de pan con semillas de ajonjolí?",
+      "answer": "Sí, aunque el pan de ajonjolí estándar resiste mejor la presión del envolvimiento en aluminio sin apelmazarse gracias a su miga más ligera y elástica."
+    },
+    {
+      "question": "¿Qué pasa si cocino los discos a fuego máximo de 260 °C?",
+      "answer": "El exterior de un disco de 90 g se quemará antes de que el centro alcance los 72 °C recomendados para carne picada comercial, dejando sabor amargo en lugar de costra pareja."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

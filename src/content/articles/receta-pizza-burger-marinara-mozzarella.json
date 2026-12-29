@@ -1,0 +1,220 @@
+{
+  "id": 320,
+  "slug": "receta-pizza-burger-marinara-mozzarella",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Pizza Burger con Salsa Marinara, Mozzarella y Pepperoni",
+  "metaDescription": "Prepara receta pizza burger pepperoni con pesos en gramos y técnica paso a paso: Pan brioche con mantequilla de ajo, pepperoni crocante y mozzarella gratinada. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta pizza burger pepperoni",
+  "secondaryKeywords": [
+    "como hacer pizza burger pepperoni",
+    "receta pizza burger pepperoni casera",
+    "receta pizza burger pepperoni paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta pizza burger pepperoni: Pan brioche con mantequilla de ajo, pepperoni crocante y mozzarella gratinada",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 14,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g) + 40 g de pepperoni por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 fría (4 bolas de 80 g)",
+      "80 g de pepperoni curado en rodajas finas (aprox. 24 rodajas en total)",
+      "100 g de queso mozzarella firme (bajo en humedad) rallado o en 4 lonjas gruesas",
+      "90 g de salsa marinara espesa reducida con albahaca y orégano",
+      "2 panes brioche resistentes (aprox. 80 g c/u)",
+      "30 g de mantequilla de ajo (25 g mantequilla pomada, 4 g ajo rallado fino, 1 g perejil picado)",
+      "20 g de queso Parmesano Reggiano finamente rallado para costra de pan y acabado",
+      "2 g de orégano seco molido entre los dedos y 1 g de hojuelas de ají o peperoncino",
+      "4 g de sal fina marina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1212,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta pizza burger pepperoni con textura crujiente y sin pan empapado, tuesta el brioche con mantequilla de ajo y parmesano a 170 °C, dora 80 g de pepperoni en hierro fundido hasta curvar sus bordes y sella cuatro discos de carne 80/20 a 230 °C. Gratina mozzarella baja en humedad y corona con salsa marinara bien espesa.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos para la Pizza Burger",
+    "headers": [
+      "Ingrediente",
+      "Gramaje por ración",
+      "Temperatura ideal",
+      "Tiempo y resultado esperado"
+    ],
+    "rows": [
+      [
+        "Carne molida 80/20",
+        "160 g (2 x 80 g)",
+        "225 °C – 240 °C en plancha",
+        "90 s lado 1 + 45 s con mozzarella (65 °C internos)"
+      ],
+      [
+        "Pepperoni curado",
+        "40 g (12 rodajas)",
+        "175 °C en sartén seca",
+        "90 s hasta formar copitas crocantes sin quemarse"
+      ],
+      [
+        "Mozzarella baja en humedad",
+        "50 g",
+        "Gratinado con tapa o grill",
+        "45 s hasta fundir y burbujear levemente"
+      ],
+      [
+        "Salsa marinara espesa",
+        "45 g",
+        "Caliente a 75 °C",
+        "Reducida previamente para no humedecer el pan"
+      ],
+      [
+        "Pan brioche con ajo y parmesano",
+        "80 g + 15 g mantequilla ajo",
+        "165 °C – 170 °C",
+        "50 s cara abajo hasta crear costra tipo pan al ajo"
+      ],
+      [
+        "Parmesano y orégano",
+        "10 g + 1 g",
+        "Al finalizar",
+        "Aroma intenso sobre la mozzarella caliente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Gratinado directo",
+      "bestFor": "Tostar pan de ajo, volver crocante el pepperoni y gratinar mozzarella en la misma pieza",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido precurado apto para horno y grill",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Resiste temperaturas de grill de horno superiores a 260 °C",
+        "Base de 26 cm para sellar dos discos smash y dorar pepperoni",
+        "Asa integral apta para pasar del fogón al gratinador",
+        "Mantiene el calor estable tras añadir salsa tibia"
+      ],
+      "pros": [
+        "Dora el pan al ajo con parmesano formando capa sellada uniforme",
+        "Permite gratinar el queso mozzarella bajo el grill sin cambiar de recipiente",
+        "Extrae el aceite rojo del pepperoni para perfumar la carne"
+      ],
+      "cons": [
+        "Requiere manopla obligatoria si se mete bajo el gratinador",
+        "Peso de 2,4 kg en vacío"
+      ],
+      "analysis": "La pizza burger fracasa cuando la mozzarella fresca en suero o una salsa aguada empapan el pan. La Lodge L10SK3 resuelve las tres etapas en la misma pieza: tuesta la mantequilla de ajo con parmesano formando escudo en el brioche, convierte el pepperoni en copitas crocantes y soporta 230 °C al sellar la carne más un golpe breve de grill para gratinar la mozzarella.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "claves-pizza-burger-sin-humedad",
+      "heading": "Los tres pilares de una receta pizza burger pepperoni equilibrada",
+      "level": 2,
+      "paragraphs": [
+        "Llevar una pizza de pepperoni a una burger exige impedir que el tomate o el suero lácteo ablanden el pan. El truco combina mozzarella firme baja en humedad, marinara bien reducida y pan tostado con mantequilla de ajo.",
+        "Dorar antes el pepperoni libera su exceso de grasa y entrega ese crujido salado que marca la diferencia."
+      ],
+      "bullets": [
+        "Mozzarella de bloque firme rallada gruesa en vez de bolitas frescas en agua.",
+        "Salsa marinara concentrada que se sostenga sobre una cuchara sin escurrirse.",
+        "Pan tostado con mantequilla de ajo y parmesano como escudo térmico."
+      ]
+    },
+    {
+      "id": "preparacion-pan-ajo-y-pepperoni",
+      "heading": "Paso 1: Pan de ajo al parmesano y pepperoni en copitas crocantes",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 25 g de mantequilla blanda con 4 g de ajo rallado y 1 g de perejil. Unta las caras internas de los panes brioche, espolvorea 10 g de queso parmesano sobre la mantequilla y tuéstalos en la Lodge L10SK3 a 165 °C durante 50 segundos hasta formar costra dorada.",
+        "Limpia con papel y dora los 80 g de pepperoni en la sartén seca a 175 °C durante 90 segundos hasta que los bordes se eleven y queden crujientes. Retira el pepperoni sobre papel absorbente dejando una fina película de su aceite rojo en el hierro."
+      ],
+      "callout": {
+        "label": "Aroma de pizzería",
+        "text": "Tostar el parmesano directamente contra la mantequilla de ajo crea una fina lámina salada y crujiente que impide que la marinara ablande la miga."
+      }
+    },
+    {
+      "id": "como-hacer-pizza-burger-paso-a-paso",
+      "heading": "Paso 2: Cómo hacer pizza burger pepperoni con gratinado rápido",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la salsa marinara espesa aparte a 75 °C con 1 g de orégano y 1 g de peperoncino. Sube la Lodge L10SK3 a 230 °C aprovechando los restos de aceite de pepperoni para sellar las cuatro bolas de 80 g prensadas 10 segundos con la Cuisinart CSBP-100.",
+        "Salpimienta, dora 90 segundos, voltea los discos, reparte los 100 g de mozzarella rallada y el parmesano restante, y tapa 45 segundos (o lleva 30 segundos bajo el grill) hasta fundir y burbujear. Confirma 65 °C en el centro usando el termómetro ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Apila dos discos con mozzarella fundida por cada hamburguesa.",
+        "Coloca las rodajas de pepperoni crocante incrustadas sobre el queso fundido.",
+        "Evita sobrecocer la carne: 65 °C conserva la jugosidad debajo del queso."
+      ]
+    },
+    {
+      "id": "ensamblaje-con-marinara-controlada",
+      "heading": "Paso 3: Orden exacto de salsas y montaje final",
+      "level": 2,
+      "paragraphs": [
+        "Unta 15 g de marinara caliente sobre la base tostada al ajo, asienta los dos discos con mozzarella gratinada y reparte el pepperoni crocante.",
+        "Corona con los 30 g restantes de marinara espesa, orégano seco y la tapa superior al ajo."
+      ]
+    },
+    {
+      "id": "variantes-y-acompanamientos-italoamericanos",
+      "heading": "Ajustes de estilo y guarniciones recomendadas",
+      "level": 2,
+      "paragraphs": [
+        "Suma 4 hojas de albahaca fresca bajo la corona superior o 20 g de champiñones salteados sin líquido junto al pepperoni.",
+        "Acompaña con papas fritas o bastones de yuca espolvoreados con parmesano y marinara tibia aparte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo ideal para sellar carne y gratinar queso en segundos",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 pasa sin problemas del sellado a 230 °C al gratinador del horno si quieres dorar la mozzarella con motas tostadas, mientras la prensa Cuisinart CSBP-100 garantiza discos parejos que retienen el queso.",
+      "El termómetro ThermoPro TP19H permite medir el punto interno en dos segundos a través de la capa de queso sin pinchar de más los discos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no usar mozzarella fresca de búfala o en bola?",
+      "answer": "La mozzarella fresca en suero suelta mucha agua al fundirse sobre una carne caliente, encharcando el pan. La mozzarella firme en bloque o rallada especial para pizza funde cremosa y elástica sin liberar líquido."
+    },
+    {
+      "question": "¿Qué espesor debe tener la salsa marinara para hamburguesas?",
+      "answer": "Debe ser más densa que una salsa para pasta: al inclinar una cuchara debe caer lentamente sin separarse en agua roja alrededor. Redúcela 8 minutos a fuego suave antes de armar."
+    },
+    {
+      "question": "¿Se puede poner el pepperoni crudo dentro de la carne molida?",
+      "answer": "No es recomendable, porque su grasa no llega a dorarse bien dentro del disco y puede soltar aceite en exceso al prensar. Dorarlo aparte en sartén garantiza sabor concentrado y textura crocante."
+    },
+    {
+      "question": "¿Qué tipo de pan soporta mejor la mantequilla de ajo y la marinara?",
+      "answer": "Un pan brioche firme o un bollo de papa artesanal de miga cerrada funcionan muy bien; evita panes de hamburguesa muy ligeros y aireados que colapsan con el calor."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

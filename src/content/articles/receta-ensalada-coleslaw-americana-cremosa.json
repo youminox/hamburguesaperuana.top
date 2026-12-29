@@ -1,0 +1,235 @@
+{
+  "id": 396,
+  "slug": "receta-ensalada-coleslaw-americana-cremosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Ensalada Coleslaw Americana Cremosa para Pulled Pork y Pollo",
+  "metaDescription": "Prepara receta coleslaw americana hamburguesas con pesos en gramos y técnica paso a paso: Col blanca, zanahoria rallada y aderezo agridulce que refresca el paladar. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta coleslaw americana hamburguesas",
+  "secondaryKeywords": [
+    "como hacer coleslaw americana hamburguesas",
+    "receta coleslaw americana hamburguesas casera",
+    "receta coleslaw americana hamburguesas paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta coleslaw americana hamburguesas: Col blanca, zanahoria rallada y aderezo agridulce que refresca el paladar",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 0,
+    "servings": 6,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "350 g de col blanca firme sin tronco central",
+      "80 g de col morada fina (opcional)",
+      "110 g de zanahoria rallada gruesa",
+      "6 g de sal fina para la purga osmótica",
+      "130 g de mayonesa densa neutra",
+      "30 ml de suero de leche (buttermilk) o leche con 5 ml de limón",
+      "22 ml de vinagre de manzana",
+      "18 g de azúcar blanca o rubia fina",
+      "10 g de mostaza Dijon o amarilla suave",
+      "1,5 g de pimienta negra + 1 g de semillas de apio (opcional)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1094,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta de coleslaw americana cremosa que no suelte agua en la hamburguesa, corta 350 g de col blanca en juliana de 2 mm y ralla 110 g de zanahoria; púrgalas 15 minutos con 6 g de sal, enjuaga y seca muy bien antes de ligarlas en frío a 4 °C con mayonesa densa, vinagre de manzana, mostaza, suero de leche y azúcar.",
+  "comparisonTable": {
+    "caption": "Balance exacto entre vegetales purgados y emulsión agridulce",
+    "headers": [
+      "Grupo",
+      "Proporción",
+      "Preparación",
+      "Rol en la burger"
+    ],
+    "rows": [
+      [
+        "Col blanca y morada",
+        "350 g + 80 g",
+        "Juliana 2 mm + purga 15 min",
+        "Crujido firme sin aguarse"
+      ],
+      [
+        "Zanahoria fresca",
+        "110 g",
+        "Rallado grueso bien seco",
+        "Dulzor suave y color"
+      ],
+      [
+        "Base cremosa",
+        "130 g mayonesa + 30 ml buttermilk",
+        "Fría a 4 °C",
+        "Cubre sin escurrir del pan"
+      ],
+      [
+        "Eje agridulce",
+        "22 ml vinagre + 18 g azúcar",
+        "Disuelto por completo",
+        "Corta grasa de cerdo o pollo"
+      ],
+      [
+        "Aromáticos",
+        "10 g mostaza + 1,5 g pimienta",
+        "Batido con varillas",
+        "Profundidad y frescura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Kit de Prensa y Accesorios Smash Burger",
+      "badge": "Combo smash y pollo",
+      "bestFor": "Sellar burgers calientes que contrastan con coleslaw fría a 4 °C",
+      "priceRange": "32 € – 44 € / $28 – $39",
+      "keySpecs": [
+        "Prensa plana de hierro fundido de 16 cm con mango firme",
+        "Espátula ancha biselada de acero inoxidable",
+        "Incluye salero metálico para sazonado en plancha"
+      ],
+      "pros": [
+        "Logra bordes tostados y grasosos ideales para cortar con coleslaw",
+        "La espátula ancha traslada burgers sin desmontar la base",
+        "Hierro y acero robustos para uso continuo a alta temperatura"
+      ],
+      "cons": [
+        "Conviene usar papel manteca bajo la prensa para cero adherencia",
+        "No incluye termómetro para piezas gruesas de pollo o cerdo"
+      ],
+      "analysis": "La ensalada coleslaw americana no destaca sola como simple guarnición: su función culinaria es equilibrar con acidez fría la grasa intensa de un pulled pork ahumado, un sándwich de pollo frito crocante o una doble smash burger caramelizada. Cuando cocinas sobre plancha caliente con el kit Cuisinart CSBP-100, aplastas medallones finos de res o cerdo en segundos generando una costra Maillard marcada. Ese contraste inmediato entre carne recién salida del hierro fundido y una cucharada de coleslaw helada a 4 °C limpia el paladar en cada bocado sin empapar el pan brioche. Además, la espátula ancha biselada despega toda la costra adherida de una pasada y coloca la burger firme en el pan antes de coronarla con la ensalada.",
+      "queryES": "Cuisinart CSBP-100 smash burger kit",
+      "queryUS": "Cuisinart CSBP-100 smashed burger press kit"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El corte correcto de la col y la proporción frente a la zanahoria",
+      "paragraphs": [
+        "Retira las hojas externas dañadas, quita el tronco duro central y rebana 350 g de col blanca en juliana muy fina de 2 mm con cuchillo afilado o mandolina.",
+        "Agrega 80 g de col morada picada fina y 110 g de zanahoria rallada gruesa para mantener una proporción cercana a 80 % col y 20 % zanahoria."
+      ],
+      "bullets": [
+        "Corta hebras de 4 a 5 cm para morderlas en sándwich sin arrastrar el relleno.",
+        "Añade la col morada al final si no quieres que tiña el aderezo blanco."
+      ]
+    },
+    {
+      "heading": "La purga osmótica: el secreto contra la coleslaw aguada",
+      "paragraphs": [
+        "La col cruda contiene más de 90 % de agua y al tocar la sal del aderezo suelta líquido en minutos, aguando la crema y mojando el pan.",
+        "Pon la col y la zanahoria en un colador con 6 g de sal fina durante 15 minutos, enjuaga rápido con agua fría y seca a conciencia entre paños limpios o en centrifugadora de hojas."
+      ],
+      "callout": {
+        "label": "Resultado en textura",
+        "text": "La purga vuelve la col ligeramente flexible sin quitarle el crujido y evita charcos en el tazón."
+      }
+    },
+    {
+      "heading": "Fórmula del aderezo cremoso agridulce americano",
+      "paragraphs": [
+        "Bate 130 g de mayonesa densa, 30 ml de suero de leche (buttermilk), 22 ml de vinagre de manzana, 18 g de azúcar, 10 g de mostaza Dijon, 1,5 g de pimienta negra y 1 g de semillas de apio hasta disolver el azúcar por completo."
+      ],
+      "table": {
+        "headers": [
+          "Perfil",
+          "Ingrediente",
+          "Dosis",
+          "Equilibrio"
+        ],
+        "rows": [
+          [
+            "Cremosidad",
+            "Mayonesa + buttermilk",
+            "130 g + 30 ml",
+            "Textura satinada que no gotea"
+          ],
+          [
+            "Acidez",
+            "Vinagre de manzana",
+            "22 ml",
+            "Refresca y corta grasa"
+          ],
+          [
+            "Dulzor",
+            "Azúcar blanca o rubia",
+            "18 g",
+            "Redondea el vinagre"
+          ],
+          [
+            "Especiado",
+            "Dijon y pimienta negra",
+            "10 g + 1,5 g",
+            "Final aromático limpio"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reposo en frío y usos dentro de hamburguesas",
+      "paragraphs": [
+        "Incorpora primero dos tercios del aderezo sobre la col seca, mezcla y evalúa si falta el resto antes de refrigerar 45 minutos a 4 °C.",
+        "Úsala coronando sándwiches de pulled pork BBQ, pollo frito crocante o smash burgers dobles con tocino hechas en sartén Lodge L10SK3."
+      ],
+      "bullets": [
+        "Si cocinas pollo o cerdo desmenuzado, valida 74 °C en pollo o 93 °C en bondiola con el ThermoPro TP19H.",
+        "Sirve la ensalada bien fría justo antes de cerrar el pan."
+      ]
+    },
+    {
+      "heading": "Errores comunes que echan a perder la ensalada de col",
+      "paragraphs": [
+        "Mezclar el aderezo sin haber purgado ni secado los vegetales deja agua grisácea en el fondo a la media hora.",
+        "Si tu mayonesa comercial ya trae mucho limón, baja el vinagre de 22 ml a 15 ml y prueba antes de añadir toda la salsa."
+      ],
+      "bullets": [
+        "Evita la picadora eléctrica porque machaca la fibra y suelta jugo.",
+        "Consume ya aliñada dentro de las primeras 48 horas en frío."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo para burgers de pulled pork, pollo o smash con coleslaw",
+    "paragraphs": [
+      "El kit Cuisinart CSBP-100 junto a una sartén Lodge L10SK3 sella carnes finas y crujientes capaces de sostener la coleslaw fría encima sin ablandarse.",
+      "Complementa con un termómetro ThermoPro TP19H para controlar el interior de pechugas empanizadas o cerdo braseado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi coleslaw casera siempre suelta agua en la nevera?",
+      "answer": "Porque la col cruda retiene mucha agua que sale al tocar sal y azúcar. Purgarla 15 minutos con sal y secarla bien elimina ese problema."
+    },
+    {
+      "question": "¿Con qué reemplazo el buttermilk si no lo consigo?",
+      "answer": "Mezcla 30 ml de leche entera con 5 ml de jugo de limón o vinagre blanco y espera 5 minutos antes de batir."
+    },
+    {
+      "question": "¿Con cuánta anticipación puedo prepararla para una parrilla?",
+      "answer": "Guarda col y aderezo separados hasta 2 días en frío y mézclalos entre 45 minutos y 3 horas antes de servir."
+    },
+    {
+      "question": "¿Queda bien la coleslaw dentro de una hamburguesa de res?",
+      "answer": "Sí, en burgers con salsa BBQ, cheddar maduro y tocino reemplaza muy bien a la lechuga tradicional."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

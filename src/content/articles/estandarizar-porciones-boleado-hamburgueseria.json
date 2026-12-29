@@ -1,0 +1,247 @@
+{
+  "id": 168,
+  "slug": "estandarizar-porciones-boleado-hamburgueseria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Cómo Estandarizar Boleado, Queso y Salsas para Controlar Mermas",
+  "metaDescription": "Guía técnica completa sobre como estandarizar porciones en hamburgueseria: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "como estandarizar porciones en hamburgueseria",
+  "secondaryKeywords": [
+    "como estandarizar porciones en hamburgueseria guia",
+    "como estandarizar porciones en hamburgueseria peru",
+    "como estandarizar porciones en hamburgueseria consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo como estandarizar porciones en hamburgueseria con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estandarizar porciones en una hamburguesería fija pesos en báscula digital (80–90 g en smash o 150–180 g en medallón clásico), utiliza láminas de queso de 18–20 g preseparadas, dosifica salsas con biberones o cucharas calibradas de 15–20 g y controla la cocción con termómetro. Así frenas desviaciones de costo superiores al 12 % por turno.",
+  "comparisonTable": {
+    "caption": "Estándares técnicos de porcionado por formato de hamburguesa",
+    "headers": [
+      "Formato",
+      "Carne cruda",
+      "Queso cheddar",
+      "Salsa total",
+      "Tolerancia máx."
+    ],
+    "rows": [
+      [
+        "Smash simple",
+        "1 bola de 85 g",
+        "1 lámina (18–20 g)",
+        "20 g",
+        "+/- 2 g"
+      ],
+      [
+        "Doble Smash",
+        "2 bolas de 80 g",
+        "2 láminas (36–40 g)",
+        "25 g",
+        "+/- 2 g por bola"
+      ],
+      [
+        "Clásica parrilla",
+        "1 medallón 160 g",
+        "2 láminas (36–40 g)",
+        "30 g",
+        "+/- 3 g"
+      ],
+      [
+        "Doble gourmet",
+        "2 medallones 130 g",
+        "40–55 g",
+        "30–35 g",
+        "+/- 3 g por pieza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Control de merma térmica",
+      "bestFor": "Evitar sobrecocciones que encogen la carne y validar cadena de frío",
+      "priceRange": "18 € – 26 € / $16 – $24",
+      "keySpecs": [
+        "Lectura en 2–3 segundos con precisión ±0,5 °C",
+        "Sonda fina abatible e impermeabilidad IP65",
+        "Imán trasero y pantalla giratoria"
+      ],
+      "pros": [
+        "Frena la pérdida de jugos en medallones gruesos al clavar 71–74 °C",
+        "Verifica que las bandejas boleadas estén por debajo de 4 °C",
+        "Fácil limpieza junto a la estación de plancha"
+      ],
+      "cons": [
+        "En smash muy finas se controla más por tiempo y costra",
+        "Requiere pila AAA de repuesto"
+      ],
+      "analysis": "Gran parte de la merma en barra ocurre por pasarse de cocción: un medallón de 160 g pierde hasta un 36 % de su peso si se deja minutos de más por inseguridad. El ThermoPro TP19H permite validar tanto la temperatura interna de carne gruesa como el frío de las bandejas boleadas, garantizando el mismo punto en cada turno.",
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Control de blend",
+      "bestFor": "Estandarizar porcentaje exacto de grasa 80/20 desde cortes enteros",
+      "priceRange": "135 € – 175 € / $160 – $210",
+      "keySpecs": [
+        "2000 W bloqueados y flujo de hasta 3,5 kg/min",
+        "3 discos inox (3 / 4,8 / 8 mm) y botón Reverse"
+      ],
+      "pros": [
+        "Elimina variaciones de grasa y agua de carne molida comercial",
+        "Muele lotes matutinos rápidos con disco de 4,8 mm"
+      ],
+      "cons": [
+        "Exige lavado manual inmediato del cabezal",
+        "Requiere tiempo previo de frío"
+      ],
+      "analysis": "Estandarizar empieza antes de la báscula: si compras carne ya picada, el porcentaje de grasa cambia sin aviso y altera el encogimiento en plancha. Con la Bosch MFW67440 controlas cada kilo de aguja y pecho para sostener el mismo rendimiento diario.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "impacto-en-food-cost",
+      "heading": "Por qué 10 gramos de desvío arruinan tu margen semanal",
+      "level": 2,
+      "paragraphs": [
+        "Quien investiga como estandarizar porciones en hamburgueseria suele hacerlo al notar que las ventas suben pero el inventario de carne y queso se agota antes del cierre. En un local de 80 burgers diarias en Lima, regalar 12 gramos extra por bola equivale a perder casi 2 kg de carne al día, más de 55 kg mensuales fuera de escandallo.",
+        "Además, el gramaje irregular destruye la consistencia del plato: bolas desiguales requieren distintos tiempos bajo la plancha Lodge LDP3 y alteran el equilibrio entre carne, queso y pan."
+      ],
+      "bullets": [
+        "Porcionar al ojo introduce desvíos del 10–18 % en carne y hasta 35 % en salsas.",
+        "Los clientes recurrentes notan de inmediato cambios de tamaño o jugosidad.",
+        "Un estándar fijo permite entrenar personal nuevo en menos de una hora."
+      ]
+    },
+    {
+      "id": "tecnica-boleado-exacto",
+      "heading": "Cómo estandarizar el boleado en báscula sin compactar",
+      "level": 2,
+      "paragraphs": [
+        "Coloca una gramera digital de 1 g cubierta con film limpio sobre la mesa fría. Toma porciones de carne entre 1 °C y 4 °C, ajusta hasta clavar 85 g (+/- 2 g) y forma la bola con tres giros suaves entre las palmas.",
+        "Nunca aprietes la carne como masa de pan: si expulsas el aire interno, al aplastar en plancha quedará gomosa en vez de crujiente. Guarda las bolas en bandejas Gastronorm separadas por papel manteca."
+      ],
+      "callout": {
+        "label": "Regla de Temperatura",
+        "text": "Bolea en tandas máximas de 2 kg si la cocina supera los 24 °C y devuelve enseguida a cámara fría (2 °C) para que la grasa no se pegue al papel."
+      }
+    },
+    {
+      "id": "queso-y-toppings-porcionados",
+      "heading": "Estandarización de queso cheddar, tocino y toppings cocidos",
+      "level": 2,
+      "paragraphs": [
+        "El queso es el segundo costo más alto tras la res. Usa láminas de cheddar pre-rebanadas de 18 a 20 g y sepáralas antes del servicio para evitar que el cocinero arranque dos fetas pegadas en pleno despacho.",
+        "Con tocino, cebolla caramelizada y pepinillos aplica medidas fijas después de cocinar o escurrir: dos tiras de tocino horneado (~10 g cada una) y 3 o 4 rodajas de pepinillo contadas mantienen idéntico costo por plato."
+      ],
+      "table": {
+        "caption": "Utensilios de porcionado recomendados en estación de armado",
+        "headers": [
+          "Insumo",
+          "Herramienta",
+          "Porción",
+          "Fallo que evita"
+        ],
+        "rows": [
+          [
+            "Carne smash",
+            "Gramera 1 g + separadores",
+            "80 – 90 g",
+            "Discos desiguales en plancha"
+          ],
+          [
+            "Salsa mayo/ají",
+            "Biberón o cuchara #40",
+            "15 – 20 g",
+            "Pan húmedo en delivery"
+          ],
+          [
+            "Queso líquido",
+            "Bomba calibrada 15 ml",
+            "30 – 40 g",
+            "Exceso que dispara el costo"
+          ],
+          [
+            "Cebolla pochada",
+            "Cuchara porcionadora #30",
+            "25 – 30 g cocida",
+            "Sobrecarga dulce en el pan"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dosificacion-de-salsas",
+      "heading": "Dosificación de salsas con biberones y cucharas medidoras",
+      "level": 2,
+      "paragraphs": [
+        "Las salsas artesanales con ají amarillo o mayo ahumada se descontrolan fácilmente si se aplican a cuchara libre. Un exceso de salsa no solo infla el costo lácteo, sino que ablanda la base del pan brioche en delivery.",
+        "Entrena al armador con biberones de boquilla ancha aplicando una espiral fija calibrada semanalmente contra la báscula (15 g arriba, 10 g abajo). Para salsas con trozos usa una cuchara porcionadora #40 de 22 ml."
+      ],
+      "bullets": [
+        "Pesa 5 panes con salsa al azar antes de abrir turno para calibrar la mano.",
+        "Aplica la salsa principal sobre el queso o la tapa superior.",
+        "Rotula cada biberón con fecha y gramaje objetivo."
+      ]
+    },
+    {
+      "id": "auditoria-cierre-turno",
+      "heading": "Auditoría rápida de cierre: ventas vs consumo real",
+      "level": 2,
+      "paragraphs": [
+        "Al cerrar el turno o dos veces por semana, divide el peso total de carne salida de cámara fría entre las bolas registradas en caja. Si despachaste 100 bolas de 85 g (8,50 kg teóricos) y consumiste 9,50 kg, perdiste 1 kg completo.",
+        "Detectar ese desvío a tiempo corrige errores de boleado, piezas quemadas sin anotar o mermas en plancha sin tener que subir precios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para estandarizar tu cocina o dark kitchen",
+    "paragraphs": [
+      "Bastan dos grameras digitales impermeables, bandejas apilables con papel separador, biberones calibrados, cucharas porcionadoras y un termómetro rápido como el ThermoPro TP19H para controlar mermas desde el primer día.",
+      "Si además mueles tu propia carne con una picadora fiable como la Bosch MFW67440 y sellas sobre hierro fundido estable como la Lodge LDP3, obtendrás porciones idénticas en peso, temperatura y margen."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa una bola estándar de smash burger y cuánto merma?",
+      "answer": "Entre 80 g y 90 g en crudo con 20–25 % de grasa. Al sellarse en plancha caliente merma alrededor de un 22 % a 26 % por evaporación y grasa liberada."
+    },
+    {
+      "question": "¿Es mejor bolear antes del servicio o al momento?",
+      "answer": "Siempre antes del servicio durante el mise en place usando báscula digital y refrigerando las bandejas tapadas entre 1 °C y 3 °C."
+    },
+    {
+      "question": "¿Cuánta salsa conviene poner para no mojar el pan en delivery?",
+      "answer": "Entre 20 g y 30 g totales por burger, aplicando la mayor parte sobre el queso o tapa superior tras tostar el pan."
+    },
+    {
+      "question": "¿Qué porcentaje de desviación de merma es aceptable?",
+      "answer": "Una operación ordenada mantiene la diferencia entre consumo teórico y real por debajo del 2 % al 3 % semanal."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

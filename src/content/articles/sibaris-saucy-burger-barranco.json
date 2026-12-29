@@ -1,0 +1,234 @@
+{
+  "id": 35,
+  "slug": "sibaris-saucy-burger-barranco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Síbaris Barranco: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Síbaris Barranco en Barranco, Lima: prueba su Saucy Burger con bacon jam, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "síbaris barranco carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas barranco, lima",
+    "síbaris barranco mejores hamburguesas",
+    "como llegar síbaris barranco"
+  ],
+  "searchIntentSummary": "Guía verificada de Síbaris Barranco (Barranco, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Saucy Burger con bacon jam en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Síbaris",
+    "city": "Lima",
+    "district": "Barranco",
+    "address": "Calle 28 de Julio 206B, Barranco, Lima",
+    "lat": -12.1503,
+    "lng": -77.0226,
+    "priceRange": "S/ 38 – S/ 55",
+    "signatureBurger": "Saucy Burger (Bacon Jam & Gouda)",
+    "styleTag": "Autor Barranquino"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Síbaris Barranco se encuentra en Calle 28 de Julio 206B, Barranco, Lima, y ofrece cocina de autor en formato restobar con platos y hamburguesas gourmet entre S/ 38.00 y S/ 55.00. Su creación más buscada entre los fanáticos de las burgers limeñas es la Saucy Burger, elaborada con carne jugosa de alto marmoleo, queso gouda fundido, mermelada casera de tocino (bacon jam) y abundante salsa en pan brioche.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Síbaris Barranco",
+    "headers": [
+      "Plato / Especialidad",
+      "Ingredientes principales",
+      "Precio referencial",
+      "Nota de cocina"
+    ],
+    "rows": [
+      [
+        "Saucy Burger (Especialidad de culto)",
+        "Carne de res jugosa, queso gouda fundido, bacon jam casero, salsa de la casa y pan brioche",
+        "S/ 38.00 – S/ 48.00",
+        "Se disfruta mejor recién servida con guantes"
+      ],
+      [
+        "Edición Burger de Estación",
+        "Blend especial del chef con quesos madurados, encurtidos artesanales y vegetales de temporada",
+        "S/ 40.00 – S/ 52.00",
+        "Sujeta a rotación de carta de restobar"
+      ],
+      [
+        "Piqueos calientes para compartir",
+        "Tuétanos, croquetas, brochetas o panceta crocante según temporada",
+        "S/ 32.00 – S/ 55.00",
+        "Ideales antes de la burger con un cóctel"
+      ],
+      [
+        "Papas rústicas / Guarnición",
+        "Papas doradas con sal de hierbas y aderezo cremoso de la casa",
+        "S/ 14.00 – S/ 20.00",
+        "Porción pensada para compartir en mesa"
+      ],
+      [
+        "Sundae / Helado con tocino",
+        "Helado artesanal con caramelo salado y trozos de tocino acaramelado",
+        "S/ 24.00 – S/ 32.00",
+        "Postre clásico de la casa en Barranco"
+      ],
+      [
+        "Coctelería de autor",
+        "Tragos clásicos y macerados de barra con pisco, gin o bourbon",
+        "S/ 32.00 – S/ 45.00",
+        "Acompañamiento nocturno en patio o barra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Sellar y reducir bacon jam",
+      "bestFor": "Caramelizar carne gruesa y tostar pan brioche manteniendo calor parejo",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de alto espesor",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie plana de 42,5 x 24,1 cm con bordes bajos de retención",
+        "4,2 kg de masa térmica para evitar pérdida de temperatura al sellar",
+        "Apta para cocina de gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Forma costra pareja sobre discos gruesos de 160–180 g sin resecar el interior",
+        "Espacio amplio para dorar el pan brioche con mantequilla justo al lado de la carne"
+      ],
+      "cons": [
+        "Exige lavado manual con agua caliente y secado inmediato en hornalla",
+        "Pesa más de 4 kg, por lo que conviene manipularla fría"
+      ],
+      "analysis": "La Saucy Burger de Síbaris destaca por su mordida jugosa y el equilibrio entre queso gouda fundido y mermelada de tocino tibia. La Lodge LDP3 aporta masa térmica sólida para sellar dos medallones con costra tostada sin perder temperatura mientras mantienes el pan brioche dorándose en un extremo.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido para Hamburguesas",
+      "badge": "Contacto uniforme",
+      "bestFor": "Lograr sellado continuo en carne artesanal sin aplastar en exceso",
+      "category": "Prensa de hierro fundido",
+      "materialSpec": "Hierro fundido macizo con mango en espiral frío al tacto",
+      "originSpec": "EE. UU. (Cuisinart)",
+      "priceRange": "22 € – 32 € / $18 – $28",
+      "keySpecs": [
+        "Base pesada de hierro fundido de ~16 cm de diámetro",
+        "Peso cercano a 1,3 kg que evita que la carne se abombe en el centro",
+        "Superficie lista para curar y sellar grasa pareja"
+      ],
+      "pros": [
+        "Asegura contacto total entre la carne y la plancha durante los primeros segundos",
+        "Evita que el disco se encoja y quede con forma de albóndiga"
+      ],
+      "cons": [
+        "Requiere papel manteca o precalentado engrasado para que no se adhiera",
+        "Debe secarse bien tras la limpieza para prevenir óxido"
+      ],
+      "analysis": "Para una burger gourmet estilo Síbaris no aplastas la carne como papel, sino que la fijas con firmeza sobre el hierro caliente para maximizar el dorado conservando el corazón jugoso. La Cuisinart CSBP-100 aporta el peso exacto para sellar en cinco segundos un medallón parejo que sostenga el bacon jam y el gouda.",
+      "queryES": "Cuisinart CSBP-100 prensa hierro fundido hamburguesa",
+      "queryUS": "Cuisinart CSBP-100 cast iron burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identidad-sibaris-barranco",
+      "heading": "Propuesta de Síbaris Barranco: cocina de autor detrás de una burger de culto",
+      "level": 2,
+      "paragraphs": [
+        "Síbaris nació en Barranco como restobar de cocina de autor enfocado en técnica, producto estacional y coctelería cuidada. Dentro de esa carta dinámica surgió una creación que se robó el protagonismo entre los aficionados limeños: la Saucy Burger.",
+        "El salón de Calle 28 de Julio combina mesas íntimas, luz cálida y barra activa. Como el menú rota por estación, conviene confirmar antes si la Saucy Burger figura en carta."
+      ],
+      "bullets": [
+        "Cocina de restobar enfocada en texturas intensas, reducciones caseras y sabores umami.",
+        "Carta rotativa con piqueos, fondos de autor, hamburguesa insignia y postres con tocino.",
+        "Ambiente nocturno relajado ideal para ir en pareja o con amigos en Barranco."
+      ]
+    },
+    {
+      "id": "analisis-saucy-burger-bacon-jam",
+      "heading": "Saucy Burger con bacon jam y queso gouda: por qué se volvió leyenda",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de la Saucy Burger está en su jugosidad controlada. Sobre pan brioche tierno reposa un medallón grueso de res con alto marmoleo, cubierto por queso gouda fundido suave y elástico.",
+        "Encima va la mermelada de tocino (bacon jam) cocinada a fuego lento hasta lograr un punto brillante, agridulce y ahumado junto a la salsa de la casa. Tradicionalmente se disfruta con guantes para no perder ni una gota."
+      ],
+      "callout": {
+        "label": "Tip antes de ir a Barranco",
+        "text": "Dado que Síbaris actualiza su carta por temporadas, revisa sus historias o escribe antes de ir para verificar si la Saucy Burger está disponible en la carta regular o en su formato especial de bar."
+      }
+    },
+    {
+      "id": "ubicacion-horarios-sibaris",
+      "heading": "Ubicación en Google Maps, cómo llegar y presupuesto en Barranco",
+      "level": 2,
+      "paragraphs": [
+        "Síbaris atiende en Calle 28 de Julio 206B, Barranco, Lima, a pasos de Av. Pedro de Osma y cerca del Puente de los Suspiros. Es fácil llegar desde la estación Balta del Metropolitano o en taxi directo.",
+        "Su horario se concentra en tardes y noches (especialmente martes a sábado en cena y barra). Calcula entre S/ 50 y S/ 85 por persona sumando papas, postre o cóctel."
+      ],
+      "bullets": [
+        "Dirección exacta: Calle 28 de Julio 206B, Barranco, Lima.",
+        "Ticket promedio: S/ 38 – S/ 55 por plato principal; S/ 65 – S/ 90 con cóctel.",
+        "Postre imperdible para cerrar: su clásico sundae con caramelo y tocino."
+      ]
+    },
+    {
+      "id": "como-replicar-saucy-burger-en-casa",
+      "heading": "Cómo replicar la Saucy Burger con bacon jam en casa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para el bacon jam: dora 250 g de tocino ahumado en cubos a fuego medio-bajo y deja dos cucharadas de grasa. Pocha 1 cebolla roja en juliana y 2 dientes de ajo 15 minutos; añade 3 cucharadas de azúcar rubia, 2 de vinagre balsámico, 1 de café expreso y pimienta negra, reduciendo 20 minutos a fuego mínimo.",
+        "Forma medallones de 170 g con 25 % de grasa. Sella en la plancha Lodge LDP3 presionando 5 segundos con la Cuisinart CSBP-100; cocina 2,5 minutos por lado, cubre con gouda y tapa 40 segundos.",
+        "Tuesta el pan brioche en mantequilla, unta salsa cremosa (mayonesa, kétchup, salsa inglesa y pepinillo), pon la carne con gouda y corona con bacon jam tibio."
+      ],
+      "bullets": [
+        "No sobrecalientes el bacon jam al final para evitar que endurezca.",
+        "Usa gouda tierno en láminas finas para fundir mejor."
+      ]
+    },
+    {
+      "id": "veredicto-sibaris-barranco",
+      "heading": "Cuándo elegir Síbaris frente a otras hamburguesas de Barranco y Miraflores",
+      "level": 2,
+      "paragraphs": [
+        "Síbaris es la opción ideal cuando buscas salir del molde de la comida rápida y disfrutar una hamburguesa de autor dentro de una cena nocturna con buena coctelería en Barranco.",
+        "Si te atraen los contrastes entre tocino caramelizado, gouda fundido y carne jugosa en pan brioche, la Saucy Burger merece un lugar fijo en tu ruta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de Síbaris en Barranco?",
+      "answer": "Síbaris está ubicado en Calle 28 de Julio 206B, Barranco, Lima, muy cerca de la Av. Pedro de Osma y a pocas cuadras del Parque Municipal de Barranco."
+    },
+    {
+      "question": "¿Qué lleva la Saucy Burger de Síbaris?",
+      "answer": "Combina carne de res jugosa, queso gouda fundido, mermelada de tocino casera (bacon jam) y salsa especial de la casa dentro de un pan brioche suave."
+    },
+    {
+      "question": "¿Cuánto cuesta comer una hamburguesa en Síbaris Barranco?",
+      "answer": "Las hamburguesas y platos de fondo gourmet suelen ubicarse entre S/ 38.00 y S/ 55.00, y una experiencia completa con acompañamiento o cóctel ronda entre S/ 65.00 y S/ 90.00 por persona."
+    },
+    {
+      "question": "¿La Saucy Burger está siempre disponible en Síbaris?",
+      "answer": "Como Síbaris maneja una carta de restobar que rota por estación, conviene consultar sus redes sociales o reservar preguntando por disponibilidad de la burger antes de ir."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

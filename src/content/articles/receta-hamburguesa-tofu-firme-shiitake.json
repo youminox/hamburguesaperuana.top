@@ -1,0 +1,203 @@
+{
+  "id": 353,
+  "slug": "receta-hamburguesa-tofu-firme-shiitake",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Vegana de Tofu Firme y Setas Shiitake",
+  "metaDescription": "Prepara receta hamburguesa de tofu y shiitake con pesos en gramos y técnica paso a paso: Prensado correcto del tofu para absorber salsa teriyaki y sellar dorado. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de tofu y shiitake",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de tofu y shiitake",
+    "receta hamburguesa de tofu y shiitake casera",
+    "receta hamburguesa de tofu y shiitake paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de tofu y shiitake: Prensado correcto del tofu para absorber salsa teriyaki y sellar dorado",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 14,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "130 g de tofu prensado + 55 g de shiitake glaseado por ración",
+    "ingredients": [
+      "320 g de tofu firme o extra firme en bloque (~260 g tras prensar)",
+      "140 g de setas shiitake frescas laminadas sin tallos",
+      "2 panes veganos o pan de papa sin lácteos (75 g c/u)",
+      "45 g de salsa teriyaki espesa (30 g para marinar, 15 g para glasear)",
+      "15 g de sillao o salsa de soya ligera",
+      "10 g de aceite de sésamo tostado y 20 g de aceite neutro",
+      "8 g de kion (jengibre fresco) rallado y 6 g de ajo picado fino",
+      "15 g de maicena (fécula de maíz) para sellar",
+      "40 g de mayonesa vegana con 8 g de pasta de miso blanco",
+      "30 g de pepino en láminas finas, 20 g de cebollita china y 5 g de sésamo"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una hamburguesa de tofu y shiitake dorada y jugosa, corta 320 g de tofu firme en dos filetes y prénsalos 25 minutos bajo peso para extraer unos 60 g de agua. Marínalos 15 minutos en teriyaki con kion y ajo, cubre con maicena y sella en hierro fundido a 210 °C unos 3 minutos por lado (74 °C internos), coronando con shiitake salteado.",
+  "comparisonTable": {
+    "caption": "Control de humedad, tiempos y temperaturas para tofu prensado y shiitake",
+    "headers": [
+      "Componente",
+      "Peso inicial / final",
+      "Temperatura",
+      "Tiempo y técnica clave"
+    ],
+    "rows": [
+      [
+        "Tofu firme prensado",
+        "160 g → 130 g prensado",
+        "205 °C – 215 °C",
+        "Prensado 25 min; sellado 3 min por lado con maicena"
+      ],
+      [
+        "Setas shiitake laminadas",
+        "70 g → 55 g salteadas",
+        "220 °C fuego alto",
+        "4 min sin sal; glasear 45 s con teriyaki"
+      ],
+      [
+        "Marinado teriyaki + kion",
+        "22 g por ración",
+        "Ambiente",
+        "15 min en fuente plana volteando a la mitad"
+      ],
+      [
+        "Pan vegano tostado",
+        "75 g",
+        "170 °C con aceite",
+        "45 s hasta sellar la cara interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Dorado antiadherente",
+      "bestFor": "Sellar filetes de tofu con maicena y saltear setas shiitake sin que se peguen",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie gruesa de 26 cm curada al aceite vegetal",
+        "Calor estable a 210 °C incluso al incorporar setas frías",
+        "Compatible con gas, inducción, vitrocerámica y horno"
+      ],
+      "pros": [
+        "Crea una costra crujiente sobre la maicena sin desgarrar el tofu",
+        "Dora el shiitake rápido conservando su mordida carnosa",
+        "Se desglasa fácil con gotas de sillao"
+      ],
+      "cons": [
+        "Exige precalentado de 4 minutos para evitar adherencias",
+        "Pesa 2,4 kg, poco práctica para salteados al vuelo"
+      ],
+      "analysis": "El tofu húmedo suele pegarse y deshacerse en sartenes finas porque enfría el aceite al primer contacto. La Lodge L10SK3 mantiene una reserva térmica constante a 210 °C: al apoyar el filete de tofu prensado y espolvoreado con maicena, la superficie se deshidrata rápido formando una corteza ámbar que se despega limpia al voltear. En la misma sartén, sus paredes altas permiten dorar 140 g de shiitake a fuego vivo y glasearlos en teriyaki sin cocerlos al vapor.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-prensado-tofu",
+      "heading": "Por qué el prensado previo define el sabor y la costra del tofu",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta hamburguesa de tofu y shiitake depende de un paso previo innegociable: vaciar el agua retenida en la matriz proteica del tofu firme. Un bloque de 320 g en salmuera guarda cerca de un 20 % de líquido libre que impide absorber la salsa teriyaki y salpica en la sartén.",
+        "Corta el bloque a lo largo en dos filetes de 160 g y 2 cm de grosor. Envuélvelos en papel absorbente o un paño limpio entre dos tablas y apoya encima la prensa Cuisinart CSBP-100 durante 25 minutos; sus 1,3 kg drenan los filetes hasta unos 130 g de manera pareja."
+      ],
+      "bullets": [
+        "Cambia el papel a los 12 minutos si notas que ya está empapado.",
+        "Descarta el tofu sedoso (silken), ya que se deshace al prensar y sellar."
+      ]
+    },
+    {
+      "id": "marinado-teriyaki-y-maicena",
+      "heading": "Paso 1: Marinado con teriyaki, kion y cobertura seca de maicena",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 30 g de salsa teriyaki con 15 g de sillao ligero, 8 g de kion rallado, 6 g de ajo picado y 5 g de aceite de sésamo. Sumerge los filetes prensados 15 minutos en una fuente plana, volteándolos a mitad de tiempo.",
+        "Escurre el exceso de líquido, seca a toques suaves con papel y espolvorea los 15 g de maicena en capa fina sobre ambas caras justo antes de cocinar para sellar la humedad y crear costra dorada."
+      ],
+      "callout": {
+        "label": "Toque nikkei en casa",
+        "text": "Añadir media cucharadita de ralladura de limón sutil sobre el shiitake recién glaseado aporta un brillo cítrico que equilibra el dulzor del teriyaki."
+      }
+    },
+    {
+      "id": "salteado-shiitake-y-sellado-tofu",
+      "heading": "Paso 2: Salteado intenso del shiitake y sellado dorado del tofu",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 a 220 °C con 10 g de aceite neutro, saltea los 140 g de shiitake laminado sin sal durante 4 minutos hasta tostar bordes, añade los 15 g restantes de teriyaki con 5 g de aceite de sésamo, glasea 45 segundos y reserva.",
+        "Limpia con papel, estabiliza la sartén a 210 °C con otros 10 g de aceite y sella los filetes de tofu 3 minutos por lado sin moverlos hasta dorar. Comprueba con el termómetro ThermoPro TP19H que el centro alcance 74 °C."
+      ],
+      "bullets": [
+        "Espera los 3 minutos completos antes de voltear para que la maicena se despegue sola.",
+        "Baja un punto el fuego si el azúcar del teriyaki tuesta demasiado rápido."
+      ]
+    },
+    {
+      "id": "salsa-miso-y-armado-final",
+      "heading": "Paso 3: Mayonesa de miso, frescura crocante y montaje limpio",
+      "level": 2,
+      "paragraphs": [
+        "Bate 40 g de mayonesa vegana con 8 g de pasta de miso blanco. Tuesta los panes veganos 45 segundos en la sartén caliente para impermeabilizar la miga.",
+        "Unta la base con mayo-miso, acomoda láminas finas de pepino para dar frescor crocante, coloca el filete de tofu dorado, corona con el shiitake glaseado, espolvorea sésamo tostado con cebollita china y cierra."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-conservacion",
+      "heading": "Errores frecuentes al cocinar hamburguesas de tofu y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "Amontonar las setas en una sartén tibia hace que liberen agua y queden chiclosas; dora siempre el shiitake en capa única a fuego vivo antes de glasear.",
+        "Puedes prensar y marinar el tofu hasta con 12 horas de antelación en frío, dejando el empolvado de maicena y el sellado para el último minuto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para dominar el sellado vegetal en casa",
+    "paragraphs": [
+      "Trabajar proteínas vegetales húmedas exige superficies que mantengan el calor estable. La sartén Lodge L10SK3 entrega el golpe térmico seco necesario para tostar shiitake y formar corteza sobre el tofu con poco aceite.",
+      "Apoyarse en el peso de la prensa Cuisinart CSBP-100 para drenar el bloque en frío y verificar los 74 °C internos con el termómetro ThermoPro TP19H garantiza repetibilidad en cada tanda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar setas shiitake deshidratadas si no encuentro frescas?",
+      "answer": "Sí. Hidrata 35 g de shiitake seco en agua caliente 25 minutos hasta llegar a ~130 g escurridos, seca con papel y saltéalos igual que los frescos; además aportan mayor concentración umami."
+    },
+    {
+      "question": "¿Cómo evito que el tofu se rompa al darle la vuelta?",
+      "answer": "Usa tofu firme bien prensado 25 minutos, espolvorea maicena fina y espera 3 minutos completos antes de deslizar una espátula metálica plana por debajo."
+    },
+    {
+      "question": "¿Se puede preparar esta receta hamburguesa de tofu y shiitake casera con antelación?",
+      "answer": "Puedes dejar el tofu prensado y marinado desde la noche anterior en refrigeración, así como el shiitake ya salteado, y realizar únicamente el sellado final al momento de servir."
+    },
+    {
+      "question": "¿Qué pan funciona mejor para esta hamburguesa vegana?",
+      "answer": "Un pan de papa suave sin mantequilla ni huevo o un brioche vegano elaborado con aceite vegetal; ambos resisten el glaseado teriyaki tras tostarlos 45 segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

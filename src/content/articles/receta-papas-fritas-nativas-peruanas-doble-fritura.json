@@ -1,0 +1,223 @@
+{
+  "id": 64,
+  "slug": "receta-papas-fritas-nativas-peruanas-doble-fritura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Papas Fritas Nativas Peruanas con Técnica Doble Fritura",
+  "metaDescription": "Prepara receta papas fritas nativas peruanas con pesos en gramos y técnica paso a paso: Papas Canchán, Tumbay o Huamantanga crujientes por fuera y cremosas dentro. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta papas fritas nativas peruanas",
+  "secondaryKeywords": [
+    "como hacer papas fritas nativas peruanas",
+    "receta papas fritas nativas peruanas casera",
+    "receta papas fritas nativas peruanas paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta papas fritas nativas peruanas: Papas Canchán, Tumbay o Huamantanga crujientes por fuera y cremosas dentro",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 45,
+    "cookMinutes": 18,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "1,000 g de papa nativa peruana (Canchán rosada, Tumbay amarilla o Huamantanga fresca)",
+      "1,200 ml de aceite vegetal neutro de alto punto de humo (girasol refinado, canola o maíz)",
+      "1,500 ml de agua fría filtrada con 20 g de sal gruesa y 15 ml de vinagre blanco para el remojo",
+      "10 g de sal fina de Maras o sal marina en escamas para sazonar al salir de la fritura",
+      "2 g de orégano seco serrano pulverizado y 1 g de páprika ahumada (opcional para terminar)"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar papas fritas nativas peruanas crujientes por fuera y cremosas dentro, corta 1 kg de papa Canchán, Tumbay o Huamantanga en bastones de 10 mm, remójalos 30 minutos en agua fría con sal y vinagre, sécalos bien y aplica doble fritura: primero 5 minutos a 135 °C para confitar el almidón, reposo de 20 minutos y golpe final de 2 minutos a 190 °C.",
+  "comparisonTable": {
+    "caption": "Comportamiento técnico de variedades peruanas en fritura",
+    "headers": [
+      "Variedad de papa",
+      "Contenido de materia seca",
+      "Corte recomendado",
+      "Resultado en doble fritura"
+    ],
+    "rows": [
+      [
+        "Canchán (rosada)",
+        "21% – 23% (equilibrada)",
+        "Bastones de 10 x 10 mm",
+        "Corteza firme, dorado parejo y centro tierno tipo pollería"
+      ],
+      [
+        "Tumbay (amarilla)",
+        "24% – 27% (alta)",
+        "Bastones gruesos de 12 mm o gajos",
+        "Interior muy mantequilloso; exige fritura suave en primera etapa"
+      ],
+      [
+        "Huamantanga",
+        "23% – 25% (media-alta)",
+        "Bastones de 10 mm con piel limpia",
+        "Sabor ligeramente dulce, textura sedosa y costra rústica"
+      ],
+      [
+        "Única / Perricholi",
+        "19% – 21% (baja en azúcares)",
+        "Bastones finos de 8 – 9 mm",
+        "Color pálido uniforme y crocancia prolongada tras servir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Control de aceite",
+      "bestFor": "Medir con precisión exacta los 135 °C del confitado y los 190 °C de la segunda fritura",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura ultrarrápida en 2 a 3 segundos con sonda fina",
+        "Rango amplio de -50 °C a 300 °C ideal para aceite caliente",
+        "Resistencia al agua IP65 y pantalla retroiluminada giratoria"
+      ],
+      "pros": [
+        "Evita quemar los azúcares naturales de la papa Tumbay",
+        "Imán trasero y bloqueo de lectura para medir con seguridad",
+        "Sirve tanto para aceite como para smash burgers en plancha"
+      ],
+      "cons": [
+        "No debe dejarse sumergido de forma continua en la olla",
+        "Funciona con pila AAA incluida en lugar de batería recargable"
+      ],
+      "analysis": "El fracaso más habitual al preparar papas fritas nativas peruanas ocurre por freír sin medir la temperatura del aceite. Las variedades andinas como Tumbay o Huamantanga contienen más azúcares reductores y materia seca que la papa blanca industrial: si el baño baja de 130 °C absorben grasa en exceso, y si supera los 195 °C se oscurecen por fuera antes de quedar crocantes. Con el ThermoPro TP19H confirmas en dos segundos los 135 °C exactos de la precocción y cuándo recupera los 190 °C tras cargar el segundo lote. Su cuerpo sellado IP65 resiste salpicaduras y su pantalla giratoria facilita la lectura desde cualquier ángulo.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Elección de la papa nativa peruana: Canchán, Tumbay o Huamantanga",
+      "paragraphs": [
+        "No todas las papas del mercado reaccionan igual en fritura profunda. Las variedades con demasiada humedad se ablandan a los cinco minutos de salir de la olla, mientras que las amarillas muy harinosas tienden a quebrarse si se manipulan en caliente sin reposo previo.",
+        "Para acompañar hamburguesas jugosas, la papa Canchán de piel rosada es la apuesta más versátil por su equilibrio entre almidón y humedad. Si buscas un interior casi mantequilloso de restaurante limeño, la Tumbay y la Huamantanga ofrecen un sabor terroso incomparable dejando parte de su piel bien lavada."
+      ],
+      "bullets": [
+        "Papas Canchán: corte limpio, baja absorción de grasa y dorado clásico.",
+        "Papas Tumbay: color amarillo intenso y textura cremosa que pide corte ligeramente más grueso.",
+        "Papas Huamantanga: ideales en bastones rústicos con cáscara cepillada."
+      ]
+    },
+    {
+      "heading": "Paso 1: Corte uniforme y baño ácido para controlar el almidón",
+      "paragraphs": [
+        "Lava las papas con cepillo vegetal y córtalas en bastones parejos de 10 mm; mezclar tiras finas con trozos gruesos provoca cocción desigual. En la Tumbay sube a 12 mm para proteger la miga.",
+        "Sumerge los bastones 30 minutos en 1,5 litros de agua fría con 20 g de sal y 15 ml de vinagre blanco para retirar almidón superficial y evitar que se oscurezcan prematuramente."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de freír",
+        "text": "Escurre las papas y sécalas meticulosamente sobre dos paños limpios durante 10 minutos; cualquier gota de agua provoca salpicaduras violentas y vaporiza la corteza."
+      }
+    },
+    {
+      "heading": "Paso 2: Primera fritura de confitado a 135 °C y enfriado obligatorio",
+      "paragraphs": [
+        "Calienta el aceite vegetal en olla gruesa hasta que el ThermoPro TP19H marque 135 °C. Fríe en tandas de 250 a 300 g durante 5 a 6 minutos, removiendo suavemente.",
+        "Retira las papas cuando estén blandas al presionar pero todavía pálidas. Extiéndelas sobre rejilla metálica y deja enfriar al menos 20 minutos."
+      ],
+      "bullets": [
+        "El confitado cocina la pectina interna y forma una película de almidón gelatinizado.",
+        "Enfriar las papas libera vapor interno sin romper la futura corteza.",
+        "Puedes congelar las papas tras este paso para freírlas directo otro día."
+      ]
+    },
+    {
+      "heading": "Paso 3: Segunda fritura a 190 °C y sazonado con sal de Maras",
+      "paragraphs": [
+        "Sube el aceite a 190 °C verificando con el termómetro antes de cada tanda y fríe porciones moderadas para que la temperatura no caiga debajo de 170 °C.",
+        "En 2 a 2,5 minutos lograrás dorado ámbar uniforme y sonido hueco al golpear. Escurre en rejilla —nunca sobre papel absorbente— y sala de inmediato con sal fina de Maras."
+      ],
+      "table": {
+        "headers": [
+          "Etapa del proceso",
+          "Temperatura objetivo",
+          "Duración aproximada",
+          "Señal visual y táctil"
+        ],
+        "rows": [
+          [
+            "Remojo frío ácido",
+            "10 °C – 15 °C (agua)",
+            "30 min + 10 min secado",
+            "Agua turbia al inicio; bastón mate y seco al final"
+          ],
+          [
+            "Primera fritura (confitado)",
+            "135 °C constantes",
+            "5 – 6 minutos",
+            "Color pálido, superficie ligeramente rugosa y centro blando"
+          ],
+          [
+            "Reposo intermedio",
+            "20 °C – 24 °C (ambiente)",
+            "20 – 30 minutos",
+            "Papas secas al tacto sin humedad condensada"
+          ],
+          [
+            "Segunda fritura (sellado)",
+            "188 °C – 192 °C",
+            "2 – 2,5 minutos",
+            "Dorado intenso, burbujeo fino y crujido hueco al golpear"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Salsas peruanas y maridaje con smash burgers caseras",
+      "paragraphs": [
+        "Una tanda de papas nativas recién fritas eleva cualquier smash burger si reemplazas el kétchup común por crema de ají amarillo, salsa huancaína ligera o uchucuta de rocoto y huacatay.",
+        "Termina la segunda fritura justo mientras las carnes reposan 60 segundos con el queso fundiendo para servir todo caliente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios clave para clavar la doble fritura en casa",
+    "paragraphs": [
+      "Dos herramientas bastan para resultados de pollería gourmet: el termómetro ThermoPro TP19H para medir 135 °C y 190 °C sin adivinar, y una sartén pesada Lodge L10SK3 que sostenga el calor.",
+      "Suma una rejilla de acero inoxidable y una espumadera fina para evitar que las papas suden sobre papel absorbente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mis papas nativas quedan aguadas minutos después de freírlas?",
+      "answer": "Suele ocurrir por dos causas: freír en una sola etapa sin evaporar suficiente humedad interna o amontonar las papas calientes sobre papel absorbente en lugar de una rejilla ventilada donde escape el vapor."
+    },
+    {
+      "question": "¿Se puede usar papa amarilla peruana común (Tumbay) para hacer papas fritas crujientes?",
+      "answer": "Sí, pero exige cortar bastones más gruesos de 11 a 12 mm, remojarlos con un chorrito de vinagre blanco y mantener la primera fritura estrictamente alrededor de 135 °C para que no se deshagan ni se quemen rápido."
+    },
+    {
+      "question": "¿Cuál es el mejor aceite para freír papas nativas peruanas?",
+      "answer": "Usa aceites refinados neutros con punto de humo sobre 220 °C, como girasol, canola o maíz; el aceite de oliva virgen extra humea cerca de 190 °C."
+    },
+    {
+      "question": "¿Puedo adelantar la primera fritura antes de recibir invitados?",
+      "answer": "Sí. Tras confitar a 135 °C y enfriar en rejilla, refrigera hasta 24 horas o congela; al servir solo aplicas la segunda fritura a 190 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

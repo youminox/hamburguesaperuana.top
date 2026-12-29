@@ -1,0 +1,221 @@
+{
+  "id": 319,
+  "slug": "receta-breakfast-burger-hash-brown",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Breakfast Burger con Hash Brown Crocante y Huevo",
+  "metaDescription": "Prepara receta breakfast burger huevo hash brown con pesos en gramos y técnica paso a paso: Desayuno contundente con papa rallada crujiente, huevo y tocino al maple. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta breakfast burger huevo hash brown",
+  "secondaryKeywords": [
+    "como hacer breakfast burger huevo hash brown",
+    "receta breakfast burger huevo hash brown casera",
+    "receta breakfast burger huevo hash brown paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta breakfast burger huevo hash brown: Desayuno contundente con papa rallada crujiente, huevo y tocino al maple",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 18,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "150 g (2 discos de 75 g) + 90 g de hash brown por hamburguesa",
+    "ingredients": [
+      "300 g de carne molida de res 80/20 fría (4 bolas de 75 g)",
+      "220 g de papa blanca o canchán pelada y rallada gruesa (para 2 medallones hash brown de 90 g tras escurrir)",
+      "80 g de tocino ahumado en tiras gruesas (4 tiras)",
+      "20 g de miel de maple pura para glasear el tocino",
+      "2 huevos frescos medianos (aprox. 58 g c/u)",
+      "60 g de queso Cheddar maduro en 4 lonjas finas",
+      "2 panes brioche o muffin inglés tostado (aprox. 75 g c/u)",
+      "45 g de salsa sriracha-mayo o mayonesa de ají limo suave",
+      "30 ml de aceite vegetal de alto punto de humo y 20 g de mantequilla sin sal",
+      "5 g de sal fina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta breakfast burger huevo hash brown crujiente comienza escurriendo al máximo 220 g de papa rallada y dórala en grasa de tocino a 185 °C en dos medallones de 90 g. Glasea 80 g de tocino con miel de maple, sella dos discos smash de 75 g con Cheddar a 225 °C y corona con huevo a la inglesa de yema fluida.",
+  "comparisonTable": {
+    "caption": "Control de tiempos, gramajes y temperaturas para cada capa de desayuno",
+    "headers": [
+      "Componente",
+      "Gramaje por burger",
+      "Temperatura recomendada",
+      "Tiempo y textura clave"
+    ],
+    "rows": [
+      [
+        "Hash brown casero",
+        "90 g (escurrida)",
+        "180 °C – 190 °C en hierro",
+        "4 min por lado hasta corteza dorada rígida"
+      ],
+      [
+        "Tocino al maple",
+        "40 g (2 tiras + 10 g maple)",
+        "165 °C fuego medio-bajo",
+        "5 min crujiente + 30 s de glaseado fuera de llama alta"
+      ],
+      [
+        "Doble smash 80/20",
+        "150 g (2 x 75 g)",
+        "225 °C – 235 °C",
+        "85 s lado 1 + 35 s con Cheddar (64 °C internos)"
+      ],
+      [
+        "Huevo a la inglesa",
+        "1 unidad (58 g)",
+        "150 °C – 155 °C",
+        "2,5 min tapado brevemente; clara firme y yema líquida"
+      ],
+      [
+        "Pan brioche",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s para resistir yema y glaseado"
+      ],
+      [
+        "Salsa mayo picante suave",
+        "22 g",
+        "En frío",
+        "Equilibra el dulzor del maple con toque cítrico o sriracha"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Corteza perfecta",
+      "bestFor": "Dorar medallones de hash brown sin que se peguen ni suelten agua y sellar smash burgers",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 26 cm de diámetro",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie gruesa de 26 cm ideal para freír dos hash browns juntos",
+        "Retiene la grasa del tocino para aromatizar la papa rallada",
+        "Apta para terminar huevos suaves con el calor residual",
+        "Compatible con todas las cocinas y horno"
+      ],
+      "pros": [
+        "Crea una costra dorada uniforme en el hash brown sin romperse al voltear",
+        "Soporta cambios del tocino al sellado fuerte de carne",
+        "Durabilidad indefinida mejorando su pátina"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, requiere agarre con protector térmico",
+        "El glaseado de maple debe limpiarse con agua caliente tras cocinar"
+      ],
+      "analysis": "Una breakfast burger falla cuando el hash brown queda blando por caída térmica. Una sartén liviana se enfría al recibir la papa rallada, generando una masa aceitosa. La Lodge L10SK3 conserva 185 °C constantes tras apoyar los medallones y aprovecha la grasa aromática del tocino para sellar la papa en una galleta crujiente, pasando luego a sellar los discos de 75 g en segundos.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equilibrio-desayuno-contundente",
+      "heading": "La lógica detrás de una breakfast burger equilibrada",
+      "level": 2,
+      "paragraphs": [
+        "Esta hamburguesa de desayuno funciona porque cada capa cumple un rol claro: el hash brown aporta crocancia firme, el tocino al maple suma notas ahumadas y dulces, y la yema fluida actúa como salsa.",
+        "Para evitar bocados pesados o empapados, seca bien la papa rallada y cuida el punto exacto del huevo y la carne."
+      ],
+      "bullets": [
+        "Papa blanca o canchán de bajo contenido de agua para un hash brown firme.",
+        "Discos smash delgados de 75 g para no exagerar la altura total.",
+        "Toque de acidez o picor suave en la mayonesa para cortar la yema y el maple."
+      ]
+    },
+    {
+      "id": "secreto-hash-brown-crujiente",
+      "heading": "Paso 1: Cómo preparar un hash brown casero que no se desarme",
+      "level": 2,
+      "paragraphs": [
+        "Ralla 220 g de papa pelada por el lado grueso del rallador. Enjuaga las hebras bajo agua fría durante 20 segundos para retirar el exceso de almidón superficial y escúrrelas.",
+        "Envuelve la papa en un paño limpio de cocina y exprime con fuerza hasta extraer todo el líquido posible; perderá unos 40 g de agua. Mezcla las hebras secas con 2 g de sal y forma dos discos compactos de 90 g y 1 cm de espesor."
+      ],
+      "callout": {
+        "label": "Regla de oro del hash brown",
+        "text": "Si queda humedad en la papa rallada, el medallón se cocerá al vapor y quedará blando; exprimir con paño limpio marca la diferencia entre galleta crocante y puré."
+      }
+    },
+    {
+      "id": "tocino-maple-y-coccion-en-cadena",
+      "heading": "Paso 2: Secuencia en la Lodge L10SK3: tocino, hash brown y carne",
+      "level": 2,
+      "paragraphs": [
+        "Cocina primero las 4 tiras de tocino en la Lodge L10SK3 a 165 °C durante 5 minutos hasta que estén doradas. Apaga un instante el fuego, pincela con los 20 g de miel de maple durante 30 segundos y retira sobre papel manteca para que cristalice sin quemarse.",
+        "En la grasa del tocino más 20 ml de aceite vegetal a 185 °C, dora los medallones de hash brown 4 minutos por lado presionando suavemente con la espátula hasta obtener corteza ámbar rígida. Retíralos sobre rejilla y tuesta los panes con mantequilla."
+      ],
+      "bullets": [
+        "Limpia con papel restos de azúcar y sube la sartén a 230 °C.",
+        "Aplasta las cuatro bolas de 75 g con la prensa Cuisinart CSBP-100 durante 10 segundos.",
+        "Voltea a los 85 segundos, agrega Cheddar y verifica 64 °C con el ThermoPro TP19H."
+      ]
+    },
+    {
+      "id": "huevo-perfecto-y-ensamblaje",
+      "heading": "Paso 3: Huevo a la inglesa y montaje en altura segura",
+      "level": 2,
+      "paragraphs": [
+        "Con la sartén a 155 °C y 10 g de mantequilla, rompe los huevos y tápalos 90 segundos hasta cuajar la clara manteniendo la yema líquida.",
+        "Unta mayonesa picante en la base, apoya el hash brown abajo como plataforma crujiente, suma el doble smash con Cheddar, cruza el tocino al maple y corona con el huevo."
+      ]
+    },
+    {
+      "id": "version-brunch-y-ajustes",
+      "heading": "Variaciones para brunch de fin de semana",
+      "level": 2,
+      "paragraphs": [
+        "Para una versión más fresca, suma 20 g de palta laminada con limón sutil sobre el hash brown o cambia el brioche por muffin inglés tostado.",
+        "Sirve al instante con café pasado frío antes de que el calor residual cuaje la yema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios recomendados para manejar tres texturas en una sartén",
+    "paragraphs": [
+      "La Lodge L10SK3 te permite encadenar tocino, papas ralladas y carne en una sola pieza sin perder temperatura, mientras la prensa Cuisinart CSBP-100 compacta tanto el hash brown como los discos de res 80/20.",
+      "Con el termómetro ThermoPro TP19H controlas el aceite a 185 °C para el hash brown y los 64 °C internos de la carne sin margen de error."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar hash brown congelado en esta receta?",
+      "answer": "Sí, aunque el rallado fresco queda más aireado y absorbe el sabor del tocino. Si empleas medallones congelados, fríelos sin descongelar a 190 °C hasta dorar bien."
+    },
+    {
+      "question": "¿En qué momento agrego la miel de maple al tocino?",
+      "answer": "Siempre al final, cuando el tocino ya está cocido y dorado, bajando el fuego al mínimo. Si pones el maple desde el inicio, el azúcar se carboniza antes de que se funda la grasa del tocino."
+    },
+    {
+      "question": "¿El hash brown va debajo o encima de la carne?",
+      "answer": "Colocarlo debajo de la carne protege al pan inferior del exceso de jugos y mantiene su cara inferior crujiente, aunque ponerlo justo encima del queso también funciona si el pan base lleva buena capa de mayonesa."
+    },
+    {
+      "question": "¿Qué papa peruana sirve mejor para un hash brown crocante?",
+      "answer": "La papa blanca o la papa canchán funcionan excelente porque mantienen sus hebras firmes tras rallarlas y contienen menos humedad que las papas harinosas muy frescas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

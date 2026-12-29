@@ -1,0 +1,225 @@
+{
+  "id": 181,
+  "slug": "receta-hamburguesa-carretillera-limena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Carretillera Limeña con Todas las Cremas",
+  "metaDescription": "Prepara receta hamburguesa carretillera limena con pesos en gramos y técnica paso a paso: Pan francés crocante, papas al hilo, tártara, golf, ají y lechuga fresca. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa carretillera limena",
+  "secondaryKeywords": [
+    "como hacer hamburguesa carretillera limena",
+    "receta hamburguesa carretillera limena casera",
+    "receta hamburguesa carretillera limena paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa carretillera limena: Pan francés crocante, papas al hilo, tártara, golf, ají y lechuga fresca",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Fácil-Media",
+    "pattyWeight": "130 g por hamburguesa",
+    "ingredients": [
+      "520 g de carne res 80/20 (mitad asado de tira, mitad aguja), en 4 discos de 130 g",
+      "4 panes franceses peruanos frescos (60–65 g c/u)",
+      "120 g de papas al hilo crocantes (30 g por unidad)",
+      "80 g de lechuga juliana fina + 80 g de tomate en rodajas",
+      "60 g de salsa tártara peruana + 60 g de salsa golf limeña",
+      "40 g de crema de ají amarillo carretillero",
+      "6 g de sal, 2 g de pimienta negra, 10 g de ajo molido y 15 ml de aceite"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1245,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La auténtica receta de hamburguesa carretillera limeña combina un disco jugoso de 130 g de carne 80/20 sazonada con ajo y pimienta sobre plancha a 220 °C, servido en pan francés crocante tostado, acompañado de lechuga en juliana fina, tomate fresco, 30 g de papas al hilo y la tríada clásica de cremas: tártara, golf y ají amarillo.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y punto ideal por hamburguesa carretillera limeña",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura / Estado",
+      "Función en boca"
+    ],
+    "rows": [
+      [
+        "Carne 80/20",
+        "130 g",
+        "220 °C / 68 °C int.",
+        "Jugosa con ajo"
+      ],
+      [
+        "Pan francés",
+        "60 – 65 g",
+        "Tostado 35 s",
+        "Corteza crocante"
+      ],
+      [
+        "Papas al hilo",
+        "30 g",
+        "Secas",
+        "Crujido"
+      ],
+      [
+        "Lechuga + tomate",
+        "20 g + 20 g",
+        "Fríos y secos",
+        "Frescor"
+      ],
+      [
+        "Tártara, golf, ají",
+        "15 + 15 + 10 g",
+        "En frío",
+        "Acidez y picor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Plancha casera ideal",
+      "bestFor": "Replicar el sellado intenso de carrito sanguchero limeño en cocina doméstica",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso precurado de 26 cm",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Retención térmica a 220 °C para dos discos de 130 g",
+        "Paredes de 4,8 cm antisalpicaduras",
+        "Apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Replica la plancha gruesa de Lima",
+        "Sirve para tostar el pan francés",
+        "Mejora su antiadherencia con el uso"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige secado rápido",
+        "Requiere 4 minutos de precalentamiento"
+      ],
+      "analysis": "En una carretilla limeña, gran parte del sabor nace de esa plancha de acero curtida que sella la carne mientras chisporrotea el ajo. La Lodge L10SK3 de 26 cm reproduce esa inercia en casa: mantiene la superficie sobre 215 °C al apoyar dos discos fríos de 130 g y permite tostar el pan francés boca abajo en segundos antes de armar.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alma-de-la-carretillera",
+      "heading": "Qué define a la auténtica hamburguesa carretillera limeña",
+      "level": 2,
+      "paragraphs": [
+        "En Lima, la hamburguesa carretillera nació en las esquinas nocturnas de Lince, Jesús María, Breña y Miraflores con sello propio. Frente al brioche dulce americano con cheddar, el clásico callejero peruano apuesta por pan francés crocante, carne sazonada con ajo y pimienta, ensalada fresca y un trío generoso de cremas.",
+        "La clave está en el contraste de texturas: corteza delgada crujiente en el pan, estallido seco de las papas al hilo contra la lechuga fría y carne jugosa ligada con tártara, golf y ají amarillo."
+      ],
+      "bullets": [
+        "Pan francés fresco del día: corteza liviana y miga aireada.",
+        "Carne 80/20 pura: sin pan rallado ni huevo amasado dentro.",
+        "Secado estricto de vegetales para que las cremas no aguachen el pan."
+      ]
+    },
+    {
+      "id": "preparacion-de-las-tres-cremas",
+      "heading": "Cómo preparar tártara limeña, salsa golf y crema de ají amarillo",
+      "level": 2,
+      "paragraphs": [
+        "Las cremas comerciales suelen saber demasiado dulces frente a las de un buen carrito sanguchero. Prepararlas en casa toma diez minutos y transforma por completo el resultado final.",
+        "Para la tártara mezcla 60 g de mayonesa firme con 15 g de cebolla blanca lavada en brunoise fina, medio huevo duro picado, perejil, 3 ml de jugo de limón y media cucharadita de mostaza. Para la salsa golf une 40 g de mayonesa con 20 g de kétchup, tres gotas de sillao y pimienta blanca."
+      ],
+      "bullets": [
+        "Crema de ají amarillo: licúa 2 ajíes amarillos sin venas ni pepas (soasados) con 30 ml de leche evaporada, 2 galletas de soda, 30 ml de aceite vegetal y sal.",
+        "Ajusta el espesor añadiendo aceite en hilo fino hasta lograr textura brillante.",
+        "Refrigera las tres cremas 30 minutos antes de armar para mejorar el contraste térmico."
+      ],
+      "callout": {
+        "label": "Toque Callejero",
+        "text": "Añade dos gotas de vinagre blanco y una pizca de comino al sazonar la carne por fuera en la sartén para replicar el aroma exacto de esquina."
+      }
+    },
+    {
+      "id": "punto-de-carne-y-pan-frances",
+      "heading": "Formado del disco de 130 g y tostado del pan francés",
+      "level": 2,
+      "paragraphs": [
+        "Divide los 520 g de carne fría en cuatro discos de 130 g de unos 11 cm de diámetro y 1,2 cm de grosor, marcando un ligero hoyuelo central con el pulgar para que no se abomben al cocinarse. Sazona por fuera con sal, pimienta negra y una fina capa de ajo molido.",
+        "Precalienta la sartén de hierro a 220 °C con una cucharadita de aceite. Cocina cada disco 2,5 minutos por la primera cara; voltea, presiona suave con la espátula y deja 2 minutos más hasta llegar a 68 °C internos. Tuesta los panes abiertos 35 segundos en los mismos jugos de la sartén."
+      ],
+      "bullets": [
+        "Seca por completo la lechuga en centrifugadora o papel toalla antes de picar.",
+        "Corta la lechuga en juliana bien fina de 3 mm para que no resbale al morder.",
+        "Usa tomate maduro pero firme, retirando el exceso de semillas líquidas."
+      ]
+    },
+    {
+      "id": "armado-estrategico-sin-desbordes",
+      "heading": "Orden exacto de armado para que no se desarme",
+      "level": 2,
+      "paragraphs": [
+        "El armado sigue un orden práctico pensado para contener tres cremas sin romper el pan francés. Coloca primero una cama delgada de lechuga seca en la base tostada para aislar el pan, seguida de la carne caliente.",
+        "Encima acomoda dos rodajas finas de tomate con pizca de sal y corona con 30 g de papas al hilo bien apiladas. Dibuja hilos generosos de tártara, salsa golf y ají amarillo sobre las papas y cierra suavemente."
+      ],
+      "callout": {
+        "label": "Servicio Inmediato",
+        "text": "Envuelve cada hamburguesa en papel manteca o antigrasa en sobre para mantener las papas al hilo crocantes hasta el último bocado."
+      }
+    },
+    {
+      "id": "errores-que-arruinan-la-carretillera",
+      "heading": "Errores típicos al preparar carretillera en casa",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es mezclar pan molido, cebolla cruda gruesa y huevo dentro de la carne, dejando una textura densa de albóndiga. La carretillera bien hecha usa solo carne 80/20 de res con sazonado externo limpio.",
+        "El segundo error es poner las papas al hilo debajo de la carne caliente o mojarlas con crema mucho antes de servir: el vapor las ablanda en menos de un minuto."
+      ],
+      "bullets": [
+        "No recalientes pan francés en microondas: se vuelve chicloso al enfriar.",
+        "Equilibra el ají con leche y galleta para no tapar el sabor de la res.",
+        "No cocines a fuego bajo: la carne suelta agua y pierde el sellado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento básico para hacer carretilleras auténticas",
+    "paragraphs": [
+      "No necesitas un carrito sanguchero para lograr el sabor limeño nocturno en casa. Una sartén de hierro fundido como la Lodge L10SK3, una espátula biselada y tres biberones plásticos económicos para tártara, golf y ají bastan para trabajar limpio y rápido.",
+      "Añadir un termómetro instantáneo como el ThermoPro TP19H y una prensa plana ligera ayuda a estandarizar tandas de cuatro o seis hamburguesas sin resecar ninguna."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pan brioche en lugar de pan francés en la hamburguesa carretillera?",
+      "answer": "Puedes hacerlo, pero cambia el carácter del plato: el brioche es dulce y blando, mientras la receta limeña clásica requiere corteza fina y ligera salinidad del pan francés."
+    },
+    {
+      "question": "¿Qué cortes peruanos pedir en el mercado para la carne 80/20?",
+      "answer": "Pide mitad asado de tira (por su grasa sabrosa) y mitad aguja o paleta de res, molidos una sola vez para lograr textura suelta."
+    },
+    {
+      "question": "¿Cómo evitar que el pan francés se remoje con las tres cremas?",
+      "answer": "Tuesta bien la cara interna durante 35 segundos en la sartén caliente y coloca siempre la lechuga bien seca como barrera debajo de la carne."
+    },
+    {
+      "question": "¿Cómo hacer papas al hilo caseras si no consigo bolsa?",
+      "answer": "Ralla papa blanca firme en tiras ultrafinas, lávalas tres veces, sécalas completamente con paño y fríe en tandas cortas a 175 °C hasta dorar."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": 52,
+  "slug": "receta-smash-burger-clasica-doble",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Smash Burger Clásica Doble: Técnica Maillard Perfecta",
+  "metaDescription": "Prepara receta smash burger clasica doble con pesos en gramos y técnica paso a paso: Dos bolas de 85 g, doble cheddar americano, pepinillos y salsa secreta. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta smash burger clasica doble",
+  "secondaryKeywords": [
+    "como hacer smash burger clasica doble",
+    "receta smash burger clasica doble casera",
+    "receta smash burger clasica doble paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta smash burger clasica doble: Dos bolas de 85 g, doble cheddar americano, pepinillos y salsa secreta",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 8,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "2 × 85 g por burger (170 g total)",
+    "ingredients": [
+      "680 g de carne de res molida 75/25 o 80/20 (mitad aguja, mitad pecho)",
+      "160 g de queso cheddar americano real en 8 lonjas de 20 g",
+      "80 g de pepinillos dill en láminas finas",
+      "60 g de cebolla blanca picada en brunoise fina",
+      "100 g de mayonesa",
+      "35 g de kétchup",
+      "20 g de mostaza amarilla americana",
+      "25 g de pepinillos picados + 10 ml de su salmuera",
+      "3 g de ajo en polvo y 3 g de pimentón dulce",
+      "20 g de mantequilla sin sal para tostar el pan",
+      "4 panes tipo potato roll o brioche suave de 70 g",
+      "12 g de sal kosher gruesa y 4 g de pimienta negra"
+    ]
+  },
+  "directAnswer": "Para ejecutar una receta smash burger clasica doble auténtica, divide 680 g de carne de res 80/20 fría (4 °C) en ocho bolas de 85 g sin apretar. Aplástalas sobre una plancha de hierro fundido seca a 250 °C durante 10 segundos hasta dejar bordes tipo encaje, cocina 70 segundos, raspa la costra Maillard, voltea y funde doble cheddar americano.",
+  "comparisonTable": {
+    "caption": "Cronograma térmico de la smash burger doble en plancha seca",
+    "headers": ["Paso", "Duración / Peso", "Temperatura crítica", "Resultado esperado"],
+    "rows": [
+      ["Precalentado sin aceite", "8 minutos", "245 – 260 °C superficie", "Adherencia controlada para Maillard"],
+      ["Smash inicial", "10 segundos presión firme", "Bola a 2 – 4 °C", "Disco de 3 mm con borde de encaje"],
+      ["Cocción cara 1", "65 – 75 segundos", "Sin mover ni levantar", "Costra marrón oscura caramelizada"],
+      ["Raspado, volteo y queso", "40 – 45 segundos", "72 – 74 °C en contacto", "Emulsión cremosa de doble cheddar"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa para Smash Burger",
+      "badge": "Bordes tipo encaje",
+      "bestFor": "Aplastar bolas de 85 g con fuerza vertical uniforme",
+      "priceRange": "€32 – €42 / $22 – $32",
+      "keySpecs": [
+        "Base plana sólida de acero inoxidable de 16.5 cm",
+        "Peso neto de 1.3 kg con diseño de una sola pieza",
+        "Asa tubular soldada resistente a presión intensa"
+      ],
+      "pros": [
+        "Cubre por completo el disco expandido de una bola de 85 g",
+        "Base lisa sin surcos para contacto térmico al 100%",
+        "Acero inoxidable higiénico fácil de limpiar"
+      ],
+      "cons": [
+        "Exige cuadrado de papel manteca para evitar adherencia",
+        "El asa puede entibiarse en sesiones largas"
+      ],
+      "analysis": "Aplastar una smash burger con espátula flexible fracasa casi siempre: la lámina metálica cede en los extremos, el centro queda grueso y la carne cuece al vapor en lugar de caramelizarse contra el hierro. La prensa Cuisinart CSBP-100 ofrece la rigidez de bloque macizo necesaria para transmitir fuerza vertical limpia durante diez segundos continuos sobre cada bola fría de 85 g. Sus 16.5 cm de diámetro superan el tamaño final del disco expandido, permitiendo afinar el grosor hasta 3 mm parejos con bordes deshilachados tipo encaje que crujen en boca. Al contar con una base totalmente lisa sin ranuras ni estrías inferiores, el músculo entra en contacto íntimo con la plancha seca disparando la reacción de Maillard en menos de un minuto. Además, su asa tubular ergonómica soldada soporta presión intensa de manera estable, convirtiendo un gesto técnico exigente en un proceso rápido y repetible en cocina doméstica con resultados consistentes cada vez.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 cast stainless smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El blend 80/20 ideal y armado suave de las bolas",
+      "paragraphs": [
+        "La costra crujiente de una smash doble exige grasa real y mínima manipulación previa. Pide moler una sola vez mitad aguja de res (chuck) y mitad pecho (brisket) para asegurar entre 20% y 25% de grasa.",
+        "Forma 8 bolas de 85 g apenas juntando la carne sin compactarla y refrigéralas entre 2 °C y 4 °C hasta cocinar. La grasa fría tarda más en derretirse y permite que las proteínas se doren antes de encogerse."
+      ],
+      "bullets": [
+        "Dos discos de 85 g logran la proporción óptima entre costra y jugosidad",
+        "No añadas sal, huevo ni pan rallado dentro de la carne cruda",
+        "Corta cuadrados de papel manteca de 15 × 15 cm para cubrir cada bola al aplastar"
+      ]
+    },
+    {
+      "heading": "Salsa secreta clásica y preparación de la estación",
+      "paragraphs": [
+        "Como cada tanda se cocina en menos de 2 minutos, deja todo preparado antes de encender el fuego. Mezcla 100 g de mayonesa, 35 g de kétchup, 20 g de mostaza amarilla, 25 g de pepinillos picados finos, 10 ml de su salmuera, ajo en polvo y pimentón dulce.",
+        "Ten listas las 8 lonjas de cheddar americano a temperatura ambiente, los pepinillos laminados, la cebolla blanca picada y los 4 panes ya tostados con mantequilla."
+      ],
+      "callout": {
+        "label": "Por qué queso americano",
+        "text": "El cheddar añejo se separa en grasa al calor rápido; el queso americano tipo deli contiene sales emulsionantes que funden en segundos sin cortarse."
+      }
+    },
+    {
+      "heading": "Aplastado de 10 segundos, costra Maillard y raspado",
+      "paragraphs": [
+        "Precalienta la sartén Lodge L10SK3 totalmente seca durante 8 minutos hasta alcanzar 245–260 °C. Apoya dos bolas de 85 g bien separadas, salpimienta por encima y cubre con papel manteca.",
+        "Presiona con la Cuisinart CSBP-100 durante 10 segundos dejando bordes finos de 2–3 mm. Cocina 70 segundos sin mover; cuando el borde esté tostado y broten jugos arriba, raspa al ras del hierro con espátula rígida en un golpe firme para llevar contigo toda la costra."
+      ]
+    },
+    {
+      "heading": "Fundido doble y montaje inmediato",
+      "paragraphs": [
+        "Tras voltear, coloca una lonja de 20 g de cheddar americano en cada disco y cocina 40 segundos más. Apila un disco sobre el otro directamente en la sartén y trasládalos al pan caliente.",
+        "Unta la base con salsa secreta, distribuye los pepinillos dill, apoya la torre doble de carne con queso, añade una pizca de cebolla blanca cruda y cierra con más salsa en la corona."
+      ]
+    },
+    {
+      "heading": "Errores que arruinan la costra de una smash burger",
+      "paragraphs": [
+        "Añadir aceite a la plancha antes de aplastar o llenar la sartén con cuatro bolas juntas impide el sellado: el aceite hace resbalar la carne sin agarrarse y demasiadas piezas bajan la temperatura por debajo de 200 °C.",
+        "Si percibes que la carne queda seca, reduce la segunda cara a 25 segundos y verifica con el ThermoPro TP19H una tanda de prueba para ajustar el fuego."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo para smash burgers dobles en casa",
+    "paragraphs": [
+      "Todo depende de combinar una superficie sin teflón capaz de aguantar 250 °C en seco como la Lodge L10SK3 con una prensa rígida de borde liso como la Cuisinart CSBP-100.",
+      "Completa la estación con una espátula biselada firme para raspar la costra y utiliza el termómetro ThermoPro TP19H si deseas comprobar la temperatura superficial o calibrar tiempos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo mantener presionada la prensa?",
+      "answer": "Presiona firme durante 10 segundos al inicio y retírala. Aplastar de nuevo tras el volteo solo exprime la grasa fundida y seca el disco."
+    },
+    {
+      "question": "¿Puedo hacer smash burgers en sartén antiadherente?",
+      "answer": "No es recomendable: a 250 °C el teflón se deteriora y la superficie resbaladiza impide formar la costra oscura de Maillard."
+    },
+    {
+      "question": "¿Por qué quedan pálidas en el centro y quemadas fuera?",
+      "answer": "Ocurre al apretar con espátula estrecha por los bordes o cocinar a más de 280 °C. Mantén 250 °C y usa prensa plana de 16 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

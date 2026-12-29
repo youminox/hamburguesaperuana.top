@@ -1,0 +1,204 @@
+{
+  "id": 399,
+  "slug": "receta-sazonador-burger-rub-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Sazonador (Burger Rub) Casero Estilo Steakhouse Americano",
+  "metaDescription": "Prepara receta sazonador hamburguesas casero con pesos en gramos y técnica paso a paso: Fórmula en frasco de sal kosher, pimienta 16-mesh, ajo granulado y cebolla. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta sazonador hamburguesas casero",
+  "secondaryKeywords": [
+    "como hacer sazonador hamburguesas casero",
+    "receta sazonador hamburguesas casero casera",
+    "receta sazonador hamburguesas casero paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta sazonador hamburguesas casero: Fórmula en frasco de sal kosher, pimienta 16-mesh, ajo granulado y cebolla",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "servings": 25,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "80 g de sal kosher de grano escamoso (o sal de Maras molida gruesa)",
+      "45 g de pimienta negra quebrada gruesa (malla 16-mesh)",
+      "25 g de ajo granulado grueso (no en polvo ultrafino)",
+      "20 g de cebolla granulada deshidratada",
+      "12 g de pimentón ahumado dulce de la Vera o paprika ahumada",
+      "8 g de azúcar rubia seca molida fina (para activar Maillard sin quemar)",
+      "5 g de mostaza amarilla en polvo (opcional para toque steakhouse)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta sazonador hamburguesas casero estilo steakhouse, mezcla en frasco hermético 80 g de sal kosher, 45 g de pimienta negra 16-mesh, 25 g de ajo granulado, 20 g de cebolla granulada, 12 g de pimentón ahumado, 8 g de azúcar rubia seca y 5 g de mostaza en polvo. Aplica 2 g por cada 100 g de carne al sellar a 225 °C.",
+  "comparisonTable": {
+    "caption": "Dosificación exacta del burger rub según peso y estilo de hamburguesa",
+    "headers": [
+      "Estilo de burger",
+      "Peso de carne por disco",
+      "Cantidad de rub recomendada",
+      "Momento de aplicación"
+    ],
+    "rows": [
+      [
+        "Smash burger clásica",
+        "80 g (doble)",
+        "1,5 g por cara exterior (3 g total)",
+        "Justo tras aplastar en plancha caliente"
+      ],
+      [
+        "Steakhouse gruesa",
+        "180 g – 200 g",
+        "3,5 g a 4 g repartidos en ambas caras",
+        "1 minuto antes de llevar a sartén o parrilla"
+      ],
+      [
+        "Burger a la parrilla / carbón",
+        "160 g",
+        "3 g totales en superficie seca",
+        "Inmediatamente antes de apoyar en rejilla"
+      ],
+      [
+        "Papas fritas o huayro",
+        "250 g cocidas",
+        "2,5 g espolvoreados al salir del aceite",
+        "En bol tibio apenas escurridas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo Impermeable",
+      "badge": "Lectura en 3 segundos",
+      "bestFor": "Controlar temperatura interna de burgers gruesas sazonadas con rub sin cortar la carne",
+      "category": "Termómetro digital de sonda",
+      "materialSpec": "Sonda de acero inoxidable ultrafina con pantalla retroiluminada giratoria",
+      "originSpec": "Precisión certificada ±0,5 °C",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura completa en 3 a 4 segundos",
+        "Rango de -50 °C a 300 °C para carne, aceite y plancha",
+        "Cuerpo resistente al agua IP65 y base magnética",
+        "Apagado automático inteligente por movimiento"
+      ],
+      "pros": [
+        "Evita quemar las especias del rub por exceso de cocción",
+        "Punta fina que no deja escapar jugos del patty",
+        "Imán trasero para tenerlo pegado a la campana"
+      ],
+      "cons": [
+        "No debe quedar insertado dentro del horno cerrado",
+        "Funciona con pila AAA incluida pero no es recargable USB"
+      ],
+      "analysis": "Cuando sazonas una hamburguesa de steakhouse de 180 g con un rub rico en ajo granulado, pimienta 16-mesh, pimentón ahumado y un toque de azúcar rubia, la costra exterior oscurece mucho más rápido que en una burger solo con sal. Eso engaña fácilmente la vista y hace pensar que la carne ya está hecha por dentro cuando todavía sigue cruda, o al revés, provoca que la dejes demasiado tiempo quemando el ajo y resecando el centro. El ThermoPro TP19H elimina cualquier suposición desde el primer uso: en apenas tres segundos te confirma si el corazón del disco alcanzó los 63 °C a 66 °C exactos mientras los cristales de sal y pimienta sellan en la superficie de la sartén Lodge. Su punta delgada no abre brechas que dejen escapar los jugos, la pantalla giratoria facilita leer desde cualquier ángulo sobre la hornilla y su cuerpo impermeable IP65 se limpia en segundos bajo el grifo.",
+      "queryES": "ThermoPro TP19H termometro cocina digital lectura instantanea",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "granulometria-secreto-steakhouse",
+      "heading": "Por qué la granulometría define un rub profesional y evita que se queme",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre una mezcla común y el sazonador de un steakhouse americano radica en el tamaño de partícula. El ajo en polvo ultrafino y la sal de mesa se apelmazan con la humedad de la carne y se queman amargando la costra en 45 segundos.",
+        "Combinar sal kosher escamosa con pimienta 16-mesh, ajo granulado y cebolla granulada crea microcanales donde el vapor escapa sin hervir el disco, aportando aroma limpio incluso a 230 °C."
+      ],
+      "bullets": [
+        "La pimienta 16-mesh equivale al grano grueso del molinillo abierto.",
+        "Si usas sal peruana de Maras, escoge grano entrefino seco.",
+        "El azúcar rubia representa menos del 5 % para acelerar el dorado sin endulzar."
+      ]
+    },
+    {
+      "id": "preparacion-y-homogeneizacion-en-frasco",
+      "heading": "Paso 1: Pesado exacto y mezclado sin humedad en frasco hermético",
+      "level": 2,
+      "paragraphs": [
+        "Pesa en balanza digital sobre un bol seco: 80 g de sal kosher, 45 g de pimienta 16-mesh, 25 g de ajo granulado, 20 g de cebolla granulada, 12 g de pimentón ahumado, 8 g de azúcar rubia y 5 g de mostaza en polvo.",
+        "Deshaz cualquier grumo del azúcar contra la sal antes de pasar el lote a un frasco hermético de 350 ml y agita 30 segundos para homogeneizar."
+      ],
+      "callout": {
+        "label": "Evita mezclar sal dentro de la carne",
+        "text": "Nunca amases este sazonador dentro de la carne molida cruda: la sal desnaturaliza la miosina y vuelve el disco elástico como salchicha."
+      }
+    },
+    {
+      "id": "tecnica-de-aplicacion-sobre-smash-y-steakhouse",
+      "heading": "Paso 2: Cómo y cuándo aplicarlo en plancha de hierro fundido",
+      "level": 2,
+      "paragraphs": [
+        "En smash burgers de 80 g, apoya las bolas sin salar sobre la sartén Lodge L10SK3 a 230 °C, aplasta con la prensa Cuisinart CSBP-100 durante 8 segundos y espolvorea 1,5 g del rub encima.",
+        "Al voltear a los 90 segundos, el rub cae directo en la grasa caliente. En medallones de 180 g a 200 g, espolvorea ambas caras 60 segundos antes de sellar."
+      ],
+      "bullets": [
+        "Usa un espolvoreador con orificios de 3 mm para cubrir de borde a borde.",
+        "Agita el frasco antes de usar porque la sal tiende a decantar."
+      ]
+    },
+    {
+      "id": "control-termico-para-no-amargar-el-ajo",
+      "heading": "Paso 3: Control de temperatura para proteger el ajo granulado y lograr costra",
+      "level": 2,
+      "paragraphs": [
+        "El ajo deshidratado amarga por encima de 240 °C en contacto seco prolongado. Mantener la plancha entre 215 °C y 230 °C con grasa propia de carne 80/20 protege las especias y logra una costra Maillard profunda.",
+        "En patties gruesos, sella 2 minutos por cara y termina a fuego medio hasta que el termómetro ThermoPro TP19H registre 63 °C internos."
+      ]
+    },
+    {
+      "id": "usos-adicionales-y-conservacion-del-frasco",
+      "heading": "Conservación del sazonador y otros usos en tu cocina",
+      "level": 2,
+      "paragraphs": [
+        "En un frasco hermético lejos del vapor, este lote de 195 g conserva su aroma hasta 6 meses; en zonas húmedas como Lima, añade dos granos de arroz en gasa.",
+        "Sirve también sobre bife ancho, entraña fina, papas huayro fritas y aros de cebolla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para sazonar, prensar y medir con precisión",
+    "paragraphs": [
+      "El rub luce al máximo cuando se funde contra una superficie de alta retención térmica como la sartén Lodge L10SK3, combinada con la prensa Cuisinart CSBP-100 para fijar una costra uniforme en discos smash.",
+      "Dado que las especias oscurecen el exterior más rápido de lo habitual, medir el centro del patty con el ThermoPro TP19H garantiza que la carne salga exactamente en su punto sin pasarse ni quedarse fría por dentro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué usar ajo y cebolla granulados en lugar de polvo fino?",
+      "answer": "El polvo fino absorbe humedad al instante, forma grumos al tocar la carne y se carboniza rápido sobre la plancha caliente. El granulado resiste mejor los 225 °C, aporta textura y se integra con la grasa sin amargar."
+    },
+    {
+      "question": "¿Cuántos gramos de rub se usan por cada hamburguesa?",
+      "answer": "La proporción equilibrada es de 1,5 % a 2 % respecto al peso de la carne: alrededor de 1,5 g por cada disco smash de 80 g y entre 3,5 g y 4 g totales para un medallón grueso de 180 g a 200 g."
+    },
+    {
+      "question": "¿Puedo preparar este burger rub con sal de Maras peruana?",
+      "answer": "Sí. Escoge sal de Maras rosada de molienda entrefina y completamente seca; su menor densidad de sodio frente a la sal fina común ofrece un perfil mineral muy parecido al de la sal kosher americana."
+    },
+    {
+      "question": "¿Este sazonador sirve para mezclar dentro de la carne molida?",
+      "answer": "No es recomendable mezclarlo por dentro. La sal de la fórmula liga las proteínas de la carne cruda y vuelve la textura compacta y gomosa; aplícalo siempre por el exterior justo antes o durante el sellado."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": 202,
+  "slug": "reposo-hamburguesa-gruesa-vs-smash-inmediata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Reposo de la Hamburguesa Gruesa vs Consumo Inmediato en Smash",
+  "metaDescription": "Guía técnica completa sobre cuanto tiempo reposar una hamburguesa cocida: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "cuanto tiempo reposar una hamburguesa cocida",
+  "secondaryKeywords": [
+    "cuanto tiempo reposar una hamburguesa cocida guia",
+    "cuanto tiempo reposar una hamburguesa cocida peru",
+    "cuanto tiempo reposar una hamburguesa cocida consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo cuanto tiempo reposar una hamburguesa cocida con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una hamburguesa gruesa de parrilla (160 a 220 g) necesita entre 3 y 5 minutos de reposo sobre rejilla tibia antes de entrar al pan para redistribuir sus jugos y evitar que empapen la miga. En cambio, una smash burger fina (65 a 95 g) no se reposa: debe servirse y comerse de inmediato en menos de 90 segundos para conservar su costra crujiente de Maillard.",
+  "comparisonTable": {
+    "caption": "Tiempo óptimo de reposo según estilo de hamburguesa, gramaje y temperatura de retiro",
+    "headers": [
+      "Estilo y peso",
+      "Grosor final",
+      "Retiro termómetro",
+      "Reposo",
+      "Riesgo si falla"
+    ],
+    "rows": [
+      [
+        "Smash simple (70–90 g)",
+        "4–7 mm",
+        "71 °C directo",
+        "0 min (inmediato)",
+        "Vapor ablanda bordes"
+      ],
+      [
+        "Doble smash (160 g)",
+        "10–14 mm",
+        "71 °C con queso",
+        "30–45 s máx.",
+        "Costra húmeda"
+      ],
+      [
+        "Burger media (140 g)",
+        "18–22 mm",
+        "62 °C – 65 °C",
+        "2 a 3 min rejilla",
+        "Pan base aguado"
+      ],
+      [
+        "Burger gruesa (200 g)",
+        "26–32 mm",
+        "57 °C (término medio)",
+        "4 a 5 min rejilla",
+        "Pérdida de jugo"
+      ],
+      [
+        "Ahumada alta (240+ g)",
+        "35 mm+",
+        "58 °C – 62 °C",
+        "5 a 6 min abierta",
+        "Inercia excesiva"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Control térmico exacto",
+      "bestFor": "Medir el punto de retiro antes del reposo en burgers gruesas",
+      "priceRange": "18 € – 25 € / $16 – $22",
+      "keySpecs": [
+        "Lectura en 2–3 segundos",
+        "Pantalla retroiluminada giratoria e IP65"
+      ],
+      "pros": [
+        "Evita pasarse al calcular los 3 °C de inercia térmica",
+        "Punta fina de 1,5 mm sin romper el medallón"
+      ],
+      "cons": [
+        "No queda fijo dentro durante la cocción",
+        "Usa pila AAA reemplazable"
+      ],
+      "analysis": "Saber cuánto tiempo reposar una hamburguesa cocida empieza por sacarla a tiempo. Con el ThermoPro TP19H mides 57 °C en el centro de una burger de 200 g para que la inercia la lleve a 60 °C durante el descanso.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Masa térmica estable",
+      "bestFor": "Sellado rápido que retiene humedad interna en cocción",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Hierro fundido precurado de 4,2 kg",
+        "Cara lisa y acanalada apta gas e inducción"
+      ],
+      "pros": [
+        "Dora veloz sin hervir ni exprimir la carne",
+        "Conserva calor parejo en tandas seguidas"
+      ],
+      "cons": [
+        "Pesada para lavar en lavaderos pequeños",
+        "Exige secar al fuego en clima húmedo"
+      ],
+      "analysis": "El resultado del reposo depende de cuánto se contrajo la carne en la plancha. La masa de 4,2 kg de la Lodge LDP3 sella en segundos reduciendo la pérdida previa de jugo.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Picado limpio 80/20",
+      "bestFor": "Moler blends propios de aguja y pecho que retengan grasa al reposar",
+      "priceRange": "135 € – 175 € / $190 – $240",
+      "keySpecs": [
+        "2000 W bloqueo y 3,5 kg/min",
+        "Discos 3 / 4,8 / 8 mm a 220–240 V"
+      ],
+      "pros": [
+        "Corta cubos fríos sin empastar la grasa",
+        "Disco de 4,8 mm ideal para burger gruesa y smash"
+      ],
+      "cons": [
+        "Cabezal de aluminio no apto lavavajillas",
+        "Nivel sonoro perceptible bajo carga"
+      ],
+      "analysis": "Una carne molida en pasta suelta agua al primer mordisco aunque repose. Picar pecho y aguja bien fríos con la Bosch MFW67440 deja hebras sueltas que atrapan la grasa tibia durante el descanso.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Física de los jugos: por qué una burger gruesa sí necesita reposar",
+      "paragraphs": [
+        "Cuando un medallón de 180 a 220 gramos recibe fuego intenso, las fibras musculares externas se contraen y empujan humedad y grasa hacia el centro más frío. Si lo pasas directo al pan y muerdes de inmediato, esa presión interna expulsa líquido caliente sobre la miga y el plato.",
+        "Al descansar 3 a 5 minutos fuera de la plancha, la temperatura se equilibra entre borde y núcleo. Las proteínas relajadas dejan de exprimir agua y el sebo fundido gana viscosidad al bajar hacia 55 °C, quedando retenido entre los gránulos de carne en lugar de escurrirse."
+      ],
+      "bullets": [
+        "La inercia térmica sube el centro de una burger de 200 g entre 2 °C y 4 °C durante el descanso.",
+        "El reposo reduce hasta un 40 % el líquido derramado al primer bocado."
+      ],
+      "callout": {
+        "label": "Regla de Parrilla",
+        "text": "Retira tu burger gruesa 3 °C por debajo del punto deseado: sácala a 57 °C para terminar a 60 °C jugosos."
+      }
+    },
+    {
+      "heading": "Por qué la smash burger exige consumo inmediato y cero reposo",
+      "paragraphs": [
+        "En una smash burger sucede lo contrario: aplastada a 4 o 6 milímetros, casi toda la carne alcanza 71 °C en menos de 90 segundos. No existe un núcleo frío ni gradiente de jugos por equilibrar.",
+        "Su valor culinario reside en la costra de encaje lograda por reacción de Maillard. Si dejas ese disco fino en bandeja o envuelto en papel, el vapor residual ablanda el borde crujiente en menos de dos minutos."
+      ],
+      "bullets": [
+        "Funde el queso sobre la plancha durante los últimos 25 segundos, nunca en bandeja aparte.",
+        "Ten el pan tostado listo junto a la espátula para comer antes de 90 segundos."
+      ]
+    },
+    {
+      "heading": "Dónde apoyar la hamburguesa durante el descanso sin perder el dorado",
+      "paragraphs": [
+        "Apoyar una burger gruesa caliente sobre un plato plano condensa vapor debajo y borra el sellado inferior en segundos. La herramienta correcta es una rejilla metálica elevada sobre bandeja en una zona templada sin corrientes de aire.",
+        "Así circula aire por ambas caras, el exceso mínimo de grasa gotea limpio y la base del medallón llega firme al pan brioche o ciabatta."
+      ],
+      "table": {
+        "headers": [
+          "Superficie",
+          "Ventilación",
+          "Estado base",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Rejilla elevada",
+            "Superior e inferior",
+            "Seca y firme",
+            "Óptima en casa y barra"
+          ],
+          [
+            "Tabla madera",
+            "Solo superior",
+            "Algo húmeda",
+            "Máximo 2 minutos"
+          ],
+          [
+            "Plato plano frío",
+            "Nula abajo",
+            "Blanda y aguada",
+            "Evitar siempre"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Aplicación en Perú: sangucherías parrilleras vs barras smash y delivery",
+      "paragraphs": [
+        "En Perú conviven la burger parrillera de 200 g en pan ciabatta o brioche y la smash doble urbana. Aplicar la misma rutina de despacho a ambas arruina una u otra: la gruesa sin reposo destroza la base del pan con líquido rojo, mientras la smash retenida en pase pierde todo el crocante.",
+        "En cocinas de Lima, Arequipa o Trujillo conviene separar flujos: rejilla tibia 3 minutos para parrilleras antes de armar, y empaque directo en papel antigrasa microperforado tras ventilar 20 segundos para smash de delivery."
+      ],
+      "callout": {
+        "label": "Dato Local",
+        "text": "En zonas húmedas como Miraflores o Barranco, envolver en aluminio cerrado acelera la condensación y derrumba el brioche en minutos."
+      }
+    },
+    {
+      "heading": "Tres errores frecuentes al reposar hamburguesas cocidas",
+      "paragraphs": [
+        "El fallo más común es confundir reposo con enfriamiento: pasar de 7 minutos solidifica parte de la grasa y vuelve cerosa la textura. Mantente siempre entre 3 y 5 minutos según el grosor.",
+        "Tampoco presiones una hamburguesa gruesa con la espátula tras darle la vuelta ni cierres papel aluminio apretado encima: ambas prácticas expulsan humedad o destruyen el sellado."
+      ],
+      "bullets": [
+        "No aplastes burgers parrilleras después de voltearlas.",
+        "Coloca salsa o queso abajo como barrera frente a jugos residuales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para dominar cocción y reposo en casa",
+    "paragraphs": [
+      "Controlar cuánto tiempo reposar una hamburguesa cocida depende de medir grosor y temperatura de retiro. Un termómetro instantáneo evita cortar la carne para mirar el interior y perder jugos antes de tiempo.",
+      "Suma una plancha de hierro fundido para sellar sin hervir y una picadora con disco de 4,8 mm si buscas blends caseros estables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo reposar una hamburguesa cocida de 200 gramos?",
+      "answer": "Entre 4 y 5 minutos sobre rejilla metálica en un lugar tibio y destapado para equilibrar jugos y ganar 3 °C de inercia térmica."
+    },
+    {
+      "question": "¿Conviene tapar la hamburguesa con papel aluminio al reposar?",
+      "answer": "No de forma cerrada, porque atrapa vapor y ablanda la costra. Solo apoya una lámina suelta encima si el ambiente está muy frío."
+    },
+    {
+      "question": "¿Por qué no se reposa una smash burger?",
+      "answer": "Mide 4–7 mm, no tiene centro frío que equilibrar y su atractivo principal es el borde crujiente, que se reblandece con el vapor en menos de dos minutos."
+    },
+    {
+      "question": "¿A qué temperatura retirar una burger gruesa antes del descanso?",
+      "answer": "En carne molida fresca en casa, retírala a 57 °C para alcanzar 60 °C tras reposar. Con molida comercial de supermercado, llévala siempre a 71 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

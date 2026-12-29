@@ -1,0 +1,202 @@
+{
+  "id": 354,
+  "slug": "receta-hamburguesa-brocoli-queso-avena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Brócoli, Queso y Avena al Horno o Plancha",
+  "metaDescription": "Prepara receta hamburguesa de brocoli y queso con pesos en gramos y técnica paso a paso: Ideal para toda la familia: brócoli picado en crudo para textura crujiente. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de brocoli y queso",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de brocoli y queso",
+    "receta hamburguesa de brocoli y queso casera",
+    "receta hamburguesa de brocoli y queso paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de brocoli y queso: Ideal para toda la familia: brócoli picado en crudo para textura crujiente",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "pattyWeight": "115 g por medallón (4 medallones en total)",
+    "ingredients": [
+      "240 g de floretes de brócoli fresco en crudo, bien secos y picados tamaño arroz",
+      "90 g de queso Cheddar maduro y 40 g de queso Edam o Mozzarella rallados",
+      "70 g de avena en hojuelas tradicional (mitad molida gruesa, mitad entera)",
+      "1 huevo grande (55 – 60 g)",
+      "35 g de cebolla blanca picada fina y 4 g de ajo en polvo",
+      "20 g de aceite de oliva suave (10 g para la masa/plancha y 10 g para el pan)",
+      "4 panes de papa o brioche pequeños (65 – 75 g c/u)",
+      "60 g de yogur griego natural con 20 g de mayonesa y gotas de limón",
+      "4 g de sal marina fina y 2 g de pimienta negra molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de brócoli y queso firme y crujiente, pica en crudo 240 g de brócoli en tamaño arroz, mezcla con 130 g de queso rallado, 70 g de avena y 1 huevo, y reposa 10 minutos. Cocina discos de 115 g a 190 °C por 4 minutos por lado (o 18 minutos a 200 °C) hasta 74 °C internos.",
+  "comparisonTable": {
+    "caption": "Proporciones y parámetros térmicos: plancha vs. horno",
+    "headers": [
+      "Método de cocción",
+      "Gramaje por medallón",
+      "Temperatura",
+      "Tiempo y control de punto"
+    ],
+    "rows": [
+      [
+        "Plancha / Sartén de hierro",
+        "115 g (1,8 cm grosor)",
+        "185 °C – 195 °C (fuego medio)",
+        "4 min por lado hasta 74 °C internos"
+      ],
+      [
+        "Horno con bandeja precalentada",
+        "115 g (1,8 cm grosor)",
+        "200 °C calor arriba y abajo",
+        "10 min + volteo + 8 min finales"
+      ],
+      [
+        "Freidora de aire (Air Fryer)",
+        "115 g pincelados con aceite",
+        "190 °C",
+        "12 min volteando a la mitad"
+      ],
+      [
+        "Pan tostado con aceite",
+        "70 g",
+        "170 °C",
+        "45 s hasta sellar la cara interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Cocción pareja",
+      "bestFor": "Dorar quesos y avena a fuego medio estable sin quemar antes de cuajar el huevo",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base de hierro fundido de 26 cm que reparte el calor",
+        "Espacio para 4 medallones de 115 g sin amontonarlos",
+        "Apta para estufa y terminación en horno"
+      ],
+      "pros": [
+        "Forma una costra de queso Cheddar tostado sin adherirse",
+        "Sostiene temperaturas medias constantes entre 185 °C y 195 °C",
+        "Permite pasar la sartén entera al horno si haces varias tandas"
+      ],
+      "cons": [
+        "Debe precalentarse a fuego medio para no quemar la avena",
+        "Pesa 2,4 kg vacía"
+      ],
+      "analysis": "A diferencia de una smash burger de res que exige fuego máximo, una hamburguesa de brócoli, queso y avena necesita calor medio sostenido: si la superficie sube de 210 °C, el queso Cheddar se quema por fuera mientras el centro queda tibio. La sartén Lodge L10SK3 estabiliza los 190 °C con regularidad, logrando bordes crujientes de queso fundido sin pegarse y un corazón bien cuajado. Además, su diámetro de 26 cm acomoda los cuatro medallones familiares en una sola tanda.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventaja-brocoli-en-crudo",
+      "heading": "Por qué picar el brócoli en crudo transforma la textura",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al hacer una receta hamburguesa de brocoli y queso es hervir los floretes antes de armar la masa. La cocción previa satura el vegetal de agua, intensifica su olor y genera hamburguesas blandas que se desarman.",
+        "Al picar 240 g de brócoli en crudo con cuchillo o pulsos cortos de procesador hasta tamaño grano de arroz, mantiene su color verde vivo y logra una mordida tierna pero crujiente tras pasar por la plancha."
+      ],
+      "bullets": [
+        "Seca bien los floretes tras lavarlos para no sumar agua libre a la mezcla.",
+        "Si hay niños pequeños en casa, pica el brócoli aún más menudo para integrarlo mejor con el queso."
+      ]
+    },
+    {
+      "id": "mezcla-avena-queso-reposo",
+      "heading": "Paso 1: Cómo equilibrar queso, avena y huevo para dar cohesión",
+      "level": 2,
+      "paragraphs": [
+        "Combina los 240 g de brócoli picado en crudo con 90 g de Cheddar rallado, 40 g de Edam o Mozzarella, 35 g de cebolla picada fina, 4 g de ajo en polvo, sal y pimienta.",
+        "Agrega 70 g de avena en hojuelas (mitad molida y mitad entera), el huevo batido y 5 g de aceite de oliva. Amasa suave y deja reposar 10 minutos tapado para que los copos hidraten el líquido del huevo."
+      ],
+      "callout": {
+        "label": "Truco de consistencia",
+        "text": "Si el huevo era muy grande y la masa quedó blanda, suma 10 g extra de avena molida antes de formar los discos."
+      }
+    },
+    {
+      "id": "coccion-plancha-o-horno",
+      "heading": "Paso 2: Cocción a la plancha en hierro fundido o al horno",
+      "level": 2,
+      "paragraphs": [
+        "Forma 4 discos compactos de 115 g y 1,8 cm de grosor. En sartén Lodge L10SK3 a fuego medio (185 °C – 195 °C) con 5 g de aceite, cocina 4 minutos por lado —asentando 5 segundos la prensa Cuisinart CSBP-100 para nivelar la superficie— hasta que el termómetro ThermoPro TP19H marque 74 °C en el centro.",
+        "Si prefieres el horno, dispón los medallones sobre papel vegetal en bandeja precalentada a 200 °C, pincela con aceite y hornea 10 minutos, voltea y termina 8 minutos más."
+      ],
+      "bullets": [
+        "Mantén fuego medio en plancha para dorar el queso Cheddar sin quemarlo.",
+        "Tuesta los panes 45 segundos en la misma sartén al final."
+      ]
+    },
+    {
+      "id": "salsa-yogur-y-montaje-familiar",
+      "heading": "Paso 3: Salsa ligera de yogur y montaje para toda la familia",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 60 g de yogur griego con 20 g de mayonesa, gotas de limón sutil y una pizca de sal para equilibrar el queso fundido.",
+        "Unta la base del pan tostado, apoya el medallón caliente recién dorado, suma hojas tiernas de lechuga o rodajas finas de tomate y cierra. También funciona excelente al plato con ensalada fresca."
+      ]
+    },
+    {
+      "id": "conservacion-y-congelado",
+      "heading": "Cómo congelar medallones crudos para comidas rápidas",
+      "level": 2,
+      "paragraphs": [
+        "Puedes formar los discos de 115 g en crudo, separarlos con cuadrados de papel manteca y congelarlos en bolsa hermética hasta 2 meses.",
+        "Para cocinarlos directos del congelador, hornéalos a 200 °C unos 22 minutos o séllalos en sartén tapada a fuego medio-bajo unos 6 minutos por lado hasta alcanzar 74 °C internos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para medallones vegetales con costra dorada",
+    "paragraphs": [
+      "Lograr una costra tostada de queso y avena sin quemar el exterior exige calor uniforme. La sartén de hierro fundido Lodge L10SK3 mantiene los 190 °C sin puntos fríos, dorando cuatro piezas a la vez con mínimo aceite.",
+      "Verificar el centro con el termómetro ThermoPro TP19H asegura que el huevo aglutinante supere los 74 °C, mientras la prensa Cuisinart CSBP-100 ayuda a nivelar cada disco de borde a borde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se cocina bien el brócoli picado en crudo en solo 8 minutos de plancha?",
+      "answer": "Sí, siempre que esté picado tamaño grano de arroz. Al recibir calor por ambas caras durante 8 minutos y llegar a 74 °C internos, queda tierno y al dente sin sabor crudo."
+    },
+    {
+      "question": "¿Puedo preparar esta receta hamburguesa de brocoli y queso casera sin huevo?",
+      "answer": "Sí. Sustituye el huevo mezclando 15 g de linaza o chía molida con 45 ml de agua tibia y dejando reposar 10 minutos hasta formar un gel aglutinante."
+    },
+    {
+      "question": "¿Sirve usar solo harina de avena en lugar de hojuelas?",
+      "answer": "Conviene dejar al menos la mitad de los 70 g en hojuelas enteras o picadas gruesas para absorber el líquido gradualmente y evitar que el medallón quede pesado."
+    },
+    {
+      "question": "¿Qué quesos reemplazan bien al Cheddar en esta receta?",
+      "answer": "El Gouda semicurado, el queso andino peruano o el Emmental combinan excelente con el brócoli y funden de manera pareja."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

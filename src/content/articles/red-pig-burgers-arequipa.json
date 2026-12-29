@@ -1,0 +1,246 @@
+{
+  "id": 274,
+  "slug": "red-pig-burgers-arequipa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Red Pig Arequipa: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Red Pig Arequipa en Cercado, Arequipa: prueba su Red Pig Pulled Pork & Beef, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "red pig arequipa carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas cercado, arequipa",
+    "red pig arequipa mejores hamburguesas",
+    "como llegar red pig arequipa"
+  ],
+  "searchIntentSummary": "Guía verificada de Red Pig Arequipa (Cercado, Arequipa): carta, precios en soles, dirección Google Maps y cómo replicar su Red Pig Pulled Pork & Beef en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Red Pig",
+    "city": "Arequipa",
+    "district": "Cercado",
+    "address": "Calle Santa Catalina 411, Cercado, Arequipa",
+    "lat": -16.3958,
+    "lng": -71.5367,
+    "priceRange": "S/ 27 – S/ 45",
+    "signatureBurger": "Red Pig Pulled Pork & Beef",
+    "styleTag": "Artesanal & Pulled Pork"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Red Pig Arequipa está ubicado en Calle Santa Catalina 411, en el corazón del Cercado de Arequipa, a pocos pasos del Monasterio de Santa Catalina. Atiende todos los días desde el mediodía hasta alrededor de las 10:00 p. m. (hasta las 11:00 p. m. viernes y sábados), con hamburguesas artesanales desde S/ 27.00 y su icónica Red Pig Pulled Pork & Beef alrededor de S/ 32.00.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Red Pig Arequipa",
+    "headers": [
+      "Plato / Hamburguesa",
+      "Ingredientes principales",
+      "Precio aprox.",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Red Pig Burger (Pulled Pork & Beef)",
+        "Carne de res artesanal, pulled pork jugoso en BBQ, queso cheddar y salsa de la casa",
+        "S/ 32.00",
+        "La insignia del local; potente y ahumada"
+      ],
+      [
+        "La Carnívora",
+        "Carne artesanal, doble proteína / tocino crocante, queso fundido y salsa BBQ",
+        "S/ 32.00",
+        "Para apetitos intensos tras caminar el Centro"
+      ],
+      [
+        "Cheese Burger Clásica",
+        "Patty de res sellado a la plancha, queso cheddar fundido, pan suave y salsa clásica",
+        "S/ 27.00",
+        "Equilibrada y directa al sabor cárnico"
+      ],
+      [
+        "Loaded Fries / Papas Gratinadas",
+        "Papas crocantes con queso fundido, trozos de cerdo o tocino y cremas",
+        "S/ 20.00 – S/ 26.00",
+        "Ideal para compartir al centro de la mesa"
+      ],
+      [
+        "Alitas Buffalo / Malteadas",
+        "Alitas glaseadas picantes o milkshakes espesos (como Oreo) y cervezas artesanales",
+        "S/ 18.00 – S/ 28.00",
+        "Maridaje nocturno en el Cercado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Doble zona de calor",
+      "bestFor": "Sellar la carne de res mientras calientas el pulled pork al costado",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido de 42,5 x 24,1 cm precurado",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie amplia para trabajar res, cerdo y pan a la vez",
+        "Retención térmica estable sobre dos quemadores"
+      ],
+      "pros": [
+        "Carameliza la BBQ del pulled pork sin pegarse",
+        "Permite tostar panes brioche en el extremo tibio"
+      ],
+      "cons": [
+        "Pesa más de 4 kg y exige secado al fuego"
+      ],
+      "analysis": "Replicar la Red Pig Pulled Pork & Beef pide dos zonas: 240 °C para sellar el disco de res y un sector tibio para dorar hebras de cerdo con BBQ sin secarlas. La Lodge LDP3 cubre ese flujo en una sola pieza.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger",
+      "badge": "Base firme para toppings",
+      "bestFor": "Crear un disco de res compacto que sostenga el pulled pork encima",
+      "category": "Kit prensa y espátula",
+      "materialSpec": "Prensa pesada de hierro fundido y espátula",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Base plana para emparejar discos de 120–140 g",
+        "Espátula firme para torres cargadas"
+      ],
+      "pros": [
+        "Logra contacto total con el hierro y costra pareja",
+        "Evita que el disco se abombe bajo el cerdo"
+      ],
+      "cons": [
+        "Requiere papel manteca entre tandas"
+      ],
+      "analysis": "Con cerdo deshilachado encima, una carne abombada desliza todo el relleno al primer mordisco. Prensar unos segundos con la Cuisinart CSBP-100 mantiene el disco plano y firme para sostener el pulled pork.",
+      "queryES": "Cuisinart CSBP-100 kit prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smashed burger press kit"
+    },
+    {
+      "name": "Mercer Hell's Handle M18290 Espátula Turner",
+      "badge": "Levante seguro",
+      "bestFor": "Trasladar hamburguesas cargadas de queso y cerdo sin partirlas",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero japonés con mango resistente a 232 °C",
+      "priceRange": "22 € – 32 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada que despega costras adheridas",
+        "Mango ergonómico sellado resistente al calor"
+      ],
+      "pros": [
+        "Soporta el doble de peso sin flectar",
+        "No se derrite si roza el borde caliente"
+      ],
+      "cons": [
+        "Hoja larga pensada para planchas amplias"
+      ],
+      "analysis": "Una burger con pulled pork duplica el peso habitual. La hoja rígida de la Mercer M18290 entra limpia por debajo de la costra y traslada toda la torre directa al pan sin desarmarla.",
+      "queryES": "Mercer Hells Handle M18290 espatula plancha",
+      "queryUS": "Mercer Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ubicacion-horarios-como-llegar",
+      "heading": "Dónde queda Red Pig Arequipa, horarios y cómo llegar sin perderte",
+      "level": 2,
+      "paragraphs": [
+        "Red Pig opera en Calle Santa Catalina 411, Cercado de Arequipa, a cuatro cuadras de la Plaza de Armas y pasos del Monasterio de Santa Catalina. Es parada directa si recorres el centro histórico.",
+        "Atienden todos los días desde las 12:00 p. m. hasta las 10:00 p. m. entre semana (11:00 p. m. viernes y sábados; 9:00 p. m. domingos), además de delivery por Rappi, PedidosYa y WhatsApp (+51 961 862 055)."
+      ],
+      "bullets": [
+        "Dirección: Calle Santa Catalina 411, Cercado, Arequipa.",
+        "Gasto promedio: S/ 35.00 – S/ 45.00 por persona.",
+        "Cervezas artesanales, coctelería y porciones pensadas para compartir."
+      ]
+    },
+    {
+      "id": "que-pedir-en-red-pig-arequipa",
+      "heading": "Qué pedir en Red Pig: análisis de su carta y sus mejores burgers",
+      "level": 2,
+      "paragraphs": [
+        "La estrella indiscutible de la casa es la Red Pig Burger (Pulled Pork & Beef, S/ 32.00 aprox.), un contraste bien ejecutado entre un disco jugoso de carne de res y cerdo deshilachado de cocción lenta bañado en salsa barbacoa casera, equilibrado con queso cheddar.",
+        "Si prefieres evitar el dulzor del BBQ, la Cheese Burger (S/ 27.00 aprox.) permite evaluar la calidad de su molienda cárnica y punto de sellado, mientras que La Carnívora (S/ 32.00 aprox.) apunta directo a quienes buscan proteína doble y tocino crocante."
+      ],
+      "callout": {
+        "label": "Tip Local Arequipeño",
+        "text": "Si pides delivery en noches frescas de Arequipa (por debajo de 12 °C), solicita las papas y salsas aparte o acompáñalas con queso gratinado para que conserven calor al llegar."
+      }
+    },
+    {
+      "id": "ambiente-servicio-y-acompanamientos",
+      "heading": "Ambiente del local, acompañamientos y bebidas recomendadas",
+      "level": 2,
+      "paragraphs": [
+        "El salón combina madera oscura y luz cálida acorde con el centro histórico. Suele llenarse entre 7:30 p. m. y 9:30 p. m. los fines de semana.",
+        "Sus alitas buffalo y loaded fries van perfecto al centro, junto con malteadas de Oreo o cerveza artesanal fría."
+      ]
+    },
+    {
+      "id": "como-replicar-red-pig-pulled-pork-beef-en-casa",
+      "heading": "Cómo replicar la Red Pig Pulled Pork & Beef en casa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Hornea 800 g de bondiola frotada con pimentón ahumado, sal, pimienta, ajo y vinagre de manzana a 145 °C tapada durante 3 horas y media hasta deshebrar; mezcla con 120 g de salsa BBQ.",
+        "Calienta 90 g del cerdo en el borde tibio de la Lodge LDP3. En la zona a 240 °C sella un disco de 140 g de res 80/20 prensando suave con la Cuisinart CSBP-100, funde doble cheddar, corona con el cerdo y sirve con la espátula Mercer."
+      ],
+      "bullets": [
+        "La bondiola aporta grasa ideal para no secarse.",
+        "Añade pepinillos o cebolla encurtida para equilibrar la BBQ.",
+        "Tuesta el brioche con mantequilla antes de montar."
+      ]
+    },
+    {
+      "id": "comparativa-visita-vs-delivery",
+      "heading": "Salón vs. delivery en Cercado: cuándo conviene cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Comer la Red Pig Pulled Pork & Beef recién salida de cocina marca diferencia en la textura del pan: el cerdo caliente en BBQ humedece el brioche si viaja más de 20 minutos en mochila térmica.",
+        "Si estás alojado o paseando por el Centro Histórico de Arequipa, vale la pena acercarte al salón de Calle Santa Catalina 411; deja el delivery para antojos nocturnos de Cheese Burger o Loaded Fries."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves para disfrutar al máximo el estilo Red Pig en Arequipa o en tu cocina",
+    "paragraphs": [
+      "El éxito de combinar res y cerdo deshilachado depende de no ahogar la carne en salsa BBQ industrial demasiado dulce. Busca siempre un equilibrio con acidez de vinagre, humo sutil y un pan brioche firme que aguante el peso.",
+      "Si replicas este estilo en casa o emprendimiento, invertir en una plancha de hierro espaciosa y una espátula rígida como la Mercer M18290 facilita ensamblar hamburguesas altas sin accidentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda exactamente Red Pig en Arequipa?",
+      "answer": "Su local está en Calle Santa Catalina 411, en el Cercado de Arequipa, a pocas cuadras de la Plaza de Armas y muy cerca del Monasterio de Santa Catalina."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Red Pig Arequipa?",
+      "answer": "Las hamburguesas artesanales arrancan alrededor de S/ 27.00 (Cheese Burger) y rondan los S/ 32.00 en opciones insignia como la Red Pig Burger o La Carnívora, con un gasto promedio de S/ 35.00 a S/ 45.00 por persona."
+    },
+    {
+      "question": "¿Cuál es la hamburguesa más famosa de Red Pig?",
+      "answer": "La Red Pig Burger (Pulled Pork & Beef), que combina medallón de carne de res artesanal con abundante cerdo deshilachado en salsa BBQ y queso cheddar."
+    },
+    {
+      "question": "¿Tienen delivery en Arequipa?",
+      "answer": "Sí, operan mediante aplicaciones como Rappi y PedidosYa dentro de su zona de cobertura en Arequipa, además de atención directa por WhatsApp (+51 961 862 055)."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

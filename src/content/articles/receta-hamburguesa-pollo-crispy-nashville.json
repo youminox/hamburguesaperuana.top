@@ -1,0 +1,208 @@
+{
+  "id": 57,
+  "slug": "receta-hamburguesa-pollo-crispy-nashville",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Pollo Crispy Estilo Nashville Hot Chicken",
+  "metaDescription": "Prepara receta hamburguesa pollo crispy nashville con pesos en gramos y técnica paso a paso: Contramuslo marinado en buttermilk, doble empanizado y aceite picante. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa pollo crispy nashville",
+  "secondaryKeywords": [
+    "como hacer hamburguesa pollo crispy nashville",
+    "receta hamburguesa pollo crispy nashville casera",
+    "receta hamburguesa pollo crispy nashville paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa pollo crispy nashville: Contramuslo marinado en buttermilk, doble empanizado y aceite picante",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "150 g de contramuslo deshuesado por burger",
+    "ingredients": [
+      "600 g de contramuslos de pollo deshuesados y sin piel (4 piezas parejas de 150 g)",
+      "250 ml de buttermilk (o 235 ml de leche entera + 15 ml de jugo de limón reposado 10 min)",
+      "15 ml de salsa picante tipo Tabasco o Louisiana + 8 g de sal fina para el marinado",
+      "220 g de harina de trigo todo uso + 40 g de maicena (fécula de maíz) + 4 g de polvo de hornear",
+      "8 g de sal, 6 g de pimentón dulce, 4 g de ajo en polvo y 3 g de pimienta negra para la harina",
+      "120 ml de aceite de fritura caliente (tomado de la sartén al terminar) para el glaseado Nashville",
+      "18 g de pimienta cayena molida (ajusta a 8 g si prefieres picor moderado)",
+      "14 g de azúcar rubia, 6 g de pimentón ahumado y 4 g de ajo en polvo para el aceite picante",
+      "120 g de col blanca en juliana fina con 35 g de mayonesa y 10 ml de vinagre (coleslaw rápido)",
+      "4 panes brioche tostados (70 g c/u) y 40 g de pepinillos dill en rodajas",
+      "700 ml de aceite vegetal neutro de alto punto de humo para freír en sartén profunda"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1269,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa pollo crispy nashville crocante, marina 4 contramuslos de 150 g en buttermilk con sal y picante de 4 a 12 horas. Rebózalos en harina con maicena salpicada de marinado, fríe en hierro fundido a 175 °C hasta 74 °C internos y pincela con aceite tibio emulsionado con cayena y azúcar rubia.",
+  "comparisonTable": {
+    "caption": "Control de temperatura del aceite y núcleo del pollo Nashville",
+    "headers": [
+      "Etapa del proceso",
+      "Parámetro crítico",
+      "Temperatura exacta",
+      "Efecto en textura y sabor"
+    ],
+    "rows": [
+      [
+        "Marinado en buttermilk",
+        "4 a 12 horas en frío",
+        "2 °C – 4 °C",
+        "Las enzimas lácticas y la sal tiernizan la fibra del contramuslo"
+      ],
+      [
+        "Rebozado con escamas",
+        "Harina + 15 % maicena + gotas",
+        "Temperatura ambiente",
+        "Forma grumos crujientes que atrapan el aceite picante sin ablandarse"
+      ],
+      [
+        "Fritura en hierro",
+        "2 piezas por tanda (5 – 6 min)",
+        "Aceite a 175 °C (baja a ~165 °C)",
+        "Corteza dorada profunda y centro jugoso a 74 °C – 76 °C"
+      ],
+      [
+        "Glaseado Hot Oil",
+        "120 ml aceite de fritura + especias",
+        "70 °C – 80 °C (nunca hirviendo)",
+        "Pincelado inmediato sobre rejilla sin quemar la cayena ni el pimentón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Fritura estable",
+      "bestFor": "Freír contramuslos crispy sin caídas bruscas de temperatura en el aceite",
+      "category": "Sartén profunda de hierro",
+      "materialSpec": "Hierro fundido grueso de 4,8 cm de pared",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes de 4,8 cm ideales para fritura media (shallow fry) segura",
+        "Masa térmica de 2,4 kg que estabiliza el aceite al sumergir pollo frío",
+        "Doble pico lateral para trasvasar 120 ml del aceite caliente al bol de especias",
+        "Apta para cocina de gas, inducción y vitrocerámica"
+      ],
+      "pros": [
+        "Reduce la caída térmica al apoyar dos contramuslos marinados",
+        "Evita rebozados grasientos por aceite tibio",
+        "Permite medir el aceite y el pollo con comodidad"
+      ],
+      "cons": [
+        "Exige termómetro de sonda como el ThermoPro TP19H para controlar los 175 °C",
+        "Debes dejar enfriar o verter el aceite con cuidado por su peso"
+      ],
+      "analysis": "La fritura en sartén abierta tiene un enemigo silencioso: cuando apoyas dos contramuslos de pollo húmedos y fríos sobre aceite en una sartén delgada de aluminio, la temperatura cae treinta grados en segundos y el empanizado absorbe aceite volviéndose gomoso antes de empezar a dorar. Gracias a sus paredes altas de 4,8 cm y a sus 2,4 kilos de hierro fundido, la Lodge L10SK3 funciona como una freidora doméstica de enorme estabilidad sin gastar litros de aceite. Su masa térmica retiene energía suficiente para recuperar rápido los 175 °C durante los cinco minutos de cocción por tanda, logrando cortezas muy aireadas y doradas sin zonas blandas ni grasa excesiva. Además, sus dos picos vertedores laterales simplifican el paso definitivo del Nashville Hot Chicken: al terminar la fritura, viertes directamente 120 mililitros del aceite dorado sobre tu mezcla seca de cayena, azúcar rubia y pimentón ahumado sin derramar gotas ni ensuciar otro cazo.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "contramuslo-vs-pechuga-crispy",
+      "heading": "Por qué usar contramuslo en la hamburguesa crispy Nashville",
+      "level": 2,
+      "paragraphs": [
+        "El contramuslo deshuesado y sin piel ofrece el doble de jugosidad que la pechuga gracias a su grasa natural y soporta los 74 °C – 76 °C sin secarse.",
+        "Empareja los 4 contramuslos entre film plástico dando golpes suaves hasta dejarlos de 1,8 cm."
+      ],
+      "bullets": [
+        "Buttermilk casero: 235 ml de leche entera + 15 ml de limón (10 min de reposo).",
+        "Marina de 4 a 12 horas en frío; nunca más de 24 horas."
+      ]
+    },
+    {
+      "id": "doble-rebozado-escamas-crocantes",
+      "heading": "Paso 1: El secreto de la harina con maicena y escamas crujientes",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 220 g de harina, 40 g de maicena, 4 g de polvo de hornear, sal, pimentón, ajo y pimienta. Salpica 3 cucharadas del buttermilk y frota para formar grumos crocantes.",
+        "Presiona cada contramuslo escurrido en la harina por ambos lados y reposa 10 minutos sobre rejilla antes de freír."
+      ],
+      "callout": {
+        "label": "Por qué añadir maicena y polvo de hornear",
+        "text": "La maicena frena la formación de gluten en la corteza y el polvo de hornear libera microburbujas al tocar el aceite, dejando un crujido aireado que resiste el glaseado."
+      }
+    },
+    {
+      "id": "fritura-controlada-en-lodge",
+      "heading": "Paso 2: Fritura a 175 °C y control de temperatura interna",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 2,5 cm de aceite vegetal en la Lodge L10SK3 hasta 175 °C medidos con el ThermoPro TP19H y fríe de dos en dos.",
+        "Cocina 2,5 – 3 minutos por cara hasta lograr dorado intenso y 74 °C – 76 °C en el centro; escurre siempre sobre rejilla."
+      ]
+    },
+    {
+      "id": "aceite-picante-nashville-montaje",
+      "heading": "Paso 3: Aceite picante de Nashville y montaje equilibrado",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 18 g de cayena (u 8 g suave), 14 g de azúcar rubia, 6 g de pimentón ahumado y 4 g de ajo en polvo. Vierte encima 120 ml del aceite a 80 °C para emulsionar sin quemar.",
+        "Pincela el pollo caliente. Monta sobre brioche tostado con coleslaw de col, contramuslo glaseado y pepinillos dill."
+      ],
+      "bullets": [
+        "El azúcar rubia equilibra el picor y fija el aceite a la corteza.",
+        "Con toque peruano: añade pasta de ají limo al coleslaw."
+      ]
+    },
+    {
+      "id": "ajustes-freidora-aire-o-picor",
+      "heading": "Variantes de picor y errores habituales a evitar",
+      "level": 2,
+      "paragraphs": [
+        "Nunca eches aceite a 175 °C sobre las especias secas o se quemarán y amargarán. Deja templar 3 minutos hasta 75 °C – 80 °C.",
+        "En versión peruana puedes reemplazar mitad de la cayena por ají panca molido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para pollo crispy jugoso sin frituras pesadas",
+    "paragraphs": [
+      "El ThermoPro TP19H controla tanto los 175 °C del aceite como los 74 °C seguros dentro del contramuslo sin pasarte de cocción.",
+      "La Lodge L10SK3 estabiliza la fritura y el moldeador Cuisinart CSBP-100 ayuda si deseas aplanar hamburguesas de res en la misma sesión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no se despega el empanizado del pollo cuando uso rejilla y reposo?",
+      "answer": "Dejar reposar el pollo ya rebozado durante 10 minutos sobre una rejilla permite que la humedad del buttermilk hidrate ligeramente la harina, formando un pegamento natural que resiste el burbujeo del aceite caliente."
+    },
+    {
+      "question": "¿Qué temperatura interna debe tener el contramuslo de pollo para estar jugoso y seguro?",
+      "answer": "El mínimo de seguridad alimentaria es 74 °C (165 °F). En el caso del contramuslo, entre 74 °C y 77 °C resulta ideal porque su tejido conectivo se ablanda sin perder humedad."
+    },
+    {
+      "question": "¿Cuánto pica la dosis original de 18 g de cayena?",
+      "answer": "Es un nivel picante alto, fiel al estilo clásico de Nashville. Si prefieres un picor moderado apto para todos en mesa, usa 8 g de cayena y completa con 8 g de pimentón dulce o ají panca suave."
+    },
+    {
+      "question": "¿Se pierde el crujiente al pincelar con el aceite picante?",
+      "answer": "No, porque el aceite no contiene agua: a diferencia de las salsas líquidas con vinagre o kétchup, la grasa tibia recubriendo la corteza de maicena mantiene la textura crocante durante toda la comida."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 373,
+  "slug": "receta-pan-negro-hamburguesa-tinta-calamar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Pan Negro de Hamburguesa con Tinta o Carbón Activado",
+  "metaDescription": "Prepara receta pan negro hamburguesa con pesos en gramos y técnica paso a paso: Estética impactante manteniendo la miga suave de un buen brioche. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta pan negro hamburguesa",
+  "secondaryKeywords": [
+    "como hacer pan negro hamburguesa",
+    "receta pan negro hamburguesa casera",
+    "receta pan negro hamburguesa paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta pan negro hamburguesa: Estética impactante manteniendo la miga suave de un buen brioche",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 16,
+    "servings": 6,
+    "difficulty": "Media",
+    "ingredients": [
+      "500 g de harina de fuerza panadera (12 % proteína)",
+      "180 g de leche entera tibia a 35 °C",
+      "100 g de huevo entero batido a temperatura ambiente",
+      "80 g de mantequilla sin sal fría en cubos",
+      "45 g de azúcar blanca fina",
+      "10 g de sal fina marina",
+      "7 g de levadura seca instantánea",
+      "16 g de tinta de calamar o 10 g de carbón activado comestible",
+      "20 g de yema batida con 15 g de leche para barnizar",
+      "10 g de sésamo blanco tostado"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer pan negro de hamburguesa con miga de brioche suave, amasa 500 g de harina de fuerza con 180 g de leche tibia, 100 g de huevo, 80 g de mantequilla y 16 g de tinta de calamar o 10 g de carbón activado comestible. Bolea piezas de 145 g, realiza dos fermentaciones y hornea a 185 °C unos 15 minutos hasta alcanzar exactamente 90 °C internos.",
+  "comparisonTable": {
+    "caption": "Comparativa entre tinta de calamar y carbón activado en masa brioche",
+    "headers": [
+      "Pigmento",
+      "Dosis por 500 g harina",
+      "Ajuste de fórmula",
+      "Sabor y acabado"
+    ],
+    "rows": [
+      [
+        "Tinta de calamar",
+        "16 g (3,2 %)",
+        "Restar 1 g de sal",
+        "Umami sutil, negro satinado y miga húmeda"
+      ],
+      [
+        "Carbón activado de coco",
+        "10 g (2 %)",
+        "Sumar 15 g de leche extra",
+        "Negro mate absoluto y sabor neutro"
+      ],
+      [
+        "Fermentación primaria",
+        "26 °C tapado",
+        "60 – 75 min",
+        "Duplica volumen sin perder brillo"
+      ],
+      [
+        "Horneado brioche",
+        "185 °C estático",
+        "14 – 16 min",
+        "Centro a 89 °C – 91 °C sin resecar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea para Panadería y Carnes",
+      "badge": "Clave en pan negro",
+      "bestFor": "Verificar los 90 °C internos cuando el color negro oculta el dorado",
+      "category": "Termómetro digital de sonda",
+      "materialSpec": "Sonda de acero inoxidable de 11 cm con cuerpo IP65",
+      "originSpec": "Precisión ±0,5 °C",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Respuesta rápida en 2 a 3 segundos",
+        "Pantalla retroiluminada giratoria",
+        "Bloqueo de lectura y punta fina sin marcas"
+      ],
+      "pros": [
+        "Elimina la incertidumbre al hornear masas negras",
+        "Evita panes secos por sobrecocción de 4 minutos",
+        "Mide leche tibia a 35 °C y punto de la carne"
+      ],
+      "cons": [
+        "No se deja fijo dentro del horno encendido",
+        "Requiere limpiar la sonda tras cada prueba"
+      ],
+      "analysis": "Hornear pan negro presenta un desafío práctico inmediato: como la masa está teñida por completo con tinta de calamar o carbón activado, resulta imposible distinguir a simple vista si la corteza está pálida, en su punto exacto o empezando a quemarse. Si te guías solo por el reloj y horneas cuatro minutos de más, el brioche pierde humedad y se quiebra al morder; si lo sacas antes de tiempo, el centro queda crudo y pastoso. Con el ThermoPro TP19H resuelves esa ceguera térmica en segundos: a los 14 minutos de horno insertas su sonda fina por el lateral inferior de un bollo y compruebas si el núcleo llegó entre 89 °C y 91 °C. A esa temperatura los huevos y almidones ya coagularon manteniendo una miga algodonosa. Además, antes del amasado te garantiza leche tibia a 35 °C para proteger la levadura y después mide con precisión tus discos smash en la plancha.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H instant read thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eleccion-tinta-calamar-vs-carbon",
+      "heading": "Tinta de calamar o carbón activado: cómo elegir el pigmento adecuado",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de una receta pan negro hamburguesa depende de ajustar la masa al pigmento elegido. La tinta de calamar logra un negro satinado con leve nota marina-umami y pide reducir 1 g de sal porque ya contiene sodio natural.",
+        "El carbón activado de coco aporta un negro mate profundo y sabor neutro, ideal para destacar quesos y salsas. Como absorbe humedad, requiere sumar 15 g adicionales de leche entera para conservar la suavidad del brioche."
+      ],
+      "bullets": [
+        "Elige 16 g de tinta de calamar para hamburguesas con mariscos o quesos curados.",
+        "Usa 10 g de carbón activado neutro para smash burgers clásicas con Cheddar.",
+        "Modera el carbón activado si alguien toma medicación oral diaria."
+      ]
+    },
+    {
+      "id": "amasado-brioche-negro-paso-a-paso",
+      "heading": "Paso 1: Amasado de la base brioche y dispersión uniforme del color",
+      "level": 2,
+      "paragraphs": [
+        "Disuelve el pigmento en los 180 g de leche tibia a 35 °C (195 g si usas carbón) junto con azúcar y levadura. Batir primero el líquido asegura un tono parejo sin vetas grises.",
+        "Integra harina, huevos y sal amasando 6 minutos. Suma luego los 80 g de mantequilla fría en tandas mientras amasas 8 minutos más hasta obtener una masa negra brillante y elástica."
+      ],
+      "callout": {
+        "label": "Truco de limpieza",
+        "text": "Usa guantes de nitrilo al manipular el bol durante el boleado inicial para evitar manchas temporales en dedos y uñas."
+      }
+    },
+    {
+      "id": "fermentacion-boleado-y-barniz",
+      "heading": "Paso 2: Fermentación controlada, boleado de 145 g y contraste visual",
+      "level": 2,
+      "paragraphs": [
+        "Fermenta tapado 60 a 75 minutos a 26 °C hasta duplicar volumen. Desgasifica suavemente, divide en 6 porciones de 145 g y bolea tensando la superficie sobre la mesa.",
+        "Aplasta ligeramente en bandeja con papel sulfurizado hasta 8 cm de diámetro y leva 45 minutos tapado. Pincela con yema y leche y corona con sésamo blanco tostado para resaltar el contraste."
+      ]
+    },
+    {
+      "id": "horneado-a-ciegas-sin-resecar",
+      "heading": "Paso 3: Control térmico del horneado cuando no puedes ver el dorado",
+      "level": 2,
+      "paragraphs": [
+        "Hornea a 185 °C en calor estático durante 14 minutos antes de abrir la puerta. Al no poder juzgar el color de la corteza, la medición interna es indispensable.",
+        "Pincha un bollo lateralmente con el ThermoPro TP19H: al marcar entre 89 °C y 91 °C, retira y enfría 40 minutos en rejilla para fijar la miga sin condensación."
+      ],
+      "bullets": [
+        "No pases de 190 °C para evitar sequedad exterior.",
+        "El barniz de yema y leche da brillo satinado elegante.",
+        "Enfriar en rejilla mantiene firme la base del bollo."
+      ]
+    },
+    {
+      "id": "tostado-y-montaje-smash-peruano",
+      "heading": "Paso 4: Tostado en plancha y rellenos que lucen sobre pan negro",
+      "level": 2,
+      "paragraphs": [
+        "Corta por la mitad y tuesta en la sartén Lodge L10SK3 con mantequilla a 170 °C por 40 segundos. Ese sellado evita que las salsas humedezcan la miga.",
+        "Sirve con doble smash prensada con la Cuisinart CSBP-100, Cheddar fundido, cebolla morada encurtida en limón sutil, palta y crema de ají amarillo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para pan negro de brioche y montaje gourmet",
+    "paragraphs": [
+      "El termómetro ThermoPro TP19H sustituye la inspección visual imposible en masas negras, asegurando la extracción exacta a 90 °C internos.",
+      "Completa el equipo con la sartén Lodge L10SK3 para sellar el pan en mantequilla y la prensa Cuisinart CSBP-100 para lograr discos dorados de alto contraste."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El pan negro con tinta de calamar sabe a pescado?",
+      "answer": "No sabe a pescado dentro de una masa brioche con mantequilla y leche; solo aporta un matiz umami muy discreto que potencia la carne asada."
+    },
+    {
+      "question": "¿Sirve colorante negro en gel en vez de tinta o carbón?",
+      "answer": "Funciona con 10 g – 12 g de gel concentrado, pero tiende a dar reflejos violáceos y teñir la lengua. La tinta o el carbón ofrecen negro limpio."
+    },
+    {
+      "question": "¿Cómo sé que está cocido sin poder ver si se doró?",
+      "answer": "Mide el centro con el ThermoPro TP19H a los 14 minutos a 185 °C; entre 89 °C y 91 °C el pan está perfectamente horneado."
+    },
+    {
+      "question": "¿Cuánto dura fresco el pan negro casero?",
+      "answer": "Hasta 3 días en bolsa cerrada a temperatura ambiente y hasta 2 meses congelado ya rebanado para tostar directo en sartén."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

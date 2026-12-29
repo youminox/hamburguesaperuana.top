@@ -1,0 +1,261 @@
+{
+  "id": 109,
+  "slug": "receta-hamburguesa-acevichada-nikkei",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Acevichada Estilo Nikkei Limeño",
+  "metaDescription": "Prepara receta hamburguesa acevichada con pesos en gramos y técnica paso a paso: Mayonesa acevichada con togarashi, palta fuerte y cebolla en pluma. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa acevichada",
+  "secondaryKeywords": [
+    "como hacer hamburguesa acevichada",
+    "receta hamburguesa acevichada casera",
+    "receta hamburguesa acevichada paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa acevichada: Mayonesa acevichada con togarashi, palta fuerte y cebolla en pluma",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "150 g (2 discos smash de 75 g) por hamburguesa",
+    "ingredients": [
+      "300 g de carne molida 80/20 (mitad asado de tira, mitad aguja)",
+      "2 panes brioche o potato bun suaves (75 g c/u)",
+      "90 g de mayonesa densa o japonesa",
+      "20 ml de jugo de limón sutil fresco",
+      "12 g de pasta de ají amarillo",
+      "6 ml de sillao claro y 4 ml de aceite de ajonjolí tostado",
+      "3 g de shichimi togarashi",
+      "100 g de palta Fuerte en láminas de 4 mm",
+      "50 g de cebolla roja en pluma fina",
+      "6 g de culantro fresco picado",
+      "60 g de queso Edam en 4 láminas",
+      "20 g de mantequilla y 4 g de sal"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la hamburguesa acevichada nikkei limeña emulsiona 90 g de mayonesa con 20 ml de limón sutil, 12 g de pasta de ají amarillo, 6 ml de sillao, 4 ml de aceite de ajonjolí y shichimi togarashi. Aplasta dos discos smash de 75 g de carne 80/20 a 230 °C con queso Edam y monta en pan brioche tostado con palta Fuerte y cebolla roja en pluma.",
+  "comparisonTable": {
+    "caption": "Gramajes y temperaturas de cada componente por porción",
+    "headers": [
+      "Componente",
+      "Peso / Porción",
+      "Estado / Temperatura",
+      "Aporte al bocado"
+    ],
+    "rows": [
+      [
+        "Carne 80/20 (doble smash)",
+        "150 g (2 × 75 g)",
+        "Plancha a 230 °C",
+        "Costra Maillard crujiente y umami"
+      ],
+      [
+        "Mayonesa acevichada nikkei",
+        "45 g",
+        "Fría (4 °C – 6 °C)",
+        "Acidez cítrica y picor cálido"
+      ],
+      [
+        "Palta Fuerte laminada",
+        "50 g",
+        "Temperatura ambiente",
+        "Cremosidad que equilibra el limón"
+      ],
+      [
+        "Cebolla roja + culantro",
+        "25 g + 3 g",
+        "Escurrida tras agua helada",
+        "Crocante fresco de cevichería"
+      ],
+      [
+        "Queso Edam",
+        "30 g (2 láminas)",
+        "Fundido 30 s sobre carne",
+        "Puente lácteo suave"
+      ],
+      [
+        "Pan brioche tostado",
+        "75 g",
+        "Sellado a 170 °C",
+        "Soporte firme sin humedecerse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido de 26 cm",
+      "badge": "Calor constante",
+      "bestFor": "Sellar dos discos smash simultáneos a 230 °C",
+      "category": "Sartén hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 26 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie para dos discos de 75 g",
+        "Alta retención térmica al prensar",
+        "Apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Costra Maillard en menos de 60 segundos",
+        "Tuesta el pan y sella la carne sin perder calor"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige secado al fuego",
+        "Requiere manopla para manipular"
+      ],
+      "analysis": "La Lodge L10SK3 evita caídas térmicas al aplastar carne fría, asegurando bordes muy crujientes que contrastan con la salsa acevichada fría y la palta cremosa.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro para Smash",
+      "badge": "Aplastado parejo",
+      "bestFor": "Compactar bolas de 75 g a 4 mm de grosor",
+      "category": "Prensa smash",
+      "materialSpec": "Hierro fundido de 16,5 cm con mango frío",
+      "originSpec": "EE. UU.",
+      "priceRange": "22 € – 32 € / $18 – $25",
+      "keySpecs": [
+        "Peso de 1,3 kg para prensado rápido",
+        "Mango espiral disipador de calor"
+      ],
+      "pros": [
+        "Aplasta parejo en 10 segundos",
+        "Construcción robusta de hierro"
+      ],
+      "cons": [
+        "Conviene interponer papel manteca",
+        "Lavado manual obligatorio"
+      ],
+      "analysis": "Con la Cuisinart CSBP-100 obtienes discos finos y uniformes que caramelizan por completo en poco más de un minuto mientras fundes el queso Edam.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smashed burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital",
+      "badge": "Lectura rápida",
+      "bestFor": "Controlar carnes gruesas opcionales y miga de pan casero",
+      "category": "Termómetro digital",
+      "materialSpec": "Sonda fina de acero inox impermeable IP65",
+      "originSpec": "EE. UU.",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 2–3 segundos",
+        "Pantalla giratoria con imán"
+      ],
+      "pros": [
+        "Evita pasarse de cocción en medallones gruesos",
+        "Resistente a salpicaduras"
+      ],
+      "cons": [
+        "En smash finos basta guiar por tiempo",
+        "No dejar sobre fuego directo"
+      ],
+      "analysis": "El ThermoPro TP19H es útil si prefieres una versión gruesa de 160 g cocida a 63 °C internos o para comprobar la temperatura de horneado de tu pan brioche.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mayonesa-acevichada-nikkei-proporciones",
+      "heading": "Fórmula exacta de la mayonesa acevichada con togarashi",
+      "level": 2,
+      "paragraphs": [
+        "Bate 90 g de mayonesa firme (si es japonesa tipo Kewpie suma un punto extra de yema) con 12 g de pasta de ají amarillo, 6 ml de sillao claro y 4 ml de aceite de ajonjolí tostado.",
+        "Agrega poco a poco 20 ml de jugo de limón sutil fresco para no cortar la emulsión junto a 2 g de shichimi togarashi. Refrigera 20 minutos antes de armar para que tome cuerpo."
+      ],
+      "bullets": [
+        "Respeta los 4 ml de aceite de ajonjolí para no tapar el ají amarillo.",
+        "Reserva 1 g de togarashi para espolvorear sobre la palta al final."
+      ]
+    },
+    {
+      "id": "palta-fuerte-y-cebolla-pluma",
+      "heading": "Palta Fuerte y cebolla en pluma sin amargor",
+      "level": 2,
+      "paragraphs": [
+        "Remoja 50 g de cebolla roja en pluma finísima durante 5 minutos en agua con hielo para suavizar el picor y ganar crocante. Escurre bien sobre papel y mezcla con 6 g de culantro picado.",
+        "Lamina 100 g de palta Fuerte madura pero firme en tiras de 4 mm y añade unas gotas mínimas de limón y sal antes de emplatar."
+      ],
+      "callout": {
+        "label": "Sin tomate ni lechuga",
+        "text": "Prescinde del tomate para no soltar agua sobre la emulsión cítrica; la palta Fuerte y la cebolla helada aportan frescura y textura limpia."
+      }
+    },
+    {
+      "id": "tostado-del-pan-y-sellado-smash",
+      "heading": "Tostado del pan y sellado smash a 230 °C",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta las caras internas del brioche con 20 g de mantequilla a 170 °C durante 45 segundos en la Lodge L10SK3 y retira. Sube el fuego al máximo hasta alcanzar 230 °C.",
+        "Aplasta bolas de 75 g de res 80/20 con papel manteca usando la Cuisinart CSBP-100 durante 10 segundos. Sazona con sal y pimienta, cocina 75 segundos, raspa la costra al voltear y funde una lámina de Edam por disco 30 segundos."
+      ]
+    },
+    {
+      "id": "orden-de-montaje-perfecto",
+      "heading": "Orden de armado para que nada resbale",
+      "level": 2,
+      "paragraphs": [
+        "Unta 25 g de mayonesa acevichada en la base tostada, apoya los dos discos con Edam fundido, acomoda la palta en abanico con togarashi, suma la cebolla con culantro y cierra con otros 20 g de salsa en la tapa."
+      ],
+      "bullets": [
+        "Sirve al instante para disfrutar el choque entre carne caliente y salsa fría.",
+        "Acompaña con camotes fritos crujientes o papas nativas."
+      ]
+    },
+    {
+      "id": "variante-nikkei-crocante",
+      "heading": "Toque opcional de barra limeña: tiras de wantán o rocoto",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas mayor textura crocante, añade dos tiras fritas de masa wantán encima de la cebolla roja o incorpora una punta de rocoto picado fino dentro de la salsa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves para equilibrar ingredientes peruanos y nikkei",
+    "paragraphs": [
+      "Usa shichimi togarashi auténtico por su nota de cáscara de mandarina y blanquea el ají amarillo tres veces antes de licuar para redondear el picor sin perder aroma.",
+      "La carne 80/20 prensada a alta temperatura es obligatoria para sostener la intensidad cítrica de la salsa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar el queso Edam por cheddar?",
+      "answer": "Sí, aunque el Edam joven resulta más neutro y no compite con el limón ni el aceite de ajonjolí."
+    },
+    {
+      "question": "¿Cómo evitar que la mayonesa acevichada quede aguada?",
+      "answer": "Parte de una mayonesa muy espesa, añade el limón poco a poco y refrigera la mezcla 20 minutos antes de servir."
+    },
+    {
+      "question": "¿Qué reemplazo usar si no tengo shichimi togarashi?",
+      "answer": "Combina una pizca de ají panca o cayena, sésamo tostado, pimienta negra y ralladura fina de mandarina o naranja."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

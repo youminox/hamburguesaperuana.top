@@ -1,0 +1,235 @@
+{
+  "id": 357,
+  "slug": "receta-hamburguesa-seitan-alta-proteina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Seitán Casero Alta en Proteína Vegetal",
+  "metaDescription": "Prepara receta hamburguesa de seitan vegana con pesos en gramos y técnica paso a paso: Más de 28 g de proteína por pieza con mordida fibrosa estilo carne. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de seitan vegana",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de seitan vegana",
+    "receta hamburguesa de seitan vegana casera",
+    "receta hamburguesa de seitan vegana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de seitan vegana: Más de 28 g de proteína por pieza con mordida fibrosa estilo carne",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 42,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "135 g por hamburguesa (32 g de proteína por pieza)",
+    "ingredients": [
+      "160 g de gluten vital de trigo en polvo",
+      "120 g de garbanzos cocidos y bien escurridos",
+      "25 g de levadura nutricional en copos",
+      "180 ml de caldo de verduras concentrado",
+      "30 ml de sillao oscuro o salsa de soya",
+      "20 g de pasta de tomate concentrada",
+      "15 ml de aceite de oliva + 10 ml para sellar",
+      "6 g de pimentón ahumado + 5 g de ajo en polvo + 5 g de cebolla en polvo",
+      "3 ml de humo líquido + 2 g de pimienta negra molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1206,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar esta receta de hamburguesa de seitán vegana con más de 28 g de proteína y mordida fibrosa, mezcla 160 g de gluten vital de trigo con 120 g de garbanzos triturados, levadura nutricional, sillao y pasta de tomate. Amasa 90 segundos, forma discos de 135 g, cocina al vapor 35 minutos, enfría y sella en hierro fundido a 215 °C.",
+  "comparisonTable": {
+    "caption": "Gramajes exactos, temperaturas y rol técnico en cada fase",
+    "headers": [
+      "Fase",
+      "Cantidad",
+      "Temperatura / tiempo",
+      "Efecto en la textura"
+    ],
+    "rows": [
+      [
+        "Base proteica",
+        "160 g gluten + 25 g levadura",
+        "Mezcla en seco",
+        "Aporta 32 g de proteína por pieza"
+      ],
+      [
+        "Puré de garbanzo",
+        "120 g escurridos",
+        "Procesado fino",
+        "Evita mordida gomosa del trigo"
+      ],
+      [
+        "Amasado breve",
+        "4 discos de 135 g",
+        "90 s máximo",
+        "Crea hebras firmes estilo carne"
+      ],
+      [
+        "Cocción al vapor",
+        "Paquetes sellados",
+        "100 °C por 35 min",
+        "Coagula reteniendo jugosidad"
+      ],
+      [
+        "Sellado final",
+        "10 ml aceite + glaseado",
+        "215 °C (3 min/cara)",
+        "Costra tostada e interior a 74 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 30,5 cm",
+      "badge": "Costra Maillard",
+      "bestFor": "Dorar medallones de seitán manteniendo 215 °C constantes",
+      "priceRange": "38 € – 52 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro útil de 30,5 cm para cuatro piezas simultáneas",
+        "Hierro fundido grueso precurado con aceite vegetal",
+        "Apta para gas, inducción, vitrocerámica y horno"
+      ],
+      "pros": [
+        "Sostiene 215 °C al recibir discos fríos de seitán",
+        "Carameliza rápido el glaseado de sillao y pimentón",
+        "Soporta presión con prensa metálica sin deformarse"
+      ],
+      "cons": [
+        "Pesa 3,6 kg y pide agarre con manopla",
+        "Requiere secado y aceite ligero tras lavar"
+      ],
+      "analysis": "El seitán cocido al vapor contiene poca grasa superficial y tiende a quedar pálido si se cocina en sartenes delgadas de aluminio. La Lodge L10SK3 almacena energía térmica suficiente en sus paredes y base gruesa para evaporar al instante la humedad del glaseado umami y formar una corteza crujiente por reacción de Maillard en tres minutos por lado. Sus 30,5 cm útiles permiten acomodar cuatro medallones de 135 gramos al mismo tiempo sin amontonarlos ni provocar cocción al vapor entre piezas vecinas. Además, resiste perfectamente la presión directa de la prensa metálica al inicio del sellado y distribuye el calor de forma homogénea tanto en cocinas a gas como en placas de inducción exigentes, manteniendo el centro jugoso sin resecar las fibras de gluten vital.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los garbanzos transforman la textura del gluten vital",
+      "paragraphs": [
+        "El fallo clásico al intentar cómo hacer hamburguesa de seitán vegana es hidratar gluten vital solo con caldo, logrando una pieza elástica y gomosa.",
+        "Al procesar 120 g de garbanzos cocidos con caldo, sillao, pasta de tomate y aceite de oliva, introduces almidón y grasa que cortan parcialmente la red de gluten y crean una mordida fibrosa muy cercana a la carne."
+      ],
+      "bullets": [
+        "Escurre muy bien los garbanzos para no alterar la hidratación.",
+        "El sillao oscuro y la pasta de tomate suman color y umami."
+      ],
+      "callout": {
+        "label": "Dato proteico",
+        "text": "Con 160 g de gluten vital, 120 g de garbanzos y 25 g de levadura nutricional obtienes unos 130 g de proteína total: 32,5 g por pieza de 135 g."
+      }
+    },
+    {
+      "heading": "Hidratación y amasado breve de 90 segundos",
+      "paragraphs": [
+        "Mezcla 160 g de gluten vital, 25 g de levadura nutricional, 6 g de pimentón ahumado, 5 g de ajo en polvo, 5 g de cebolla en polvo y 2 g de pimienta. Aparte, licúa los 120 g de garbanzos con 180 ml de caldo, 30 ml de sillao, 20 g de pasta de tomate, 15 ml de aceite y 3 ml de humo líquido.",
+        "Une ambos preparados y amasa a mano 90 segundos exactos. Divide en cuatro bolas de 135 g y aplástalas entre papel manteca con la prensa Cuisinart CSBP-100 hasta lograr discos de 11 cm."
+      ],
+      "bullets": [
+        "No amases más de dos minutos o la masa quedará dura.",
+        "Deja reposar los discos 10 minutos antes de envolver."
+      ]
+    },
+    {
+      "heading": "Cocción al vapor y reposo en frío para fijar fibras",
+      "paragraphs": [
+        "Envuelve cada disco ajustado en papel manteca y luego en papel aluminio sellando los bordes. Contener la expansión al vapor compacta las fibras proteicas.",
+        "Cocina al vapor sobre agua hirviendo suave durante 35 minutos. Deja entibiar y refrigera 60 minutos antes de dorar; este reposo asienta el interior y mejora la jugosidad."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Valor exacto",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Peso crudo",
+            "135 g por pieza",
+            "Grosor parejo de 1,8 cm"
+          ],
+          [
+            "Vapor",
+            "35 min a 100 °C",
+            "Coagulación proteica completa"
+          ],
+          [
+            "Enfriado",
+            "60 min a 4 °C",
+            "Fija hebras y evita que se abra"
+          ],
+          [
+            "Plancha",
+            "3 min/cara a 215 °C",
+            "Costra Maillard y centro a 74 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sellado en hierro fundido con glaseado umami",
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 a 215 °C con 10 ml de aceite neutro. Apoya los discos fríos, presiona 5 segundos con la prensa Cuisinart CSBP-100 y dora 3 minutos.",
+        "Voltea, pincela con 10 ml de sillao mezclados con 5 g de sirope de agave y cocina 3 minutos más. Confirma 74 °C internos con el termómetro ThermoPro TP19H antes de servir."
+      ],
+      "callout": {
+        "label": "Montaje peruano",
+        "text": "Sirve en pan brioche vegano con palta laminada, zarza criolla fina y mayonesa vegetal de ajo."
+      }
+    },
+    {
+      "heading": "Conservación, congelado y errores frecuentes",
+      "paragraphs": [
+        "Cocidos al vapor y enfriados, los medallones duran 5 días en nevera en recipiente hermético absorbiendo mejor los condimentos.",
+        "También puedes congelarlos hasta 3 meses separados con papel manteca; descongela en refrigerador la noche previa antes de pasar por la sartén."
+      ],
+      "bullets": [
+        "No hiervas el seitán sin envolver: absorbe agua y queda blando.",
+        "Si la masa se nota muy seca al amasar, añade hasta 15 ml de caldo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo práctico para clavar el seitán a la plancha",
+    "paragraphs": [
+      "Lograr una buena hamburguesa de seitán exige controlar espesor y temperatura. La sartén Lodge L10SK3 evita caídas térmicas al sellar, y la prensa Cuisinart CSBP-100 deja discos parejos de 1,8 cm.",
+      "Apóyate en el termómetro ThermoPro TP19H para verificar 74 °C en el centro sin quemar el glaseado exterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta proteína tiene cada hamburguesa de seitán casera?",
+      "answer": "Con 160 g de gluten vital, 120 g de garbanzos y 25 g de levadura nutricional, el lote suma unos 130 g de proteína: alrededor de 32,5 g por pieza de 135 g."
+    },
+    {
+      "question": "¿Puedo hacer esta receta sin gluten vital de trigo?",
+      "answer": "No con esta técnica. El gluten vital aporta la red fibrosa y el alto nivel proteico; la harina común no alcanza ni la textura ni los 28 g de proteína."
+    },
+    {
+      "question": "¿Por qué enfriar el seitán después del vapor?",
+      "answer": "Los 60 minutos en frío estabilizan las cadenas proteicas coaguladas, evitando que la pieza se desarme o pierda jugos en la plancha."
+    },
+    {
+      "question": "¿Qué acompañamientos combinan mejor?",
+      "answer": "Pepinillos agridulces, cebolla morada encurtida en limón, tomate fresco y una salsa huancaína vegetal ligera."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

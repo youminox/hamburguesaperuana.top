@@ -1,0 +1,198 @@
+{
+  "id": 378,
+  "slug": "receta-salsa-tartara-peruana-carretilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Salsa Tártara Peruana de Carretilla con Cebollita China",
+  "metaDescription": "Prepara receta salsa tartara peruana con pesos en gramos y técnica paso a paso: Huevo duro picado fino, cebolla blanca lavada, cebollita china y limón. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta salsa tartara peruana",
+  "secondaryKeywords": [
+    "como hacer salsa tartara peruana",
+    "receta salsa tartara peruana casera",
+    "receta salsa tartara peruana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta salsa tartara peruana: Huevo duro picado fino, cebolla blanca lavada, cebollita china y limón",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "servings": 8,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "240 g de mayonesa base firme",
+      "110 g de huevo duro pelado (2 huevos cocidos 9 min)",
+      "65 g de cebolla blanca en brunoise de 2 mm lavada y seca",
+      "25 g de tallo verde de cebollita china picado fino",
+      "20 g de alcaparras o pepinillos picados (opcional)",
+      "15 g de zumo de limón sutil",
+      "4 g de mostaza amarilla suave",
+      "4 g de sal fina y 1,5 g de pimienta blanca",
+      "3 g de perejil fresco picado (opcional)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1042,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La auténtica receta salsa tartara peruana se prepara mezclando en frío 240 g de mayonesa firme con 110 g de huevo duro picado fino, 65 g de cebolla blanca lavada en agua fría y bien seca, 25 g de parte verde de cebollita china, 15 g de limón sutil y 4 g de mostaza amarilla. Refrigera 30 minutos a 4 °C antes de servir.",
+  "comparisonTable": {
+    "caption": "Control de puntos críticos para una salsa tártara peruana fresca y crocante",
+    "headers": [
+      "Ingrediente",
+      "Gramaje",
+      "Técnica clave",
+      "Objetivo en boca"
+    ],
+    "rows": [
+      [
+        "Huevos duros",
+        "110 g (2 u.)",
+        "9 min a 98 °C y choque en hielo",
+        "Yema cremosa sin aro gris sulfuroso"
+      ],
+      [
+        "Cebolla blanca",
+        "65 g (2 mm)",
+        "Lavado triple y secado total",
+        "Crujido limpio sin ardor crudo"
+      ],
+      [
+        "Cebollita china",
+        "25 g (verde)",
+        "Corte neto con hoja afilada",
+        "Aroma criollo-chifa de carretilla"
+      ],
+      [
+        "Mayonesa y mostaza",
+        "240 g + 4 g",
+        "Mezcla suave a 4 °C – 8 °C",
+        "Base densa que no suelta agua"
+      ],
+      [
+        "Limón y pimienta",
+        "15 g + 1,5 g",
+        "Ajuste final antes de refrigerar",
+        "Acidez nítida frente a la grasa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Precisión térmica",
+      "bestFor": "Controlar cocción exacta de huevos, aceites y hamburguesas jugosas a 65 °C",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos con sonda fina",
+        "Cuerpo impermeable IP65 lavable",
+        "Pantalla retroiluminada giratoria con imán"
+      ],
+      "pros": [
+        "Mide el agua de los huevos y el núcleo de las burgers sin perder jugos",
+        "Evita secar carne 80/20 al servirla con salsas frías",
+        "Cómodo de guardar pegado a la campana"
+      ],
+      "cons": [
+        "Usa pila AAA reemplazable",
+        "No está diseñado para permanecer dentro del horno cerrado"
+      ],
+      "analysis": "En una hamburguesa con salsa tártara peruana el contraste térmico manda: la salsa debe llegar fría a 4 °C mientras el disco de carne ronda los 64 °C – 66 °C internos para mantenerse jugoso sin licuar la mayonesa al instante. El ThermoPro TP19H confirma esa temperatura exacta en apenas dos segundos gracias a su sonda biselada ultrafina que apenas perfora la corteza de la carne y evita pérdidas innecesarias de jugo. También resulta muy práctico si elaboras mayonesa casera con huevos pasteurizados a 60 °C o si vigilas que el agua de los huevos duros mantenga un hervor controlado entre 96 °C y 98 °C, evitando que los borbotones agrieten la cáscara y filtren clara. Su pantalla giratoria automática se lee con facilidad desde cualquier ángulo sobre la sartén Lodge L10SK3, y su protección impermeable IP65 permite lavarlo bajo el grifo entre tandas sin riesgo ni demoras en servicio doméstico.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué diferencia a la tártara peruana de carretilla de la versión francesa",
+      "paragraphs": [
+        "Frente a la tártara europea centrada en alcaparras y estragón, la tártara peruana de carretilla destaca por su perfil cremoso, fresco y crocante a base de huevo duro picado, cebolla blanca desaguada y cebollita china.",
+        "El tallo verde aporta un matiz criollo heredado de la cocina chifa que equilibra hamburguesas a la plancha, panes con pollo y papas fritas."
+      ],
+      "bullets": [
+        "Mayonesa firme que no se vuelve líquida al contacto con calor.",
+        "Cebolla seca y crujiente sin sabor azufrado dominante.",
+        "Acidez fresca de limón sutil en lugar de exceso de vinagre."
+      ]
+    },
+    {
+      "heading": "Paso 1: Cocción perfecta del huevo duro sin aro verdoso",
+      "paragraphs": [
+        "Cuece dos huevos a temperatura ambiente en agua a 96 °C – 98 °C durante 9 minutos exactos y pásalos a un baño de agua con hielo por 8 minutos.",
+        "Pica los 110 g de huevo en cubos de 3 mm con cuchillo afilado sin aplastar toda la yema para conservar tropezones visibles."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si deshaces un cuarto de la yema en la mayonesa y picas el resto en cubos, combinas textura cremosa y mordida."
+      }
+    },
+    {
+      "heading": "Paso 2: Lavado y secado estricto de la cebolla blanca",
+      "paragraphs": [
+        "Al aplicar cómo hacer salsa tártara peruana en casa, el fallo habitual es añadir la cebolla cruda sin enjuagar, lo que amarga y aguada la salsa en una hora.",
+        "Pica 65 g de cebolla blanca en brunoise de 2 mm, lávala tres veces en agua fría con 3 g de sal y sécala a conciencia con papel absorbente."
+      ]
+    },
+    {
+      "heading": "Paso 3: Corte de cebollita china y ensamblaje en frío",
+      "paragraphs": [
+        "Pica 25 g de tallo verde de cebollita china bien seco en aros finos sin machacar la fibra.",
+        "Mezcla en bol frío 240 g de mayonesa, 4 g de mostaza, 15 g de limón sutil, 4 g de sal y 1,5 g de pimienta blanca; integra huevo, cebolla y cebollita china con espátula."
+      ],
+      "bullets": [
+        "Refrigera 30 minutos a 4 °C antes de servir.",
+        "Para biberón, pica el huevo a 2 mm y usa boquilla ancha."
+      ]
+    },
+    {
+      "heading": "Cómo aplicarla en hamburguesas smash y carretilleras",
+      "paragraphs": [
+        "Luce sobre discos sellados en la Lodge L10SK3 con la prensa Cuisinart CSBP-100 a 64 °C internos medidos con el ThermoPro TP19H, queso Edam fundido y papas al hilo.",
+        "Consérvala tapada a 4 °C hasta 3 días como máximo por la presencia de huevo cocido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para acompañar tu tártara con una burger de 10",
+    "paragraphs": [
+      "El termómetro ThermoPro TP19H garantiza carne jugosa a 64 °C sin perder líquidos que corten la emulsión fría de la tártara.",
+      "Combínalo con la sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100 para conseguir bordes crujientes en menos de dos minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la salsa tártara peruana en la nevera?",
+      "answer": "En frasco hermético a 4 °C dura entre 2 y 3 días; pasado ese tiempo el huevo suelta humedad y la cebolla pierde crocante."
+    },
+    {
+      "question": "¿Puedo usar cebolla roja en vez de cebolla blanca?",
+      "answer": "Sí, lavándola bien en agua fría, aunque la blanca es la tradicional porque mantiene limpio el color y resulta más dulce."
+    },
+    {
+      "question": "¿La tártara peruana lleva pepinillos?",
+      "answer": "La versión básica de carretilla prescinde de ellos; añadir 20 g de alcaparras o pepinillo picado es un extra de sanguchería."
+    },
+    {
+      "question": "¿Cómo evitar que la salsa tártara quede aguada?",
+      "answer": "Seca por completo la cebolla lavada y la cebollita china con papel absorbente y usa mayonesa firme."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 328,
+  "slug": "receta-hamburguesa-carne-madurada-dry-aged",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Dry-Aged: Cómo Equilibrar Carne Madurada",
+  "metaDescription": "Prepara receta hamburguesa carne madurada dry aged con pesos en gramos y técnica paso a paso: Proporción justa de corte dry-aged (30%) y carne fresca (70%) sin resecar. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa carne madurada dry aged",
+  "secondaryKeywords": [
+    "como hacer hamburguesa carne madurada dry aged",
+    "receta hamburguesa carne madurada dry aged casera",
+    "receta hamburguesa carne madurada dry aged paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa carne madurada dry aged: Proporción justa de corte dry-aged (30%) y carne fresca (70%) sin resecar",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 8,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g o medallón de 160 g) por hamburguesa",
+    "ingredients": [
+      "195 g de bife ancho (ribeye) o lomo madurado en seco 30 a 45 días, sin costra seca externa",
+      "445 g de carne fresca 80/20 (300 g de aguja o chuck + 145 g de asado de tira o brisket)",
+      "4 panes brioche suaves o pan de papa (75 g c/u)",
+      "120 g de queso Cheddar maduro inglés o Gruyère en 4 láminas (30 g por burger)",
+      "80 g de cebolla blanca caramelizada con 15 g de mantequilla sin sal",
+      "40 g de mayonesa casera mezclada con 12 g de mostaza Dijon a la antigua",
+      "20 g de mantequilla adicional para tostar los panes",
+      "8 g de sal fina marina y 3 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de una receta hamburguesa carne madurada dry aged jugosa reside en la proporción 30/70: mezcla 195 g de corte dry-aged de 30–45 días (30 %) con 445 g de carne fresca 80/20 de aguja y asado de tira (70 %). Así conservas notas tostadas de nuez sin perder humedad. Sella en hierro a 230 °C hasta 58 °C – 62 °C internos.",
+  "comparisonTable": {
+    "caption": "Comparativa de proporciones dry-aged frente a carne fresca (640 g totales)",
+    "headers": [
+      "Mezcla evaluada",
+      "Composición en gramos",
+      "Humedad tras sellar",
+      "Resultado sensorial"
+    ],
+    "rows": [
+      [
+        "100 % carne dry-aged",
+        "640 g madurada 45 días",
+        "Baja (merma previa 20 %)",
+        "Textura reseca y sabor invasivo tipo queso añejo; poco equilibrada"
+      ],
+      [
+        "50 % dry-aged / 50 % fresca",
+        "320 g madurada + 320 g fresca",
+        "Media-baja",
+        "Exige cocción corta (55 °C) y mucha salsa para no secarse"
+      ],
+      [
+        "30 % dry-aged / 70 % fresca (Ideal)",
+        "195 g madurada + 445 g 80/20",
+        "Alta y sedosa",
+        "Umami profundo, dorado rápido y centro jugoso sin esfuerzo"
+      ],
+      [
+        "15 % dry-aged / 85 % fresca",
+        "95 g madurada + 545 g 80/20",
+        "Muy alta",
+        "Perfil sutil casi igual a una mezcla fresca estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado Maillard rápido",
+      "bestFor": "Dorar mezclas con carne dry-aged antes de que pierdan su humedad residual",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido macizo de 26 cm precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Masa térmica de 2,4 kg capaz de sostener 230 °C continuos",
+        "Transfiere calor por contacto pleno sin hervir la carne",
+        "Paredes de 4,8 cm cómodas para pochar cebolla en mantequilla antes de sellar",
+        "Compatible con gas, inducción, horno y barbacoa"
+      ],
+      "pros": [
+        "Carameliza la superficie en menos de 90 segundos gracias a la baja humedad del dry-aged",
+        "Mantiene la temperatura estable entre tandas",
+        "Ideal para fundir Cheddar o Gruyère tapando brevemente"
+      ],
+      "cons": [
+        "Requiere precalentamiento de 4 a 5 minutos a fuego medio",
+        "Debe secarse y aceitarse tras el lavado manual"
+      ],
+      "analysis": "La carne madurada en seco pierde entre un 15 % y un 25 % de agua libre en cámara, por lo que reacciona al calor mucho más rápido que un corte fresco: si la apoyas en una sartén delgada a fuego tibio se deshidrata antes de dorar; en hierro fundido caliente forma costra casi al instante por concentración de aminoácidos y azúcares. La Lodge L10SK3 ofrece la masa térmica justa para sostener 230 °C al recibir discos fríos, sellando el blend 30/70 en tiempos cortos sin resecar el interior. Su amplitud permite además pochar primero los 80 g de cebolla blanca y tostar los panes brioche en orden limpio.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-30-70-dry-aged",
+      "heading": "Por qué nunca usar 100 % carne madurada en una hamburguesa",
+      "level": 2,
+      "paragraphs": [
+        "Durante 30 a 45 días de maduración en seco, las enzimas rompen fibras musculares y evaporan cerca del 20 % del agua del corte. En un bife entero eso da ternura, pero al picar la carne falta líquido para tolerar la plancha.",
+        "La fórmula equilibrada combina 30 % de corte dry-aged (195 g de bife ancho madurado) con 70 % de carne fresca rica en colágeno y grasa (445 g de aguja y asado de tira 80/20). La carne fresca garantiza jugosidad mientras la madurada perfuma cada bocado."
+      ],
+      "bullets": [
+        "Recorta siempre la corteza oscura exterior del dry-aged antes de moler para evitar notas amargas.",
+        "Pica ambos cortes fríos (0 °C – 3 °C) juntos en un pase por disco de 6 mm."
+      ]
+    },
+    {
+      "id": "cebolla-caramelizada-y-salsa-discreta",
+      "heading": "Paso 1: Toppings minimalistas que respetan el umami",
+      "level": 2,
+      "paragraphs": [
+        "Una carne madurada pierde su encanto si la cubres con salsas dulces o pepinillos agresivos. Mezcla únicamente 40 g de mayonesa con 12 g de mostaza Dijon a la antigua para aportar acidez limpia.",
+        "En la Lodge L10SK3 a 140 °C, pocha 80 g de cebolla blanca en pluma con 15 g de mantequilla sin sal durante 18 minutos hasta dorarla con su propio azúcar."
+      ],
+      "callout": {
+        "label": "Ajuste preciso de sal",
+        "text": "Al haber perdido agua en cámara, el dry-aged concentra sales naturales; usa solo 8 g de sal para los 640 g de carne y aplícala por fuera justo antes de sellar."
+      }
+    },
+    {
+      "id": "eleccion-formato-smash-doble-o-medallon",
+      "heading": "Paso 2: Doble smash de 80 g o medallón grueso de 160 g",
+      "level": 2,
+      "paragraphs": [
+        "Puedes dividir los 640 g en ocho bolas de 80 g para versión doble smash o formar cuatro medallones de 160 g y 2 cm de grosor.",
+        "El doble disco prensado con la Cuisinart CSBP-100 multiplica la costra Maillard; el medallón de 160 g conserva un corazón rosado a 58 °C – 60 °C."
+      ]
+    },
+    {
+      "id": "coccion-rapida-temperatura-y-queso",
+      "heading": "Paso 3: Sellado a 230 °C y control con el ThermoPro TP19H",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes con 20 g de mantequilla 45 segundos. Sube la Lodge L10SK3 a 230 °C: para smash de 80 g, prensa 10 segundos con papel manteca, cocina 75 segundos, voltea, suma 15 g de Cheddar maduro o Gruyère y retira en 45 segundos.",
+        "Para medallones de 160 g, sella 2,5 minutos por lado, añade 30 g de queso, tapa 30 segundos y mide con el ThermoPro TP19H entre 58 °C y 62 °C sin superar los 66 °C."
+      ]
+    },
+    {
+      "id": "montaje-y-maridaje",
+      "heading": "Paso 4: Montaje ordenado y recomendaciones de servicio",
+      "level": 2,
+      "paragraphs": [
+        "Unta la base del pan brioche con la salsa mayo-Dijon, apoya la carne con el queso fundido, reparte 20 g de cebolla caramelizada tibia y cierra sin añadir vegetales fríos.",
+        "Acompaña con papas fritas en doble cocción y una cerveza Amber Ale o un vino tinto joven de cuerpo medio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para aprovechar un corte madurado",
+    "paragraphs": [
+      "El margen térmico de una carne dry-aged es corto: la sartén Lodge L10SK3 sostiene 230 °C uniformes para sellar rápido y el termómetro ThermoPro TP19H confirma en tres segundos los 60 °C internos.",
+      "Si eliges el formato doble smash de 80 g, la prensa Cuisinart CSBP-100 asegura contacto total con el hierro sin deformaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos días de maduración son ideales para hamburguesas?",
+      "answer": "Entre 30 y 45 días es el punto óptimo. Maduraciones de 60 a 90 días resultan demasiado intensas al combinarse con queso maduro fundido."
+    },
+    {
+      "question": "¿Sirven los recortes de dry-aged (trimmings) de carnicería?",
+      "answer": "Sí, siempre que estén limpios de la costra exterior dura y oxidada. Pésalos para respetar el 30 % frente al 70 % de aguja fresca."
+    },
+    {
+      "question": "¿Qué queso combina mejor con carne madurada?",
+      "answer": "Cheddar inglés curado o Gruyère suizo en dosis de 30 g por hamburguesa; evita quesos azules fuertes o salsas dulces."
+    },
+    {
+      "question": "¿A qué temperatura interna retirar un medallón dry-aged?",
+      "answer": "Entre 58 °C y 62 °C para medallón de 160 g recién picado. Si prefieres cocción más hecha, elige discos smash de 80 g a 65 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

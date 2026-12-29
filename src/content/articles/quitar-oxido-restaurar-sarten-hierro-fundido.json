@@ -1,0 +1,210 @@
+{
+  "id": 255,
+  "slug": "quitar-oxido-restaurar-sarten-hierro-fundido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Cómo Quitar el Óxido y Restaurar una Plancha de Hierro Fundido Vieja",
+  "metaDescription": "Guía técnica completa sobre como quitar oxido de plancha de hierro fundido: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "como quitar oxido de plancha de hierro fundido",
+  "secondaryKeywords": [
+    "como quitar oxido de plancha de hierro fundido guia",
+    "como quitar oxido de plancha de hierro fundido peru",
+    "como quitar oxido de plancha de hierro fundido consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo como quitar oxido de plancha de hierro fundido con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el óxido de una plancha de hierro fundido sin dañar el metal, sumérgela máximo 30 a 45 minutos en mezcla 50/50 de vinagre blanco y agua fría, friega con lana de acero hasta descubrir el hierro gris y seca al instante sobre la hornalla. Después aplica capas microscópicas de aceite neutro de punto de humo alto y hornea 1 hora a 235 °C – 245 °C.",
+  "comparisonTable": {
+    "caption": "Protocolo de restauración según el grado de oxidación del hierro fundido",
+    "headers": [
+      "Nivel de daño",
+      "Aspecto visible",
+      "Método recomendado",
+      "Ciclos de curado"
+    ],
+    "rows": [
+      [
+        "Óxido leve superficial",
+        "Velo naranja tras lavado",
+        "Frotado con sal gruesa + aceite o malla inox",
+        "1 capa a 235 °C"
+      ],
+      [
+        "Óxido moderado",
+        "Manchas extendidas y costra suelta",
+        "Baño vinagre/agua 50/50 (30 min) + cepillo metálico",
+        "2 – 3 capas de 60 min a 240 °C"
+      ],
+      [
+        "Óxido severo",
+        "Herrumbre gruesa en ambas caras",
+        "Baño controlado máx. 60 min + lavado con bicarbonato",
+        "3 – 4 capas finísimas de aceite neutro"
+      ],
+      [
+        "Superficie pegajosa",
+        "Capa gomosa por exceso de aceite",
+        "Horneado boca abajo 60 min a 245 °C",
+        "1 capa microscópica de sellado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Reemplazo eterno",
+      "bestFor": "Renovar planchas pandeadas o sumar superficie lisa precurada para smash",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Doble cara de 42,5 × 24,1 cm precurada con aceite vegetal",
+        "Resiste horneados de curado hasta 260 °C"
+      ],
+      "pros": [
+        "Estabilidad térmica ideal si tu plancha vieja está combada",
+        "Dura décadas con secado básico tras cada uso"
+      ],
+      "cons": [
+        "Pesa 4,2 kg y se oxida si queda mojada en ambientes húmedos",
+        "Exige lavado manual sin lavavajillas"
+      ],
+      "analysis": "Si tu plancha antigua está recta y sin fisuras, restaurarla vale la pena. Pero si al apoyarla en la hornalla baila por pandeo o presenta grietas, conviene reemplazarla por la Lodge LDP3. Llega precurada de fábrica y responde de maravilla al mantenimiento descrito en esta guía.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de estreno",
+      "bestFor": "Medir cocción interna de burgers al estrenar el hierro recién curado",
+      "priceRange": "18 € – 28 € / $15 – $22",
+      "keySpecs": [
+        "Rango -50 °C a 300 °C con lectura en 2 – 3 segundos",
+        "Sonda impermeable IP65 con pantalla giratoria"
+      ],
+      "pros": [
+        "Evita sobrecocinar o pegar carne en capas de curado jóvenes",
+        "Útil para medir temperatura de aceite"
+      ],
+      "cons": [
+        "No mide metal seco como un pirómetro infrarrojo",
+        "No debe quedar dentro del horno"
+      ],
+      "analysis": "Al estrenar una plancha recién restaurada, retirar las hamburguesas justo en su punto (63 °C – 71 °C) evita que los jugos hiervan durante minutos y levanten la pátina joven. El ThermoPro TP19H confirma el centro en tres segundos.",
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora Eléctrica 2000 W",
+      "badge": "Blend 80/20 protector",
+      "bestFor": "Moler cortes con 20 % de grasa real que nutren el nuevo curado",
+      "priceRange": "135 € – 185 € / $160 – $220",
+      "keySpecs": [
+        "Motor de 2000 W con discos de 2,7 mm, 4 mm y 8 mm",
+        "Cámara metálica y función reversible"
+      ],
+      "pros": [
+        "Prepara carne 80/20 sin agua añadida que pegue al hierro",
+        "Fortalece la pátina negra en las primeras sesiones"
+      ],
+      "cons": [
+        "Requiere enfriar carne y piezas antes de picar",
+        "Piezas metálicas no aptas para lavavajillas"
+      ],
+      "analysis": "Las carnes comerciales con agua inyectada suelen adherirse al curado reciente. Picar en casa asado de tira y aguja con la Bosch ProPower MFW67440 aporta grasa fresca limpia que sella los microporos del hierro mientras cocinas.",
+      "queryES": "Bosch ProPower MFW67440 picadora de carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se oxida el hierro fundido y cuándo conviene restaurarlo",
+      "paragraphs": [
+        "El hierro fundido es poroso y requiere una capa protectora de aceite polimerizado para aislar el metal del oxígeno. Cuando esa película se desgasta por detergentes agresivos, lavavajillas o humedad ambiental alta como la de Lima, aparece óxido férrico anaranjado.",
+        "Mientras la plancha no tenga grietas, contaminación química ni pandeo en la base, el óxido superficial no destruye el metal y puede revertirse por completo en menos de tres horas."
+      ],
+      "bullets": [
+        "Descarta piezas encontradas en chatarra sin probar antes ausencia de plomo.",
+        "El óxido superficial bien removido es totalmente inocuo tras el re-curado."
+      ]
+    },
+    {
+      "heading": "Paso 1: Limpieza mecánica y baño corto en vinagre blanco",
+      "paragraphs": [
+        "Si las manchas son leves, frota sal gruesa con unas gotas de aceite usando malla de acero inoxidable. Si el óxido cubre la plancha, sumérgela en una mezcla 50 % vinagre blanco y 50 % agua fría durante 30 minutos exactos —nunca toda la noche para no picar el hierro sano.",
+        "Friega con cepillo metálico o lana de acero hasta ver metal gris uniforme y neutraliza lavando con agua fría y una cucharada de bicarbonato antes del enjuague final."
+      ],
+      "callout": {
+        "label": "Secado inmediato obligatorio",
+        "text": "Apenas termines el enjuague, seca con paño y lleva la plancha 3 minutos a la hornalla a fuego medio. El hierro desnudo forma óxido flash en minutos si se seca al aire."
+      }
+    },
+    {
+      "heading": "Paso 2: Polimerización y qué aceite usar para curar",
+      "paragraphs": [
+        "Curar no es dejar aceite líquido encima, sino transformarlo químicamente mediante calor por encima de su punto de humo en una película seca, dura y negra adherida a los poros del hierro.",
+        "Usa aceites refinados neutros con punto de humo entre 215 °C y 260 °C: canola, soya, girasol, pepita de uva o palta refinado. Evita oliva virgen extra o mantequilla, que dejan residuos pegajosos débiles."
+      ]
+    },
+    {
+      "heading": "Paso 3: Horneado en capas microscópicas sin efecto pegajoso",
+      "paragraphs": [
+        "Con la plancha tibia, aplica una cucharadita de aceite por toda la superficie y luego retira prácticamente todo frotando con un paño limpio sin pelusas hasta dejar solo un brillo mate.",
+        "Hornea boca abajo 60 minutos a 235 °C – 245 °C con una bandeja debajo y deja enfriar dentro del horno apagado. Repite el ciclo 3 veces para lograr una base resistente a altas temperaturas."
+      ]
+    },
+    {
+      "heading": "Cómo estrenar y cuidar tu plancha tras restaurarla",
+      "paragraphs": [
+        "En los primeros usos evita salsas ácidas de tomate o limón. Estrena dorando tocino, cebolla con aceite o smash burgers 80/20 para madurar la pátina antiadherente.",
+        "Al terminar, limpia con agua caliente cuando la plancha esté tibia (nunca helada sobre hierro hirviendo), seca 2 minutos al fuego y frota una gota mínima de aceite antes de guardar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si restaurar o comprar una plancha nueva",
+    "paragraphs": [
+      "Apoya la pieza en una mesa plana: si gira o baila en el centro por deformación térmica o muestra fisuras, reemplázala por un modelo nuevo como la Lodge LDP3.",
+      "Si está plana y firme, unos minutos de limpieza y tres horneados delgados la devolverán a estado de estreno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter el hierro fundido restaurado al lavavajillas?",
+      "answer": "Nunca. El detergente alcalino y el vapor prolongado arrancan el curado y oxidan la pieza en un solo lavado."
+    },
+    {
+      "question": "¿Por qué quedó pegajosa después de hornearla?",
+      "answer": "Quedó exceso de aceite o faltó temperatura. Hornéala boca abajo 60 minutos adicionales a 245 °C sin añadir más aceite."
+    },
+    {
+      "question": "¿Conviene usar la pirólisis del horno para limpiar óxido?",
+      "answer": "No se recomienda: supera 450 °C, puede deformar el hierro y no disuelve el óxido mineral tan bien como el baño corto de vinagre."
+    },
+    {
+      "question": "¿Cómo evitar óxido en climas húmedos como Lima?",
+      "answer": "Seca siempre al fuego tras lavar, frota una película invisible de aceite neutro e intercala papel absorbente si apilas utensilios."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

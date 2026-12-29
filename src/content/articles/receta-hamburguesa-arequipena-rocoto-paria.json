@@ -1,0 +1,202 @@
+{
+  "id": 48,
+  "slug": "receta-hamburguesa-arequipena-rocoto-paria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Arequipeña con Rocoto y Queso Paria Fundido",
+  "metaDescription": "Prepara receta hamburguesa arequipena rocoto con pesos en gramos y técnica paso a paso: Salsa de rocoto desvenado, queso paria a la plancha y cebolla blanca. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa arequipena rocoto",
+  "secondaryKeywords": [
+    "como hacer hamburguesa arequipena rocoto",
+    "receta hamburguesa arequipena rocoto casera",
+    "receta hamburguesa arequipena rocoto paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa arequipena rocoto: Salsa de rocoto desvenado, queso paria a la plancha y cebolla blanca",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1190,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta hamburguesa arequipena rocoto sin quemar el paladar, hierve dos veces 120 g de rocoto desvenado en agua con pizca de azúcar y licúa con aceite, vinagre, huacatay y cebolla blanca picada. Sella discos de res 80/20 de 150 g a 235 °C hasta 65 °C internos y corona con láminas de 45 g de queso paria doradas a la plancha.",
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "600 g de carne molida 80/20 (50 % asado de tira + 50 % aguja, 4 x 150 g)",
+      "180 g de queso paria en 4 láminas gruesas de 8 mm (45 g c/u)",
+      "120 g de rocoto rojo desvenado sin pepas + 5 g de azúcar para blanquear",
+      "60 g de cebolla blanca en brunoise + 100 g en pluma para saltear",
+      "45 ml de aceite + 15 ml de vinagre blanco + 10 g de huacatay (salsa)",
+      "40 g de mayonesa casera suave + 60 g de lechuga fresca seca",
+      "4 panes brioche tostados con 20 g de mantequilla",
+      "8 g de sal fina y 3 g de pimienta negra"
+    ]
+  },
+  "comparisonTable": {
+    "caption": "Gramajes por porción y control térmico de la hamburguesa arequipeña",
+    "headers": [
+      "Ingrediente",
+      "Peso / unidad",
+      "Tratamiento térmico",
+      "Perfil de sabor y textura"
+    ],
+    "rows": [
+      [
+        "Medallón de res 80/20",
+        "150 g",
+        "Plancha 235 °C / Centro 65 °C",
+        "Jugo intenso y costra Maillard"
+      ],
+      [
+        "Queso paria (8 mm)",
+        "45 g",
+        "Plancha 210 °C (45 s por cara)",
+        "Corteza dorada y centro cremoso"
+      ],
+      [
+        "Salsa de rocoto blanqueado",
+        "35 g",
+        "Hervido 2x + licuado frío",
+        "Aroma frutal andino y picor graduado"
+      ],
+      [
+        "Cebolla blanca doble",
+        "40 g",
+        "Planchada dulce + fresca en salsa",
+        "Dulzor asado junto a frescura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Sartén esencial",
+      "bestFor": "Dorar queso paria directo sobre hierro sin pegarse y sellar medallones 80/20",
+      "priceRange": "€28 – €38 / $20 – $30",
+      "keySpecs": [
+        "Hierro fundido de 26 cm con calor constante para sellado rápido",
+        "Superficie pre-curada lisa con el uso que libera bien quesos semi-duros",
+        "Soporta 235 °C sin deformaciones ni pérdida térmica"
+      ],
+      "pros": [
+        "Dora la corteza del queso paria en 45 segundos sin derretirlo en charcos",
+        "Permite saltear cebolla blanca en pluma en un costado mientras descansa la res",
+        "Mantiene la temperatura estable al sellar dos o tres piezas juntas"
+      ],
+      "cons": [
+        "Exige secar la humedad del queso paria antes de apoyarlo en la sartén",
+        "Pesa 2,4 kg, requiere agarradera térmica al moverla"
+      ],
+      "analysis": "El queso paria del sur peruano tiene una virtud gastronómica excelente para hamburguesas: es un queso semi-duro madurado que se ablanda por dentro con el calor pero conserva su forma sin escurrirse fuera del pan. Para lograr esa corteza dorada y crujiente por fuera sin que suelte suero ni se quede pegada, necesitas una superficie con alta masa térmica como la Lodge L10SK3 estabilizada a 210 °C y apenas lubricada. Secas la lámina de 8 mm de queso paria con papel absorbente, la apoyas 45 segundos por cara sin moverla y obtienes un disco lácteo dorado perfecto para coronar la res 80/20 sellada en la misma sartén. Además, mientras los medallones reposan dos minutos, puedes saltear la cebolla blanca en pluma en la grasa residual sin cambiar de recipiente.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "domar-picor-del-rocoto",
+      "heading": "Cómo domar el picor del rocoto manteniendo su aroma frutal",
+      "level": 2,
+      "paragraphs": [
+        "El rocoto arequipeño posee un perfume cítrico único que desaparece si el ardor anestesia el paladar. Con guantes, retira por completo las venas blancas y semillas raspando el interior con una cucharita.",
+        "Hierve los trozos desde agua fría con una pizca de azúcar durante 3 minutos, cambia el agua y repite un segundo hervor de 3 minutos. Licúa la pulpa enfriada con aceite, vinagre, sal y huacatay, incorporando al final la cebolla blanca picada en brunoise a mano."
+      ],
+      "bullets": [
+        "Para picor intenso tradicional, realiza un solo blanqueado de 2 minutos.",
+        "La cebolla blanca cruda al final aporta textura clásica de rocoto molido.",
+        "Enfría rápido tras hervir para conservar el rojo vivo."
+      ]
+    },
+    {
+      "id": "queso-paria-a-la-plancha",
+      "heading": "Queso paria a la plancha: grosor exacto y dorado sin roturas",
+      "level": 2,
+      "paragraphs": [
+        "Corta el queso paria firme en láminas de 8 mm de grosor (45 g cada una) y sécalas con papel absorbente para evitar que el vapor superficial ablande la costra.",
+        "Con la Lodge L10SK3 a 210 °C y una gota de aceite, apoya las láminas 45 segundos sin moverlas hasta formar costra caramelo, voltea con espátula rígida y dora 35 segundos más."
+      ],
+      "callout": {
+        "label": "Sustituto fiable",
+        "text": "Fuera de Perú, el queso Halloumi o el queso panela firme son los sustitutos capaces de dorarse directo en sartén sin deshacerse."
+      }
+    },
+    {
+      "id": "blend-y-cebolla-blanca-arequipena",
+      "heading": "Carne 80/20 jugosa y cebolla blanca en doble textura",
+      "level": 2,
+      "paragraphs": [
+        "Combina mitad asado de tira sin hueso y mitad aguja en molienda única para formar medallones de 150 g llenos de jugo. Si usas un moldeador en frío como el Cuisinart CSBP-100 sobre papel encerado, asegúrate de retirarlo antes de cocinar la carne.",
+        "La cebolla blanca aporta dulzor limpio que suaviza la sal del paria: saltea los 100 g en pluma junto a un borde de la sartén hasta dorar suavemente las puntas."
+      ]
+    },
+    {
+      "id": "cronograma-plancha-arequipena",
+      "heading": "Secuencia rápida de cocción y control de temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Prepara la salsa de rocoto en frío primero. Luego tuesta los panes con mantequilla en la sartén de hierro mientras salteas la cebolla en pluma durante 4 minutos.",
+        "Sube a 235 °C para sellar los medallones 3 minutos la primera cara y 2 minutos y medio la segunda, confirmando 65 °C en el centro con un termómetro digital ThermoPro TP19H. Mientras la carne reposa 2 minutos, dora el queso paria al instante."
+      ]
+    },
+    {
+      "id": "armado-hamburguesa-arequipena",
+      "heading": "Armado equilibrado entre rocoto, paria dorado y res",
+      "level": 2,
+      "paragraphs": [
+        "Unta la base del pan tostado con una película ligera de mayonesa suave para amortiguar el picor y coloca una hoja seca de lechuga fresca.",
+        "Apoya el medallón jugoso, encima la lámina tibia de queso paria dorado, la cebolla blanca salteada y dos cucharaditas de salsa de rocoto con brunoise justo bajo la tapa superior."
+      ],
+      "bullets": [
+        "Dosifica el rocoto al centro para medir el picor por bocado.",
+        "Controla la sal de la carne porque el paria ya es salado.",
+        "Sirve de inmediato con el queso tibio y elástico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para dorar queso paria y sellar res",
+    "paragraphs": [
+      "Dorar queso paria sin que se adhiera exige una base térmica estable como la Lodge L10SK3, mucho más fiable que sartenes delgadas.",
+      "El termómetro ThermoPro TP19H asegura que el medallón salga a 65 °C jugosos, equilibrando la salinidad del queso y el carácter del rocoto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo pruebo el picor del rocoto antes de montar la salsa?",
+      "answer": "Prueba una punta pequeña tras el segundo hervor: si aún pica mucho para tu gusto, hierve 2 minutos extra o añade 20 g de queso fresco al licuado."
+    },
+    {
+      "question": "¿Funciona esta receta en formato smash burger?",
+      "answer": "Sí: aplasta dos discos de 75 g por porción a 235 °C y coloca la lámina de queso paria dorado entre ambas carnes."
+    },
+    {
+      "question": "¿Puedo usar queso paria rallado en vez de laminado?",
+      "answer": "No es recomendable, pues rallado suelta grasa antes de fundirse y pierde la costra firme a la plancha."
+    },
+    {
+      "question": "¿Cuánto dura la salsa de rocoto en la refrigeradora?",
+      "answer": "En frasco hermético a 4 °C se conserva hasta 5 días, añadiendo la cebolla blanca picada recién el día de servir."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

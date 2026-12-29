@@ -1,0 +1,238 @@
+{
+  "id": 156,
+  "slug": "mad-burger-la-molina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Mad Burger La Molina: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Mad Burger La Molina en La Molina, Lima: prueba su Mad Truffle Angus, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "mad burger la molina carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas la molina, lima",
+    "mad burger la molina mejores hamburguesas",
+    "como llegar mad burger la molina"
+  ],
+  "searchIntentSummary": "Guía verificada de Mad Burger La Molina (La Molina, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Mad Truffle Angus en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Mad Burger La Molina",
+    "city": "Lima",
+    "district": "La Molina",
+    "address": "C.C. Parque La Molina (Av. La Universidad 2448, Sótano 2), La Molina, Lima",
+    "lat": -12.0835,
+    "lng": -76.9356,
+    "priceRange": "S/ 21 – S/ 40",
+    "signatureBurger": "Mad Truffle Angus",
+    "styleTag": "Angus Criollo & Trufa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mad Burger La Molina atiende en el Centro Comercial Parque La Molina (Av. La Universidad 2448, Sótano 2), Lima, todos los días de 11:45 a. m. a 10:00 p. m. Sus hamburguesas de blend Angus criollo parten en S/ 21.00 (Classic) y llegan a S/ 32.00 – S/ 40.00 en la línea Truffle con champiñones salteados y salsa trufada.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Mad Burger La Molina",
+    "headers": [
+      "Hamburguesa / Extra",
+      "Ingredientes principales",
+      "Precio sola",
+      "Notas / Combos"
+    ],
+    "rows": [
+      [
+        "Truffle Burger (Mad Truffle)",
+        "Blend Angus criollo, champiñones salteados, salsa trufada, cheddar y pickles",
+        "S/ 32.00 (Single)",
+        "Double a S/ 40.00; combo + S/ 9.90"
+      ],
+      [
+        "Mad Burger",
+        "Blend Angus criollo, tocino, cheddar, bacon mayo, cebolla crocante y salsa mad",
+        "S/ 26.00",
+        "Clásico ahumado con doble textura"
+      ],
+      [
+        "Classic Burger",
+        "Blend Angus criollo, lechuga, tomate, pickles y salsa mad",
+        "S/ 21.00 (Single)",
+        "Double a S/ 29.00"
+      ],
+      [
+        "Messy Burger / BBQ Burger",
+        "Cheddar, sweet relish, búfalo mayo y papas al hilo (o tocino y BBQ)",
+        "S/ 26.00",
+        "¡Hazlo Combo! (+ Classic Fries y bebida)"
+      ],
+      [
+        "Pitbull",
+        "Carne, grilled hot dog, fondue de queso, sweet relish y papas al hilo",
+        "S/ 29.00",
+        "Opción más contundente"
+      ],
+      [
+        "Classic / Camote Fries",
+        "Papas clásicas (S/ 9) o camote frito (S/ 11) + Shakes de lúcuma/choco",
+        "S/ 9.00 – S/ 16.00",
+        "Bacon Cheese Fries S/ 16.00; Shakes S/ 16.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro (42,5 × 24 cm)",
+      "badge": "Estación de plancha",
+      "bestFor": "Saltear champiñones y sellar discos Angus sin perder calor",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie plana de 42,5 × 24,1 cm para dos hornallas",
+        "4,2 kg de hierro fundido precurado",
+        "Reversible: lado liso para sellado y estriado para grill"
+      ],
+      "pros": [
+        "Dora champiñones a un lado mientras sella la carne al otro",
+        "Mantiene temperatura estable y tuesta el pan en segundos"
+      ],
+      "cons": [
+        "Lavado a mano y secado inmediato al fuego",
+        "Necesita 8 minutos de precalentamiento previo"
+      ],
+      "analysis": "Para replicar la Truffle Burger de Mad Burger sin cocinar los champiñones al vapor junto a la carne, la Lodge LDP3 ofrece espacio de sobra en su cara lisa. Primero salteas las láminas con mantequilla en un extremo y luego sellas los medallones Angus con cheddar en el centro caliente.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle M18290 Espátula",
+      "badge": "Despegue limpio",
+      "bestFor": "Voltear patties sellados sin romper la costra Maillard",
+      "priceRange": "24 € – 34 € / $22 – $30",
+      "keySpecs": [
+        "Hoja rígida biselada de acero japonés de 15 × 7,6 cm",
+        "Mango resistente al calor hasta 230 °C",
+        "Certificación NSF profesional"
+      ],
+      "pros": [
+        "Despega la carne entera respetando el dorado inferior",
+        "Mango seguro ante salpicaduras y calor del borde"
+      ],
+      "cons": [
+        "No dejarla apoyada sobre la plancha encendida",
+        "Ancha para sartenes pequeñas menores a 20 cm"
+      ],
+      "analysis": "La Mercer Hell's Handle M18290 levanta hamburguesas dobles cargadas de queso y champiñones salteados en un solo movimiento limpio, evitando que la costra dorada quede pegada a la plancha de hierro.",
+      "queryES": "Mercer Hells Handle M18290 espatula plancha",
+      "queryUS": "Mercer Culinary M18290 Hells Handle turner"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Moldeador de Hamburguesas",
+      "badge": "Disco uniforme",
+      "bestFor": "Porcionar medallones clásicos simétricos de 140 g en frío",
+      "priceRange": "15 € – 24 € / $14 – $20",
+      "keySpecs": [
+        "Diámetro de 11,4 cm con fondo desmontable",
+        "Plástico libre de BPA para moldeado en frío",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Consigue discos parejos de grosor uniforme",
+        "Limpieza instantánea tras armar las piezas"
+      ],
+      "cons": [
+        "No puede tocar plancha ni sartén caliente",
+        "No logra bordes finos estilo smash"
+      ],
+      "analysis": "Mad Burger sirve medallones de blend Angus con buen cuerpo central más que discos smash ultrafinos. El Cuisinart CSBP-100 moldea en frío piezas parejas de 140 gramos para dorarlas por igual en la plancha.",
+      "queryES": "Cuisinart CSBP-100 moldeador hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ubicación actual en Parque La Molina y horarios de atención",
+      "paragraphs": [
+        "Mad Burger destaca en Lima por ofrecer blends de res Angus criollo y salsas caseras a precios moderados frente al circuito gourmet de Miraflores.",
+        "Tras su etapa anterior en La Fontana, su local vigente en el distrito opera dentro del Centro Comercial Parque La Molina (Av. La Universidad 2448, Sótano 2), con estacionamiento cómodo y horario diario de 11:45 a. m. a 10:00 p. m."
+      ],
+      "bullets": [
+        "Dirección Google Maps: C.C. Parque La Molina, Av. La Universidad 2448, Sótano 2.",
+        "Gasto promedio: S/ 30.00 a S/ 45.00 por persona con combo y bebida.",
+        "Bebida recomendada: chicha morada (S/ 7.00) o shake de lúcuma (S/ 16.00)."
+      ],
+      "callout": {
+        "label": "Tip de pedido",
+        "text": "Pide ¡Hazlo Combo! (+ S/ 9.90 aprox.) para sumar Classic Fries, gaseosa o chicha morada y salsa a elección sobre cualquier burger."
+      }
+    },
+    {
+      "heading": "Qué pedir primero: Truffle Burger y Mad Burger clásica",
+      "paragraphs": [
+        "La protagonista de la carta es la Truffle Burger (estilo Mad Truffle Angus), con carne Angus criolla, cheddar, pickles, champiñones salteados y salsa trufada en versión Single (S/ 32.00) o Double (S/ 40.00).",
+        "Quienes buscan un sabor más clásico y crocante suelen ir directo por la Mad Burger (S/ 26.00), con tocino, bacon mayo, cebolla frita y salsa mad; o por la Pitbull (S/ 29.00) con hot dog asado y fondue de queso."
+      ]
+    },
+    {
+      "heading": "Guarniciones, camote fries y milkshakes de lúcuma",
+      "paragraphs": [
+        "Además de las Classic Fries (S/ 9.00) y Bacon Cheese Fries (S/ 16.00), las Camote Fries (S/ 11.00) equilibran muy bien la salinidad del cheddar y la trufa. Para compartir sirven Mushroom Pops y Chicken Pops (S/ 21.00 – S/ 23.00), cerrando con milkshake de lúcuma (S/ 16.00) o galleta tibia de chocolate (S/ 7.00)."
+      ]
+    },
+    {
+      "heading": "Cómo replicar su estilo Mad Truffle Angus en casa",
+      "paragraphs": [
+        "Usa blend 80/20 (aguja y asado de tira molidos) en discos de 140 g sin compactar de más. Saltea 120 g de champiñones laminados en la Lodge LDP3 a fuego medio-alto con mantequilla hasta evaporar toda el agua y dorar bordes.",
+        "Sube el fuego a 220 °C, sella la carne 2,5 minutos por cara colocando doble cheddar al voltear, tuesta el pan brioche con mantequilla y arma lejos del fuego para no cortar la emulsión de trufa."
+      ],
+      "bullets": [
+        "Mayo trufada: 60 g de mayonesa, 1 cdta. de pasta o aceite de trufa negra, 1 cdta. de mostaza Dijon y gotas de limón.",
+        "Orden: base tostada, mayo trufada, pickles finos, carne con cheddar, champiñones calientes y tapa."
+      ]
+    },
+    {
+      "heading": "Relación calidad-precio en el circuito de Lima",
+      "paragraphs": [
+        "Con burgers individuales desde S/ 21.00 y opciones especiales entre S/ 26.00 y S/ 32.00, Mad Burger compite con ventaja frente a propuestas similares en Miraflores o Barranco que superan los S/ 45.00 por unidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de visitar o pedir delivery en La Molina",
+    "paragraphs": [
+      "Los fines de semana entre 1:00 p. m. y 3:00 p. m. hay mayor movimiento en Parque La Molina; si pides por aplicativo, solicita la salsa aparte para que el pan brioche llegue firme a casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda exactamente Mad Burger en La Molina?",
+      "answer": "En el Centro Comercial Parque La Molina, Av. La Universidad 2448, Sótano 2, La Molina, Lima."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Mad Burger La Molina?",
+      "answer": "Las burgers solas van de S/ 21.00 (Classic) a S/ 32.00 – S/ 40.00 (Truffle). Con combo (+ S/ 9.90 aprox.), el gasto promedio ronda S/ 31.00 a S/ 42.00."
+    },
+    {
+      "question": "¿Cuál es su mejor hamburguesa?",
+      "answer": "La Truffle Burger (estilo Mad Truffle Angus) es la favorita por sus champiñones salteados y salsa trufada, seguida de la Mad Burger con tocino y cebolla crocante."
+    },
+    {
+      "question": "¿Tienen opciones de pollo o vegetarianas?",
+      "answer": "Sí, ofrecen Crispy Chicken (S/ 19.00), Atomic Chicken (S/ 22.00) y Veggie Mushroom con portobellos crujientes (S/ 25.00)."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

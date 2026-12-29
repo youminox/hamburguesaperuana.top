@@ -1,0 +1,195 @@
+{
+  "id": 174,
+  "slug": "sanguches-monstruos-barranco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Sánguches Monstruos Barranco: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Sánguches Monstruos Barranco en Barranco, Lima: prueba su Hamburguesa Monstruo Royal, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "sánguches monstruos barranco carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas barranco, lima",
+    "sánguches monstruos barranco mejores hamburguesas",
+    "como llegar sánguches monstruos barranco"
+  ],
+  "searchIntentSummary": "Guía verificada de Sánguches Monstruos Barranco (Barranco, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburguesa Monstruo Royal en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Sánguches Monstruos",
+    "city": "Lima",
+    "district": "Barranco",
+    "address": "Av. Nicolás de Piérola 113, Barranco, Lima",
+    "lat": -12.1489,
+    "lng": -77.0216,
+    "priceRange": "S/ 24 – S/ 37",
+    "signatureBurger": "Hamburguesa Royal",
+    "styleTag": "Sanguchería Tradicional de Barranco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 994,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sánguches Monstruos Barranco está ubicado en Av. Nicolás de Piérola 113, Barranco, Lima, operando desde 1967 con horario amplio desde las 8:00 a. m. hasta la madrugada (2:00 a. m. – 3:00 a. m.). Sus hamburguesas cuestan entre S/ 24.00 y S/ 36.60, destacando la Hamburguesa Royal (S/ 31.90 – S/ 34.80) y la Queso Tocino en pan contundente con cremas peruanas.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Sánguches Monstruos Barranco",
+    "headers": [
+      "Opción de carta",
+      "Ingredientes y perfil",
+      "Precio referencial"
+    ],
+    "rows": [
+      [
+        "Hamburguesa Royal",
+        "Carne a la plancha, queso fundido, huevo frito y guarnición clásica",
+        "S/ 31.90 – S/ 34.80"
+      ],
+      [
+        "Hamburguesa Queso Tocino",
+        "Carne sazonada, queso derretido y tocino dorado",
+        "S/ 32.90 – S/ 36.60"
+      ],
+      [
+        "Hamburguesa Clásica",
+        "Carne de la casa, lechuga, tomate y papas al hilo",
+        "S/ 27.90"
+      ],
+      [
+        "Cheese Burger",
+        "Medallón a la plancha con queso fundido",
+        "S/ 29.90 – S/ 32.70"
+      ],
+      [
+        "La Merli / La Che / La Gringa",
+        "Especialidades de la casa con distintos quesos y toppings",
+        "S/ 24.00 – S/ 33.80"
+      ],
+      [
+        "Sánguches clásicos (Chicharrón / Pavo / Lechón)",
+        "Tradición limeña con zarza criolla o camote",
+        "S/ 20.00 – S/ 35.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Control de plancha",
+      "bestFor": "Manipular hamburguesas royales con queso fundido y huevo intacto",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero japonés rígido con mango resistente a 232 °C",
+      "originSpec": "EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja biselada de 10 x 12,7 cm",
+        "Mango antideslizante térmico para plancha",
+        "Rigidez para doble carne, queso y huevo"
+      ],
+      "pros": [
+        "Despega la costra caramelizada sin romperla",
+        "Levanta huevos fritos a la inglesa sin reventar la yema",
+        "Construcción NSF muy duradera"
+      ],
+      "cons": [
+        "No apta para sartenes con teflón",
+        "Requiere sartenes desde 26 cm"
+      ],
+      "analysis": "La cocina de sanguchería barranquina trabaja rápido entre carne, queso y huevo sobre plancha caliente. La Mercer M18290 ofrece la rigidez justa para raspar el medallón al voltearlo y trasladar el huevo recién cuajado sobre el queso sin romper la yema al montar tu Royal casera.",
+      "queryES": "Mercer Hell Handle M18290 espatula plancha",
+      "queryUS": "Mercer Culinary Hells Handle turner M18290"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Un clásico de Barranco desde 1967 abierto desde el desayuno hasta la madrugada",
+      "paragraphs": [
+        "Sánguches Monstruos es una sanguchería tradicional limeña con historia desde 1967, famosa por porciones generosas y atención ágil al mostrador. Su público mezcla vecinos de mañana con visitantes que salen de los bares barranquinos de madrugada.",
+        "Aunque su prestigio nació con el pan con chicharrón, pavo y lechón, su sección de hamburguesas a la plancha mantiene precios razonables frente a locales gourmet modernos."
+      ],
+      "bullets": [
+        "Atención al paso y para llevar con alta rotación nocturna.",
+        "Horario amplio referencial desde 8:00 a. m. hasta 2:00 a. m. – 3:00 a. m.",
+        "Gasto promedio por persona entre S/ 20 y S/ 40 según bebidas."
+      ]
+    },
+    {
+      "heading": "Qué pedir: Hamburguesa Royal, Queso Tocino y especiales de la casa",
+      "paragraphs": [
+        "Su apuesta insignia en burgers es la Hamburguesa Royal (entre S/ 31.90 presencial y S/ 34.80 en apps), armada con carne jugosa de plancha, queso fundido, huevo frito, vegetales frescos y papas al hilo.",
+        "La Queso Tocino (S/ 32.90 – S/ 36.60) ofrece un bocado más salado y ahumado, mientras La Merli, La Che y La Gringa suman variantes de quesos. Comprar en tienda suele ahorrar entre S/ 2 y S/ 4 frente al delivery."
+      ],
+      "callout": {
+        "label": "Tip para el pedido",
+        "text": "Pide tu Hamburguesa Royal con crema de ají amarillo y tártara aparte para dosificarlas al gusto, junto con una chicha morada o jugo natural."
+      }
+    },
+    {
+      "heading": "Ubicación exacta en Barranco y cómo llegar sin perderte",
+      "paragraphs": [
+        "El local se sitúa en Av. Nicolás de Piérola 113, Barranco, Lima, muy cerca de la Av. Almirante Grau y del Parque Municipal del distrito.",
+        "En Metropolitano puedes bajar en las estaciones Bulevar o Estadio Unión y caminar pocas cuadras. Si vas en auto de noche, conviene estacionar en calles paralelas antes de llegar al jirón principal."
+      ]
+    },
+    {
+      "heading": "Cómo replicar la Hamburguesa Monstruo Royal en casa paso a paso",
+      "paragraphs": [
+        "Para lograr el estilo generoso de sanguchería peruana, trabaja un medallón de 140 a 150 g de res 80/20 (asado de tira y aguja) moldeado con 1,5 cm de grosor —ayudándote de un moldeador como el Cuisinart CSBP-100 si buscas forma pareja—.",
+        "Sella sobre plancha de hierro Lodge LDP3 a 220 °C tres minutos por lado hasta llegar a 65 °C internos, funde dos láminas de queso Edam o cheddar bajo tapa y corona con un huevo frito de yema fluida, pan tostado con mantequilla, lechuga, tomate, papas al hilo crocantes y mayonesa con ají."
+      ],
+      "bullets": [
+        "Añade las papas al hilo al final para que no pierdan el crujido.",
+        "Cuaja el huevo a 155 °C para evitar claras quemadas en los bordes.",
+        "Sazona la carne con sal, pimienta y una pizca de ajo en polvo al tocar el hierro."
+      ]
+    },
+    {
+      "heading": "Sanguchería tradicional vs smash burgers modernas de Lima",
+      "paragraphs": [
+        "A diferencia de propuestas smash recientes enfocadas en discos finos de 80 g y panes brioche dulces, Sánguches Monstruos defiende el volumen clásico de sanguchería limeña.",
+        "Aquí manda el equilibrio entre carne gruesa, huevo, papas al hilo y cremas peruanas pensadas para saciar a cualquier hora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para lograr el punto de plancha sanguchera en tu cocina",
+    "paragraphs": [
+      "El secreto de una buena Royal casera está en trabajar pan, huevo y carne en paralelo sin que nada se enfríe. Una plancha doble de hierro fundido como la Lodge LDP3 sobre dos quemadores te permite dorar el medallón en un extremo y tostar el pan en el otro.",
+      "Completa la estación con una espátula rígida biselada tipo Mercer M18290 para voltear sin desgarrar la costra ni romper la yema."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección de Sánguches Monstruos en Barranco?",
+      "answer": "Está en Av. Nicolás de Piérola 113, Barranco, Lima, a pocas cuadras de Av. Almirante Grau y la zona bohemia del distrito."
+    },
+    {
+      "question": "¿Cuánto cuesta comer una hamburguesa en Sánguches Monstruos?",
+      "answer": "Los precios oscilan entre S/ 24.00 y S/ 36.60 según la variedad y el canal de compra; la Hamburguesa Royal ronda S/ 31.90 – S/ 34.80."
+    },
+    {
+      "question": "¿Qué horario tiene Sánguches Monstruos Barranco?",
+      "answer": "Atiende desde las 8:00 a. m. hasta la madrugada (aproximadamente 2:00 a. m. a 3:00 a. m.), cubriendo desayunos y bajona nocturna."
+    },
+    {
+      "question": "¿Qué lleva una Hamburguesa Royal peruana tradicional?",
+      "answer": "Carne de res a la plancha, queso fundido, huevo frito, lechuga, tomate, papas al hilo y cremas peruanas como ají amarillo o tártara."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

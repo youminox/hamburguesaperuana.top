@@ -1,0 +1,249 @@
+{
+  "id": 195,
+  "slug": "como-organizar-cata-competencia-burgers-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Cómo Organizar una Cata o Torneo de Smash Burgers entre Amigos",
+  "metaDescription": "Guía técnica completa sobre como organizar cata de hamburguesas caseras: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "como organizar cata de hamburguesas caseras",
+  "secondaryKeywords": [
+    "como organizar cata de hamburguesas caseras guia",
+    "como organizar cata de hamburguesas caseras peru",
+    "como organizar cata de hamburguesas caseras consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo como organizar cata de hamburguesas caseras con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1009,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para organizar una cata o competencia de hamburguesas caseras con éxito conviene usar porciones mini tipo slider de 65 a 80 gramos cortadas en cuartos, limitar el torneo a 4 o 5 propuestas, estandarizar el pan y la plancha, y evaluar a ciegas cuatro criterios: costra Maillard, jugosidad, equilibrio de salsas y resistencia del pan.",
+  "comparisonTable": {
+    "caption": "Planificación logística según número de invitados y propuestas",
+    "headers": [
+      "Grupo",
+      "Propuestas",
+      "Bola por ronda",
+      "Carne total",
+      "Duración"
+    ],
+    "rows": [
+      [
+        "4 a 6 amigos",
+        "4 burgers",
+        "80 g (en mitades o cuartos)",
+        "1,3 a 1,9 kg",
+        "60–75 min"
+      ],
+      [
+        "8 a 10 amigos",
+        "4 a 5 burgers",
+        "75 g (1 cada 2 personas)",
+        "2,0 a 2,5 kg",
+        "90 min"
+      ],
+      [
+        "12 a 16 invitados",
+        "5 burgers",
+        "70 g (cuartos de cata)",
+        "2,8 a 3,5 kg",
+        "110–120 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Cocina en serie",
+      "bestFor": "Cocinar cuatro mini sliders a la vez manteniendo calor parejo entre rondas",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 42,5 x 24 cm",
+      "originSpec": "EE. UU. (Lodge)",
+      "priceRange": "48 € – 72 € / $39 – $55",
+      "keySpecs": [
+        "Superficie plana para 4 discos simultáneos",
+        "Estabilidad térmica sobre dos hornillas",
+        "Canaleta lateral antigrasa"
+      ],
+      "pros": [
+        "Evita demoras largas entre rondas del torneo",
+        "Tuesta cuatro mitades de pan de golpe"
+      ],
+      "cons": [
+        "Exige raspar residuos entre competidores",
+        "Precalentado mínimo de 7 minutos"
+      ],
+      "analysis": "El mayor problema de una cata en casa es que los primeros concursantes coman frío esperando al siguiente turno. La plancha Lodge LDP3 permite lanzar cuatro discos de 75 g simultáneos y recuperar los 220 °C en dos minutos entre rondas.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Juez de plancha",
+      "bestFor": "Confirmar punto seguro y parejo en todas las tandas",
+      "category": "Termómetro digital",
+      "materialSpec": "Sonda inoxidable con cuerpo IP65",
+      "originSpec": "ThermoPro",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura rápida en 3 a 4 segundos",
+        "Pantalla retroiluminada giratoria 180°",
+        "Botón de bloqueo e imán integrado"
+      ],
+      "pros": [
+        "Evita servir centros crudos por las prisas",
+        "Limpieza rápida entre rondas"
+      ],
+      "cons": [
+        "Limpiar sonda con alcohol entre tandas",
+        "Mejor lectura en discos de >1 cm"
+      ],
+      "analysis": "En un torneo amistoso es fácil apurar la salida o pasarse de cocción por nervios. El ThermoPro TP19H actúa como árbitro objetivo midiendo 68–71 °C en segundos antes de cortar en cuartos para el jurado.",
+      "queryES": "ThermoPro TP19H termometro carne",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne",
+      "badge": "Base 80/20 común",
+      "bestFor": "Moler 3 kilos de blend idéntico para que compita la técnica",
+      "category": "Picadora eléctrica",
+      "materialSpec": "Cabezal metálico con discos 3 / 4,8 / 8 mm",
+      "originSpec": "UE (Bosch)",
+      "priceRange": "135 € – 175 € / $190 – $240",
+      "keySpecs": [
+        "Motor 2000 W bloqueo y 3,5 kg/min",
+        "Disco de 4,8 mm óptimo para smash",
+        "Ventosas firmes de encimera"
+      ],
+      "pros": [
+        "Estandariza la carne base del evento en 2 minutos",
+        "Entrega hebras sueltas con cortes peruanos"
+      ],
+      "cons": [
+        "Nivel sonoro alto",
+        "Lavado manual de piezas metálicas"
+      ],
+      "analysis": "Para un duelo justo donde brille el prensado y las salsas caseras, todos deben partir de la misma carne. La Bosch ProPower MFW67440 pica 3 kg de asado de tira, aguja y pecho frío en instantes antes de que lleguen los invitados.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Definir el formato: cata a ciegas de locales o duelo de cocineros",
+      "paragraphs": [
+        "Decide primero qué formato encaja con tu grupo. En la cata a ciegas de locales pides cuatro o cinco hamburgueserías de tu ciudad, retiras cajas identificables y sirves cuartos numerados para votar sin sesgos de marca.",
+        "En el torneo casero cada pareja prepara su receta sobre una base común de pan y carne molida. Resulta más dinámico porque permite comparar prensados, quesos y salsas como ají amarillo, chimichurri o mermelada de tocino."
+      ],
+      "bullets": [
+        "Limita el torneo a 4 o 5 propuestas para no saturar el paladar.",
+        "Numera platos del 1 al 5 para garantizar votación a ciegas.",
+        "Ofrece agua con gas o manzana verde para limpiar el gusto entre rondas."
+      ]
+    },
+    {
+      "heading": "Porciones de cata, cronograma y manejo de temperaturas",
+      "paragraphs": [
+        "Servir hamburguesas enteras de 150 gramos arruina cualquier cata: al tercer bocado nadie tiene hambre y las últimas rondas salen perjudicadas.",
+        "Trabaja con bolas de 70 a 80 gramos en formato slider o burgers estándar partidas en cuartos con palillos numerados. Deja 12 a 15 minutos entre tandas para puntuar en silencio y limpiar la plancha."
+      ],
+      "callout": {
+        "label": "Tip de Organización",
+        "text": "Ten toda la mise en place lista antes de encender el fuego: bolas pesadas en frío, salsas en biberones, quesos separados y cebolla ya picada."
+      }
+    },
+    {
+      "heading": "Rúbrica objetiva de puntuación para el jurado",
+      "paragraphs": [
+        "Elegir una ganadora por simple intuición suele premiar solo la que lleva más tocino. Una tarjeta simple de cuatro criterios del 1 al 10 ordena el debate y premia la técnica real.",
+        "Equilibrar costra, jugosidad, pan y salsas evita que un aderezo invasivo disimule una carne seca o un pan empapado."
+      ],
+      "table": {
+        "caption": "Ficha sugerida de cata (máximo 40 puntos)",
+        "headers": [
+          "Criterio",
+          "Qué evaluar",
+          "Peso",
+          "Puntaje"
+        ],
+        "rows": [
+          [
+            "Costra y sabor cárnico",
+            "Dorado Maillard y punto de sal",
+            "30%",
+            "1 a 10"
+          ],
+          [
+            "Jugosidad",
+            "Humedad sin grasa suelta excesiva",
+            "25%",
+            "1 a 10"
+          ],
+          [
+            "Pan e integridad",
+            "Tostado interno y aguante estructural",
+            "20%",
+            "1 a 10"
+          ],
+          [
+            "Queso y salsas",
+            "Fundido parejo y contraste equilibrado",
+            "25%",
+            "1 a 10"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reglas clave para estandarizar el torneo en casa o dark kitchen",
+      "paragraphs": [
+        "Si usas la cata como prueba de carta para un emprendimiento o dark kitchen, fija un tope de presupuesto en toppings y un límite de 8 minutos de plancha por turno.",
+        "Partir del mismo pan brioche y blend 80/20 obliga a que la diferencia nazca del control térmico, el tostado con mantequilla y la armonía de sabores."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes que arruinan una competencia de burgers",
+      "paragraphs": [
+        "El primer error es pedir cinco deliveries distintos a la vez: las últimas cajas llegan tibias y aguadas. Si catas restaurantes, es mejor recoger en ruta corta con bolso térmico o dividir en dos tandas.",
+        "En cocina casera, raspa la plancha con espátula y limpia con papel aceitado entre competidores para que el queso quemado de una tanda no manche la siguiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta carne comprar por persona para una cata?",
+      "answer": "Calcula entre 200 y 250 gramos crudos por invitado en total, divididos en tres o cuatro degustaciones pequeñas de 65 a 75 gramos."
+    },
+    {
+      "question": "¿Qué bebida limpia mejor el paladar entre rondas?",
+      "answer": "El agua con gas natural con una gota de limón o una cerveza pilsner ligera cortan la grasa del queso sin dejar dulzor residual."
+    },
+    {
+      "question": "¿Conviene hacer cata a ciegas por delivery?",
+      "answer": "Sí, eligiendo locales cercanos y pidiendo que una persona neutra corte en cuartos, numere los platos y retire las cajas con marca."
+    },
+    {
+      "question": "¿Cómo evitar que la burger se desarme al partirla en cuartos?",
+      "answer": "Tuesta la cara interna del pan, deja reposar 1 minuto para que el queso fije las capas, clava cuatro palillos y corta con cuchillo de sierra afilado."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 332,
+  "slug": "receta-hamburguesa-cerdo-iberico-manzana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Cerdo y Panceta con Manzana Caramelizada",
+  "metaDescription": "Prepara receta hamburguesa cerdo manzana caramelizada con pesos en gramos y técnica paso a paso: Aguja de cerdo jugosa, queso brie fundido y manzana salteada a la sidra. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa cerdo manzana caramelizada",
+  "secondaryKeywords": [
+    "como hacer hamburguesa cerdo manzana caramelizada",
+    "receta hamburguesa cerdo manzana caramelizada casera",
+    "receta hamburguesa cerdo manzana caramelizada paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa cerdo manzana caramelizada: Aguja de cerdo jugosa, queso brie fundido y manzana salteada a la sidra",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 18,
+    "cookMinutes": 16,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (75% aguja de cerdo / 25% panceta fresca) por hamburguesa",
+    "ingredients": [
+      "240 g de aguja o bondiola de cerdo picada gruesa (6 mm)",
+      "80 g de panceta fresca de cerdo sin piel picada junto con la aguja",
+      "2 panes brioche artesanales tostados (aprox. 80 g c/u)",
+      "180 g de manzana verde Granny Smith o manzana Israel firme en láminas de 4 mm",
+      "60 ml de sidra natural seca o vino blanco seco para desglasar",
+      "70 g de queso brie cremoso en 4 cuñas finas sin corteza excesiva",
+      "25 g de mantequilla sin sal dividida para la manzana y el pan",
+      "15 g de azúcar rubia o panela fina",
+      "30 g de rúcula fresca limpia y bien seca",
+      "35 g de mayonesa mezclada con 12 g de mostaza a la antigua en grano",
+      "4 g de sal marina fina, 2 g de pimienta negra y 1 g de tomillo seco"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1265,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de cerdo con manzana caramelizada combina 120 g de aguja de cerdo con 40 g de panceta fresca por pieza, formando un disco de 160 g cocinado en hierro a 215 °C hasta 68 °C internos. Acompaña con 90 g de manzana salteada en mantequilla y sidra, 35 g de brie fundido, rúcula y mostaza en grano sobre brioche.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de gramajes, temperaturas y tiempos de cocción",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura objetivo",
+      "Tiempo y punto óptimo"
+    ],
+    "rows": [
+      [
+        "Blend aguja/panceta (75/25)",
+        "160 g (1 disco de 1,8 cm)",
+        "215 °C en sartén / 68 °C internos",
+        "3 min por lado + 45 s con queso tapado"
+      ],
+      [
+        "Manzana a la sidra",
+        "90 g (en láminas de 4 mm)",
+        "165 °C fuego medio",
+        "4 a 5 min hasta evaporar sidra y glasear"
+      ],
+      [
+        "Queso brie",
+        "35 g (2 láminas)",
+        "Calor residual con campana",
+        "45 s sobre el cerdo hasta fundir centro"
+      ],
+      [
+        "Pan brioche",
+        "80 g",
+        "170 °C con 8 g mantequilla",
+        "45 s hasta sellar la miga dorada"
+      ],
+      [
+        "Mayo-mostaza en grano",
+        "23 g",
+        "En frío",
+        "Repartir en base y corona para cortar la grasa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Retención térmica",
+      "bestFor": "Caramelizar manzanas a la sidra y dorar cerdo jugoso sin perder calor",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro útil de 26 cm con paredes altas de 4,8 cm",
+        "Hierro fundido precurado con aceite vegetal de fábrica",
+        "Doble pico vertedor para escurrir mantequilla o jugos"
+      ],
+      "pros": [
+        "Mantiene temperatura estable al desglasar con sidra fría",
+        "Genera reacción de Maillard pareja en blends de cerdo y panceta",
+        "Funciona en inducción, gas, vitrocerámica y parrilla"
+      ],
+      "cons": [
+        "Peso de 2,4 kg requiere buen agarre con paño seco",
+        "Necesita secado inmediato y capa fina de aceite tras lavar"
+      ],
+      "analysis": "En una hamburguesa de cerdo, el error más frecuente es sobrecocinar el interior esperando a que la superficie tome color. La sartén de hierro fundido Lodge L10SK3 de 26 cm resuelve esa dificultad porque su masa metálica acumula energía térmica suficiente para dorar el blend de aguja y panceta desde el primer segundo a 215 °C sin caídas bruscas de temperatura. A diferencia de las sartenes finas de aluminio, su fondo grueso mantiene estabilidad incluso al incorporar ingredientes húmedos o fríos, permitiendo saltear las láminas de manzana con mantequilla, azúcar rubia y sidra natural hasta lograr un glaseado brillante sin quemar el caramelo en las esquinas. Sus paredes altas contienen salpicaduras de grasa de panceta, sus dos picos laterales facilitan retirar exceso de líquido y la superficie precurada mejora con cada uso. Tras cocinar, basta enjuagarla con agua tibia, secarla al fuego y aplicar una gota de aceite neutro para conservarla lista.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equilibrio-blend-cerdo-panceta",
+      "heading": "Por qué funciona la mezcla 75/25 de aguja de cerdo y panceta",
+      "level": 2,
+      "paragraphs": [
+        "El lomo magro se vuelve seco al superar 65 °C; la aguja mezclada con un 25 % de panceta fresca aporta colágeno y grasa que protegen cada bocado.",
+        "Al moler con disco de 6 mm, se conserva textura suelta que retiene jugos y admite sellado enérgico sin desarmarse."
+      ],
+      "bullets": [
+        "Relación 75 % aguja magra-vetada y 25 % panceta fresca sin cuero.",
+        "Temperatura de trabajo de la mezcla entre 2 °C y 4 °C antes de formar los discos.",
+        "Salazón exterior justo al apoyar en la sartén para no compactar proteínas."
+      ]
+    },
+    {
+      "id": "manzana-caramelizada-a-la-sidra",
+      "heading": "Paso 1: Cómo caramelizar la manzana a la sidra sin hacer puré",
+      "level": 2,
+      "paragraphs": [
+        "Elige manzanas firmes y ligeramente ácidas como Granny Smith o manzana Israel; córtalas en láminas parejas de 4 mm para que mantengan mordida tras el salteado.",
+        "Derrite 15 g de mantequilla en la Lodge L10SK3 a fuego medio (165 °C), distribuye las láminas en una sola capa con 15 g de azúcar rubia y dóralas 2 minutos por cara antes de verter los 60 ml de sidra natural para desglasar."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Deja reducir la sidra hasta formar un glaseado brillante de jarabe ligero; si queda líquido suelto, humedecerá la corona del pan brioche."
+      }
+    },
+    {
+      "id": "sellado-cerdo-y-control-termico",
+      "heading": "Paso 2: Sellado del medallón, brie fundido y control con termómetro",
+      "level": 2,
+      "paragraphs": [
+        "Forma dos discos de 160 g con una ligera depresión central hecha con el pulgar para evitar que se abomben al encogerse. Precalienta la sartén a 215 °C con apenas unas gotas de aceite neutro.",
+        "Apoya los medallones y presiona suavemente durante 4 segundos con la prensa Cuisinart CSBP-100 solo para asegurar contacto uniforme, sin aplastarlos como un smash fino. Cocina 3 minutos por lado, coloca el queso brie al voltear y tapa 45 segundos."
+      ],
+      "bullets": [
+        "Inserta el termómetro ThermoPro TP19H de costado hasta el centro geométrico.",
+        "Retira del fuego al marcar 66 °C: el calor residual llevará la pieza a 68 °C – 70 °C.",
+        "Deja reposar 2 minutos sobre rejilla antes de armar para redistribuir jugos."
+      ]
+    },
+    {
+      "id": "salsa-mostaza-y-ensamblaje",
+      "heading": "Paso 3: Emulsión de mostaza antigua y montaje equilibrado",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 35 g de mayonesa con 12 g de mostaza a la antigua y una pizca de pimienta recién molida. Su acidez y los granos enteros limpian el paladar frente a la untuosidad de la panceta y el brie.",
+        "Tuesta las caras internas del pan brioche con 10 g de mantequilla durante 45 segundos. Unta la base, coloca un colchón de rúcula seca, asienta el medallón con brie, dispón las manzanas caramelizadas y cierra con la corona untada."
+      ]
+    },
+    {
+      "id": "variaciones-criollas-y-maridaje",
+      "heading": "Toques peruanos opcionales y acompañamientos ideales",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas un contraste andino, cambia la Granny Smith por manzana Delicia y añade un toque de ají mirasol a la mayo.",
+        "Acompaña con camotes fritos con sal de Maras o papas nativas al romero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para dominar las hamburguesas de cerdo",
+    "paragraphs": [
+      "Trabajar cortes porcinos con queso blando exige precisión térmica: la sartén Lodge L10SK3 ofrece inercia de calor estable para sellar sin hervir la carne, mientras la prensa Cuisinart CSBP-100 garantiza contacto parejo sobre la superficie.",
+      "Un termómetro digital instantáneo como el ThermoPro TP19H marca la diferencia entre un cerdo seco a 78 °C y un bocado jugoso y seguro exactamente en 68 °C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro servir la hamburguesa de cerdo a 68 °C internos?",
+      "answer": "Sí. Las guías culinarias actuales fijan la cocción segura del cerdo en 63 °C con 3 minutos de reposo, aunque en carne molida se recomienda alcanzar entre 68 °C y 71 °C medidos en el centro para combinar seguridad alimentaria y máxima jugosidad."
+    },
+    {
+      "question": "¿Puedo usar cerdo ibérico o es mejor aguja convencional con panceta?",
+      "answer": "La presa o aguja de cerdo ibérico ofrece una infiltración grasa excepcional; si la consigues, puedes reducir la panceta a un 15 % del total. Con cerdo blanco convencional, la proporción 75/25 con panceta fresca replica esa terneza sin disparar el costo."
+    },
+    {
+      "question": "¿Qué queso reemplaza bien al brie si no lo tengo a mano?",
+      "answer": "El camembert ofrece un perfil muy similar y algo más intenso. Como alternativa local peruana o más firme, un queso andino semimaduro o queso gouda joven también funden bien junto a la manzana salteada."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

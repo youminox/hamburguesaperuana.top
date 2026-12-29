@@ -1,0 +1,239 @@
+{
+  "id": 343,
+  "slug": "receta-hamburguesa-al-carbon-sin-hincharse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa al Carbón Perfecta Sin Abombarse ni Secarse",
+  "metaDescription": "Prepara receta hamburguesa al carbon perfecta con pesos en gramos y técnica paso a paso: Cómo formar el hoyuelo central y dominar las brasas en dos zonas de calor. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa al carbon perfecta",
+  "secondaryKeywords": [
+    "como hacer hamburguesa al carbon perfecta",
+    "receta hamburguesa al carbon perfecta casera",
+    "receta hamburguesa al carbon perfecta paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa al carbon perfecta: Cómo formar el hoyuelo central y dominar las brasas en dos zonas de calor",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "pattyWeight": "170 g por medallón (680 g totales)",
+    "ingredients": [
+      "680 g de carne molida 80/20 (400 g de aguja y 280 g de asado de tira)",
+      "4 panes de hamburguesa suaves de 80 g (tipo papa o brioche ligero)",
+      "8 g de sal marina fina + 4 g de pimienta negra molida gruesa",
+      "4 láminas (80 g) de queso cheddar rojo o edam fundente",
+      "80 g de cebolla roja en aros delgados + 60 g de tomate firme en rodajas",
+      "40 g de hojas frescas de lechuga americana crujiente",
+      "60 g de mayonesa + 20 g de mostaza amarilla + 10 g de salsa inglesa",
+      "2 kg de carbón de algarrobo o quebracho blanco en trozos medianos"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa al carbon perfecta sin abombarse ni secarse, forma medallones de 170 g más anchos que el pan con un hoyuelo central de 1 cm de profundidad, sala justo antes de tocar la rejilla y cocina sobre brasas en dos zonas: sellado directo a 240 °C durante 3 minutos por lado y término controlado en zona tibia hasta 65 °C internos.",
+  "comparisonTable": {
+    "caption": "Distribución de gramajes, zonas de brasa y tiempos exactos por cada hamburguesa",
+    "headers": [
+      "Componente",
+      "Medida exacta",
+      "Zona de parrilla",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Medallón 80/20",
+        "170 g / 11,5 cm diámetro",
+        "Directa 240 °C e indirecta",
+        "Compensa 15 % de encogimiento lateral"
+      ],
+      [
+        "Hoyuelo central",
+        "3,5 cm ancho x 1 cm hondo",
+        "Previo al fuego",
+        "Evita efecto pelota y cocción desigual"
+      ],
+      [
+        "Sal y pimienta",
+        "2 g sal + 1 g pimienta",
+        "30 s antes de parrillar",
+        "Corteza seca sin extraer jugos"
+      ],
+      [
+        "Queso laminado",
+        "20 g por burger",
+        "Zona indirecta con tapa",
+        "Fundido envolvente en 45 s sin quemar"
+      ],
+      [
+        "Pan tostado",
+        "80 g por pieza",
+        "Borde tibio 160 °C",
+        "Sellado en 30 s sin carbonizarse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Kit de Prensa y Espátula Pesada",
+      "badge": "Control de parrilla",
+      "bestFor": "Manipular medallones gruesos sin partirlos y dosificar la sal al momento",
+      "priceRange": "32 € – 44 € / $24 – $34",
+      "keySpecs": [
+        "Espátula ancha de acero inoxidable con borde biselado rígido",
+        "Prensa de hierro fundido de 16,5 cm con mango térmico",
+        "Salero metálico de flujo constante para sazonado en altura"
+      ],
+      "pros": [
+        "La pala ancha recoge el medallón de 170 g entero sin romper el centro",
+        "Sazona de manera uniforme segundos antes de tocar la brasa",
+        "Sirve tanto en parrilla abierta como en plancha de hierro Lodge"
+      ],
+      "cons": [
+        "No aplastes la carne con la prensa sobre rejillas abiertas",
+        "El acero requiere secado tras lavar para evitar manchas"
+      ],
+      "analysis": "A diferencia de las smash burgers, una hamburguesa al carbón jamás debe aplastarse sobre la rejilla porque su grasa cae directo a las brasas generando llamaradas amargas. El kit Cuisinart CSBP-100 aporta dos piezas clave en parrilla: su espátula rígida de borde biselado se desliza bajo los fierros sin desgarrar la costra al voltear, y su salero dosifica el punto exacto de sal marina justo antes del golpe térmico.",
+      "queryES": "Cuisinart CSBP-100 kit hamburguesas prensa espatula",
+      "queryUS": "Cuisinart CSBP-100 smash burger press kit"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se abomba una hamburguesa al carbón y el truco del hoyuelo",
+      "paragraphs": [
+        "Cuando la carne molida recibe calor intenso desde abajo, las fibras externas se contraen más rápido que el centro blando. Ese empuje hacia adentro empuja el núcleo hacia arriba, convirtiendo el disco en una pelota difícil de morder.",
+        "Forma discos de 11,5 cm de diámetro (1,5 cm más anchos que el pan) y presiona el centro con el pulgar húmedo dejando una cavidad de 3,5 cm por 1 cm de fondo. Al encogerse los bordes, el centro sube hasta quedar nivelado."
+      ],
+      "bullets": [
+        "Pesa 170 g por porción; piezas menores de 140 g se resecan rápido en rejilla abierta.",
+        "Mantén la carne a 4 °C antes de parrillar para que la grasa siga firme."
+      ],
+      "callout": {
+        "label": "No amases la carne",
+        "text": "Manipula cada bola máximo diez segundos; si la comprimes demasiado pierde bolsas de aire y queda densa."
+      }
+    },
+    {
+      "heading": "Configuración de brasas en dos zonas de calor",
+      "paragraphs": [
+        "Repartir carbón por toda la parrilla quema la superficie antes de templar el núcleo. Enciende 2 kg de carbón de algarrobo hasta cubrirlo de ceniza blanca y acomódalo en solo dos tercios de la bandeja.",
+        "Así creas una zona directa de 240 °C para sellar y una zona tibia sin brasa (145 °C) donde terminar la cocción, fundir queso y esquivar llamaradas repentinas."
+      ],
+      "bullets": [
+        "Cepilla los fierros calientes y lubrícalos con papel humedecido en aceite.",
+        "Si gotea grasa y sube llama amarilla, mueve el medallón a la zona fría diez segundos."
+      ]
+    },
+    {
+      "heading": "Sazonado en el último segundo y volteo único",
+      "paragraphs": [
+        "Mezcla aparte mayonesa, mostaza amarilla y salsa inglesa. Nunca añadas sal dentro de la masa cruda porque disuelve proteínas que endurecen la textura.",
+        "Espolvorea sal marina y pimienta por cada lado 30 segundos antes de apoyar en la zona directa. Cocina 3 minutos sin mover, voltea una sola vez con la espátula Cuisinart y jamás presiones."
+      ],
+      "table": {
+        "headers": [
+          "Minuto",
+          "Acción en parrilla",
+          "Temperatura interna",
+          "Detalle clave"
+        ],
+        "rows": [
+          [
+            "0:00 – 3:00",
+            "Sellado cara A directa",
+            "32–36 °C",
+            "Cero presión sobre la carne"
+          ],
+          [
+            "3:00 – 6:00",
+            "Volteo y sellado cara B",
+            "54–58 °C",
+            "Marcas oscuras nítidas de rejilla"
+          ],
+          [
+            "6:00 – 7:30",
+            "Zona indirecta + queso",
+            "63–65 °C",
+            "Tapa o bowl metálico 45 s"
+          ],
+          [
+            "7:30 – 9:30",
+            "Reposo en plato tibio",
+            "66–67 °C",
+            "Jugos estabilizados antes de armar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Control térmico y queso fundido sin llamas",
+      "paragraphs": [
+        "A los seis minutos pasa los medallones a la zona indirecta y mide por el costado con el ThermoPro TP19H. Al marcar 61–63 °C, coloca el cheddar o edam encima.",
+        "Cierra la tapa 45 segundos o cubre con un bowl de acero invertido si usas parrilla abierta peruana; el queso abraza la carne sin quemar la base."
+      ],
+      "callout": {
+        "label": "Cuándo sumar la Lodge L10SK3",
+        "text": "Si tu carbón quedó escaso o hay viento fuerte, apoya la sartén Lodge sobre las brasas para obtener un sellado continuo infalible."
+      }
+    },
+    {
+      "heading": "Tostado del pan y montaje que aguanta hasta el final",
+      "paragraphs": [
+        "Reposa la carne dos minutos mientras tuestas los panes 30 segundos en el borde tibio. Unta salsa en base y tapa.",
+        "Acomoda lechuga americana seca debajo como barrera impermeable, suma tomate con una pizca de sal, apoya el medallón nivelado con queso y remata con aros de cebolla roja."
+      ],
+      "bullets": [
+        "Seca el tomate con papel absorbente para que no humedezca el pan.",
+        "Vierte los jugos del plato de reposo sobre el queso antes de tapar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué llevar junto a tu parrilla de carbón",
+    "paragraphs": [
+      "Trabajar sobre brasas exige utensilios rígidos y lectura térmica rápida. La pala del kit Cuisinart CSBP-100 impide que medallones de 170 g se partan al despegarlos de la rejilla.",
+      "El termómetro ThermoPro TP19H garantiza centros jugosos aunque cambie la intensidad del carbón, mientras una sartén Lodge L10SK3 resuelve panes o cebollas directo sobre las brasas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no debo presionar la hamburguesa con la espátula en la parrilla?",
+      "answer": "Al aplastarla exprimes la grasa derretida y jugos hacia el fuego, secando la carne y creando humo negro amargo."
+    },
+    {
+      "question": "¿Funciona el hoyuelo si hago discos delgados de 100 g?",
+      "answer": "En piezas finas basta un leve hundimiento de 3 mm; el hoyuelo de 1 cm está pensado para medallones de 150 a 200 g."
+    },
+    {
+      "question": "¿Qué cortes peruanos dan mejor proporción 80/20 en carnicería?",
+      "answer": "Pide 60 % aguja o paleta y 40 % asado de tira o pecho, molidos juntos una sola vez en disco grueso."
+    },
+    {
+      "question": "¿A qué temperatura interna es segura y jugosa la hamburguesa al carbón?",
+      "answer": "Con cortes enteros molidos en casa al instante, 64–65 °C ofrece gran jugosidad; para molida comercial sube a 71 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

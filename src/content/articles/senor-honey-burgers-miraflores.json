@@ -1,0 +1,238 @@
+{
+  "id": 93,
+  "slug": "senor-honey-burgers-miraflores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Señor Honey Burgers Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Señor Honey Burgers Miraflores en Miraflores, Lima: prueba su Honey Butter Double Smash, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "señor honey burgers miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "señor honey burgers miraflores mejores hamburguesas",
+    "como llegar señor honey burgers miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de Señor Honey Burgers Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Honey Butter Double Smash en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Señor Honey Burgers",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Av. Mariscal La Mar 1151, Miraflores, Lima",
+    "lat": -12.1109,
+    "lng": -77.0482,
+    "priceRange": "S/ 38 – S/ 66",
+    "signatureBurger": "Cosa de Locos / Honey Butter Double Smash",
+    "styleTag": "Smash de Autor & Hot Honey"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Señor Honey Burgers está ubicado en Av. Mariscal La Mar 1151, Miraflores, Lima, con hamburguesas de autor entre S/ 38 y S/ 66 y un ticket promedio cercano a S/ 70 por persona con bebida y papas. Su propuesta fusiona smash doble de estilo neoyorquino con miel picante de ajíes peruanos (hot honey), mantequilla especiada y mermelada de tocino en clásicos como Cosa de Locos, Real Bahoney y Oklahoney.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Señor Honey Burgers Miraflores",
+    "headers": [
+      "Hamburguesa / Extra",
+      "Ingredientes principales",
+      "Precio",
+      "Perfil"
+    ],
+    "rows": [
+      [
+        "Cosa de Locos",
+        "Doble smash Angus, cheddar, mermelada de tocino con hot honey, cebolla encurtida y shiitake mayo",
+        "S/ 44 – S/ 46",
+        "Dulce, picante y umami"
+      ],
+      [
+        "Real Bahoney",
+        "Triple smash Angus, cheddar, salsa gravy, hilos de papa y smoked mayo",
+        "S/ 52",
+        "Contundente y ahumado"
+      ],
+      [
+        "Gringa Trufada",
+        "Doble smash Angus, cheddar, cebolla crujiente, tocino y mayo de trufa",
+        "S/ 42",
+        "Aromático y cremoso"
+      ],
+      [
+        "Oklahoney",
+        "Doble smash Angus, cebolla sellada en plancha, cheddar, tocino, mayo Señor Honey y mostaza criolla",
+        "S/ 38 – S/ 42",
+        "Estilo Oklahoma dulce-picante"
+      ],
+      [
+        "Señor Wagyu",
+        "200 g de Wagyu smash, cheddar, cebolla caramelizada, arúgula, tocino del cielo y buttermayo",
+        "S/ 66",
+        "Corte prémium"
+      ],
+      [
+        "Hot Honey Chicken",
+        "Pollo crujiente en miel picante, coleslaw, ranch y pickles",
+        "S/ 40",
+        "Crujiente y ácido"
+      ],
+      [
+        "Papas con miel, parmesano y tocino",
+        "Papas fritas con parmesano, hot honey y tocino / versión Amazónica con chorizo y ají charapita",
+        "S/ 28 – S/ 32",
+        "Para compartir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Double Play Plancha Reversible",
+      "badge": "Superficie de sellado",
+      "bestFor": "Lograr costra fina y caramelizada en dobles smash al estilo de Mariscal La Mar",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 42,5 × 24 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Cara lisa de contacto total sin recubrimientos químicos",
+        "Peso de 4,2 kg que sostiene el calor entre tandas",
+        "Apta para gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Permite sellar dos discos dobles y tostar el pan brioche en mantequilla",
+        "Genera bordes de encaje crujientes en menos de 90 segundos",
+        "Retención térmica estable en cocinas domésticas"
+      ],
+      "cons": [
+        "Exige secado inmediato y capa fina de aceite al terminar",
+        "Genera humo si se coloca mantequilla directa desde frío"
+      ],
+      "analysis": "El atractivo de Señor Honey Burgers está en el contraste entre carne Angus muy sellada y el glaseado tibio de miel picante con mantequilla. En sartenes delgadas la carne suelta agua antes de dorarse. La plancha Lodge LDP3 aporta la masa térmica necesaria para aplastar bolas de 80 g a 240 °C y conseguir esa costra firme en segundos.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 double play reversible griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula M18290",
+      "badge": "Corte limpio",
+      "bestFor": "Despegar discos dobles conservando intacta la costra Maillard",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable rígido y mango resistente a 232 °C",
+      "originSpec": "EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de 10 × 12,7 cm",
+        "Mango antideslizante resistente al calor de plancha"
+      ],
+      "pros": [
+        "Raspa la costra pegada al hierro sin flexionarse",
+        "Levanta doble disco con cheddar fundido de una pasada"
+      ],
+      "cons": [
+        "No usar sobre sartenes antiadherentes de teflón",
+        "Se recomienda lavado a mano"
+      ],
+      "analysis": "Para replicar una double smash estilo Honey Butter con mermelada de tocino, el disco debe despegarse sin romper el encaje dorado. La hoja rígida biselada de la Mercer M18290 entra plana por debajo de la carne y evita que la mitad de la costra quede pegada en la plancha.",
+      "queryES": "Mercer Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-senor-honey-lima",
+      "heading": "La propuesta de Señor Honey Burgers en el mapa limeño",
+      "level": 2,
+      "paragraphs": [
+        "Instalado en la avenida Mariscal La Mar en Miraflores, Señor Honey Burgers construyó su identidad combinando técnica smash de estilo neoyorquino con un aderezo poco común en Lima: miel picante infusionada con ajíes peruanos y mantequilla especiada.",
+        "En lugar de saturar el paladar con dulce, la cocina equilibra esa densidad con cebolla encurtida, pepinillos, cheddar fundido y salsas umami como la shiitake mayo o la mostaza criolla."
+      ],
+      "bullets": [
+        "Formato de burger bar urbano con barra, cerveza artesanal y combos para compartir.",
+        "Gasto medio sentado en salón: alrededor de S/ 65 a S/ 75 por persona."
+      ]
+    },
+    {
+      "id": "mejores-burgers-de-la-carta",
+      "heading": "Qué pedir: sus hamburguesas más representativas",
+      "level": 2,
+      "paragraphs": [
+        "La Cosa de Locos (S/ 44 – S/ 46) es su emblema: doble smash Angus, doble cheddar, mermelada de tocino con hot honey, cebolla encurtida y shiitake mayo. La Oklahoney (S/ 38 – S/ 42) aplica técnica Oklahoma con cebolla prensada en la carne y mayo Señor Honey.",
+        "Para apetito grande destacan la Real Bahoney (S/ 52) con triple disco, gravy e hilos de papa, y la Señor Wagyu (S/ 66) con 200 g de Wagyu, tocino del cielo y buttermayo."
+      ],
+      "callout": {
+        "label": "Tip para compartir",
+        "text": "Las papas con miel, parmesano y tocino (S/ 28) o las Papas Amazónicas (S/ 32) rinden fácilmente para dos personas."
+      }
+    },
+    {
+      "id": "ubicacion-horarios-como-llegar",
+      "heading": "Ubicación en Av. Mariscal La Mar, horarios y cómo llegar",
+      "level": 2,
+      "paragraphs": [
+        "El local se encuentra en Av. Mariscal La Mar 1151, Miraflores, a pocas cuadras de la avenida Santa Cruz. Atiende habitualmente todos los días de 1:00 p. m. a 11:00 p. m., con mayor demanda viernes y sábados desde las 8:00 p. m.",
+        "Si vas en grupo conviene reservar por Mesa 24/7. Hay cocheras privadas en calles transversales como Mendiburu y José Gálvez, además de cobertura por apps de delivery en Miraflores, San Isidro y Barranco."
+      ]
+    },
+    {
+      "id": "como-replicar-honey-butter-double-smash",
+      "heading": "Cómo replicar su Honey Butter Double Smash en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para recrear ese perfil mantequilloso dulce-picante en casa, derrite 50 g de mantequilla sin sal a fuego mínimo con 2 cucharadas de miel de abeja, 1/2 cucharadita de pasta de ají amarillo o ají limo picado muy fino, ajo en polvo y sal marina. Aplícala solo al final sobre la carne o el pan tostado para que los azúcares no se quemen en la plancha.",
+        "Sella dos bolas 80/20 de 80 g sobre la plancha ardiente, coloca cheddar tras voltearlas y equilibra la untuosidad con cebolla encurtida en vinagre o pepinillos ácidos."
+      ],
+      "bullets": [
+        "Tuesta el pan brioche en mantequilla simple para crear barrera contra la humedad.",
+        "Para acercarte a la Cosa de Locos, añade tocino picado caramelizado con una pizca de azúcar rubia."
+      ]
+    },
+    {
+      "id": "veredicto-final-senor-honey",
+      "heading": "Balance calidad-precio en Miraflores",
+      "level": 2,
+      "paragraphs": [
+        "Señor Honey Burgers compite en la franja de burger bar de autor de Miraflores, justificando su ticket en cortes Angus y Wagyu, salsas propias y un contraste dulce-picante bien medido que respeta la costra crujiente de la smash."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios clave para recrear este estilo en tu cocina",
+    "paragraphs": [
+      "Una plancha pesada como la Lodge LDP3 y una espátula rígida biselada tipo Mercer M18290 resuelven el sellado limpio. Si prefieres estandarizar discos gruesos en reuniones, un molde como la prensa Cuisinart CSBP-100 ayuda a mantener diámetros uniformes, aunque para smash siempre se parte de bolas sueltas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda Señor Honey Burgers en Miraflores?",
+      "answer": "En Av. Mariscal La Mar 1151, Miraflores, Lima, cerca del cruce con la avenida Santa Cruz."
+    },
+    {
+      "question": "¿Cuánto cuestan las hamburguesas en Señor Honey Burgers?",
+      "answer": "Van de S/ 38 a S/ 52 en opciones Angus dobles o triples como Oklahoney, Gringa Trufada, Cosa de Locos y Real Bahoney, hasta S/ 66 en la Señor Wagyu."
+    },
+    {
+      "question": "¿Cuál es la hamburguesa más pedida de Señor Honey?",
+      "answer": "La Cosa de Locos (S/ 44 – S/ 46), con doble smash Angus, cheddar, mermelada de tocino con miel picante, cebolla encurtida y shiitake mayo."
+    },
+    {
+      "question": "¿Cómo se prepara la salsa de miel y mantequilla picante en casa?",
+      "answer": "Funde 50 g de mantequilla con 2 cucharadas de miel y 1/2 cucharadita de ají limo o ají amarillo a fuego muy bajo, y pincela al momento de armar."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 70,
+  "slug": "temperatura-interna-segura-hamburguesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Temperatura Interna Exacta de una Hamburguesa: Tabla °C / °F Segura",
+  "metaDescription": "Guía técnica completa sobre temperatura interna carne molida hamburguesa: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "temperatura interna carne molida hamburguesa",
+  "secondaryKeywords": [
+    "temperatura interna carne molida hamburguesa guia",
+    "temperatura interna carne molida hamburguesa peru",
+    "temperatura interna carne molida hamburguesa consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo temperatura interna carne molida hamburguesa con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura interna segura estándar para carne molida de hamburguesa comercial es de 71 °C (160 °F) en el centro geométrico, umbral que elimina bacterias como E. coli y Salmonella de inmediato. Si mueles cortes enteros frescos en casa bajo higiene estricta, puedes trabajar términos medios entre 60 °C y 63 °C (140 °F – 145 °F) manteniendo jugosidad.",
+  "comparisonTable": {
+    "caption": "Tabla de temperatura interna para hamburguesas de res en °C y °F",
+    "headers": [
+      "Término de cocción",
+      "Temperatura centro (°C / °F)",
+      "Color y textura",
+      "Seguridad alimentaria"
+    ],
+    "rows": [
+      [
+        "Poco hecha (Rare)",
+        "52 °C – 54 °C / 125 °F – 130 °F",
+        "Centro rojo intenso, muy blando",
+        "No apta para carne molida comercial"
+      ],
+      [
+        "Término medio (Medium)",
+        "60 °C – 63 °C / 140 °F – 145 °F",
+        "Centro rosado jugoso",
+        "Solo con corte entero molido al momento"
+      ],
+      [
+        "Tres cuartos (Medium Well)",
+        "66 °C – 68 °C / 150 °F – 155 °F",
+        "Rosado pálido en el núcleo",
+        "Riesgo bajo si se sostiene más de 60 s"
+      ],
+      [
+        "Bien cocida (Estándar)",
+        "71 °C+ / 160 °F+",
+        "Marrón parejo, jugosa con 80/20",
+        "Segura según USDA y norma peruana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Lectura en 2-3 segundos",
+      "bestFor": "Medir el centro exacto de hamburguesas gruesas sin romper el disco ni perder jugos",
+      "priceRange": "20 € – 28 € / $18 – $25",
+      "keySpecs": [
+        "Rango de -50 °C a 300 °C con respuesta de 2 a 3 segundos y precisión ±0,5 °C",
+        "Sonda fina plegable de acero inoxidable e impermeabilidad IP65",
+        "Pantalla retroiluminada giratoria 180° con botón Hold y base magnética"
+      ],
+      "pros": [
+        "Detecta el punto justo para retirar a 68 °C y alcanzar 71 °C en reposo",
+        "Evita cortar la hamburguesa en la plancha para revisar el color",
+        "Alterna fácilmente entre grados Celsius y Fahrenheit"
+      ],
+      "cons": [
+        "Usa pila AAA en lugar de batería USB recargable",
+        "No debe dejarse dentro de hornos o parrillas cerradas"
+      ],
+      "analysis": "Guiarse por el color del jugo o por minutos fijos falla porque cada quemador transfiere calor distinto y la carne molida se oxida con rapidez antes de cocinarse. El ThermoPro TP19H resuelve esa incertidumbre con una sonda fina de 1,6 mm que entrega lecturas estables en dos a tres segundos. Al insertarlo horizontalmente por el costado del medallón puedes retirar la carne a los 68 °C exactos y aprovechar el calor residual para completar los 71 °C seguros sin resecar la mezcla. Su función Hold bloquea el número en pantalla para leer lejos del humo y su cuerpo sellado IP65 soporta lavados rápidos bajo el caño entre tandas de carne cruda y cocida, convirtiéndolo en la herramienta básica para burgers artesanales consistentes. Gracias a su pantalla giratoria automática y su imán posterior, siempre queda visible junto a la cocina tanto para zurdos como diestros en pleno servicio.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la carne molida exige más calor que un bife",
+      "paragraphs": [
+        "En un corte entero como lomo fino o picaña, bacterias como Escherichia coli O157:H7 habitan solo en la superficie exterior. Sellar ambas caras a más de 200 °C destruye esos microorganismos al instante aunque el centro quede a 55 °C.",
+        "Cuando la res pasa por una picadora como la Bosch ProPower MFW67440 o un molino comercial, toda la superficie externa queda mezclada en el interior del disco. Por eso las guías sanitarias establecen 71 °C (160 °F) como umbral seguro universal."
+      ],
+      "bullets": [
+        "El color marrón interno no prueba inocuidad: carnes descongeladas pueden oscurecer antes de llegar a 65 °C.",
+        "Una res fresca rica en mioglobina puede lucir ligeramente rosada incluso por encima de 71 °C.",
+        "Solo un termómetro de penetración confirma la temperatura real del núcleo."
+      ],
+      "callout": {
+        "label": "Población vulnerable",
+        "text": "Niños, embarazadas, adultos mayores y personas inmunodeprimidas deben consumir hamburguesas únicamente a 71 °C (160 °F) o más."
+      }
+    },
+    {
+      "heading": "Cómo insertar la sonda sin errores de lectura",
+      "paragraphs": [
+        "Pinchar la hamburguesa verticalmente desde arriba suele falsear el dato: si la punta toca la plancha caliente o el queso fundido marcará más de 100 °C mientras el centro sigue frío.",
+        "Levanta apenas el borde con la espátula e introduce la sonda de forma horizontal por el lateral hasta llegar al centro geométrico de la pieza."
+      ],
+      "bullets": [
+        "Penetra al menos 2,5 cm en hamburguesas gruesas de 150 g a 180 g.",
+        "Evita apoyar la punta sobre trozos de tocino incrustado o grasa sólida.",
+        "Limpia y desinfecta la sonda tras medir discos que aún no alcanzan los 71 °C."
+      ]
+    },
+    {
+      "heading": "Cocción residual y el punto de retiro ideal",
+      "paragraphs": [
+        "Una hamburguesa gruesa continúa subiendo entre 2 °C y 3 °C durante los dos minutos posteriores a salir de la plancha porque el calor acumulado en la costra migra hacia adentro.",
+        "Para lograr 71 °C reales sin perder jugosidad, retira el medallón cuando marque 68 °C y déjalo reposar dos minutos sobre una rejilla tibia antes de montarlo en el pan."
+      ],
+      "bullets": [
+        "El reposo breve estabiliza los jugos internos para no humedecer la base del pan.",
+        "Evita apilar hamburguesas calientes en recipientes tapados: el vapor ablanda la costra.",
+        "Usa proporción 80/20 para mantener sensación suculenta a cocción completa."
+      ]
+    },
+    {
+      "heading": "Temperatura en smash burgers muy delgadas",
+      "paragraphs": [
+        "Una smash burger de 75 g aplastada a 4 mm supera los 71 °C a 75 °C en apenas 75 a 90 segundos totales. Debido a su escaso espesor, resulta inviable e innecesario buscar centros rosados.",
+        "Su jugosidad proviene de la grasa 80/20 derretida rápidamente, el queso fundido entre capas y los bordes encaje caramelizados en plancha pesada."
+      ],
+      "bullets": [
+        "Si necesitas verificar una smash fina, inserta la sonda en ángulo casi paralelo a la plancha.",
+        "No la dejes más de 40 segundos tras el volteo con queso encima para no secarla."
+      ]
+    },
+    {
+      "heading": "Umbrales obligatorios para mezclas con cerdo o pollo",
+      "paragraphs": [
+        "En sangucherías y cocinas peruanas es frecuente mezclar res con panceta, chorizo o preparar hamburguesas artesanales de pollo molido. Cada proteína exige un mínimo térmico propio.",
+        "Cualquier hamburguesa que incluya cerdo debe alcanzar mínimo 71 °C, mientras que las de pollo o pavo molido requieren obligatoriamente 74 °C (165 °F) en el centro."
+      ],
+      "bullets": [
+        "Res pura o mezcla res/cerdo: mínimo 71 °C (160 °F).",
+        "Pollo o pavo molido: mínimo 74 °C (165 °F).",
+        "Mantén la carne cruda por debajo de 4 °C hasta el segundo de apoyar en el fuego."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo combinar seguridad alimentaria y jugosidad",
+    "paragraphs": [
+      "Alcanzar 71 °C sin obtener una hamburguesa seca requiere tres hábitos simples: elegir mezcla 80/20, trabajar con plancha bien caliente para sellar rápido y retirar la carne en 68 °C aprovechando la cocción residual.",
+      "Un termómetro instantáneo como el ThermoPro TP19H elimina las suposiciones desde el primer uso y protege tanto a tu familia como a los clientes de un emprendimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro pedir hamburguesa término medio en Perú?",
+      "answer": "Solo cuando el restaurante muele cortes enteros frescos diariamente bajo cadena de frío estricta. Si emplea carne molida comercial o congelada de terceros, lo más seguro es pedirla a 71 °C."
+    },
+    {
+      "question": "¿Por qué el centro luce algo rosado si ya marca 71 °C?",
+      "answer": "La mioglobina en carne muy fresca o ciertos condimentos pueden mantener un tono rosado aun superando los 71 °C. El termómetro calibrado prevalece siempre sobre el color."
+    },
+    {
+      "question": "¿Sirve un termómetro láser infrarrojo para medir hamburguesas?",
+      "answer": "No para el interior. El láser mide solo la temperatura superficial de la plancha o la costra; para el núcleo necesitas una sonda de penetración."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

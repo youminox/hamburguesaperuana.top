@@ -1,0 +1,220 @@
+{
+  "id": 375,
+  "slug": "receta-pan-hamburguesa-sin-gluten-esponjoso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Pan de Hamburguesa Sin Gluten Esponjoso con Psyllium",
+  "metaDescription": "Prepara receta pan hamburguesa sin gluten con pesos en gramos y técnica paso a paso: Miga aireada que no se desgrana gracias a la cáscara de psyllium. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta pan hamburguesa sin gluten",
+  "secondaryKeywords": [
+    "como hacer pan hamburguesa sin gluten",
+    "receta pan hamburguesa sin gluten casera",
+    "receta pan hamburguesa sin gluten paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta pan hamburguesa sin gluten: Miga aireada que no se desgrana gracias a la cáscara de psyllium",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 22,
+    "servings": 6,
+    "difficulty": "Media",
+    "ingredients": [
+      "220 g de harina de arroz blanco extrafina",
+      "120 g de almidón de yuca (tapioca)",
+      "60 g de fécula de papa (chuño blanco)",
+      "22 g de cáscara de psyllium molida",
+      "380 g de agua tibia a 38 °C",
+      "50 g de huevo entero batido",
+      "45 g de aceite de oliva suave o mantequilla derretida",
+      "20 g de azúcar o miel",
+      "9 g de sal fina",
+      "7 g de levadura seca sin gluten",
+      "10 g de ajonjolí blanco"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1064,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer pan de hamburguesa sin gluten esponjoso, hidrata 22 g de cáscara de psyllium en 380 g de agua a 38 °C por 5 minutos hasta formar gel. Amasa con 220 g de harina de arroz, 120 g de almidón de yuca, 60 g de chuño, huevo, aceite y levadura. Forma 6 bollos, leva 50 minutos y hornea a 200 °C hasta 96 °C internos.",
+  "comparisonTable": {
+    "caption": "Balance de harinas sin gluten sobre 400 g de secos base",
+    "headers": [
+      "Ingrediente",
+      "Peso (g)",
+      "% panadero",
+      "Función estructural"
+    ],
+    "rows": [
+      [
+        "Harina de arroz extrafina",
+        "220 g",
+        "55 %",
+        "Base neutra y cuerpo ligero"
+      ],
+      [
+        "Almidón de yuca (tapioca)",
+        "120 g",
+        "30 %",
+        "Elasticidad amable y corteza dorada"
+      ],
+      [
+        "Fécula de papa (chuño)",
+        "60 g",
+        "15 %",
+        "Retención de humedad y suavidad"
+      ],
+      [
+        "Cáscara de psyllium",
+        "22 g",
+        "5,5 %",
+        "Gel hidrocoloide que imita red de gluten"
+      ],
+      [
+        "Agua tibia (38 °C)",
+        "380 g",
+        "95 %",
+        "Hidrata psyllium y almidones sin resecar"
+      ],
+      [
+        "Horneado con vapor",
+        "200 °C",
+        "20 – 22 min",
+        "Núcleo a 95 °C – 97 °C sin centro gomoso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Cocina de Alta Precisión",
+      "badge": "Antigomoso",
+      "bestFor": "Confirmar 96 °C internos obligatorios en panes sin gluten de alta hidratación",
+      "category": "Termómetro digital de sonda",
+      "materialSpec": "Sonda de acero inoxidable ultrafina con sellado IP65",
+      "originSpec": "Precisión ±0,5 °C",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura instantánea en 2 a 3 segundos",
+        "Pantalla retroiluminada giratoria",
+        "Punta estrecha que no colapsa la miga"
+      ],
+      "pros": [
+        "Evita retirar panes sin gluten con el núcleo aún crudo",
+        "Mide el agua a 38 °C para activar levadura y psyllium",
+        "Sirve en la misma cena para controlar carnes a la plancha"
+      ],
+      "cons": [
+        "Uso manual puntual, no es sonda fija con cable",
+        "Conviene limpiarla al instante por los almidones"
+      ],
+      "analysis": "El fallo más frecuente al hornear pan sin gluten casero ocurre al confiar únicamente en el dorado exterior: con 95 % de hidratación y presencia de almidón de yuca y chuño blanco, la corteza toma color dorado mucho antes de que el interior alcance la temperatura necesaria para gelatinizar. Si apagas el horno demasiado pronto, el centro colapsa al enfriarse y queda pastoso o pegajoso al corte. Con el ThermoPro TP19H basta pinchar lateralmente un bollo a los 20 minutos de cocción: si marca 90 °C, mantén la bandeja tres o cuatro minutos más hasta registrar entre 95 °C y 97 °C. Esa medición puntual asegura una miga aireada, elástica y capaz de resistir una hamburguesa doble sin desgranarse. Además, antes del amasado te permite templar el agua a 38 °C exactos para activar el gel de psyllium sin dañar la levadura, y después verifica tus discos smash en sartén.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcion-gel-psyllium-sin-gluten",
+      "heading": "El secreto de la malla de psyllium: cero miga que se desgrana",
+      "level": 2,
+      "paragraphs": [
+        "Muchas versiones de receta pan hamburguesa sin gluten producen bollos quebradizos o masas líquidas difíciles de manejar. La cáscara de psyllium resuelve ambos problemas formando un gel elástico natural al hidratarse.",
+        "Combinado con harina de arroz, almidón de yuca y chuño blanco —ingredientes habituales en mercados peruanos— permite bolear con las manos y retener gas de fermentación como una masa tradicional."
+      ],
+      "bullets": [
+        "Mezcla 55 % arroz, 30 % yuca y 15 % papa de sabor neutro.",
+        "95 % de hidratación indispensable para alimentar al psyllium.",
+        "Un único levado ya boleado evita perder fuerza gasificante."
+      ]
+    },
+    {
+      "id": "preparacion-gel-y-mezcla",
+      "heading": "Paso 1: Activación del gel de psyllium y amasado de la masa rápida",
+      "level": 2,
+      "paragraphs": [
+        "Mide 380 g de agua a 38 °C con el ThermoPro TP19H, disuelve azúcar y levadura y bate con los 22 g de psyllium hasta formar un gel espeso en 5 minutos.",
+        "Tamiza aparte harina de arroz, almidón de yuca, chuño y sal. Incorpora el gel, huevo y aceite, amasando 5 minutos hasta obtener masa lisa y moldeable."
+      ],
+      "callout": {
+        "label": "Precaución celíaca",
+        "text": "Usa harinas, psyllium y levadura con sello libre de gluten, evitando tablas o cucharas de madera usadas previamente con trigo."
+      }
+    },
+    {
+      "id": "formado-unico-levado-humedad",
+      "heading": "Paso 2: Boleado con manos aceitadas y levado único controlado",
+      "level": 2,
+      "paragraphs": [
+        "Con palmas ligeramente aceitadas divide en 6 porciones de 150 g y bolea sobre papel sulfurizado formando discos de 9 cm de diámetro.",
+        "Cubre sin apretar con film aceitado y fermenta 50 minutos a 27 °C hasta que crezcan un 70 % con superficie tersa."
+      ]
+    },
+    {
+      "id": "horneado-con-vapor-y-enfriado",
+      "heading": "Paso 3: Horneado a 200 °C con vapor inicial y enfriamiento paciente",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta el horno a 200 °C con una bandeja vacía abajo. Pincela los bollos con huevo batido, espolvorea ajonjolí y vierte medio vaso de agua caliente en la bandeja inferior al cerrar para generar vapor 8 minutos.",
+        "Hornea 20 a 22 minutos hasta llegar a 96 °C internos medidos con el ThermoPro TP19H. Enfría 60 minutos en rejilla antes de cortar para que los almidones asienten."
+      ],
+      "bullets": [
+        "Nunca cortes en caliente o la fécula de yuca se volverá gomosa.",
+        "El vapor inicial evita grietas bruscas en la corteza.",
+        "Al enfriar recupera elasticidad al presionarlo."
+      ]
+    },
+    {
+      "id": "tostado-y-montaje-sin-contaminacion",
+      "heading": "Paso 4: Tostado en hierro fundido y burgers peruanas libres de gluten",
+      "level": 2,
+      "paragraphs": [
+        "Rebana con cuchillo limpio y tuesta 45 segundos con mantequilla en la sartén Lodge L10SK3 libre de trazas de trigo para crear barrera crujiente.",
+        "Rellena con discos 80/20 prensados con la Cuisinart CSBP-100, queso Edam, mayonesa de ají amarillo y papas crocantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para hornear pan sin gluten sin errores",
+    "paragraphs": [
+      "El termómetro ThermoPro TP19H evita sacar panes antes de alcanzar 96 °C internos, eliminando el centro pastoso típico de harinas sin trigo.",
+      "Complementa con la sartén Lodge L10SK3 bien higienizada y la prensa Cuisinart CSBP-100 para sellar hamburguesas jugosas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona igual el psyllium en polvo ultrafino que en cáscara molida?",
+      "answer": "El polvo ultrafino absorbe más agua; si lo usas, baja de 22 g a 18 g para mantener la miga aireada y ligera."
+    },
+    {
+      "question": "¿Por qué hay que esperar una hora para cortar este pan?",
+      "answer": "El almidón de yuca y el chuño estabilizan su estructura al bajar de 35 °C; cortarlo tibio arrastra la miga húmeda."
+    },
+    {
+      "question": "¿Puedo sustituir la harina de arroz por sorgo o trigo sarraceno?",
+      "answer": "Sí, manteniendo el 55 % del peso seco total, aunque aportará un perfil más rústico y color tostado."
+    },
+    {
+      "question": "¿Cómo se conserva y recalienta sin endurecerse?",
+      "answer": "Dura 2 días en bolsa cerrada o 3 meses congelado ya rebanado; tuesta directo en la Lodge L10SK3 con mantequilla."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

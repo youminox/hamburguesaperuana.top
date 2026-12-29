@@ -1,0 +1,245 @@
+{
+  "id": 129,
+  "slug": "blast-smash-burgers-barranco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Blast Smash Burgers Barranco: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Blast Smash Burgers Barranco en Barranco, Lima: prueba su Oklahoma Onion Smash, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "blast smash burgers barranco carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas barranco, lima",
+    "blast smash burgers barranco mejores hamburguesas",
+    "como llegar blast smash burgers barranco"
+  ],
+  "searchIntentSummary": "Guía verificada de Blast Smash Burgers Barranco (Barranco, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Oklahoma Onion Smash en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Blast Smash Burgers",
+    "city": "Lima",
+    "district": "Barranco",
+    "address": "Jr. Colina 105, Barranco, Lima",
+    "lat": -12.1461,
+    "lng": -77.0228,
+    "priceRange": "S/ 25 – S/ 43",
+    "signatureBurger": "Oklahoma Onion Smash",
+    "styleTag": "Smash Barranco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Blast Smash Burgers Barranco atiende en Jr. Colina 105, Barranco, Lima (a pocos pasos del Parque Municipal y Av. Grau), todos los días de 12:00 p. m. a 10:00 p. m. bajo formato walk-in sin reservas. Sus hamburguesas individuales oscilan entre S/ 25.00 y S/ 35.00 (combos hasta S/ 43.00), destacando por sus bordes encaje crujientes, cerveza artesanal propia y versiones dobles con cebolla al estilo Oklahoma.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios aproximados en soles (S/) de Blast Smash Burgers Barranco",
+    "headers": [
+      "Hamburguesa / Acompañamiento",
+      "Composición principal",
+      "Precio aprox. sola",
+      "Notas / Perfil de sabor"
+    ],
+    "rows": [
+      [
+        "Classic Smash",
+        "Disco smash caramelizado, queso americano fundido, pepinillos, cebolla, kétchup y mostaza en brioche",
+        "S/ 25.00 – S/ 26.00",
+        "Combos con papas desde S/ 39.00"
+      ],
+      [
+        "Double / Big Smash (estilo Oklahoma)",
+        "Doble o triple disco ultrafino, queso americano por capa, cebolla fina o crocante y salsa de la casa",
+        "S/ 32.00 – S/ 35.00",
+        "Favorita para pedir con extra de cebolla caramelizada"
+      ],
+      [
+        "Bacon Smash",
+        "Carne smasheada, queso americano fundido, tiras de tocino crocante y salsa Blast",
+        "S/ 32.00",
+        "Equilibrio salado-ahumado"
+      ],
+      [
+        "Spicy Smash",
+        "Carne smash, queso americano y rodajas de jalapeños frescos con salsa picante",
+        "S/ 30.00",
+        "Picor limpio y ácido"
+      ],
+      [
+        "Crispy Veggie",
+        "Medallón vegetariano empanizado en panko, queso fundido, tomate, pepinillos y salsa",
+        "S/ 26.00",
+        "Alternativa crocante sin carne"
+      ],
+      [
+        "Fries + Cerveza artesanal / Cookie",
+        "Papas fritas con escamas de sal de mar, pinta de la casa y cookie con chispas de chocolate",
+        "S/ 12.00 – S/ 22.00",
+        "Cerveza elaborada en su cervecería de Barranco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger de Hierro Fundido",
+      "badge": "Bordes encaje reales",
+      "bestFor": "Prensar discos de 75 g con cebolla laminada estilo Oklahoma",
+      "category": "Prensa smash burger",
+      "materialSpec": "Hierro fundido macizo con mango ergonómico y papel",
+      "originSpec": "EE. UU.",
+      "priceRange": "30 € – 44 € / $24 – $36",
+      "keySpecs": [
+        "Prensa plana pesada de 15 cm",
+        "Incluye espátula rígida y hojas protectoras"
+      ],
+      "pros": [
+        "Incrusta la cebolla en la carne mientras aplana los bordes",
+        "Evita centros abombados y cocción desigual"
+      ],
+      "cons": [
+        "Exige secar el hierro después de lavar",
+        "Trabaja un disco grande por golpe"
+      ],
+      "analysis": "En una Oklahoma Onion Smash, las hebras de cebolla blanca deben incrustarse en la carne durante los primeros 10 segundos de prensado. La prensa Cuisinart CSBP-100 ejerce peso uniforme para lograr bordes translúcidos crujientes al instante.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smash burger press"
+    },
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Calor de plancha comercial",
+      "bestFor": "Sostener 240 °C estables al aplastar carne fría y cebolla",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 42,5 x 24,1 cm",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Masa térmica de 4,2 kg sobre dos hornallas",
+        "Cara lisa ideal para raspar costra Maillard"
+      ],
+      "pros": [
+        "Espacio cómodo para dos discos dobles a la vez",
+        "Evapora el agua de la cebolla sin hervir la res"
+      ],
+      "cons": [
+        "Requiere 8–10 minutos de precalentamiento",
+        "Genera humo intenso al sellar en seco"
+      ],
+      "analysis": "La cebolla laminada suelta vapor inmediato sobre el metal. Con más de cuatro kilos de hierro macizo, la plancha Lodge LDP3 evita que la temperatura caiga bajo 120 °C y dora carne y cebolla al unísono.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Corte al ras",
+      "bestFor": "Despegar el disco smash y la cebolla caramelizada sin romper costra",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inox rígido con mango térmico hasta 232 °C",
+      "originSpec": "Mercer EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Pala rígida biselada de 10 x 12,7 cm",
+        "Mango antideslizante resistente al calor"
+      ],
+      "pros": [
+        "Recupera intacta toda la costra adherida al hierro",
+        "Soporta burgers dobles y triples sin flectar"
+      ],
+      "cons": [
+        "No apta para sartenes con teflón",
+        "Lavar a mano tras cada uso"
+      ],
+      "analysis": "Gran parte del sabor de Blast está pegado a la plancha. La espátula Mercer M18290 corta en ángulo bajo como una rasqueta comercial, levantando costra y cebolla tostada intactas.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El concepto de Blast Smash Burgers en el corazón de Barranco",
+      "paragraphs": [
+        "Reconocible por su pared de mayólica verde en una esquina bohemia, Blast Smash Burgers Barranco replica la fórmula purista que llevó a la marca a brillar en el Burger Fest: carta corta, plancha a temperatura agresiva y técnica smash estadounidense sin rellenos innecesarios.",
+        "El servicio es formato walk-in sin reservas: pides directo en barra y disfrutas en salón o mesa junto a la calle, acompañado de cerveza artesanal elaborada en su propia cervecería barranquina."
+      ],
+      "bullets": [
+        "Discos ultrafinos con bordes encaje crocantes y centro jugoso.",
+        "Pan brioche ligero que abraza el queso americano sin desarmarse.",
+        "Cookie con chispas de chocolate y sal de mar como cierre dulce."
+      ]
+    },
+    {
+      "heading": "Carta, precios en soles y qué pedir en Barranco",
+      "paragraphs": [
+        "Las burgers individuales van de S/ 25.00 – S/ 26.00 en la Classic Smash y la Crispy Veggie hasta S/ 30.00 – S/ 35.00 en Bacon Smash, Spicy Smash o Big Smash doble/triple. En combo con papas fritas con sal de mar y bebida rondan entre S/ 39.00 y S/ 43.00.",
+        "Para acercarte al perfil Oklahoma Onion Smash, pide doble carne con extra de cebolla (o su versión especial en pizarra): la mezcla de cebolla tostada, queso fundido, pepinillos y salsa de la casa equilibra grasa y acidez."
+      ],
+      "callout": {
+        "label": "Tip para la visita",
+        "text": "Viernes y sábado entre 7:30 p. m. y 9:00 p. m. la barra junta fila rápida; llega con 15 minutos de margen porque no aceptan reservas."
+      }
+    },
+    {
+      "heading": "Ubicación exacta en Jr. Colina 105, horarios y delivery",
+      "paragraphs": [
+        "Está ubicado en Jr. Colina 105, Barranco, Lima, a una cuadra del Parque Municipal de Barranco y muy cerca de la Av. Grau y la bajada hacia el Puente de los Suspiros.",
+        "Atiende de lunes a domingo de 12:00 p. m. a 10:00 p. m. en horario corrido, además de operar por Rappi, Rappi Turbo y PedidosYa en Barranco, Miraflores y zonas cercanas."
+      ],
+      "bullets": [
+        "Dirección Google Maps: Jr. Colina 105, Barranco, Lima.",
+        "Horario continuo: lunes a domingo de 12:00 p. m. a 10:00 p. m."
+      ]
+    },
+    {
+      "heading": "Cómo replicar su Oklahoma Onion Smash en casa paso a paso",
+      "paragraphs": [
+        "Corta cebolla blanca en láminas de 1 mm y sécala brevemente con papel absorbente. Forma dos bolas sueltas de 75 g con res 80/20 fría sin amasar. Calienta la plancha Lodge LDP3 en seco a 240 °C, apoya la carne, cubre con cebolla laminada, pon papel manteca y aplasta firme con la prensa durante 10 segundos hasta dejar bordes de 3 mm.",
+        "Sazona con sal y pimienta. Al minuto, raspa con la espátula Mercer M18290 por debajo, voltea dejando la cebolla contra el hierro para caramelizar, añade queso americano, apila ambos discos y sirve en brioche tostado con pepinillos y salsa clásica."
+      ]
+    },
+    {
+      "heading": "Veredicto final: cuándo elegir la sede Barranco",
+      "paragraphs": [
+        "Frente al local de Miraflores, la sede Barranco suma ambiente de barrio bohemio y cercanía directa a su cervecería artesanal. Por consistencia de plancha y rango entre S/ 25.00 y S/ 43.00, sigue siendo parada obligatoria para puristas del smash en el distrito."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo para clavar el estilo Blast Smash en tu cocina",
+    "paragraphs": [
+      "Lograr bordes crujientes en discos de 75 g exige hierro fundido grueso que no pierda calor, prensa plana pesada para expandir rápido y espátula rígida que rescate intacta toda la costra caramelizada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de Blast Smash Burgers en Barranco?",
+      "answer": "Jr. Colina 105, Barranco, Lima, a una cuadra del Parque Municipal de Barranco."
+    },
+    {
+      "question": "¿En qué horario atiende Blast Smash Burgers Barranco?",
+      "answer": "Todos los días de lunes a domingo de 12:00 p. m. a 10:00 p. m. en horario corrido."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Blast Smash Burgers Barranco?",
+      "answer": "Individuales entre S/ 25.00 y S/ 35.00; combos completos con papas y bebida entre S/ 39.00 y S/ 43.00."
+    },
+    {
+      "question": "¿Cómo pedir delivery de Blast Smash Burgers Barranco?",
+      "answer": "A través de Rappi, Rappi Turbo y PedidosYa dentro de su zona de cobertura."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

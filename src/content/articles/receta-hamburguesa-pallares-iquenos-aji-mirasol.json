@@ -1,0 +1,228 @@
+{
+  "id": 258,
+  "slug": "receta-hamburguesa-pallares-iquenos-aji-mirasol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Pallares Iqueños y Ají Mirasol Ahumado",
+  "metaDescription": "Prepara receta hamburguesa de pallares iquenos con pesos en gramos y técnica paso a paso: Pallares cremosos de Ica ligados con avena tostada y pimentón. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de pallares iquenos",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de pallares iquenos",
+    "receta hamburguesa de pallares iquenos casera",
+    "receta hamburguesa de pallares iquenos paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de pallares iquenos: Pallares cremosos de Ica ligados con avena tostada y pimentón",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 16,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "135 g por medallón (540 g totales)",
+    "ingredients": [
+      "300 g de pallares secos de Ica remojados, pelados, cocidos y secos",
+      "85 g de avena en hojuelas tostada y molida gruesa",
+      "75 g de cebolla roja en brunoise sudada",
+      "25 g de pasta de ají mirasol peruano",
+      "45 g de huevo batido (o 35 g de gel de linaza)",
+      "12 g de ajo molido sofrito",
+      "6 g de pimentón ahumado y 2 g de comino",
+      "6 g de sal, 2 g de pimienta y 10 g de culantro picado",
+      "4 panes brioche o de papa (75 g c/u) y 20 ml de aceite neutro"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer la receta hamburguesa de pallares iquenos sin que quede pastosa, cuece 140 g de pallares secos hasta obtener 300 g de grano bien escurrido. Machácalos y mezcla en frío con 85 g de avena tostada molida, 25 g de pasta de ají mirasol, 6 g de pimentón ahumado y huevo. Refrigera 25 minutos, forma discos de 135 g y sella a 195 °C hasta 74 °C internos.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos para hamburguesa de pallares iqueños",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura",
+      "Tiempo y objetivo"
+    ],
+    "rows": [
+      [
+        "Pallar cocido seco",
+        "75 g (300 g total)",
+        "60 °C – 80 °C",
+        "Evaporar agua 3 min en olla destapada"
+      ],
+      [
+        "Avena tostada",
+        "21 g (85 g total)",
+        "160 °C en sartén seca",
+        "4 min removiendo hasta aroma tostado"
+      ],
+      [
+        "Aderezo ají mirasol",
+        "6 g + pimentón",
+        "140 °C fuego medio",
+        "6 – 8 min hasta pasta espesa fría"
+      ],
+      [
+        "Medallón en plancha",
+        "135 g por unidad",
+        "195 °C – 200 °C",
+        "3 min por lado (74 °C internos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurado 26 cm",
+      "badge": "Sellado estable",
+      "bestFor": "Dorar medallones de pallar con poco aceite sin que se peguen ni enfríen la base",
+      "priceRange": "32 € – 48 € / $20 – $32",
+      "keySpecs": [
+        "Hierro fundido de 26 cm para gas, inducción y horno",
+        "Alta retención térmica a 195 °C – 200 °C"
+      ],
+      "pros": [
+        "Sirve para tostar la avena en seco y luego sellar los discos",
+        "Forma costra crujiente firme que facilita el volteo"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige secado al fuego",
+        "Precalentamiento lento de 4 minutos"
+      ],
+      "analysis": "Las masas de pallar fallan en sartenes finas porque liberan vapor, enfrían la superficie y se rompen al voltear. La Lodge L10SK3 conserva los 195 °C al contacto con la masa refrigerada, sellando la avena tostada al instante.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido",
+      "queryUS": "Lodge L10SK3 cast iron skillet 10.25"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde Prensa 3 en 1 para Hamburguesas",
+      "badge": "Prensado en frío",
+      "bestFor": "Compactar discos de 135 g sin bolsas de aire ni grietas laterales",
+      "priceRange": "15 € – 24 € / $12 – $20",
+      "keySpecs": [
+        "Molde desmontable libre de BPA para clásicas, sliders y rellenas",
+        "Base extraíble fácil de limpiar"
+      ],
+      "pros": [
+        "Grosor uniforme de 1,6 cm para cocción pareja",
+        "Desmolde limpio usando papel manteca"
+      ],
+      "cons": [
+        "Uso solo en frío sobre tabla",
+        "No resiste calor de sartén"
+      ],
+      "analysis": "El pallar cremoso no se aplasta en caliente como la carne 80/20. El Cuisinart CSBP-100 comprime 135 g de mezcla en frío dejando bordes rectos y firmes que aguantan el giro con espátula.",
+      "queryES": "Cuisinart CSBP-100 prensa molde hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control interno",
+      "bestFor": "Verificar 74 °C internos para cuajar el huevo sin quemar el pimentón",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 2 – 3 segundos (±0,5 °C)",
+        "Sonda fina impermeable IP65 y pantalla giratoria"
+      ],
+      "pros": [
+        "Evita centros crudos cuando la costra ya doró",
+        "Útil también en frituras y panes"
+      ],
+      "cons": [
+        "Usa pila AAA",
+        "No queda dentro del horno"
+      ],
+      "analysis": "El ají mirasol y el pimentón doran rápido por fuera mientras el centro sigue frío. Con el ThermoPro TP19H confirmas en tres segundos los 74 °C donde el aglutinante cuaja por completo.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H instant read thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El pallar de Ica: cremosidad controlada sin agua sobrante",
+      "paragraphs": [
+        "El pallar iqueño aporta una pulpa mantecosa natural superior a la de otras legumbres, pero en la receta hamburguesa de pallares iquenos hay que evitar el exceso de humedad que ablanda el medallón.",
+        "Remoja 140 g de grano seco toda la noche, pela si prefieres textura más fina, cuece sin sal hasta ablandar, escurre 10 minutos y seca 2 minutos en la olla tibia destapada hasta obtener 300 g mate."
+      ],
+      "bullets": [
+        "Aplasta 70 % de los pallares con tenedor y deja 30 % en trozos para dar mordida.",
+        "Evita licuarlos con agua: la pasta líquida exige demasiada harina."
+      ]
+    },
+    {
+      "heading": "Paso 1: Avena tostada y aderezo de ají mirasol ahumado",
+      "paragraphs": [
+        "Tuesta los 85 g de avena en hojuelas dentro de la Lodge L10SK3 seca a 160 °C por 4 minutos y procesa hasta textura de pan rallado grueso.",
+        "Aparte, suda cebolla roja y ajo con 8 ml de aceite 5 minutos, suma 25 g de pasta de ají mirasol, 6 g de pimentón ahumado y comino 2 minutos más, y deja enfriar por completo."
+      ],
+      "callout": {
+        "label": "Tip criollo",
+        "text": "Mezcla siempre el aderezo frío con los pallares; si va tibio, el vapor humedece la avena y afloja el disco."
+      }
+    },
+    {
+      "heading": "Paso 2: Mezcla, reposo en nevera y formado de 135 gramos",
+      "paragraphs": [
+        "Integra los 300 g de pallar, el aderezo frío, huevo batido (o linaza), sal, pimienta, culantro y avena tostada hasta obtener masa maleable.",
+        "Refrigera 25 minutos a 4 °C y compacta cuatro porciones de 135 g con el molde Cuisinart CSBP-100 en discos de 1,6 cm."
+      ]
+    },
+    {
+      "heading": "Paso 3: Sellado en hierro fundido a 195 °C",
+      "paragraphs": [
+        "Calienta la Lodge L10SK3 a 195 °C – 200 °C con 12 ml de aceite neutro y sella dos medallones 3 minutos sin moverlos para formar costra.",
+        "Voltea con espátula ancha, cubre con queso fresco o edam opcional y confirma 74 °C internos con el ThermoPro TP19H."
+      ]
+    },
+    {
+      "heading": "Montaje con contraste ácido y guarniciones peruanas",
+      "paragraphs": [
+        "Tuesta los panes brioche o de papa 40 segundos en la sartén limpia. Sirve el medallón caliente con zarza criolla fina de cebolla pluma, limón sutil y salsa ligera de culantro.",
+        "Acompaña con bastones de camote horneado o papas nativas crocantes para equilibrar la riqueza del pallar y el ají mirasol."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios prácticos para burgers de legumbres",
+    "paragraphs": [
+      "Las hamburguesas vegetales de pallar dependen de estabilidad térmica al sellar y compactación uniforme en frío.",
+      "Combinar sartén de hierro Lodge L10SK3, molde Cuisinart CSBP-100 y termómetro rápido evita roturas al voltear."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven pallares enlatados para esta receta?",
+      "answer": "Sí, aunque el pallar seco iqueño tiene mejor sabor. Si usas lata, enjuaga, escurre 15 minutos y seca 3 minutos en sartén tibia antes de machacar."
+    },
+    {
+      "question": "¿Cómo reemplazar el ají mirasol fuera de Perú?",
+      "answer": "Usa pasta de ají amarillo con media cucharadita adicional de pimentón ahumado dulce o chile guajillo suave hidratado."
+    },
+    {
+      "question": "¿Se puede hacer versión 100 % vegana?",
+      "answer": "Cambia el huevo por 10 g de linaza molida hidratada 10 minutos en 25 ml de agua tibia y omite el queso lácteo."
+    },
+    {
+      "question": "¿Por qué tostar primero la avena?",
+      "answer": "Mejora el aroma a cereal tostado, elimina gusto crudo y absorbe líquidos sin volver gomoso el interior."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

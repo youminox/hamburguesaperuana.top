@@ -1,0 +1,263 @@
+{
+  "id": 265,
+  "slug": "boycott-burgers-surco-lima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Boycott Surco El Polo: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Boycott Surco El Polo en Surco, Lima: prueba su Kyoto Sweet Shoyu, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "boycott surco el polo carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas surco, lima",
+    "boycott surco el polo mejores hamburguesas",
+    "como llegar boycott surco el polo"
+  ],
+  "searchIntentSummary": "Guía verificada de Boycott Surco El Polo (Surco, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Kyoto Sweet Shoyu en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Boycott Surco El Polo",
+    "city": "Lima",
+    "district": "Santiago de Surco",
+    "address": "Av. La Encalada 975, Santiago de Surco, Lima",
+    "lat": -12.1003,
+    "lng": -76.9718,
+    "priceRange": "S/ 30 – S/ 48",
+    "signatureBurger": "Kyoto Sweet Shoyu",
+    "styleTag": "Smash Black Angus & Fusión Nikkei"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Boycott Surco El Polo se ubica en Av. La Encalada 975, Santiago de Surco, Lima, en el corredor gastronómico de El Polo. Su carta de smash burgers Black Angus parte desde S/ 29.90 en clásicas y ronda S/ 34.90 en sus hits nikkei como la Kyoto Sweet Shoyu (poro tempura, sweet shoyu y brioche de camote) y la Osaka Super Cheese.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Boycott Surco El Polo",
+    "headers": [
+      "Hamburguesa / Combo",
+      "Ingredientes principales",
+      "Precio aprox.",
+      "Perfil"
+    ],
+    "rows": [
+      [
+        "Kyoto Sweet Shoyu",
+        "Doble smash Black Angus, doble cheddar, poro tempura, sweet shoyu y brioche de camote",
+        "S/ 34.90",
+        "Fusión nikkei dulce-umami"
+      ],
+      [
+        "Osaka Super Cheese",
+        "Doble smash Black Angus, doble cheddar, costra de queso y mayo picante",
+        "S/ 34.90",
+        "Queso crocante y picante"
+      ],
+      [
+        "Wisconsin Fire",
+        "Doble smash Black Angus, cheddar, tocino y jalapeños",
+        "S/ 34.90",
+        "Ahumado con golpe picante"
+      ],
+      [
+        "Oklahoma Caramel",
+        "Doble smash prensada con cebolla caramelizada y cheddar",
+        "S/ 32.90",
+        "Clásica dulce en plancha"
+      ],
+      [
+        "Classic / Bacon Cheese",
+        "Smash Black Angus, cheddar, salsa de casa y tocino opcional",
+        "S/ 29.90 – S/ 33.90",
+        "Directa y tradicional"
+      ],
+      [
+        "Combos / Papas",
+        "Burger + papas crocantes + bebida o milkshake",
+        "S/ 46.50 – S/ 55.00",
+        "Menú completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Superficie de barra",
+      "bestFor": "Sellar doble smash Black Angus y tostar pan de camote juntos",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Cara lisa de 42,5 x 24,1 cm para dos hornallas",
+        "Hierro fundido de más de 4 kg para sostener 245 °C"
+      ],
+      "pros": [
+        "Permite aplastar dos discos de 90 g sin perder calor",
+        "Espacio extra para tostar el brioche con mantequilla"
+      ],
+      "cons": [
+        "Requiere secado manual al fuego",
+        "8 minutos de precalentamiento"
+      ],
+      "analysis": "Replicar la Kyoto Sweet Shoyu en sartén pequeña acumula vapor y ablanda la carne. La cara lisa de la Lodge LDP3 ofrece casi 43 cm continuos de hierro grueso a 245 °C para sellar dos discos Black Angus mientras tuestas el pan de camote al costado.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa Smash de Hierro Fundido",
+      "badge": "Prensado parejo",
+      "bestFor": "Dejar discos finos y uniformes estilo Boycott",
+      "priceRange": "22 € – 32 € / $18 – $26",
+      "keySpecs": [
+        "Disco plano de hierro de 16,5 cm (1,15 kg)",
+        "Base completamente lisa sin estrías"
+      ],
+      "pros": [
+        "Aplana bolas de 90 g en 8 segundos sin desarmarlas",
+        "Transfiere presión uniforme hasta los bordes"
+      ],
+      "cons": [
+        "Conviene interponer papel manteca",
+        "Mango sin silicona"
+      ],
+      "analysis": "Para lograr el encaje fino característico de Boycott hace falta aplastar de golpe apenas toca el hierro. La Cuisinart CSBP-100 entrega peso real para extender los 90 g y fundir el cheddar al instante.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    },
+    {
+      "name": "Mercer Hell's Handle M18290 Espátula Rígida",
+      "badge": "Rescate de costra",
+      "bestFor": "Despegar la costra Maillard completa sin romper el medallón",
+      "priceRange": "24 € – 34 € / $20 – $28",
+      "keySpecs": [
+        "Hoja rígida biselada de acero japonés (10 x 12,7 cm)",
+        "Mango sanitario resistente hasta 232 °C"
+      ],
+      "pros": [
+        "No flexiona al raspar carne pegada",
+        "Filo plano preciso para levantar todo el dorado"
+      ],
+      "cons": [
+        "Prohibida en sartenes antiadherentes",
+        "Exige plancha de hierro o acero"
+      ],
+      "analysis": "Si dejas pegada la costra caramelizada al voltear pierdes la mitad del sabor. La Mercer Hell's Handle M18290 entra plana bajo la carne gracias a su hoja rígida biselada.",
+      "queryES": "Mercer M18290 espatula plancha smash",
+      "queryUS": "Mercer Hell's Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ubicación de Boycott Surco El Polo, horarios y accesos",
+      "paragraphs": [
+        "Boycott Surco opera en Av. La Encalada 975, Santiago de Surco, dentro del eje comercial de El Polo y Monterrico, muy cerca del cruce con Av. El Polo y a minutos de la Panamericana Sur por El Derby o Primavera.",
+        "Atiende almuerzo y cena todos los días (aproximadamente de 12:30 p. m. a 10:30 p. m.) en formato ágil de barra urbana y despacho por aplicativos, con un gasto promedio de S/ 40 a S/ 55 por persona."
+      ],
+      "bullets": [
+        "Dirección: Av. La Encalada 975, Santiago de Surco, Lima.",
+        "Referencia: zona comercial El Polo / Monterrico."
+      ]
+    },
+    {
+      "heading": "Por qué destaca la Kyoto Sweet Shoyu en su carta",
+      "paragraphs": [
+        "Boycott combina técnica smash estadounidense en hierro caliente con toques precisos de cocina nikkei. La Kyoto Sweet Shoyu reemplaza pepinillos y salsas ácidas por poro en tempura aireado y una reducción sweet shoyu brillante que equilibra umami y dulzor.",
+        "El pan brioche de camote resiste bien la doble carne Black Angus y el doble cheddar fundido sin deshacerse. Si prefieres perfil picante y más queso, la Osaka Super Cheese con costra dorada de cheddar es su gran competidora en ventas."
+      ]
+    },
+    {
+      "heading": "Precios en soles y mejores combinaciones para pedir",
+      "paragraphs": [
+        "Las hamburguesas individuales arrancan alrededor de S/ 29.90 en clásicos y llegan a S/ 34.90 en creaciones insignia como Kyoto Sweet Shoyu, Osaka Super Cheese o Wisconsin Fire.",
+        "Sumar papas fritas delgadas y bebida sitúa el combo entre S/ 46.50 y S/ 55.00, además de contar con packs dobles para compartir."
+      ],
+      "callout": {
+        "label": "Recomendación en primera visita",
+        "text": "Comparte una Kyoto Sweet Shoyu (perfil nikkei crocante) junto con una Oklahoma Caramel u Osaka Super Cheese para contrastar dos estilos distintos de la barra."
+      }
+    },
+    {
+      "heading": "Cómo replicar la Kyoto Sweet Shoyu en casa paso a paso",
+      "paragraphs": [
+        "Reduce a fuego bajo 60 ml de shoyu japonés, 40 ml de mirin, 25 g de azúcar rubia, 10 ml de agua o sake y kion machacado durante 7 minutos hasta lograr textura de jarabe ligero.",
+        "Para el poro tempura, mezcla 50 g de harina, 25 g de maicena, sal y 95 ml de agua helada con gas; pasa tiras finas de poro y fríe a 185 °C por 90 segundos. Aplasta dos bolas de 90 g de res 80/20 a 245 °C, funda cheddar y arma en brioche de camote tostado."
+      ],
+      "table": {
+        "caption": "Fórmula casera exacta para 1 Kyoto Sweet Shoyu doble",
+        "headers": [
+          "Componente",
+          "Peso",
+          "Punto clave"
+        ],
+        "rows": [
+          [
+            "Carne Black Angus / 80-20",
+            "180 g (2 x 90 g)",
+            "Smash a 245 °C, 75 s por cara"
+          ],
+          [
+            "Queso cheddar",
+            "2 lonjas (36 g)",
+            "Fundir al voltear las carnes"
+          ],
+          [
+            "Sweet shoyu + poro tempura",
+            "20 ml + 25 g",
+            "Salsa tibia y poro escurrido a 185 °C"
+          ],
+          [
+            "Pan brioche de camote",
+            "1 unidad (75 g)",
+            "Tostar 30 s en mantequilla"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Comer en barra frente a pedir por delivery en Surco",
+      "paragraphs": [
+        "Una burger con tempura brilla al salir directa de la cocina: en Av. La Encalada el poro llega crujiente frente al cheddar tibio.",
+        "Si pides delivery hacia Surco o San Borja, el trayecto suaviza el tempura por el vapor; darle 90 segundos de aire caliente al poro antes de morder recupera su crocancia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para imitar Boycott en casa",
+    "paragraphs": [
+      "Las sartenes delgadas no retienen los 245 °C que exige una doble smash Black Angus. Invierte en una plancha de hierro fundido, una prensa pesada y una espátula rígida.",
+      "Con ese trío sellas carne con bordes crujientes, fundes cheddar rápido y tuestas el pan de camote en minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de Boycott en Surco?",
+      "answer": "Av. La Encalada 975, Santiago de Surco, Lima, a pocas cuadras del C.C. El Polo."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Boycott Surco El Polo?",
+      "answer": "Las hamburguesas individuales cuestan entre S/ 29.90 y S/ 36.90 (Kyoto Sweet Shoyu ronda S/ 34.90) y los combos entre S/ 46.50 y S/ 55.00."
+    },
+    {
+      "question": "¿Qué carne utilizan en Boycott?",
+      "answer": "Carne Black Angus en técnica doble smash para maximizar bordes crocantes y centro jugoso."
+    },
+    {
+      "question": "¿Qué lleva la salsa sweet shoyu?",
+      "answer": "Es una reducción japonesa dulce-salada de salsa shoyu, mirin, azúcar y aromáticos que contrasta con el cheddar."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

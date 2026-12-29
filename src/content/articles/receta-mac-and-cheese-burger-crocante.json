@@ -1,0 +1,221 @@
+{
+  "id": 321,
+  "slug": "receta-mac-and-cheese-burger-crocante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Mac and Cheese Burger con Medallón de Pasta Crocante",
+  "metaDescription": "Prepara receta mac and cheese burger con pesos en gramos y técnica paso a paso: Macarrones con queso cheddar gratinados y fritos sobre smash burger doble. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mac and cheese burger",
+  "secondaryKeywords": [
+    "como hacer mac and cheese burger",
+    "receta mac and cheese burger casera",
+    "receta mac and cheese burger paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mac and cheese burger: Macarrones con queso cheddar gratinados y fritos sobre smash burger doble",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 20,
+    "servings": 2,
+    "difficulty": "Media-Alta",
+    "pattyWeight": "150 g (2 discos de 75 g) + 120 g de medallón frito de mac and cheese",
+    "ingredients": [
+      "300 g de carne molida de res 80/20 fría (4 bolas de 75 g)",
+      "100 g de macarrones cortos (coditos) cocidos al dente y enfriados (rinde aprox. 210 g cocidos)",
+      "110 g de queso Cheddar maduro rallado (80 g para la salsa + 30 g en lonjas para la carne)",
+      "120 ml de leche evaporada o crema ligera para salsa de queso densa",
+      "12 g de mantequilla y 12 g de harina de trigo para el roux del mac and cheese",
+      "60 g de panko japonés, 1 huevo batido (55 g) y 25 g de harina para empanizar los medallones",
+      "2 panes brioche firmes (aprox. 80 g c/u) + 20 g de mantequilla para tostar",
+      "50 g de tocino ahumado crocante picado o en tiras y 40 g de salsa BBQ ahumada o chipotle-mayo",
+      "400 ml de aceite neutro para freír el medallón de pasta a 180 °C",
+      "5 g de sal fina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta mac and cheese burger perfecta elabora unos macarrones con salsa espesa de queso Cheddar y leche evaporada, refrigéralos prensados 2 horas para cortar dos medallones de 120 g, empanízalos en panko y fríelos a 180 °C durante 3 minutos. Sirve cada disco crocante sobre una smash burger doble 80/20 sellada a 230 °C.",
+  "comparisonTable": {
+    "caption": "Control de pesos, enfriado, fritura y sellado para la Mac and Cheese Burger",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura de proceso",
+      "Tiempo y objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Medallón de mac and cheese",
+        "120 g + empanizado panko",
+        "180 °C en aceite neutro",
+        "2,5 – 3 min hasta corteza dorada firme y centro fundido"
+      ],
+      [
+        "Carne de res 80/20",
+        "150 g (2 x 75 g)",
+        "225 °C – 235 °C en hierro",
+        "85 s lado 1 + 35 s con Cheddar (64 °C internos)"
+      ],
+      [
+        "Salsa de Cheddar base",
+        "95 g por porción",
+        "85 °C a fuego suave",
+        "Roux firme para que los coditos liguen al enfriar"
+      ],
+      [
+        "Tocino ahumado crocante",
+        "25 g",
+        "165 °C previo",
+        "Aporta contraste salado y crujiente"
+      ],
+      [
+        "Pan brioche tostado",
+        "80 g + 10 g mantequilla",
+        "170 °C",
+        "45 s para sostener doble carne y medallón de pasta"
+      ],
+      [
+        "Salsa BBQ o chipotle-mayo",
+        "20 g",
+        "En frío",
+        "Corte ahumado y ácido que aligera la riqueza láctea"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Doble uso",
+      "bestFor": "Freír el medallón empanizado de mac and cheese a 180 °C estables y sellar las smash burgers",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 26 cm con paredes de 4,8 cm",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes de 4,8 cm ideales para fritura media segura en aceite",
+        "Diámetro de 26 cm para dorar los medallones sin amontonarlos",
+        "Estabilidad térmica que evita caídas al sumergir pasta fría",
+        "Compatible con inducción, gas, vitrocerámica y horno"
+      ],
+      "pros": [
+        "Mantiene 180 °C en el aceite para un panko crocante sin absorber grasa",
+        "Tras vaciar el aceite, sella discos smash a 230 °C con costra pareja",
+        "Doble pico vertedor útil para trasvasar el aceite de fritura"
+      ],
+      "cons": [
+        "Requiere atención al verter aceite caliente por su peso de 2,4 kg",
+        "Debe limpiarse y secarse al fuego tras freír"
+      ],
+      "analysis": "Freír un medallón frío de mac and cheese en sartén fina desploma el aceite de 180 °C a 140 °C, empapando el panko y abriendo el disco. Gracias a sus paredes de 4,8 cm y masa de hierro fundido, la Lodge L10SK3 absorbe el choque térmico y mantiene la fritura activa durante 3 minutos hasta lograr corteza firme. Luego vacías el aceite por su pico vertedor y sellas la carne.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-medallon-pasta-crocante",
+      "heading": "Por qué congelar o prensar en frío el mac and cheese es obligatorio",
+      "level": 2,
+      "paragraphs": [
+        "Poner macarrones sueltos sobre una burger desarma todo al primer bocado. El método correcto convierte la pasta en un medallón empanizado: crujiente en panko por fuera y meloso por dentro.",
+        "Para evitar que se abra en el aceite, prepara una salsa de queso densa y prensa los macarrones en frío al menos dos horas."
+      ],
+      "bullets": [
+        "Usa pasta corta (coditos) cocida 1 minuto menos del tiempo al dente.",
+        "Salsa de queso con roux firme (12 g mantequilla + 12 g harina) y leche evaporada.",
+        "Prensado en frío de 2 horas para compactar aire entre los macarrones."
+      ]
+    },
+    {
+      "id": "como-hacer-mac-and-cheese-burger-medallon",
+      "heading": "Paso 1: Cómo hacer mac and cheese burger: base cremosa y empanizado panko",
+      "level": 2,
+      "paragraphs": [
+        "Cuece 100 g de coditos en agua con sal, escúrrelos y enfríalos. Aparte funde 12 g de mantequilla, cocina 12 g de harina durante 1 minuto y agrega 120 ml de leche evaporada batiendo hasta espesar. Retira del fuego, integra 80 g de Cheddar maduro rallado, sal y pimienta, y mezcla con la pasta.",
+        "Vierte la mezcla en un molde cuadrado pequeño forrado con film dejando 2 cm de espesor y refrigera 2 horas (o 35 minutos en congelador). Corta dos discos de 9 cm de diámetro (aprox. 120 g c/u), pásalos por harina, huevo batido y panko presionando bien los bordes."
+      ],
+      "callout": {
+        "label": "Sellado del empanizado",
+        "text": "Si notas grietas en el empanizado del medallón, repite una segunda pasada rápida por huevo y panko; evitará fugas de queso en el aceite."
+      }
+    },
+    {
+      "id": "fritura-y-sellado-smash",
+      "heading": "Paso 2: Receta mac and cheese burger paso a paso: fritura y smash en hierro",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 400 ml de aceite neutro en la Lodge L10SK3 hasta que el termómetro ThermoPro TP19H marque exactamente 180 °C. Fríe los dos medallones empanizados durante 2,5 a 3 minutos, volteando a mitad de tiempo hasta lograr dorado intenso, y escúrrelos sobre rejilla metálica.",
+        "Trasvasa el aceite con cuidado dejando apenas una película fina, limpia con papel y sube la sartén a 230 °C. Aplasta las cuatro bolas de res 80/20 de 75 g durante 10 segundos con la prensa Cuisinart CSBP-100, salpimienta, voltea a los 85 segundos, cubre con Cheddar y verifica 64 °C internos."
+      ],
+      "bullets": [
+        "Mantener el aceite entre 175 °C y 185 °C garantiza panko seco y crujiente.",
+        "Descansar el medallón de pasta 2 minutos sobre rejilla evita que queme el paladar.",
+        "Dora el tocino picado o en tiras al inicio para ganar tiempo."
+      ]
+    },
+    {
+      "id": "montaje-de-altura-controlada",
+      "heading": "Paso 3: Ensamblaje firme para morder todas las capas juntas",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes con mantequilla a 170 °C por 45 segundos y unta 20 g de salsa BBQ ahumada o mayo de chipotle en la base.",
+        "Coloca el doble smash con Cheddar, reparte el tocino crocante, asienta el medallón frito de mac and cheese y cierra presionando suavemente."
+      ]
+    },
+    {
+      "id": "equilibrio-de-sabor-y-guarniciones",
+      "heading": "Cómo equilibrar una burger tan indulgente en casa",
+      "level": 2,
+      "paragraphs": [
+        "Como la mezcla de pasta, Cheddar y doble res es contundente, agrega pepinillos o jalapeños en escabeche bajo la tapa superior para aportar acidez.",
+        "Sirve partida a la mitad junto a una ensalada coleslaw con vinagreta cítrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Por qué controlar temperatura y prensado define esta receta",
+    "paragraphs": [
+      "El termómetro digital ThermoPro TP19H resulta indispensable para clavar los 180 °C del aceite antes de sumergir el medallón y confirmar los 64 °C internos de la carne.",
+      "Junto con la sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100, pasas de la fritura al sellado smash con total estabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer el medallón de mac and cheese en freidora de aire en lugar de aceite?",
+      "answer": "Sí, rociando bien el panko con aceite en spray y cocinando a 200 °C por 8 a 10 minutos con el disco bien frío, aunque el dorado resulta menos parejo que en sartén."
+    },
+    {
+      "question": "¿Por qué usar leche evaporada en la salsa de los macarrones?",
+      "answer": "La leche evaporada tiene menos agua y sólidos lácteos estabilizados, evitando que el Cheddar se corte o suelte aceite al freír."
+    },
+    {
+      "question": "¿Se puede preparar la bandeja de mac and cheese el día anterior?",
+      "answer": "Es incluso mejor: tras una noche entera en refrigeración, la pasta absorbe por completo la salsa y permite cortar discos perfectos con aro metálico sin desmoronarse."
+    },
+    {
+      "question": "¿Qué quesos combinan bien con el Cheddar en el relleno?",
+      "answer": "Un 70 % de Cheddar maduro con 30 % de Mozzarella firme o Edam da el equilibrio ideal entre sabor intenso y estiramiento cremoso al partir la hamburguesa."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

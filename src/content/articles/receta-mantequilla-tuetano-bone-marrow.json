@@ -1,0 +1,212 @@
+{
+  "id": 398,
+  "slug": "receta-mantequilla-tuetano-bone-marrow",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Mantequilla Compuesta de Tuétano (Bone Marrow Butter)",
+  "metaDescription": "Prepara receta mantequilla de tuetano hamburguesas con pesos en gramos y técnica paso a paso: El toque de alta cocina que derriten los mejores chefs sobre carne madurada. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mantequilla de tuetano hamburguesas",
+  "secondaryKeywords": [
+    "como hacer mantequilla de tuetano hamburguesas",
+    "receta mantequilla de tuetano hamburguesas casera",
+    "receta mantequilla de tuetano hamburguesas paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mantequilla de tuetano hamburguesas: El toque de alta cocina que derriten los mejores chefs sobre carne madurada",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "servings": 12,
+    "difficulty": "Media",
+    "ingredients": [
+      "600 g de huesos de tuétano (caña de res) cortados longitudinalmente en canoas (aprox. 180 g de médula neta tras asar)",
+      "200 g de mantequilla sin sal de buena calidad (82 % materia grasa), a pomada (18 °C)",
+      "35 g de chalota o cebolla roja peruana picada en brunoise ultrafina",
+      "12 g de ajo asado o confitado hecho puré",
+      "10 g de perejil fresco picado fino (solo hojas secas)",
+      "6 g de sal marina en escamas o sal kosher",
+      "3 g de pimienta negra recién molida",
+      "5 g de salsa inglesa Worcestershire o sillao ligero",
+      "5 g de ralladura fina de limón amarillo o sutil"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer una receta mantequilla de tuetano hamburguesas de restaurante, asa 600 g de huesos en canoa en hierro fundido a 220 °C por 16 minutos hasta alcanzar 70 °C internos. Extrae la médula, entibia a 30 °C y bátela con 200 g de mantequilla a pomada, 35 g de chalota salteada, 12 g de ajo asado, perejil, sal y salsa inglesa.",
+  "comparisonTable": {
+    "caption": "Temperaturas clave para asar el tuétano y emulsionarlo sin cortar la mantequilla",
+    "headers": [
+      "Paso técnico",
+      "Temperatura objetivo",
+      "Duración",
+      "Función en la emulsión final"
+    ],
+    "rows": [
+      [
+        "Purga en salmuera fría",
+        "4 °C (agua con 3 % sal)",
+        "12 horas",
+        "Elimina restos de sangre y limpia el sabor bovino"
+      ],
+      [
+        "Asado en hierro fundido",
+        "220 °C en horno",
+        "15 – 18 min",
+        "Funde colágeno y dora superficie sin perder grasa"
+      ],
+      [
+        "Enfriado de médula",
+        "28 °C – 32 °C",
+        "10 min",
+        "Evita que la médula caliente derrita la mantequilla"
+      ],
+      [
+        "Batido con mantequilla",
+        "18 °C – 20 °C (pomada)",
+        "3 min",
+        "Emulsión aireada y homogénea sin separación acuosa"
+      ],
+      [
+        "Curado en cilindro frío",
+        "2 °C – 4 °C",
+        "2 horas",
+        "Solidifica en rulo listo para cortar en discos de 15 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Asado sin deformación",
+      "bestFor": "Asar huesos de tuétano a 220 °C en horno y sellar burgers con la mantequilla",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido de alta densidad de 26 cm apto para horno",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Soporta horno directo a más de 250 °C sin dañar mango",
+        "Paredes altas de 4,8 cm que contienen toda la grasa fundida",
+        "Base gruesa que estabiliza los huesos en canoa",
+        "Doble pico vertedor para recuperar cada gota de tuétano líquido"
+      ],
+      "pros": [
+        "No se alabea como las bandejas delgadas de aluminio",
+        "Permite saltear la chalota en la misma grasa residual",
+        "Aporta costra Maillard uniforme al asar hueso y carne"
+      ],
+      "cons": [
+        "Requiere guante térmico grueso al salir del horno",
+        "Peso de 2,4 kg que exige agarre firme al verter"
+      ],
+      "analysis": "Asar huesos de tuétano en una bandeja metálica fina suele provocar deformaciones por choque térmico y derrames de grasa líquida en el horno. La sartén Lodge L10SK3 de 26 cm resuelve ese punto crítico: acomoda entre tres y cuatro canoas de hueso de res de forma estable, soporta 220 °C sin pestañear y retiene hasta la última gota de médula dorada gracias a sus paredes de 4,8 cm de altura. Su doble pico vertedor facilita trasvasar el aceite de tuétano limpio a un bol sin desperdicios, y acto seguido puedes usar la misma grasa que quedó en el hierro caliente para sofreír la chalota picada o tostar el pan brioche. Al ser hierro grueso precurado de fabricación estadounidense, también mantiene la estabilidad térmica necesaria cuando pasas de asar huesos a sellar hamburguesas smash con la prensa Cuisinart CSBP-100, convirtiéndose en la pieza central de toda la preparación sin requerir fuentes adicionales.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-purgar-huesos-y-elegir-corte-canoa",
+      "heading": "Purga previa y elección del hueso de tuétano en canoa",
+      "level": 2,
+      "paragraphs": [
+        "Pide en tu carnicería 600 g de hueso de caña (fémur o tibia de res) cortados longitudinalmente en canoa. Ese corte expone toda la columna de médula y acelera el asado uniforme.",
+        "Antes de hornear, sumerge los huesos 12 horas en agua fría con 30 g de sal por litro en refrigeración para extraer restos de sangre y lograr una médula marfil limpia con aroma a nuez."
+      ],
+      "bullets": [
+        "Seca bien los huesos con papel absorbente antes de llevarlos al horno.",
+        "De 600 g de hueso bruto obtendrás entre 160 g y 190 g de tuétano neto.",
+        "Asa en la misma sartén 3 dientes de ajo envueltos en aluminio."
+      ]
+    },
+    {
+      "id": "asado-exacto-en-hierro-fundido",
+      "heading": "Paso 1: Asado del tuétano en horno a 220 °C sin perder grasa",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta el horno a 220 °C con la sartén Lodge L10SK3 adentro durante los últimos 5 minutos. Sitúa las canoas con la médula hacia arriba, añade una pizca de sal y hornea entre 15 y 18 minutos.",
+        "El punto exacto llega cuando los bordes burbujean y la sonda del termómetro ThermoPro TP19H marca entre 68 °C y 72 °C en el centro de la médula."
+      ],
+      "callout": {
+        "label": "No botes la grasa de la sartén",
+        "text": "Vierte el tuétano líquido de la Lodge L10SK3 en un bol y sofríe en el hierro caliente los 35 g de chalota durante 90 segundos hasta volverla translúcida."
+      }
+    },
+    {
+      "id": "emulsion-en-pomada-sin-cortarse",
+      "heading": "Paso 2: Cómo batir la médula con la mantequilla sin separar las grasas",
+      "level": 2,
+      "paragraphs": [
+        "Extrae con cuchara toda la médula de los huesos, únela al aceite dorado recuperado y déjala enfriar hasta que el ThermoPro TP19H indique 28 °C a 32 °C: cremosa, nunca caliente.",
+        "Bate los 200 g de mantequilla a 18 °C (pomada) con varillas hasta aclararla. Incorpora el tuétano tibio poco a poco junto con la chalota fría, el ajo asado, el perejil, la sal, la pimienta, la salsa inglesa y la ralladura de limón."
+      ]
+    },
+    {
+      "id": "formado-del-rulo-y-dosificacion",
+      "heading": "Paso 3: Formado en cilindro y corte de medallones de 15 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Extiende papel manteca sobre la mesada, coloca la mezcla en línea al centro y enróllala girando los extremos hasta formar un cilindro de 3,5 cm de diámetro.",
+        "Refrigera 2 horas a 4 °C antes de cortar en 24 discos finos de 15 g para fundir sobre hamburguesas sin sobrecargar la mordida."
+      ],
+      "bullets": [
+        "Dura 10 días en refrigeración o 3 meses congelada.",
+        "Corta en discos con papel separador para uso rápido en plancha."
+      ]
+    },
+    {
+      "id": "aplicacion-en-hamburguesas-maduradas-y-smash",
+      "heading": "Cómo usarla sobre carne madurada, discos smash y pan brioche",
+      "level": 2,
+      "paragraphs": [
+        "Coloca un disco de 15 g sobre el patty caliente al salir de la plancha o debajo de la última lámina de queso cheddar maduro durante el reposo de 60 segundos.",
+        "También puedes untar una capa fina sobre la cara interna del pan brioche antes de tostarlo en la Lodge L10SK3 para un acabado de steakhouse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Control de masa térmica y temperatura interna para no desperdiciar tuétano",
+    "paragraphs": [
+      "El éxito de esta preparación depende de dos lecturas térmicas simples: no pasarse de 72 °C al asar los huesos y no mezclar el tuétano por encima de 32 °C con la mantequilla. Contar con el termómetro instantáneo ThermoPro TP19H evita que calcules a ojo y cortes la emulsión.",
+      "Combina la sartén Lodge L10SK3 para asar las canoas y sellar luego tus hamburguesas, y reserva la prensa Cuisinart CSBP-100 para lograr discos smash con bordes crocantes que contrasten con la untuosidad de esta mantequilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué dejar los huesos en agua con sal antes de hornear?",
+      "answer": "La salmuera fría al 3 % extrae coágulos de sangre del hueso poroso, mejora el color marfil y suaviza notas metálicas."
+    },
+    {
+      "question": "¿Qué hago si la mezcla se corta al batir el tuétano con mantequilla?",
+      "answer": "Ocurre por exceso de calor. Refrigera el bol 15 minutos hasta que los bordes espesen y vuelve a batir firme con varillas."
+    },
+    {
+      "question": "¿Cuánto tuétano neto rinden 600 gramos de hueso en canoa?",
+      "answer": "Entre 160 g y 190 g de médula aprovechable tras el asado, la proporción exacta para emulsionar 200 g de mantequilla."
+    },
+    {
+      "question": "¿Se puede congelar la mantequilla de tuétano ya porcionada?",
+      "answer": "Sí, envuelta en papel manteca y bolsa hermética dura 3 meses; solo coloca un disco de 15 g directo sobre la carne caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

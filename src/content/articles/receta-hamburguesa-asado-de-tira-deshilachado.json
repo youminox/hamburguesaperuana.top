@@ -1,0 +1,232 @@
+{
+  "id": 154,
+  "slug": "receta-hamburguesa-asado-de-tira-deshilachado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Doble con Asado de Tira Peruano Braseado",
+  "metaDescription": "Prepara receta hamburguesa asado de tira deshilachado con pesos en gramos y técnica paso a paso: Medallón smash coronado con asado de tira cocido 4 horas en chicha y vino. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa asado de tira deshilachado",
+  "secondaryKeywords": [
+    "como hacer hamburguesa asado de tira deshilachado",
+    "receta hamburguesa asado de tira deshilachado casera",
+    "receta hamburguesa asado de tira deshilachado paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa asado de tira deshilachado: Medallón smash coronado con asado de tira cocido 4 horas en chicha y vino",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 240,
+    "servings": 4,
+    "difficulty": "Media-Alta",
+    "pattyWeight": "150 g (2 discos smash de 75 g) + 85 g de asado de tira por burger",
+    "ingredients": [
+      "600 g de carne molida 80/20 dividida en 8 bolas de 75 g",
+      "600 g de asado de tira de res con hueso (rinde ~340 g deshilachados)",
+      "250 ml de chicha de jora + 150 ml de vino tinto seco + 250 ml de caldo de res",
+      "120 g de cebolla roja + 60 g de zanahoria + 50 g de apio + 25 g de ají panca",
+      "15 g de ajo molido + 2 hojas de laurel + 25 ml de aceite vegetal",
+      "4 panes brioche (75 g c/u) + 30 g de mantequilla sin sal",
+      "160 g de queso Edam o Gouda en 8 láminas",
+      "80 g de mayo-rocoto o mayo-ají amarillo + 60 g de cebolla encurtida",
+      "10 g de sal fina + 4 g de pimienta negra molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1163,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer esta receta de hamburguesa con asado de tira deshilachado, brasea 600 g de asado durante 4 horas a 150 °C en chicha de jora, vino tinto y ají panca hasta alcanzar 94 °C internos. Después sella dos discos smash de 75 g de res 80/20 a 230 °C con queso Edam y corona con 85 g del asado glaseado en su salsa.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos por componente (por hamburguesa)",
+    "headers": [
+      "Componente",
+      "Peso",
+      "Temperatura",
+      "Tiempo y punto"
+    ],
+    "rows": [
+      [
+        "Asado de tira braseado",
+        "85 g deshilachados",
+        "150 °C horno o fuego mínimo",
+        "3,5–4 h (94 °C internos)"
+      ],
+      [
+        "Doble smash 80/20",
+        "150 g (2 × 75 g)",
+        "230 °C en hierro fundido",
+        "75 s lado A + 35 s con queso"
+      ],
+      [
+        "Queso Edam / Gouda",
+        "40 g (2 láminas)",
+        "Calor residual",
+        "30 s fundido suave"
+      ],
+      [
+        "Pan brioche tostado",
+        "75 g",
+        "175 °C con mantequilla",
+        "45 s hasta sellar la miga"
+      ],
+      [
+        "Mayo-ají y encurtido",
+        "20 g salsa + 15 g cebolla",
+        "En frío",
+        "Equilibrio ácido final"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido de 26 cm",
+      "badge": "Doble función",
+      "bestFor": "Sellar el asado antes del braseado y aplastar los discos smash",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido precurado de 26 cm apto para horno hasta 260 °C",
+        "2,4 kg de masa térmica para sostener 230 °C sin caídas",
+        "Paredes de 4,8 cm cómodas para desglasar"
+      ],
+      "pros": [
+        "Unifica el sellado del aderezo criollo y la cocción smash",
+        "Genera bordes de encaje crujientes en segundos"
+      ],
+      "cons": [
+        "El asa se calienta por completo y requiere guante",
+        "Se lava y seca a mano de inmediato"
+      ],
+      "analysis": "Con la Lodge L10SK3 sellas primero el asado de tira y sofríes cebolla, ajo y ají panca para desglasar con chicha y vino. Luego de completar el braseado, solo limpias con papel y la subes a 230 °C para aplastar los discos smash de 75 gramos con total estabilidad térmica.",
+      "queryES": "Lodge L10SK3 sartén hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Precisión térmica",
+      "bestFor": "Comprobar los 94 °C del colágeno en el asado",
+      "priceRange": "20 € – 28 € / $16 – $22",
+      "keySpecs": [
+        "Lectura en 2–3 segundos con sonda fina",
+        "Pantalla retroiluminada IP65 lavable",
+        "Imán integrado y bloqueo de cifra"
+      ],
+      "pros": [
+        "Evita sacar el asado duro antes de deshacer el colágeno",
+        "Útil para todo tipo de cortes a la parrilla"
+      ],
+      "cons": [
+        "No debe permanecer dentro del horno las 4 horas",
+        "Requiere pila AAA"
+      ],
+      "analysis": "El asado de tira se vuelve mantequilloso cuando el colágeno se transforma en gelatina entre 92 °C y 96 °C. Con el ThermoPro TP19H verificas el centro en tres segundos y sabes exactamente cuándo retirar la olla del fuego para deshilachar sin esfuerzo.",
+      "queryES": "ThermoPro TP19H termómetro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Moldeador de Hamburguesas",
+      "badge": "Opción a la brasa",
+      "bestFor": "Formar medallones clásicos de 150 g si prefieres parrilla de carbón",
+      "priceRange": "15 € – 24 € / $14 – $20",
+      "keySpecs": [
+        "Prensa en frío de 11,4 cm libre de BPA",
+        "Fondo desmontable antiadherente",
+        "Apto para discos estándar o rellenos"
+      ],
+      "pros": [
+        "Porciona discos firmes para rejilla abierta",
+        "Apto para lavavajillas"
+      ],
+      "cons": [
+        "Prohibido apoyarlo en sartén caliente",
+        "No logra costra fina estilo smash"
+      ],
+      "analysis": "Si preparas la base en barbacoa de carbón en lugar de sartén smash, el Cuisinart CSBP-100 moldea discos parejos de 150 gramos en frío para que soporten la rejilla y sostengan el peso del asado deshilachado.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué unir doble smash 80/20 con asado de tira braseado",
+      "paragraphs": [
+        "Una hamburguesa solo de carne deshilachada carece de firmeza al mordisco. Sumar dos discos smash finos de 75 g debajo del asado aporta bordes crujientes Maillard y sostiene la estructura mientras el colágeno fundido con chicha de jora y ají panca baña el queso."
+      ],
+      "callout": {
+        "label": "Sustituto fuera del Perú",
+        "text": "Si no consigues chicha de jora fresca, combina 200 ml de cerveza negra tipo dunkel o stout con 50 ml de sidra natural seca para mantener el perfil maltoso y ácido."
+      }
+    },
+    {
+      "heading": "Paso 1: sellado y braseado de 4 horas en chicha y vino",
+      "paragraphs": [
+        "Seca los 600 g de asado de tira, salpimienta y séllalos en la sartén Lodge a fuego alto 3 minutos por cara. Aparta la carne y sofríe cebolla roja, zanahoria y apio 8 minutos; añade ajo y ají panca, cocina 3 minutos y desglasa con vino tinto y chicha de jora.",
+        "Agrega caldo y laurel, devuelve la carne, tapa bien y cocina a 150 °C entre 3,5 y 4 horas hasta marcar 94 °C internos. Deshilacha en tibio, cuela y reduce el jugo a fuego medio hasta espesar ligeramente."
+      ],
+      "bullets": [
+        "Retira huesos y grasa dura sobrante al deshebrar.",
+        "Integra 4 cucharadas de la reducción tibia con el asado para mantenerlo jugoso."
+      ]
+    },
+    {
+      "heading": "Paso 2: doble smash a 230 °C con queso Edam",
+      "paragraphs": [
+        "Calienta la sartén seca a 230 °C, apoya bolas de 75 g sin apretarlas antes y aplasta 10 segundos con papel de horno hasta lograr discos de 5 mm. Salpimienta, dora 65 segundos, raspa con espátula rígida, voltea, cubre con queso Edam y funde 35 segundos."
+      ]
+    },
+    {
+      "heading": "Paso 3: pan brioche sellado y encurtido rápido",
+      "paragraphs": [
+        "Macera 60 g de cebolla roja en pluma fina con jugo de 1 limón y pizca de sal durante 15 minutos para cortar la untuosidad del estofado. Tuesta las caras internas del pan brioche con mantequilla 45 segundos a 175 °C para impermeabilizar la miga."
+      ]
+    },
+    {
+      "heading": "Paso 4: armado limpio paso a paso",
+      "paragraphs": [
+        "Unta la base tostada con mayo-ají amarillo o rocoto suave, apoya los dos discos smash con queso fundido, reparte encima 85 g de asado glaseado caliente, corona con la cebolla encurtida escurrida y cierra con la tapa superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conservación y preparación anticipada",
+    "paragraphs": [
+      "El asado braseado sabe aún mejor al día siguiente. Guárdalo en nevera sumergido en su salsa reducida hasta 3 días o congela raciones de 90 g para armar la hamburguesa en menos de 12 minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer el asado de tira en olla a presión?",
+      "answer": "Sí, tras sellar la carne y sofreír el aderezo de ají panca, cocina 50 a 55 minutos bajo presión y luego reduce la salsa destapada 10 minutos."
+    },
+    {
+      "question": "¿Qué corte sustituye al asado de tira con hueso?",
+      "answer": "La malaya, el osobuco o la aguja de res en trozos gruesos aportan colágeno suficiente para deshilachar sin resecarse."
+    },
+    {
+      "question": "¿Por qué Edam o Gouda en vez de cheddar curado?",
+      "answer": "Funden de manera elástica y suave sin tapar los matices de ají panca, vino tinto y chicha de jora."
+    },
+    {
+      "question": "¿Se puede usar un solo medallón grueso en lugar de doble smash?",
+      "answer": "Sí, forma un disco de 150 g y cocínalo 3 minutos por lado a 210 °C hasta 60 °C internos, aunque perderás parte del borde crujiente."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

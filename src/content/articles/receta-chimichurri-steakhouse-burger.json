@@ -1,0 +1,210 @@
+{
+  "id": 323,
+  "slug": "receta-chimichurri-steakhouse-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Chimichurri Steakhouse Burger con Provoleta a las Brasas",
+  "metaDescription": "Prepara receta hamburguesa chimichurri parrillera con pesos en gramos y técnica paso a paso: Medallón grueso de 200 g, queso provolone dorado y chimichurri reposado. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa chimichurri parrillera",
+  "secondaryKeywords": [
+    "como hacer hamburguesa chimichurri parrillera",
+    "receta hamburguesa chimichurri parrillera casera",
+    "receta hamburguesa chimichurri parrillera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa chimichurri parrillera: Medallón grueso de 200 g, queso provolone dorado y chimichurri reposado",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 15,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "200 g de res parrillera por hamburguesa",
+    "ingredients": [
+      "400 g de carne molida de res 80/20 (60 % bife de chorizo o lomo vetado, 40 % asado de tira)",
+      "160 g de queso provolone parrillero (2 rodajas de 80 g y 1,5 cm de grosor)",
+      "2 panes ciabatta suave o brioche artesanal de corteza firme (85 g c/u)",
+      "30 g de perejil fresco picado a cuchillo (sin tallos gruesos) para el chimichurri",
+      "8 g de orégano seco, 10 g de ajo picado fino y 4 g de ají molido o rocoto seco en hojuelas",
+      "80 ml de aceite de oliva virgen extra y 25 ml de vinagre de vino tinto",
+      "100 g de cebolla blanca en aros de 8 mm para asar",
+      "20 g de mantequilla sin sal para dorar el pan",
+      "6 g de sal parrillera fina y 3 g de pimienta negra recién quebrada"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa chimichurri parrillera de steakhouse necesitas medallones gruesos de 200 g con 20 % de grasa, queso provolone oreado dorado en hierro fundido a 215 °C hasta formar costra crocante y chimichurri reposado cuatro horas con vinagre de vino tinto. Cocina la carne hasta 58 °C – 60 °C internos para mantener un término medio jugoso.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos para Chimichurri Steakhouse Burger",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura clave",
+      "Tiempo de cocción / reposo"
+    ],
+    "rows": [
+      [
+        "Medallón steakhouse 80/20",
+        "200 g (2,5 cm grosor)",
+        "230 °C superficie / 59 °C centro",
+        "3,5 min por lado + 4 min de reposo"
+      ],
+      [
+        "Provoleta parrillera",
+        "80 g (rodaja 1,5 cm)",
+        "215 °C en sartén seca",
+        "90 s por cara hasta dorar y fundir por dentro"
+      ],
+      [
+        "Chimichurri reposado",
+        "35 g",
+        "Temperatura ambiente (20 °C)",
+        "Mínimo 4 h de reposo (ideal 24 h)"
+      ],
+      [
+        "Aros de cebolla asados",
+        "50 g",
+        "200 °C con gotas de aceite",
+        "2 min por lado hasta marcar líneas tostadas"
+      ],
+      [
+        "Pan brioche o ciabatta",
+        "85 g",
+        "170 °C con mantequilla",
+        "55 s para resistir jugos y vinagre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea Impermeable",
+      "badge": "Precisión de steakhouse",
+      "bestFor": "Controlar el término medio exacto en medallones gruesos de 200 g y evitar carne seca",
+      "priceRange": "18 € – 26 € / $16 – $22",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos con precisión de ±0,5 °C",
+        "Sonda fina de acero inoxidable de 1,5 mm",
+        "Pantalla retroiluminada giratoria y cuerpo IP65"
+      ],
+      "pros": [
+        "Clava el punto medio (58 °C – 60 °C) en discos de 2,5 cm",
+        "Imán trasero útil para fijar en campana o parrilla",
+        "Sonda fina que no drena jugos internos"
+      ],
+      "cons": [
+        "No debe quedar dentro de la parrilla cerrada",
+        "Exige limpieza manual de la sonda tras cada uso"
+      ],
+      "analysis": "Cocinar un medallón steakhouse de 200 g a ojo suele terminar en bordes quemados y centros pasados por encima de 72 °C. A diferencia de las smash burgers donde manda el cronómetro, un disco de 2,5 cm varía según la temperatura inicial de la carne y el calor real de las brasas. El ThermoPro TP19H mide el corazón de la pieza en menos de tres segundos con una aguja ultrafina que no abre grietas. Permite retirar la carne a 58 °C para que, durante los cuatro minutos de reposo, la inercia térmica la lleve a 60 °C uniformes.",
+      "queryES": "ThermoPro TP19H termometro cocina lectura instantanea",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "secretos-chimichurri-reposado",
+      "heading": "Cómo hacer chimichurri parrillero reposado sin que sepa a aceite crudo",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de esta receta hamburguesa chimichurri parrillera radica en hidratar el orégano seco y el ají molido con 25 ml de agua tibia, 25 ml de vinagre de vino tinto y sal durante diez minutos.",
+        "Después suma el perejil picado a cuchillo —nunca en licuadora—, el ajo menudo y los 80 ml de aceite de oliva virgen extra. Reposa tapado al menos cuatro horas a temperatura ambiente."
+      ],
+      "bullets": [
+        "Evita procesar las hojas para no oxidar la clorofila ni amargar.",
+        "Puedes sustituir el ají molido por rocoto seco en hojuelas.",
+        "Escurre ligeramente el chimichurri antes de aplicarlo sobre el pan."
+      ]
+    },
+    {
+      "id": "molido-y-formado-steakhouse",
+      "heading": "Paso 1: Formado del medallón de 200 g y oreado de la provoleta",
+      "level": 2,
+      "paragraphs": [
+        "Forma dos medallones de 200 g y 2,5 cm de espesor sin aplastar la carne para conservar hebras aireadas y jugosas.",
+        "Orea las dos rodajas de provolone fuera de la nevera dos horas antes para que pierdan humedad superficial y formen costra crocante al tocar el hierro."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si el provolone está húmedo, espolvoréalo con una película impalpable de harina por ambas caras: dorará en la Lodge L10SK3 formando corteza firme sin deshacerse."
+      }
+    },
+    {
+      "id": "coccion-brasas-o-hierro",
+      "heading": "Paso 2: Sellado a las brasas o en hierro fundido con control de sonda",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la Lodge L10SK3 (o plancha sobre brasas vivas) a 230 °C. Sala la carne al apoyarla y sella 3,5 minutos sin presionar.",
+        "Voltea y cocina 3 minutos más. Inserta el ThermoPro TP19H de lado hasta el centro: retira a 58 °C – 59 °C y reposa 4 minutos mientras asas los aros de cebolla."
+      ],
+      "bullets": [
+        "Dora la provoleta en la sartén limpia a 215 °C durante 90 segundos por cara.",
+        "No la muevas antes de caramelizar o se romperá el queso.",
+        "Tuesta las caras internas del pan con 20 g de mantequilla durante 55 segundos."
+      ]
+    },
+    {
+      "id": "montaje-equilibrado",
+      "heading": "Paso 3: Montaje steakhouse para evitar que el queso endurezca",
+      "level": 2,
+      "paragraphs": [
+        "Unta chimichurri escurrido sobre la base tostada para perfumar la miga sin humedecerla en exceso.",
+        "Apoya el medallón reposado, coloca la provoleta recién dorada encima, añade los aros de cebolla asados y corona con otra cucharada de chimichurri."
+      ]
+    },
+    {
+      "id": "cortes-y-acompanamientos",
+      "heading": "Cortes recomendados y guarniciones de parrilla",
+      "level": 2,
+      "paragraphs": [
+        "Un blend de 60 % bife de chorizo y 40 % asado de tira molido en disco de 6 mm ofrece mordida de parrilla y sabor intenso.",
+        "Acompaña con papas rústicas al romero o choclo a las brasas junto a un Malbec joven o cerveza negra robusta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas indispensables para medallones gruesos y provoleta",
+    "paragraphs": [
+      "Un medallón de 200 g exige cero aplastamiento y lectura exacta. El termómetro ThermoPro TP19H evita servir carne seca, mientras la sartén Lodge L10SK3 aporta superficie pareja para dorar la provoleta.",
+      "Si en otra jornada preparas versiones dobles delgadas con esta mezcla, la prensa Cuisinart CSBP-100 aplasta discos de 90 g en segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no se debe aplastar un medallón de 200 g con prensa?",
+      "answer": "En una hamburguesa gruesa de 2,5 cm, presionar después del primer minuto expulsa la grasa fundida y el agua retenida dentro de la fibra, dejando la carne compacta y seca. La prensa se reserva solo para discos smash de 70 a 90 g en los primeros 10 segundos."
+    },
+    {
+      "question": "¿Qué queso usar si no encuentro provoleta argentina o uruguaya?",
+      "answer": "Busca provolone maduro en bloque curado (no en lonchas blandas de sándwich) o queso halloumi/paria firme de Cajamarca; ambos resisten el golpe de calor directo sin deshacerse por completo."
+    },
+    {
+      "question": "¿Cuánto tiempo dura el chimichurri casero en refrigeración?",
+      "answer": "Guardado en un frasco de vidrio esterilizado y cubierto por completo con aceite de oliva, se conserva en perfecto estado hasta tres semanas en nevera; sácalo 30 minutos antes de servir para que el aceite recupere fluidez."
+    },
+    {
+      "question": "¿Cuál es la temperatura interna segura para una hamburguesa de steakhouse?",
+      "answer": "Si mueles carne fresca de pieza entera en casa al momento, 58 °C – 60 °C (término medio jugoso) es ideal. Si compras carne molida industrial ya envasada, lleva el centro a 70 °C por seguridad alimentaria."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

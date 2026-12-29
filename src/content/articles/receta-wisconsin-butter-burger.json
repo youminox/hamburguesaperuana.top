@@ -1,0 +1,254 @@
+{
+  "id": 273,
+  "slug": "receta-wisconsin-butter-burger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Butter Burger Estilo Wisconsin con Mantequilla Clarificada",
+  "metaDescription": "Prepara receta wisconsin butter burger con pesos en gramos y técnica paso a paso: Costra dorada bañada en mantequilla de hierbas y cebolla blanca dulce. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta wisconsin butter burger",
+  "secondaryKeywords": [
+    "como hacer wisconsin butter burger",
+    "receta wisconsin butter burger casera",
+    "receta wisconsin butter burger paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta wisconsin butter burger: Costra dorada bañada en mantequilla de hierbas y cebolla blanca dulce",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g por burger (2 discos smash de 80 g)",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 fría dividida en 4 bolas de 80 g",
+      "60 g de mantequilla sin sal fría para la mantequilla compuesta de hierbas",
+      "30 g de mantequilla clarificada o ghee para tostar los panes y sellar sin quemar",
+      "120 g de cebolla blanca dulce picada en aros finos o pluma de 2 mm",
+      "6 g de tomillo y perejil picados finos + 1 diente pequeño de ajo rallado (3 g)",
+      "80 g de queso cheddar maduro o americano en 4 láminas finas",
+      "2 panes tipo potato roll o brioche tierno (75 g c/u)",
+      "25 g de pepinillos dill en rodajas",
+      "6 g de sal fina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar una auténtica receta wisconsin butter burger, aplasta bolas de carne 80/20 de 80 g sobre hierro fundido a 235 °C usando una mínima película de mantequilla clarificada (ghee) para dorar sin humo acre. Pochado previo de cebolla blanca dulce aparte, doble queso cheddar fundido y un baño generoso de mantequilla batida con hierbas sobre la corona del pan tostado cierran el bocado clásico del Medio Oeste.",
+  "comparisonTable": {
+    "caption": "Balance de grasas, temperaturas y tiempos de la Wisconsin Butter Burger",
+    "headers": [
+      "Componente",
+      "Peso por porción",
+      "Temperatura clave",
+      "Función sensorial"
+    ],
+    "rows": [
+      [
+        "Mantequilla clarificada (ghee)",
+        "15 g totales",
+        "190 °C (pan) / 235 °C (plancha)",
+        "Tostado parejo y sellado limpio sin quemar sólidos lácteos"
+      ],
+      [
+        "Cebolla blanca dulce estofada",
+        "60 g en crudo",
+        "145 °C – 155 °C (8 min)",
+        "Dulzor suave que equilibra la riqueza láctea"
+      ],
+      [
+        "Doble disco smash 80/20",
+        "2 × 80 g",
+        "235 °C – 245 °C (65 s + 55 s)",
+        "Bordes de encaje crocante con núcleo jugoso a 68 °C"
+      ],
+      [
+        "Mantequilla compuesta de hierbas",
+        "25 g – 30 g",
+        "Fusión a 38 °C sobre carne y pan",
+        "Baña la costra y empapa la miga superior sin aguarla"
+      ],
+      [
+        "Queso cheddar + potato roll",
+        "40 g queso + 75 g pan",
+        "Pan sellado a 185 °C",
+        "Estructura esponjosa que absorbe el jugo lácteo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Dorado uniforme",
+      "bestFor": "Estofar la cebolla blanca en mantequilla y sellar discos a 240 °C",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido de 26 cm (10.25\") precurado",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base plana de 20,5 cm para dos discos simultáneos",
+        "Paredes altas que contienen salpicaduras"
+      ],
+      "pros": [
+        "No quema partículas del ghee y sostiene calor estable",
+        "Admite espátula metálica para raspar el fondo"
+      ],
+      "cons": [
+        "Pesa 2,4 kg",
+        "No apta para lavavajillas"
+      ],
+      "analysis": "La Lodge L10SK3 resuelve los dos tiempos de la Butter Burger: primero pocha cebolla blanca en mantequilla sin puntos calientes y luego sube hasta 240 °C para sellar discos de 80 g con ghee.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger de Hierro",
+      "badge": "Prensado limpio",
+      "bestFor": "Aplastar discos de 80 g con borde fino sin desgarros",
+      "category": "Prensa y espátula smash",
+      "materialSpec": "Prensa de hierro fundido y espátula biselada",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Diámetro compacto ideal para sartenes de 26 cm",
+        "Incluye espátula rígida y papeles antiadherentes"
+      ],
+      "pros": [
+        "Crea bordes crujientes que atrapan la mantequilla",
+        "Mango resistente al calor"
+      ],
+      "cons": [
+        "Usa papel manteca sobre plancha con ghee"
+      ],
+      "analysis": "Con la prensa Cuisinart CSBP-100 comprimes la bola de 80 g en segundos hasta lograr un perfil fino lleno de recovecos tostados donde la mantequilla compuesta queda retenida en cada bocado.",
+      "queryES": "Cuisinart CSBP-100 kit prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smashed burger press kit"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto jugoso exacto",
+      "bestFor": "Retirar la carne a 68–70 °C sin sobrepasar cocción",
+      "category": "Termómetro de sonda",
+      "materialSpec": "Sonda fina IP65 con lectura en 3–4 s",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Rango -50 °C a 300 °C con precisión ±0,5 °C",
+        "Pantalla retroiluminada giratoria"
+      ],
+      "pros": [
+        "Controla el punto exacto de carnes bañadas en grasa tibia",
+        "Lectura instantánea antes de sobre-fundir el queso"
+      ],
+      "cons": [
+        "No dejar dentro de plancha cerrada"
+      ],
+      "analysis": "Si cocinas la res por encima de 76 °C, ni el baño de mantequilla salva la textura. El ThermoPro TP19H confirma en tres segundos los 68–70 °C para conservar jugosidad real.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mantequilla-clarificada-y-compuesta",
+      "heading": "El secreto de usar dos mantequillas: clarificada en plancha y batida al final",
+      "level": 2,
+      "paragraphs": [
+        "La mantequilla entera contiene alrededor de un 16 % de agua y sólidos lácteos que se queman a partir de 150 °C, llenando la cocina de humo y dejando notas amargas sobre la carne. Por eso los locales puristas de Wisconsin separan las funciones de la grasa.",
+        "En la plancha a 235 °C empleas mantequilla clarificada o ghee (punto de humo cercano a 250 °C) para tostar el pan y sellar sin quemar. Luego, ya fuera del fuego fuerte, coronas la burger con una nuez de mantequilla batida con hierbas, ajo rallado y sal para aportar aroma lácteo fresco."
+      ],
+      "bullets": [
+        "Mantequilla clarificada (ghee): aporta sabor tostado de avellana y aguanta calor alto.",
+        "Mantequilla de hierbas en frío: se derrite por calor residual sobre el queso y el pan.",
+        "Relación ideal en casa: 15 g de ghee para plancha y 25 g de mantequilla compuesta por burger."
+      ]
+    },
+    {
+      "id": "preparacion-mantequilla-hierbas-cebolla",
+      "heading": "Paso 1: Cómo montar la mantequilla de hierbas y pochar la cebolla dulce",
+      "level": 2,
+      "paragraphs": [
+        "Bate los 60 g de mantequilla a punto pomada con tomillo, perejil, ajo rallado y sal; envuelve en film formando un cilindro de 3 cm y refrigera 15 minutos para cortar monedas.",
+        "Pocha aparte la cebolla blanca en pluma en la Lodge L10SK3 a fuego medio-bajo con 10 g de ghee durante 8 minutos hasta dorar suave."
+      ],
+      "callout": {
+        "label": "Tip Peruano-Fusión",
+        "text": "Sustituye un tercio del perejil por culantro picado o suma media cucharadita de sillao a la cebolla."
+      }
+    },
+    {
+      "id": "tostado-pan-sellado-smash",
+      "heading": "Paso 2: Tostado del potato roll y técnica smash a 235 °C",
+      "level": 2,
+      "paragraphs": [
+        "Unta las caras internas del potato roll con ghee y tuéstalos 45 segundos para sellar la miga. Reserva en rejilla.",
+        "Sube la sartén a 235 °C, frota una cucharadita de mantequilla clarificada y apoya dos bolas frías de 80 g. Aplasta con la prensa Cuisinart CSBP-100 usando papel manteca y salpimienta."
+      ],
+      "bullets": [
+        "Sella el primer lado 65 segundos hasta ver bordes oscuros y crujientes.",
+        "Raspa por debajo con espátula biselada conservando toda la costra adherida.",
+        "Voltea, cubre con cheddar y cocina 55 segundos más hasta llegar a 68–70 °C."
+      ]
+    },
+    {
+      "id": "montaje-wisconsin-tradicional",
+      "heading": "Paso 3: Orden exacto de montaje para que no resbale",
+      "level": 2,
+      "paragraphs": [
+        "Coloca en la base del pan tostado pepinillos dill para cortar la untuosidad láctea. Apila los dos discos con cheddar fundido y corona con la cebolla blanca dulce tibia.",
+        "Antes de cerrar, pon 12 g de mantequilla compuesta sobre el queso caliente y unta otra capa fina en la tapa del pan. Sirve tras 60 segundos de reposo."
+      ]
+    },
+    {
+      "id": "como-hacer-ghee-casero-en-10-minutos",
+      "heading": "Cómo clarificar mantequilla en casa si no consigues ghee",
+      "level": 2,
+      "paragraphs": [
+        "Derrite 150 g de mantequilla sin sal en una olla chica a fuego mínimo 8 minutos sin mover hasta ver espuma arriba y sólidos abajo.",
+        "Retira la espuma y cuela el líquido dorado por filtro de café dejando el sedimento. Dura semanas en frasco hermético y soporta 250 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pan y queso elegir para equilibrar una Butter Burger",
+    "paragraphs": [
+      "Evita panes de corteza dura: al morder expulsan la mantequilla por los lados. Un potato roll o brioche elástico absorbe el jugo lácteo sin desarmarse.",
+      "Combina cheddar americano fundente con cheddar maduro de 6 meses para unir cremosidad y carácter salino."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no usar solo mantequilla normal para freír la carne?",
+      "answer": "Porque la mantequilla entera quema sus sólidos lácteos cerca de 150 °C, llenando la cocina de humo negro y dejando sabor amargo en la costra de la hamburguesa."
+    },
+    {
+      "question": "¿Qué corte de carne recomiendan en Perú para esta receta?",
+      "answer": "Pide al carnicero una mezcla 80/20 de pecho (brisket) con asado de tira o aguja, molida una sola vez en disco medio para que quede aireada y jugosa."
+    },
+    {
+      "question": "¿Se puede preparar la mantequilla de hierbas con anticipación?",
+      "answer": "Sí, se conserva hasta 7 días refrigerada bien envuelta en film o 2 meses en congelador cortada en monedas listas para usar."
+    },
+    {
+      "question": "¿Lleva salsas pesadas como mayonesa o kétchup?",
+      "answer": "El estilo tradicional de Wisconsin prescinde de salsas espesas porque la mantequilla fundida y los jugos de la cebolla cumplen esa función; basta acidez de pepinillos o un toque discreto de mostaza."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

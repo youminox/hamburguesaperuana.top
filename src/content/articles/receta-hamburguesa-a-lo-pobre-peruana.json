@@ -1,0 +1,220 @@
+{
+  "id": 43,
+  "slug": "receta-hamburguesa-a-lo-pobre-peruana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa a lo Pobre Peruana: Plátano Maduro y Huevo",
+  "metaDescription": "Prepara receta hamburguesa a lo pobre peruana con pesos en gramos y técnica paso a paso: Plátano bellaco caramelizado, huevo a la inglesa y carne 80/20. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa a lo pobre peruana",
+  "secondaryKeywords": [
+    "como hacer hamburguesa a lo pobre peruana",
+    "receta hamburguesa a lo pobre peruana casera",
+    "receta hamburguesa a lo pobre peruana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa a lo pobre peruana: Plátano bellaco caramelizado, huevo a la inglesa y carne 80/20",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g) por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 (mitad asado de tira, mitad aguja o paleta)",
+      "2 panes brioche o pan de papa suave (aprox. 75 g c/u)",
+      "120 g de plátano bellaco bien maduro (cáscara con pintas negras), cortado en láminas diagonales de 6 mm",
+      "2 huevos frescos medianos",
+      "60 g de queso Edam o Cheddar en 4 láminas finas",
+      "40 g de cebolla blanca o roja en pluma muy fina (opcional para toque criollo)",
+      "30 g de mantequilla sin sal dividida para tostar el pan y freír el plátano",
+      "40 g de mayonesa casera mezclada con 15 g de crema de ají amarillo",
+      "4 g de sal fina marina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa a lo pobre peruana auténtica necesitas 160 g de carne molida 80/20 por persona (dividida en dos discos de 80 g), 60 g de plátano bellaco maduro caramelizado en láminas de 6 mm, queso Edam fundido y un huevo frito a la inglesa de yema líquida sobre pan brioche tostado con mantequilla. Cocina la carne en hierro fundido a 220 °C hasta alcanzar 65 °C internos.",
+  "comparisonTable": {
+    "caption": "Guía técnica de temperaturas, gramajes y tiempos por componente",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura de cocción",
+      "Tiempo exacto y punto ideal"
+    ],
+    "rows": [
+      [
+        "Carne de res 80/20",
+        "160 g (2 x 80 g)",
+        "220 °C – 235 °C en sartén",
+        "90 s por lado + 30 s con queso (63 °C – 66 °C internos)"
+      ],
+      [
+        "Plátano bellaco maduro",
+        "60 g (3 láminas de 6 mm)",
+        "165 °C – 175 °C fuego medio",
+        "2 min por lado hasta caramelizar bordes sin quemar"
+      ],
+      [
+        "Huevo a la inglesa",
+        "1 unidad (55 – 60 g)",
+        "150 °C – 160 °C fuego medio-bajo",
+        "2 a 2,5 min: clara cuajada y yema totalmente fluida"
+      ],
+      [
+        "Pan brioche / papa",
+        "75 g",
+        "170 °C con 10 g mantequilla",
+        "45 – 60 s hasta lograr capa sellada dorada"
+      ],
+      [
+        "Queso Edam / Cheddar",
+        "30 g (2 láminas)",
+        "Calor residual con tapa",
+        "30 s sobre la carne recién volteada"
+      ],
+      [
+        "Salsa mayo-ají amarillo",
+        "25 g",
+        "En frío",
+        "Untar en base y corona para aportar acidez y picor suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Calor constante",
+      "bestFor": "Sellado Maillard de la carne 80/20 y caramelización uniforme del plátano bellaco",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm para dorar dos discos smash juntos",
+        "Paredes de 4,8 cm que contienen salpicaduras",
+        "Doble pico vertedor lateral",
+        "Apta para inducción, gas, horno y brasas"
+      ],
+      "pros": [
+        "Mantiene calor estable al apoyar carne fría",
+        "Carameliza el plátano bellaco sin quemarlo",
+        "Mejora su antiadherencia con cada uso"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, conviene usar manopla",
+        "Debe secarse al fuego tras lavarla"
+      ],
+      "analysis": "La hamburguesa a lo pobre suele fallar cuando una sartén delgada pierde temperatura al recibir la carne fría, soltando agua en lugar de dorar. La Lodge L10SK3 de 26 cm elimina ese problema gracias a su masa de hierro fundido. Precalentada cuatro minutos, sella dos discos de 80 g con costra tostada y luego permite caramelizar las láminas de plátano bellaco en mantequilla sin deshacerlas.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-hamburguesa-a-lo-pobre",
+      "heading": "Anatomía de una auténtica hamburguesa a lo pobre peruana",
+      "level": 2,
+      "paragraphs": [
+        "Nacida de llevar el clásico plato criollo limeño al formato entre panes, la hamburguesa a lo pobre combina cinco texturas exactas: carne bovina sellada, queso Edam fundente, plátano bellaco caramelizado, huevo a la inglesa y salsa de ají amarillo.",
+        "Respetar los gramajes evita los errores habituales: un plátano muy grueso resulta harinoso y un huevo recocido seca todo el bocado."
+      ],
+      "bullets": [
+        "Mezcla 80/20 para lograr costra sin resecar la carne.",
+        "Plátano bellaco bien maduro en láminas diagonales de 6 mm.",
+        "Queso Edam peruano o combinación mitad Edam y mitad Cheddar."
+      ]
+    },
+    {
+      "id": "preparacion-previa-blend-y-salsa",
+      "heading": "Paso 1: Preparación del blend 80/20, plátano y salsa de ají amarillo",
+      "level": 2,
+      "paragraphs": [
+        "Divide 320 g de carne fría en cuatro bolas de 80 g sin compactarlas en exceso y salpimienta por fuera justo antes de llevarlas al fuego.",
+        "Mezcla 40 g de mayonesa con 15 g de pasta de ají amarillo y gotas de limón sutil. Unta mantequilla en la cara interna de los panes."
+      ],
+      "callout": {
+        "label": "Clave de sabor peruano",
+        "text": "Tostar el pan con mantequilla en la Lodge L10SK3 sella la miga para que la yema líquida no la rompa."
+      }
+    },
+    {
+      "id": "coccion-paso-a-paso",
+      "heading": "Paso 2: Secuencia de cocción en sartén de hierro con tiempos exactos",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes 45 segundos y resérvalos. Dora el plátano bellaco en la Lodge L10SK3 a 170 °C por 2 minutos cada lado hasta caramelizar bordes y retira sobre papel.",
+        "Sube a 225 °C, apoya dos bolas de 80 g y prénsalas 10 segundos con la Cuisinart CSBP-100 usando papel manteca. Sella 90 segundos, voltea, añade Edam y cubre 30 segundos. Verifica con el termómetro ThermoPro TP19H entre 63 °C y 66 °C internos."
+      ],
+      "bullets": [
+        "Fríe los huevos al final a 155 °C tapando 30 segundos para cuajar la clara sin endurecer la yema.",
+        "Opcional: saltea 40 g de cebolla en pluma con gotas de sillao.",
+        "Medir con el ThermoPro TP19H garantiza punto jugoso seguro."
+      ]
+    },
+    {
+      "id": "ensamblaje-para-comer-sin-desarmarse",
+      "heading": "Paso 3: Orden correcto de ensamblaje para que no resbale",
+      "level": 2,
+      "paragraphs": [
+        "Coloca salsa mayo-ají sobre la base tostada, apoya los dos discos con queso fundido y acomoda las láminas de plátano caramelizado sobre el queso caliente para que se adhieran.",
+        "Corona con el huevo a la inglesa centrado, suma un hilo de salsa en la tapa superior y presiona suavemente antes de servir."
+      ]
+    },
+    {
+      "id": "variaciones-y-acompanamientos",
+      "heading": "Variaciones regionales y acompañamientos recomendados",
+      "level": 2,
+      "paragraphs": [
+        "Para un guiño limeño de fuente de soda, agrega papas al hilo crocantes bajo la tapa superior; para un perfil arequipeño, añade queso paria dorado.",
+        "Sirve con papas huayro fritas y chicha morada bien fría."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para lograr el punto exacto en casa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 mantiene el calor alto sin hervir la carne ni quemar el plátano, mientras la prensa Cuisinart CSBP-100 uniforma los discos dobles de 80 g.",
+      "Añade el termómetro rápido ThermoPro TP19H para comprobar 65 °C internos en segundos y repetir el punto exacto en cada tanda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué tipo de plátano se usa en la hamburguesa a lo pobre peruana?",
+      "answer": "Se utiliza plátano bellaco (o plátano macho para freír) en estado bien maduro, cuando la cáscara amarilla presenta manchas negras; así aporta dulzor natural y carameliza sin quedar seco."
+    },
+    {
+      "question": "¿Es mejor hacer un disco grueso de 160 g o dos de 80 g?",
+      "answer": "Dos discos de 80 g prensados ofrecen el doble de superficie dorada, funden mejor el queso entre capas y mantienen una altura mucho más cómoda para morder junto al huevo y al plátano."
+    },
+    {
+      "question": "¿Qué queso combina mejor en una hamburguesa a lo pobre?",
+      "answer": "El queso Edam es el clásico peruano por su textura suave y láctea, aunque combinar una lámina de Edam con una de Cheddar maduro equilibra muy bien el dulzor del plátano."
+    },
+    {
+      "question": "¿A qué temperatura debe llegar la carne de hamburguesa?",
+      "answer": "Para discos de 80 g jugosos y seguros en casa, apunta a una temperatura interna entre 63 °C y 66 °C (alrededor de 145 °F – 150 °F), medida en segundos con un termómetro digital de sonda fina."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "receta-hamburguesa-huachana-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

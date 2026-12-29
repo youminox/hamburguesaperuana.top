@@ -1,0 +1,199 @@
+{
+  "id": 347,
+  "slug": "receta-hamburguesa-de-garbanzos-falafel-tahini",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Garbanzos Especiada con Salsa Tahini",
+  "metaDescription": "Prepara receta hamburguesa de garbanzos con pesos en gramos y técnica paso a paso: Garbanzos remojados o cocidos con comino, cilantro y crema de ajonjolí. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de garbanzos",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de garbanzos",
+    "receta hamburguesa de garbanzos casera",
+    "receta hamburguesa de garbanzos paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de garbanzos: Garbanzos remojados o cocidos con comino, cilantro y crema de ajonjolí",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "135 g por disco (4 hamburguesas)",
+    "ingredients": [
+      "400 g de garbanzos cocidos y muy bien escurridos (o 180 g de garbanzos secos remojados 12 horas)",
+      "65 g de cebolla roja picada en brunoise muy fina",
+      "12 g de ajo fresco molido o picado",
+      "25 g de hojas de cilantro (culantro) fresco picado fino",
+      "15 g de perejil liso fresco picado",
+      "45 g de harina de garbanzo o avena molida fina para ligar",
+      "6 g de comino entero tostado y molido al momento",
+      "3 g de cilantro en polvo (coriandro) y 2 g de pimienta negra",
+      "7 g de sal marina fina y 20 ml de aceite de oliva virgen extra",
+      "60 g de pasta tahini (crema de ajonjolí) + 35 ml de agua fría + 20 ml de jugo de limón sutil para la salsa",
+      "4 panes brioche o pan ciabatta suave (75 g c/u), 80 g de pepino en láminas y 60 g de tomate en rodajas"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1163,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa de garbanzos firme sin textura pastosa, procesa en pulsos cortos 400 g de garbanzos escurridos con 65 g de cebolla roja, 25 g de cilantro, 6 g de comino tostado y 45 g de harina de garbanzo. Refrigera los discos de 135 g por 30 minutos y séllalos en sartén de hierro a 205 °C durante 4 minutos por lado hasta alcanzar 74 °C internos.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de hidratación, gramaje y sellado térmico por componente",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura de cocción",
+      "Tiempo exacto y textura objetivo"
+    ],
+    "rows": [
+      [
+        "Medallón de garbanzos",
+        "135 g (diámetro 10 cm)",
+        "200 °C – 210 °C en hierro fundido",
+        "4 min por lado (74 °C – 78 °C internos, costra dorada)"
+      ],
+      [
+        "Salsa tahini cítrica",
+        "30 g (2 cdas. colmadas)",
+        "Emulsión en frío a 18 °C",
+        "Batir 60 s con agua helada hasta lograr crema fluida"
+      ],
+      [
+        "Pan brioche o ciabatta",
+        "75 g",
+        "170 °C con 10 ml de aceite o mantequilla",
+        "45 s hasta sellar la miga y evitar humedad"
+      ],
+      [
+        "Vegetales frescos",
+        "35 g (pepino y tomate)",
+        "En frío y bien escurridos",
+        "Cortar a 3 mm y salar ligeramente justo al montar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Costra uniforme",
+      "bestFor": "Sellado crujiente de hamburguesas vegetales de legumbres sin que se peguen ni se desarmen",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie de cocción de 26 cm apta para 3 o 4 discos medianos",
+        "Retención térmica superior gracias a sus 4,8 mm de espesor",
+        "Compatible con inducción, gas, vitrocerámica y horno hasta 260 °C"
+      ],
+      "pros": [
+        "Genera una costra tipo falafel sin freír por inmersión",
+        "Mantiene estables los 205 °C al apoyar discos fríos",
+        "Distribuye el aceite en película fina de forma homogénea"
+      ],
+      "cons": [
+        "Sus 2,4 kg exigen sujetar el asa con manopla térmica",
+        "Requiere secado inmediato tras el lavado para cuidar el curado"
+      ],
+      "analysis": "Quien prepara una receta hamburguesa de garbanzos casera suele tropezar con dos fallos recurrentes: medallones que se deshacen al voltearlos o centros húmedos con apariencia de puré tibio. El problema rara vez está solo en la receta, sino en usar sartenes ligeras de aluminio fino que pierden calor en cuanto reciben la masa refrigerada. La Lodge L10SK3 de 26 cm resuelve ese descenso brusco gracias a la notable inercia térmica de su cuerpo en hierro fundido. Al precalentarla cuatro minutos a fuego medio hasta rondar los 205 °C y engrasarla con una cucharada de aceite de oliva, la superficie de la harina de garbanzo coagula al contacto y forma una película crocante que imita el exterior del falafel artesanal. Su amplitud permite cocinar tres o cuatro discos sin amontonarlos, facilitando la evaporación del vapor lateral. Así volteas con espátula metálica sin desgarrar los bordes y terminas la cocción pareja hasta el corazón del disco sin saturar la mezcla con aceite extra.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Garbanzos remojados frente a garbanzos cocidos: qué textura funciona mejor",
+      "paragraphs": [
+        "La elección entre grano remojado o cocido define la mordida de una receta hamburguesa de garbanzos. Los garbanzos secos remojados 12 horas conservan su almidón intacto y producen una miga granulada cercana al falafel.",
+        "Con garbanzos ya cocidos, seca los 400 g sobre un paño limpio diez minutos o cinco minutos en horno a 160 °C para no añadir harina de más."
+      ],
+      "bullets": [
+        "Garbanzos cocidos secos: interior cremoso en 8 minutos de plancha.",
+        "Garbanzos remojados en crudo: mordida suelta en disco delgado.",
+        "Molienda ideal: arena gruesa, nunca pasta lisa."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si usas garbanzos de frasco, enjuaga la aquafaba viscosa y escurre 15 minutos."
+      }
+    },
+    {
+      "heading": "Paso 1: Molienda de especias y mezclado en pulsos cortos",
+      "paragraphs": [
+        "Tuesta los 6 g de comino entero en seco 45 segundos y muélelos junto a la pimienta y el coriandro para liberar sus aceites esenciales.",
+        "Pulsa los garbanzos secos, cebolla roja, ajo, cilantro y perejil en seis toques cortos hasta tamaño de arroz partido. Une con 45 g de harina de garbanzo, sal y aceite."
+      ],
+      "bullets": [
+        "No sobreproceses o la pasta quedará chiclosa al cocinarse.",
+        "Amasa 20 segundos para hidratar la harina con la cebolla."
+      ]
+    },
+    {
+      "heading": "Paso 2: Formado uniforme y reposo en frío para estabilizar el disco",
+      "paragraphs": [
+        "Divide en cuatro discos de 135 g sobre papel manteca y compáctalos con la prensa Cuisinart CSBP-100 a 1,8 cm de grosor sin grietas.",
+        "Refrigera 30 minutos descubiertos para que la harina absorba el agua libre antes de tocar la plancha."
+      ],
+      "bullets": [
+        "Grosor ideal: 1,6 cm a 1,8 cm para equilibrar costra y centro.",
+        "No aplastes el disco sobre el hierro caliente."
+      ]
+    },
+    {
+      "heading": "Paso 3: Sellado en hierro fundido y control térmico interno",
+      "paragraphs": [
+        "Precalienta la Lodge L10SK3 a 205 °C con 15 ml de aceite de oliva y coloca los discos separados para que escape el vapor.",
+        "Dora cuatro minutos por lado y confirma con el termómetro ThermoPro TP19H entre 74 °C y 78 °C internos (82 °C si partiste de grano remojado)."
+      ]
+    },
+    {
+      "heading": "Paso 4: Emulsión de crema tahini y montaje en pan tostado",
+      "paragraphs": [
+        "Bate 60 g de tahini con 20 ml de jugo de limón sutil y suma 35 ml de agua helada poco a poco hasta lograr crema sedosa con sal.",
+        "Tuesta el pan 45 segundos, unta tahini en la base y monta con pepino, medallón caliente, tomate y cilantro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para perfeccionar hamburguesas de legumbres",
+    "paragraphs": [
+      "Lograr cómo hacer hamburguesa de garbanzos en casa depende del secado previo y la estabilidad de la sartén Lodge L10SK3.",
+      "Complementa con la prensa Cuisinart CSBP-100 para discos uniformes y el termómetro ThermoPro TP19H para verificar 74 °C – 82 °C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se desarma mi hamburguesa de garbanzos al darle la vuelta?",
+      "answer": "Ocurre por exceso de agua en los garbanzos, omitir el reposo en frío o voltear antes de coagular la costra a 200 °C."
+    },
+    {
+      "question": "¿Puedo sustituir la harina de garbanzo por pan rallado o avena?",
+      "answer": "Sí, usa 45 g de avena molida o panko, aunque la harina de garbanzo mantiene la receta libre de gluten."
+    },
+    {
+      "question": "¿Se pueden congelar los medallones antes o después de cocinarlos?",
+      "answer": "Congélalos crudos separados con papel manteca y cocínalos directo a 185 °C por 6 minutos por lado."
+    },
+    {
+      "question": "¿Cómo evitar que la salsa tahini quede amarga o demasiado espesa?",
+      "answer": "Elige tahini descascarillado y emulsiónalo con agua helada y limón sutil para aligerar su textura."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

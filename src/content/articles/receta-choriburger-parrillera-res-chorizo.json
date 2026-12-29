@@ -1,0 +1,206 @@
+{
+  "id": 334,
+  "slug": "receta-choriburger-parrillera-res-chorizo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Choriburger Parrillera de Res y Chorizo Criollo",
+  "metaDescription": "Prepara receta choriburger parrillera con pesos en gramos y técnica paso a paso: Equilibrio exacto 65/35 con queso provolone fundido y ají parrillero. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta choriburger parrillera",
+  "secondaryKeywords": [
+    "como hacer choriburger parrillera",
+    "receta choriburger parrillera casera",
+    "receta choriburger parrillera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta choriburger parrillera: Equilibrio exacto 65/35 con queso provolone fundido y ají parrillero",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 14,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "170 g (110 g de res / 60 g de chorizo criollo) por hamburguesa",
+    "ingredients": [
+      "220 g de carne molida de res magra-media 85/15 (asado de tira o entraña picada)",
+      "120 g de chorizo parrillero criollo fresco (sin tripa y desmenuzado)",
+      "2 panes tipo ciabatta suave o brioche firme (aprox. 80 g c/u)",
+      "80 g de queso provolone en 2 rodajas de 5 mm de grosor",
+      "60 g de cebolla blanca en aros gruesos asada a la plancha",
+      "40 g de salsa de ají parrillero peruano (rocoto asado, ají amarillo, huacatay y aceite)",
+      "30 g de chimichurri clásico de perejil, ajo y orégano",
+      "20 g de mantequilla o aceite de oliva para tostar el pan y asar la cebolla",
+      "2 g de sal fina (solo superficial, pues el chorizo ya aporta sal) y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1245,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de choriburger parrillera perfecta mezcla un 65 % de res molida (110 g) con un 35 % de chorizo parrillero criollo sin tripa (60 g) por disco de 170 g. Cocina en hierro fundido a 220 °C hasta alcanzar 68 °C internos, funde 40 g de queso provolone encima y acompaña con cebolla asada, chimichurri y ají parrillero en pan tostado.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos de la choriburger 65/35",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura de trabajo",
+      "Tiempo y resultado esperado"
+    ],
+    "rows": [
+      [
+        "Blend 65/35 res y chorizo",
+        "170 g (1 disco de 1,8 cm)",
+        "220 °C plancha / 68 °C internos",
+        "3 min cara 1 + 2,5 min cara 2"
+      ],
+      [
+        "Queso provolone",
+        "40 g (1 rodaja de 5 mm)",
+        "200 °C con campana o tapa",
+        "60 s hasta derretir bordes dorados"
+      ],
+      [
+        "Cebolla blanca en aros",
+        "30 g",
+        "185 °C en grasa residual",
+        "3 min hasta marcar bordes tostados"
+      ],
+      [
+        "Pan brioche o ciabatta",
+        "80 g",
+        "175 °C",
+        "45 s con caras internas selladas"
+      ],
+      [
+        "Ají parrillero y chimichurri",
+        "20 g + 15 g",
+        "Temperatura ambiente",
+        "Aplicar en capas opuestas para balancear"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea para Carne",
+      "badge": "Precisión térmica",
+      "bestFor": "Controlar el punto seguro de mezclas con chorizo de cerdo sin resecar la res",
+      "priceRange": "20 € – 30 € / $16 – $25",
+      "keySpecs": [
+        "Lectura ultrarrápida de 2 a 3 segundos",
+        "Sonda fina abatible de acero inoxidable de grado alimentario",
+        "Pantalla retroiluminada con rotación automática e imán posterior"
+      ],
+      "pros": [
+        "Evita sobrecocinar el blend 65/35 esperando que el chorizo cambie de color",
+        "Impermeable IP65 para lavarlo bajo el grifo tras la parrilla",
+        "Precisión de ±0,5 °C en carnes gruesas o medianas"
+      ],
+      "cons": [
+        "Requiere pila AAA incluida que conviene revisar al año",
+        "No debe dejarse dentro del horno o parrilla cerrada"
+      ],
+      "analysis": "Cuando mezclas carne de res con chorizo parrillero fresco, el tono rosado producido por las especias y nitritos del embutido engaña fácilmente a la vista. Si cocinas a ciegas hasta que desaparezca cualquier matiz rojizo en el centro, la carne bovina termina seca y apretada. El termómetro digital ThermoPro TP19H resuelve esa incertidumbre en apenas dos o tres segundos: su sonda fina penetra el centro del disco de 170 g sin expulsar jugos y confirma el momento exacto en que alcanza 68 °C internos. A esa temperatura garantizas la inocuidad de la fracción porcina del chorizo mientras conservas la jugosidad de la res 85/15. Su pantalla retroiluminada con giro automático facilita leer el dato junto a la cocina o parrilla nocturna, cuenta con cuerpo resistente al agua IP65 para lavarlo bajo el grifo y respaldo magnético para tenerlo siempre a mano.",
+      "queryES": "ThermoPro TP19H termometro digital cocina lectura instantanea",
+      "queryUS": "ThermoPro TP19H digital instant read meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "proporcion-65-35-res-chorizo",
+      "heading": "Por qué el equilibrio 65/35 supera al clásico 50/50 en la choriburger",
+      "level": 2,
+      "paragraphs": [
+        "La mezcla mitad res y mitad chorizo suele resultar excesivamente grasosa, salada y dominante en pimentón o ajo, apagando el sabor bovino de la parrilla.",
+        "Al calibrar un 65 % de res 85/15 (110 g) frente a un 35 % de chorizo criollo fresco sin tripa (60 g), el embutido aporta sazonado, humedad y notas ahumadas mientras la res sostiene la estructura y el carácter de hamburguesa."
+      ],
+      "bullets": [
+        "Usa carne de res ligeramente más magra (85/15) para compensar la grasa del chorizo.",
+        "Retira la tripa del chorizo frío y desmenuza antes de integrar suavemente.",
+        "No amases en exceso: integra en 20 segundos para no volver densa la masa."
+      ]
+    },
+    {
+      "id": "seleccion-chorizo-y-preparacion-blend",
+      "heading": "Paso 1: Selección del chorizo criollo y armado de los discos",
+      "level": 2,
+      "paragraphs": [
+        "Elige un chorizo parrillero fresco tipo criollo o argentino suave, sin exceso de colorantes ni exceso de comino. Si usas chorizo artesanal peruano tipo finas hierbas, respeta los mismos 120 g totales.",
+        "Forma dos discos de 170 g de 1,8 cm de grosor y refrigéralos 15 minutos antes de asar para que la grasa del chorizo firme de nuevo y el disco no se abra al contacto con el hierro."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Agrega apenas 1 g de sal por cara al disco justo antes de cocinar; el chorizo ya incorpora entre 1,8 % y 2 % de sal en su curado."
+      }
+    },
+    {
+      "id": "coccion-en-hierro-y-fundido-provolone",
+      "heading": "Paso 2: Sellado en sartén o parrilla y fundido de queso provolone",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la Lodge L10SK3 a 220 °C y dora primero los aros de cebolla blanca con un hilo de aceite durante 3 minutos hasta marcar bordes tostados; retíralos a un plato.",
+        "Apoya los discos de 170 g y presiona ligeramente 3 segundos con la prensa Cuisinart CSBP-100 para nivelar el contacto sin expulsar jugos. Cocina 3 minutos por la primera cara, voltea, coloca la rodaja de provolone y tapa 60 segundos hasta que burbujee."
+      ],
+      "bullets": [
+        "Verifica 68 °C en el centro del medallón con el ThermoPro TP19H.",
+        "Si el provolone aún no dora arriba, acerca 20 segundos un soplete o tapa con campana.",
+        "Aprovecha el fondo tostado de la sartén para marcar el pan durante 45 segundos."
+      ]
+    },
+    {
+      "id": "aji-parrillero-y-chimichurri",
+      "heading": "Paso 3: Dúo de ají parrillero peruano y chimichurri fresco",
+      "level": 2,
+      "paragraphs": [
+        "El perfil graso del chorizo y del provolone agradece hierbas frescas y picor aromático. Unta la base del pan con 15 g de chimichurri escurrido (perejil picado a cuchillo, ajo, orégano, vinagre de vino tinto y aceite de oliva).",
+        "Reserva los 20 g de crema de ají parrillero para la corona superior, aportando notas tostadas de rocoto y ají amarillo que conectan la tradición del asado con la mesa peruana."
+      ]
+    },
+    {
+      "id": "montaje-y-maridaje-parrillero",
+      "heading": "Paso 4: Montaje firme y acompañamientos parrilleros",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la cebolla asada sobre la base con chimichurri, asienta el disco con provolone fundente y cierra con la tapa untada en ají parrillero.",
+        "Sirve de inmediato con papas amarillas aplastadas al horno o ensalada criolla fina de cebolla roja y limón sutil para refrescar cada bocado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios clave para clavar la cocción de mezclas con chorizo",
+    "paragraphs": [
+      "Las mezclas de res y chorizo sueltan grasa especiada que exige buena conductividad térmica: una sartén Lodge L10SK3 precalentada logra costra rápida sin hervir la carne en su propio jugo.",
+      "Apoyarte en el termómetro ThermoPro TP19H elimina cualquier duda sobre el punto interno del chorizo fresco, mientras la prensa Cuisinart CSBP-100 ayuda a mantener discos planos y uniformes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo preparar esta choriburger directamente a la parrilla de carbón?",
+      "answer": "Sí. Coloca la rejilla a fuego medio-alto (unos 220 °C) y asegúrate de que la mezcla haya reposado 15 minutos en frío antes de asar para que la grasa del chorizo no provoque llamaradas excesivas al principio."
+    },
+    {
+      "question": "¿Sirve queso Edam o Mozzarella en vez de provolone?",
+      "answer": "El provolone aporta un toque ahumado y láctico más firme que equilibra muy bien las especias del chorizo; si no tienes provolone, usa queso andino semimaduro o cheddar blanco curado."
+    },
+    {
+      "question": "¿Por qué no debo echar sal dentro de la mezcla cruda?",
+      "answer": "Salazón interna junto con la sal del chorizo apretaría las proteínas de la res, dejando una textura gomosa tipo salchicha en lugar de una hamburguesa suelta y jugosa."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

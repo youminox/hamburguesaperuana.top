@@ -1,0 +1,233 @@
+{
+  "id": 37,
+  "slug": "fuente-de-soda-tip-top-lince",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Fuente de Soda Tip Top Lince: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Fuente de Soda Tip Top Lince en Lince, Lima: prueba su Hamburguesa Royal clásica limeña, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "fuente de soda tip top lince carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas lince, lima",
+    "fuente de soda tip top lince mejores hamburguesas",
+    "como llegar fuente de soda tip top lince"
+  ],
+  "searchIntentSummary": "Guía verificada de Fuente de Soda Tip Top Lince (Lince, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburguesa Royal clásica limeña en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Fuente de Soda Tip Top",
+    "city": "Lima",
+    "district": "Lince",
+    "address": "Av. Arenales 2499, Lince, Lima",
+    "lat": -12.0894,
+    "lng": -77.0348,
+    "priceRange": "S/ 22 – S/ 36",
+    "signatureBurger": "Hamburguesa Royal Clásica Limeña",
+    "styleTag": "Fuente de Soda 1954"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Fuente de Soda Tip Top Lince está ubicada en Av. Arenales 2499, Lince, Lima, manteniendo intacta la tradición limeña desde 1954 con hamburguesas de plancha desde S/ 21.90 y su célebre Hamburguesa Royal clásica a S/ 25.90 (S/ 26.90 con tocino). Preparada con 150 g de carne de res, queso edam, huevo frito al instante, lechuga, tomate y mayonesa casera, se acompaña tradicionalmente con papas fritas y milkshake.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Fuente de Soda Tip Top Lince",
+    "headers": [
+      "Hamburguesa / Clásico",
+      "Ingredientes principales",
+      "Precio referencial",
+      "Detalle destacado"
+    ],
+    "rows": [
+      [
+        "Hamburguesa Royal",
+        "Carne de res de 150 g a la plancha, queso edam, huevo frito, lechuga, tomate y mayonesa",
+        "S/ 25.90",
+        "Receta histórica de fuente de soda limeña"
+      ],
+      [
+        "Hamburguesa Royal con Tocino",
+        "Carne de res de 150 g, queso edam, huevo frito, tocino dorado, lechuga y tomate",
+        "S/ 26.90",
+        "Toque salado y crocante sobre la Royal"
+      ],
+      [
+        "Topburger",
+        "Hamburguesa especial de la casa con doble combinación de queso y toppings clásicos",
+        "S/ 27.90",
+        "Versión más abundante de la carta"
+      ],
+      [
+        "Hamburguesa Tip Top / Jardín",
+        "Carne de res con cebolla salteada, pickles y mostaza (Tip Top) o vegetales frescos",
+        "S/ 21.90",
+        "Opción directa de barra tradicional"
+      ],
+      [
+        "Cheeseburger / Tocino",
+        "Carne de 150 g con queso edam fundido o tocino ahumado crocante",
+        "S/ 23.90",
+        "Sabor clásico sin huevo"
+      ],
+      [
+        "Papas fritas / Milkshake / Royal Junior",
+        "Porción de papas (S/ 7.90) / Milkshake clásico / Combo Junior (S/ 20.90)",
+        "S/ 7.90 – S/ 20.90",
+        "El maridaje tradicional es con milkshake de vainilla o lúcuma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Plancha estilo diner 1954",
+      "bestFor": "Cocinar carne de 150 g junto al huevo frito y pan tostado en mantequilla",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de alto espesor",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa continua de 42,5 x 24,1 cm apta para dos hornallas",
+        "Masa térmica de 4,2 kg ideal para sellado limpio de plancha clásica",
+        "Apta para cocina de gas, inducción, eléctrica y horno"
+      ],
+      "pros": [
+        "Permite dorar la carne de 150 g en un lado y freír el huevo a fuego más suave en el otro",
+        "Tuesta el pan con mantequilla dorada sin quemarlo gracias al calor uniforme"
+      ],
+      "cons": [
+        "Requiere lavado a mano con agua caliente y secado en hornalla",
+        "Necesita 8 minutos de precalentamiento parejo antes de empezar"
+      ],
+      "analysis": "La magia de las fuentes de soda limeñas como Tip Top reside en su plancha continua, donde la grasa de la carne se une a la mantequilla para tostar el pan y freír el huevo al momento. Con la cara lisa de la Lodge LDP3 mantienes calor estable para discos de 150 g y huevos fritos a la vez.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Indispensable para huevo Royal",
+      "bestFor": "Despegar el huevo frito de bordes crocantes y voltear carne de 150 g sin romperlos",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable japonés rígido y mango térmico hasta 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja biselada rígida de 10 x 12,7 cm con borde fino frontal",
+        "Mango texturizado antideslizante apto para planchas muy calientes"
+      ],
+      "pros": [
+        "Levanta el huevo frito completo con sus puntillas doradas sin pinchar la yema",
+        "Hoja suficientemente ancha para girar discos de 150 g con queso edam fundido"
+      ],
+      "cons": [
+        "Incompatible con sartenes de teflón o cerámica delicada",
+        "Conviene lavarla a mano"
+      ],
+      "analysis": "En una Hamburguesa Royal auténtica, el huevo debe llegar entero sobre el queso edam y romper su yema recién al morder. La Mercer M18290 entra plana con su filo biselado para trasladar tanto la carne como el huevo sin rasgar la clara.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "historia-tip-top-lince",
+      "heading": "Fuente de Soda Tip Top desde 1954: patrimonio vivo de la hamburguesa limeña",
+      "level": 2,
+      "paragraphs": [
+        "Tip Top en la esquina de Av. Arenales (Lince) resume siete décadas de historia limeña. Fundada en 1954 cuando el formato drive-in y fuente de soda llegó a la capital, adaptó la hamburguesa de plancha al gusto local dando origen a la mítica Hamburguesa Royal.",
+        "Su salón conserva ese aire retro familiar que reúne distintas generaciones alrededor de la fórmula original, acompañada por milkshakes espesos o chicha morada."
+      ],
+      "bullets": [
+        "Más de 70 años sirviendo hamburguesas de plancha en Lima Metropolitana.",
+        "Cuna histórica de la combinación limeña de carne, queso edam y huevo frito (Royal).",
+        "Atención tanto en mesa y barra clásica como en servicio al carro y delivery."
+      ]
+    },
+    {
+      "id": "hamburguesa-royal-clasica-analisis",
+      "heading": "Cómo es la Hamburguesa Royal de Tip Top y qué más pedir en Lince",
+      "level": 2,
+      "paragraphs": [
+        "La Hamburguesa Royal (S/ 25.90 sola, S/ 26.90 con tocino) apuesta por sencillez precisa: 150 g de carne de res a la plancha, queso edam suave, huevo frito al momento, lechuga crocante, tomate firme y mayonesa casera.",
+        "Si prefieres el perfil retro americano, la Tip Top (S/ 21.90) lleva cebolla salteada, pickles y mostaza. Lo tradicional es pedir papas fritas (S/ 7.90) y un milkshake de vainilla o lúcuma."
+      ],
+      "callout": {
+        "label": "Tip nostálgico de Lince",
+        "text": "Si pides la Hamburguesa Royal para comer en el local, pídela con yema término inglés (ligeramente jugosa) y agrega un toque mínimo de ají de la casa o mostaza clásica para contrastar la cremosidad del huevo y la mayonesa."
+      }
+    },
+    {
+      "id": "ubicacion-acceso-tip-top-lince",
+      "heading": "Ubicación en Google Maps en Av. Arenales, horarios y cómo llegar",
+      "level": 2,
+      "paragraphs": [
+        "El local emblema está en Av. Arenales 2499, Lince, Lima, junto al límite con San Isidro y a dos cuadras de Av. Javier Prado Oeste. Llegas fácil en corredor azul o taxi.",
+        "Atiende todos los días desde media mañana hasta la noche (10:00 a. m. a 10:00 p. m. aprox.), ideal para almuerzos rápidos o antojos familiares de domingo."
+      ],
+      "bullets": [
+        "Dirección exacta: Av. Arenales 2499, Lince, Lima (cerca del cruce con Av. Javier Prado).",
+        "Presupuesto estimado: S/ 32 a S/ 48 por persona con papas y bebida o milkshake.",
+        "También cuenta con local tradicional en Av. Pardo 715, Miraflores."
+      ]
+    },
+    {
+      "id": "como-replicar-hamburguesa-royal-tip-top-en-casa",
+      "heading": "Cómo replicar la Hamburguesa Royal clásica de Tip Top en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para no confundir una Royal de fuente de soda con una smash, prepara un disco de 150 g de carne 80/20 con sal, pimienta negra y pizca de ajo en polvo, manteniendo 1,2 cm de grosor.",
+        "Calienta la plancha Lodge LDP3 con aceite y media cucharadita de mantequilla; sella 3 minutos por lado. Al voltear cubre con queso edam para fundir y fríe el huevo en mantequilla en el otro extremo.",
+        "Tuesta pan con ajonjolí, unta abundante mayonesa con gotas de limón, acomoda lechuga y tomate abajo, apoya la carne con edam y corona con el huevo usando la espátula Mercer M18290."
+      ],
+      "bullets": [
+        "El orden de montaje importa: lechuga y tomate abajo protegen el pan de los jugos calientes.",
+        "Evita quesos demasiado curados: el edam peruano aporta el dulzor lácteo auténtico."
+      ]
+    },
+    {
+      "id": "veredicto-tip-top-lince",
+      "heading": "Cuándo elegir Tip Top Lince frente a las hamburgueserías contemporáneas",
+      "level": 2,
+      "paragraphs": [
+        "Tip Top no persigue modas virales y ahí radica su atractivo: ofrece una hamburguesa honesta de 150 g, vegetales frescos y la experiencia auténtica de fuente de soda limeña.",
+        "Para quienes recorren Lince o buscan la receta original de la Royal en Lima, la esquina de Av. Arenales sigue plenamente vigente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección exacta de Fuente de Soda Tip Top en Lince?",
+      "answer": "Está ubicada en Av. Arenales 2499, Lince, Lima, muy cerca del cruce con la Av. Javier Prado Oeste."
+    },
+    {
+      "question": "¿Cuánto cuesta la Hamburguesa Royal en Tip Top?",
+      "answer": "La Hamburguesa Royal clásica de 150 g cuesta alrededor de S/ 25.90 sola y S/ 26.90 en su versión con tocino, mientras que el adicional de papas fritas ronda S/ 7.90."
+    },
+    {
+      "question": "¿Qué diferencia a la Royal de Tip Top de otras hamburguesas?",
+      "answer": "Su receta histórica desde 1954 combina medallón de 150 g de res a la plancha, queso edam, huevo frito al instante, lechuga, tomate y mayonesa clásica en pan suave."
+    },
+    {
+      "question": "¿Tip Top solo tiene local en Lince?",
+      "answer": "No, además de su icónica sede de Av. Arenales 2499 en Lince, opera un local tradicional en Av. José Pardo 715, Miraflores, y servicio de delivery."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

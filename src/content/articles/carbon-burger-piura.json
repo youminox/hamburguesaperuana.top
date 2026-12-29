@@ -1,0 +1,217 @@
+{
+  "id": 293,
+  "slug": "carbon-burger-piura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Carbón Burger Piura: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Carbón Burger Piura en Centro, Piura: prueba su Carbón parrillera al algarrobo, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "carbón burger piura carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas centro, piura",
+    "carbón burger piura mejores hamburguesas",
+    "como llegar carbón burger piura"
+  ],
+  "searchIntentSummary": "Guía verificada de Carbón Burger Piura (Centro, Piura): carta, precios en soles, dirección Google Maps y cómo replicar su Carbón parrillera al algarrobo en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Carbón Burger — Piura",
+    "city": "Piura",
+    "district": "Centro, Piura",
+    "address": "Jr. Arequipa 788 / Calle Tacna 146, Centro, Piura",
+    "lat": -5.1945,
+    "lng": -80.6328,
+    "priceRange": "S/ 12 – S/ 28",
+    "signatureBurger": "Carbón Parrillera al Algarrobo",
+    "styleTag": "Parrillera Norteña al Carbón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1269,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Carbón Burger en el centro de Piura opera en Jr. Arequipa 788 (zona Urb. 4 de Enero / centro) y Calle Tacna 146, además de sucursales en Ignacio Merino, Santa Isabel y Miraflores. Destaca por hamburguesas económicas al carbón desde S/ 12.00 hasta S/ 28.00 en combos con papas y cremas norteñas, sobresaliendo su estilo Carbón parrillera al algarrobo, alitas BBQ y reparto activo por Rappi y PedidosYa.",
+  "comparisonTable": {
+    "caption": "Carta referencial y rangos de precios en soles (S/) de Carbón Burger Piura",
+    "headers": [
+      "Producto / Combo",
+      "Ingredientes principales",
+      "Guarnición / detalle",
+      "Precio referencial"
+    ],
+    "rows": [
+      [
+        "Clásica al Carbón",
+        "Carne de res a la brasa, lechuga, tomate y papas al hilo o fritas",
+        "Solo sándwich / cremas de la casa",
+        "S/ 12.00 – S/ 14.00"
+      ],
+      [
+        "Carbón Parrillera / Especial",
+        "Medallón ahumado al carbón, chorizo parrillero, queso fundido y chimichurri",
+        "Opción combo con papas",
+        "S/ 18.00 – S/ 24.00"
+      ],
+      [
+        "Royal / Hawaiana al Carbón",
+        "Carne a la parrilla, queso, huevo frito o piña caramelizada y tocino",
+        "Personalizable con ají o tártara",
+        "S/ 15.00 – S/ 19.00"
+      ],
+      [
+        "Doble Carne + Tocino",
+        "Doble medallón al carbón, doble queso y tocino crocante",
+        "Porción contundente",
+        "S/ 21.00 – S/ 27.00"
+      ],
+      [
+        "Salchipapas / Alitas BBQ",
+        "Papas amarillas o blancas crocantes, salchicha o alitas picantes/BBQ",
+        "Ideal para compartir",
+        "S/ 14.00 – S/ 28.00"
+      ],
+      [
+        "Combos con bebida",
+        "Burger elegida + porción de papas + gaseosa personal",
+        "Disponible en salón y apps",
+        "S/ 16.00 – S/ 28.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Calor de brasa en casa",
+      "bestFor": "Lograr sellado intenso en carne y dorar chorizo parrillero o tocino simultáneamente",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 42,5 x 24,1 cm con cara lisa y acanalada",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Doble superficie: lisa para smash y acanalada para marcas de parrilla",
+        "Cubre dos hornillas de cocina doméstica o parrilla de carbón",
+        "Retención térmica estable hasta 260 °C"
+      ],
+      "pros": [
+        "La cara acanalada marca el medallón estilo parrilla piurana",
+        "La cara lisa permite prensar y tostar pan al mismo tiempo",
+        "Se puede usar directamente sobre brasas de carbón de algarrobo"
+      ],
+      "cons": [
+        "Peso superior a 4 kg",
+        "Exige lavado sin detergente agresivo y secado al calor"
+      ],
+      "analysis": "Si quieres recrear en casa el perfil ahumado y directo de Carbón Burger sin encender siempre una parrilla grande, la plancha reversible Lodge LDP3 es la herramienta más versátil. Su cara acanalada reproduce las líneas de brasa sobre medallones jugosos o chorizos parrilleros abiertos en mariposa, mientras la cara lisa sirve para fundir queso, dorar tocino y tostar el pan con mantequilla. Al ser hierro fundido puro sin recubrimientos químicos, también puedes apoyarla directamente sobre carbón de algarrobo para combinar conducción térmica intensa con humo real.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-carbon-burger-piura",
+      "heading": "Qué hace popular a Carbón Burger en el centro de Piura",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del circuito de comida rápida nocturna de Piura, Carbón Burger se ha ganado un público fiel combinando dos argumentos claros: cocción real al carbón con sello ahumado norteño y precios muy accesibles para el bolsillo diario.",
+        "Lejos de las hamburgueserías boutique de ticket alto, su carta apunta a porciones generosas acompañadas de papas fritas crocantes y una barra clásica de cremas peruanas donde destacan la tártara casera, el ají de la casa y la salsa de huacatay."
+      ],
+      "bullets": [
+        "Cocción sobre brasas con notas ahumadas perceptibles desde el primer bocado.",
+        "Precios económicos desde S/ 12.00 en opciones clásicas y combos competitivos.",
+        "Fuerte presencia para recojo en tienda y delivery urbano."
+      ]
+    },
+    {
+      "id": "carta-y-precios-referenciales",
+      "heading": "Carta, mejores hamburguesas y rango de precios en soles",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del menú gira alrededor de hamburguesas de res y pollo al carbón en formatos clásicos, royal, hawaiana y especial parrillera, pensadas para satisfacer tanto a quien busca un bocado rápido como a grupos que comparten alitas BBQ, costillas o salchipapas.",
+        "La combinación ganadora sigue el perfil de la Carbón parrillera al algarrobo: carne sellada a fuego vivo con humo aromático, chorizo o tocino crocante, queso fundido y cremas frescas que suavizan el toque ahumado."
+      ],
+      "callout": {
+        "label": "Recomendación en mesa",
+        "text": "Si pides para compartir o tienes hambre de noche larga, combina la parrillera o doble carne con una porción de alitas picantes o salchipapa y pide aparte crema de ají y tártara."
+      }
+    },
+    {
+      "id": "ubicacion-y-como-llegar-centro-piura",
+      "heading": "Ubicación en Centro, Piura, sedes adicionales y delivery",
+      "level": 2,
+      "paragraphs": [
+        "Si te mueves por el centro de Piura, sus puntos de referencia más conocidos se ubican en Jr. Arequipa 788 (zona de Urbanización 4 de Enero / eje céntrico comercial) y Calle Tacna 146, fáciles de ubicar a pocas cuadras de la Plaza de Armas y con alta rotación de recojo rápido (*takeout*).",
+        "Además del eje céntrico, la marca atiende zonas residenciales mediante sucursales en Urbanización Ignacio Merino, Santa Isabel y Miraflores, manteniendo cobertura activa en Rappi y PedidosYa hacia casi toda el área metropolitana piurana."
+      ],
+      "bullets": [
+        "Puntos céntricos: Jr. Arequipa 788 y Calle Tacna 146, Piura.",
+        "Sedes residenciales: Urb. Ignacio Merino, Urb. Santa Isabel y Miraflores.",
+        "Pedidos remotos: disponible en Rappi y PedidosYa en horario vespertino-nocturno."
+      ]
+    },
+    {
+      "id": "replicar-carbon-parrillera-algarrobo-casa",
+      "heading": "Cómo replicar su estilo Carbón Parrillera al Algarrobo en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para recrear ese sabor norteño sin salir de casa, prepara medallones de 140 g con blend 80/20 (pecho y asado de tira) o dos discos de 75 g prensados con la Cuisinart CSBP-100 sobre la plancha Lodge LDP3 precalentada a 240 °C. Si tienes parrilla de balcón, enciende carbón de algarrobo seco y apoya la plancha encima durante los últimos minutos para impregnar el aroma.",
+        "Abre un chorizo parrillero criollo en mariposa sobre el lado acanalado de la Lodge LDP3 hasta dorarlo, tuesta pan suave con mantequilla y levanta todo intacto con la espátula Mercer Hell's Handle M18290. Remata con chimichurri ligero de perejil, ajo y orégano más una buena cucharada de tártara piurana con cebolla china."
+      ],
+      "bullets": [
+        "Usa 1 cucharadita de pimentón ahumado en la carne si cocinas en cocina de gas interior.",
+        "No aplastes los medallones gruesos sobre carbón abierto para evitar llamaradas amargas.",
+        "Equilibra la grasa del chorizo con lechuga crujiente y encurtido ácido."
+      ]
+    },
+    {
+      "id": "consejos-visita-perfil-cliente",
+      "heading": "Cuándo conviene elegir Carbón Burger en Piura",
+      "level": 2,
+      "paragraphs": [
+        "Carbón Burger es una parada práctica si buscas sabor a brasa auténtico en el centro o en barrios residenciales de Piura sin pagar precios de restaurante formal. Resulta ideal para cenas informales, pedidos rápidos después del trabajo o combos nocturnos para compartir.",
+        "Por su enfoque de comida rápida al carbón, en horas pico de fin de semana conviene pedir con margen de anticipación si eliges delivery, o acercarte directamente al local de Jr. Arequipa para recoger caliente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit doméstico para reproducir burgers parrilleras al estilo Piura",
+    "paragraphs": [
+      "Una plancha reversible de hierro fundido como la Lodge LDP3 te da en la misma pieza la cara lisa para tostar pan y hacer smash, y la cara estriada para marcar chorizos y medallones al estilo parrilla.",
+      "Suma la prensa Cuisinart CSBP-100 si prefieres bordes finos extra crocantes y la espátula rígida Mercer Hell's Handle M18290 para ensamblar hamburguesas altas sin desarmarlas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda Carbón Burger en el centro de Piura?",
+      "answer": "Sus ubicaciones principales en la zona céntrica de Piura se encuentran en Jr. Arequipa 788 (sector Urb. 4 de Enero / centro) y Calle Tacna 146, además de locales en Ignacio Merino, Santa Isabel y Miraflores."
+    },
+    {
+      "question": "¿Qué rango de precios maneja Carbón Burger Piura?",
+      "answer": "Se ubica en un segmento económico accesible: las hamburguesas individuales parten alrededor de S/ 12.00 – S/ 15.00, y las especiales parrilleras o combos completos con papas y bebida oscilan entre S/ 18.00 y S/ 28.00."
+    },
+    {
+      "question": "¿Carbón Burger Piura cuenta con delivery por aplicativo?",
+      "answer": "Sí, opera con reparto a domicilio en plataformas como Rappi y PedidosYa cubriendo el centro y las principales urbanizaciones de Piura."
+    },
+    {
+      "question": "¿Cómo conseguir el aroma a carbón de algarrobo en una cocina de departamento?",
+      "answer": "Calienta una plancha de hierro grueso como la Lodge LDP3 a 240 °C, añade una pizca mínima de pimentón dulce ahumado o sal ahumada al voltear la carne y remata con chimichurri parrillero."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

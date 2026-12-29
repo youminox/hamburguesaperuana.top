@@ -1,0 +1,190 @@
+{
+  "id": 381,
+  "slug": "receta-mayonesa-ajo-rostizado-confitado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Mayonesa de Ajo Rostizado (Confitado) para Burgers Gourmet",
+  "metaDescription": "Prepara receta mayonesa de ajo rostizado con pesos en gramos y técnica paso a paso: Cabeza de ajo asada al horno hasta quedar mantecosa sin picor crudo. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mayonesa de ajo rostizado",
+  "secondaryKeywords": [
+    "como hacer mayonesa de ajo rostizado",
+    "receta mayonesa de ajo rostizado casera",
+    "receta mayonesa de ajo rostizado paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mayonesa de ajo rostizado: Cabeza de ajo asada al horno hasta quedar mantecosa sin picor crudo",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 40,
+    "servings": 8,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "2 cabezas grandes de ajo (110 g brutas para 55 g de pulpa asada)",
+      "220 g de mayonesa firme neutra o casera",
+      "18 g de aceite de oliva virgen extra",
+      "10 g de zumo de limón sutil",
+      "5 g de mostaza Dijon suave",
+      "4 g de sal fina y 1,5 g de pimienta negra",
+      "4 g de perejil o tomillo picado (opcional)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta mayonesa de ajo rostizado, corta la corona de 2 cabezas de ajo, rocía 18 g de aceite de oliva y asa en hierro fundido o papel aluminio a 190 °C durante 40 minutos hasta obtener 55 g de pulpa mantecosa. Deja templar a 25 °C y mezcla en frío con 220 g de mayonesa firme, 5 g de Dijon y 10 g de limón sutil.",
+  "comparisonTable": {
+    "caption": "Control térmico del ajo rostizado frente al ajo confitado en aceite",
+    "headers": [
+      "Método",
+      "Temperatura y tiempo",
+      "Rendimiento",
+      "Perfil aromático"
+    ],
+    "rows": [
+      [
+        "Rostizado al horno",
+        "190 °C durante 38 – 42 min",
+        "55 g de pulpa",
+        "Dulce, caramelizado y ligeramente tostado"
+      ],
+      [
+        "Confitado en aceite",
+        "95 °C – 105 °C durante 45 min",
+        "55 g de dientes",
+        "Suave y lácteo sin notas tostadas"
+      ],
+      [
+        "Asado en sartén tapada",
+        "180 °C en hierro 35 min",
+        "50 – 55 g",
+        "Práctico sin precalentar horno grande"
+      ],
+      [
+        "Mezcla con mayonesa",
+        "Pulpa templada a 20 °C – 25 °C",
+        "295 g totales",
+        "Emulsión estable sin picor crudo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Horno y fuego",
+      "bestFor": "Asar cabezas de ajo enteras en horno a 190 °C y sellar burgers gourmet en la misma pieza",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido macizo apto para horno hasta 260 °C",
+        "26 cm de diámetro para ajos o dos burgers",
+        "Retención estable del calor sin deformarse"
+      ],
+      "pros": [
+        "Pasa directo al horno con las cabezas envueltas",
+        "Sirve para confitar a 95 °C con llama mínima",
+        "Lista luego en hornalla para sellar carne 80/20"
+      ],
+      "cons": [
+        "El asa exige manopla térmica al salir del horno",
+        "Algo pesada para traslados frecuentes"
+      ],
+      "analysis": "La calidad de una mayonesa de ajo rostizado depende de transformar los dientes crudos en una crema dulce y untuosa sin quemar sus azúcares naturales. La sartén Lodge L10SK3 resiste el paso directo al horno a 190 °C y entrega calor radiante estable desde la base para caramelizar las puntas del ajo en unos cuarenta minutos exactos sin resecar los dientes centrales. Si prefieres hacer la versión confitada sobre el quemador sin encender el horno, la misma masa de hierro fundido sostiene el aceite entre 95 °C y 100 °C con llama mínima constante, evitando que el ajo hierva y se endurezca por exceso de temperatura. Al terminar la salsa, basta limpiar la superficie de la sartén con papel absorbente grueso, subir la temperatura a 230 °C y prensar hamburguesas gourmet con la Cuisinart CSBP-100 para lograr un contraste perfecto entre costra salada y crema dulce de ajo.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el ajo rostizado transforma una burger gourmet sin repetir",
+      "paragraphs": [
+        "El ajo crudo picado libera alicina intensa que tapa el sabor de una carne madurada y resulta pesado horas después. Al asar la cabeza entera a calor constante durante 40 minutos, sus fructanos se caramelizan en azúcares suaves.",
+        "El resultado es una pasta ámbar con notas de avellana tostada que se funde dentro de la mayonesa como mantequilla."
+      ],
+      "bullets": [
+        "Cero ardor crudo en boca y digestión amable.",
+        "Espesa la mayonesa de forma natural sin almidones.",
+        "Ideal con queso Gruyère, champiñones o papas rústicas."
+      ]
+    },
+    {
+      "heading": "Paso 1: Corte de cabezas y asado exacto a 190 °C",
+      "paragraphs": [
+        "Precalienta el horno a 190 °C con la Lodge L10SK3 dentro. Corta 6 mm de la corona superior de 2 cabezas de ajo (110 g totales) dejando expuestos los dientes.",
+        "Rocía 18 g de aceite de oliva y 1 g de sal sobre papel aluminio, cierra el paquete y asa 38 – 42 minutos hasta alcanzar 93 °C internos y textura mantecosa."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si las puntas se queman en exceso, retíralas antes de aplastar la pulpa para evitar notas amargas en la mayonesa."
+      }
+    },
+    {
+      "heading": "Paso 2: Extracción limpia de la pulpa y templado obligatorio",
+      "paragraphs": [
+        "Abre el paquete con cuidado y deja enfriar las cabezas 10 minutos hasta rondar los 25 °C; agregar ajo caliente corta la emulsión.",
+        "Exprime los dientes desde la base hasta reunir 55 g netos de pulpa y aplástala con tenedor o cuchillo hasta formar un puré fino."
+      ]
+    },
+    {
+      "heading": "Paso 3: Integración en frío con mostaza Dijon y limón sutil",
+      "paragraphs": [
+        "Mezcla primero los 55 g de pasta de ajo con 5 g de Dijon, 10 g de limón sutil, 3 g de sal y 1,5 g de pimienta negra para evitar grumos.",
+        "Incorpora los 220 g de mayonesa firme con espátula en dos tandas y suma 4 g de perejil o tomillo picado si deseas un perfil herbal."
+      ],
+      "bullets": [
+        "Refrigera 30 minutos a 4 °C antes de servir.",
+        "No uses batidora de brazo sobre mayonesa comprada porque puede licuarse."
+      ]
+    },
+    {
+      "heading": "Combinaciones gourmet en plancha y conservación segura",
+      "paragraphs": [
+        "Brilla con queso Gruyère o provolone, cebolla caramelizada y champiñones salteados en la Lodge L10SK3 sobre discos prensados con la Cuisinart CSBP-100 a 64 °C medidos con el ThermoPro TP19H.",
+        "Guarda en frasco hermético a 4 °C máximo 5 días y nunca mantengas ajo asado o confitado en aceite a temperatura ambiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Trío de herramientas para salsas artesanales y burgers selladas",
+    "paragraphs": [
+      "Asar el ajo en la Lodge L10SK3 y sellar después los discos con la Cuisinart CSBP-100 ahorra utensilios y mantiene calor constante.",
+      "El termómetro ThermoPro TP19H verifica tanto los 93 °C del ajo blando como los 64 °C internos de la carne."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre ajo rostizado y ajo confitado?",
+      "answer": "El rostizado se asa a 190 °C con poco aceite logrando notas tostadas; el confitado se cuece sumergido a 95 °C – 105 °C quedando blanco y más suave."
+    },
+    {
+      "question": "¿Cuánto dura la mayonesa de ajo rostizado en nevera?",
+      "answer": "Entre 4 y 5 días a 4 °C con mayonesa pasteurizada, o hasta 3 días si usas mayonesa casera fresca."
+    },
+    {
+      "question": "¿Por qué no triturar la mayonesa comercial con batidora?",
+      "answer": "Las cuchillas rápidas rompen su emulsión estabilizada y vuelven la salsa demasiado líquida."
+    },
+    {
+      "question": "¿Sirve como dip para papas fritas?",
+      "answer": "Sí, resulta excelente con papas huayro fritas o aros de cebolla añadiendo un toque extra de limón sutil."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

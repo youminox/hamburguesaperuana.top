@@ -1,0 +1,248 @@
+{
+  "id": 268,
+  "slug": "receta-patty-melt-cebolla-caramelizada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Patty Melt Clásico con Cebolla Caramelizada y Queso Suizo",
+  "metaDescription": "Prepara receta patty melt original con pesos en gramos y técnica paso a paso: Pan de masa madre o centeno dorado en mantequilla con carne smash y gruyere. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta patty melt original",
+  "secondaryKeywords": [
+    "como hacer patty melt original",
+    "receta patty melt original casera",
+    "receta patty melt original paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta patty melt original: Pan de masa madre o centeno dorado en mantequilla con carne smash y gruyere",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "150 g (2 discos de 75 g) por sándwich",
+    "ingredients": [
+      "300 g de carne molida 80/20 (pecho y asado de tira) fría a 4 °C",
+      "4 rebanadas de pan de centeno o masa madre rústica de 1,5 cm (200 g)",
+      "350 g de cebolla amarilla en pluma fina de 4 mm",
+      "100 g de queso Gruyère o suizo Emmental rallado o en láminas",
+      "40 g de queso Cheddar blanco maduro opcional",
+      "45 g de mantequilla sin sal (15 g para cebolla, 30 g para pan)",
+      "15 ml de aceite vegetal neutro",
+      "40 g de salsa diner (25 g mayonesa, 10 g kétchup, 5 g mostaza y 10 g pepinillos picados)",
+      "5 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1202,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de patty melt original necesitas 150 g de carne 80/20 por porción sellada al estilo smash en sartén de hierro a 240 °C, cebolla caramelizada durante 30 minutos y doble capa de queso Gruyère o suizo entre dos rebanadas de pan de centeno o masa madre doradas con mantequilla a 165 °C.",
+  "comparisonTable": {
+    "caption": "Componentes, gramajes exactos y temperaturas del Patty Melt clásico",
+    "headers": [
+      "Componente",
+      "Gramaje por sándwich",
+      "Temperatura",
+      "Tiempo y resultado"
+    ],
+    "rows": [
+      [
+        "Cebolla en pluma",
+        "175 g cruda (~55 g cocida)",
+        "145 °C – 155 °C",
+        "28 – 32 min hasta tono ámbar dulce"
+      ],
+      [
+        "Carne 80/20 smash",
+        "150 g (2 x 75 g)",
+        "235 °C – 245 °C",
+        "75 s + 45 s (retirar a 62 °C internos)"
+      ],
+      [
+        "Queso Gruyère / Suizo",
+        "50 g – 70 g",
+        "165 °C con tapa",
+        "Funde en 90 s dentro del pan"
+      ],
+      [
+        "Pan centeno / masa madre",
+        "2 rebanadas (100 g)",
+        "160 °C – 170 °C",
+        "2 min por cara en mantequilla"
+      ],
+      [
+        "Salsa diner ácida",
+        "20 g",
+        "En frío",
+        "Equilibra queso y mantequilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sartén de diner",
+      "bestFor": "Caramelizar cebolla parejo, sellar carne smash y tostar pan con mantequilla",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base de hierro fundido de 26 cm precurado",
+        "Paredes de 4,8 cm con doble pico vertedor"
+      ],
+      "pros": [
+        "Calor estable tanto a 150 °C como a 245 °C",
+        "Dora el pan de masa madre de forma crujiente y pareja"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y tarda 4 min en calentar",
+        "Secar al fuego tras lavar"
+      ],
+      "analysis": "El patty melt exige dos extremos en la misma sartén: fuego bajo sostenido para caramelizar cebolla sin quemarla y 240 °C para sellar carne ovalada. La Lodge L10SK3 mantiene esa estabilidad sin puntos calientes.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa y Molde para Hamburguesas",
+      "badge": "Porción uniforme",
+      "bestFor": "Formar discos parejos previos para adaptarlos al ancho del pan",
+      "priceRange": "20 € – 32 € / $18 – $28",
+      "keySpecs": [
+        "Molde compactador compacto de fácil limpieza",
+        "Forma discos homogéneos de grosor parejo"
+      ],
+      "pros": [
+        "Estandariza el peso y forma antes de ir a la sartén",
+        "Superficie antiadherente lavable"
+      ],
+      "cons": [
+        "Diseñada para moldear en frío, no como prensa pesada en metal a 250 °C",
+        "Formato redondo que requiere ajuste ovalado al aplastar"
+      ],
+      "analysis": "Evita que las esquinas del pan queden vacías. La Cuisinart CSBP-100 estandariza porciones iguales antes de presionarlas suavemente sobre papel manteca para copiar el largo del pan de centeno.",
+      "queryES": "Cuisinart CSBP-100 molde prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto exacto",
+      "bestFor": "Detener la cocción inicial a 61 °C antes del tostado final",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 segundos con precisión ±0,5 °C",
+        "Sonda fina de acero y cuerpo IP65"
+      ],
+      "pros": [
+        "Impide secar la carne al volver a la sartén con el queso",
+        "Pantalla giratoria muy legible"
+      ],
+      "cons": [
+        "No mide calor superficial de la sartén",
+        "Requiere pila AAA"
+      ],
+      "analysis": "Como la carne regresa dentro del sándwich para derretir el Gruyère, pasarse al inicio la deja seca. El ThermoPro TP19H permite retirarla en 61 °C para alcanzar 65 °C exactos al servir.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-patty-melt-hamburguesa",
+      "heading": "Qué define a un patty melt original frente a una cheeseburger común",
+      "level": 2,
+      "paragraphs": [
+        "El patty melt nació en los diners estadounidenses como puente entre una burger a la plancha y un sándwich de queso fundido. Sustituye el pan brioche redondo por rebanadas firmes de centeno o masa madre doradas en mantequilla.",
+        "Su equilibrio descansa en tres elementos obligatorios: carne 80/20 extendida hasta los bordes del pan, cebolla caramelizada lenta y doble capa de queso Gruyère o suizo arriba y abajo de la carne."
+      ],
+      "bullets": [
+        "Pan firme de centeno o masa madre (1,5 cm) que resiste la grasa sin romperse.",
+        "Doble barrera de queso fundente para sellar el relleno.",
+        "Sin lechuga ni tomate: la acidez llega desde los pepinillos y la salsa."
+      ]
+    },
+    {
+      "id": "paso-1-cebolla-caramelizada",
+      "heading": "Paso 1: Caramelización lenta de la cebolla en 30 minutos sin atajos",
+      "level": 2,
+      "paragraphs": [
+        "Corta 350 g de cebolla amarilla en pluma fina. Calienta la Lodge L10SK3 a 150 °C con 15 ml de aceite y 15 g de mantequilla; añade la cebolla con una pizca de sal para liberar su agua natural.",
+        "Remueve cada 4 minutos durante unos 30 minutos hasta reducir a un tercio de volumen y lograr un color ámbar oscuro dulce. Si se pega al fondo al final, desglasa con una cucharada de agua tibia."
+      ],
+      "callout": {
+        "label": "Sin azúcar añadido",
+        "text": "Nunca eches azúcar blanco para acelerar el color: solo quema el exterior y amarga. La cocción lenta carameliza la fructosa natural."
+      }
+    },
+    {
+      "id": "paso-2-carne-smash-ovalada",
+      "heading": "Paso 2: Sellado smash ovalado adaptado al tamaño del pan",
+      "level": 2,
+      "paragraphs": [
+        "Divide 300 g de carne 80/20 fría en cuatro bolas de 75 g. Limpia la sartén y súbela a 240 °C. Aplasta las bolas sobre la Lodge L10SK3 con papel manteca dándoles forma ligeramente ovalada para cubrir las esquinas del pan.",
+        "Salpimienta, sella 75 segundos hasta formar costra oscura, raspa bien el hierro, voltea y cocina 45 segundos más hasta marcar 61 °C – 62 °C en el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Dos discos de 75 g por sándwich duplican el sabor tostado Maillard.",
+        "Cubre con una lámina de Gruyère apenas salen de la sartén."
+      ]
+    },
+    {
+      "id": "paso-3-montaje-y-tostado-mantequilla",
+      "heading": "Paso 3: Montaje en doble capa de queso y tostado lento en mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "Unta 7 g de mantequilla blanda por fuera de cada rebanada y salsa diner por dentro. Baja la sartén a fuego suave (165 °C).",
+        "Apoya dos panes con mantequilla hacia abajo y arma en orden: queso Gruyère, doble carne sellada, cebolla caramelizada caliente, más Gruyère y la tapa con mantequilla arriba. Dora 2 minutos por lado presionando suavemente hasta que cruja el pan y burbujee el queso."
+      ]
+    },
+    {
+      "id": "errores-y-variaciones-peruanas",
+      "heading": "Errores comunes y adaptaciones con ingredientes de Perú",
+      "level": 2,
+      "paragraphs": [
+        "El error principal es usar fuego alto al tostar el pan: quema la corteza antes de fundir el centro. Si el queso tarda, tapa la sartén 30 segundos al final.",
+        "Si en Perú no encuentras centeno o Gruyère suizo, funciona muy bien un pan de masa madre artesanal con mezcla de queso Edam y queso paria semimaduro rallado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para bordar el patty melt en casa",
+    "paragraphs": [
+      "Una sartén de hierro fundido como la Lodge L10SK3 distribuye calor estable tanto para la cebolla lenta como para el pan dorado en mantequilla. Suma el termómetro ThermoPro TP19H para no sobrecocinar la carne en el primer sellado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿En qué se diferencia un patty melt de una cheeseburger?",
+      "answer": "Usa pan de molde firme tostado en mantequilla, cebolla caramelizada lenta y doble capa de queso suizo sin verduras frescas."
+    },
+    {
+      "question": "¿Qué queso sustituye bien al Gruyère?",
+      "answer": "El Emmental, Gouda semimaduro o una mezcla de Edam con Cheddar blanco funden con textura suave y buen sabor."
+    },
+    {
+      "question": "¿Puedo hacer la cebolla caramelizada un día antes?",
+      "answer": "Sí, dura hasta 4 días refrigerada; solo entíbiala un minuto antes de montar el sándwich."
+    },
+    {
+      "question": "¿Sirve mayonesa en vez de mantequilla para dorar el pan?",
+      "answer": "Dora muy parejo, aunque la mantequilla da el sabor lácteo tostado clásico de diner."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

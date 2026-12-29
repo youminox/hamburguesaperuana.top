@@ -1,0 +1,198 @@
+{
+  "id": 172,
+  "slug": "receta-hamburguesa-palta-fuerte-tocino-limon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Peruana con Palta Fuerte, Tocino y Limón",
+  "metaDescription": "Prepara receta hamburguesa palta fuerte tocino con pesos en gramos y técnica paso a paso: Palta cremosa machacada con limón sutil peruano, tocino crocante y cheddar. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa palta fuerte tocino",
+  "secondaryKeywords": [
+    "como hacer hamburguesa palta fuerte tocino",
+    "receta hamburguesa palta fuerte tocino casera",
+    "receta hamburguesa palta fuerte tocino paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa palta fuerte tocino: Palta cremosa machacada con limón sutil peruano, tocino crocante y cheddar",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g) por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 (asado de tira y aguja)",
+      "2 panes brioche o de papa (75 g c/u)",
+      "140 g de pulpa de palta fuerte madura",
+      "15 ml de jugo de limón sutil peruano",
+      "80 g de tocino ahumado en lonjas gruesas",
+      "60 g de queso cheddar maduro en 4 láminas",
+      "35 g de cebolla roja en brunoise fino, lavada y escurrida",
+      "20 g de mantequilla sin sal para el pan",
+      "4 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa con palta fuerte, tocino y limón necesitas 160 g de carne molida 80/20 por ración (dos discos smash de 80 g), 70 g de palta fuerte machacada rústicamente con 7,5 ml de limón sutil peruano y cebolla roja, 40 g de tocino dorado desde sartén fría y 30 g de cheddar fundido sobre pan brioche tostado.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos por componente (por hamburguesa)",
+    "headers": [
+      "Componente",
+      "Peso",
+      "Temperatura",
+      "Tiempo y punto"
+    ],
+    "rows": [
+      [
+        "Blend 80/20 (2 x 80 g)",
+        "160 g",
+        "235 °C plancha / 65 °C internos",
+        "75 s primer lado + 45 s con queso"
+      ],
+      [
+        "Palta fuerte machacada",
+        "70 g",
+        "En frío (12 °C – 15 °C)",
+        "Trozos rústicos con limón sutil"
+      ],
+      [
+        "Tocino ahumado",
+        "40 g",
+        "165 °C desde sartén fría",
+        "6 – 8 min hasta quedar crocante"
+      ],
+      [
+        "Queso cheddar",
+        "30 g",
+        "Calor residual tapado",
+        "30 – 40 s hasta envolver bordes"
+      ],
+      [
+        "Pan brioche",
+        "75 g",
+        "175 °C con mantequilla",
+        "45 s hasta sellar la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 30,5 cm (12\")",
+      "badge": "Calor constante",
+      "bestFor": "Dorar tocino desde frío y sellar cuatro discos smash con costra seca",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 30,5 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "42 € – 58 € / $30 – $45",
+      "keySpecs": [
+        "Base amplia de 30,5 cm para tandas dobles",
+        "3,5 kg de masa térmica contra carne fría",
+        "Asa auxiliar frontal para manejo seguro"
+      ],
+      "pros": [
+        "Mantiene 235 °C estables al aplastar discos de 80 g",
+        "Permite renderizar el tocino y tostar el pan en la misma pieza",
+        "Apta para gas, inducción, horno y parrilla"
+      ],
+      "cons": [
+        "Pesa 3,5 kg y exige secado tras lavar",
+        "Mango metálico requiere manopla"
+      ],
+      "analysis": "En una hamburguesa con palta fuerte y tocino, el calor estable evita que la carne hierva o absorba exceso de grasa. La Lodge L10SK3 de 30,5 cm permite arrancar en frío con el tocino, retirar el sobrante y subir hasta 235 °C sin caídas térmicas al prensar las bolas 80/20, logrando una costra crocante que contrasta con la palta.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la palta fuerte y el limón sutil peruano equilibran el tocino",
+      "paragraphs": [
+        "A diferencia de la palta Hass tradicional, la palta fuerte peruana ofrece una pulpa firme, menos fibrosa y con untuosidad limpia que no satura el paladar junto al queso cheddar fundido.",
+        "El limón sutil peruano (criollo verde) aporta acidez aguda y aceites aromáticos que cortan la grasa del tocino ahumado sin aguar la mezcla."
+      ],
+      "bullets": [
+        "Elige palta fuerte firme que ceda suavemente al presionar cerca del pedúnculo.",
+        "Machaca con tenedor dejando trozos de 5 mm para conservar textura.",
+        "Añade el limón al final para evitar el oscurecimiento por oxidación."
+      ]
+    },
+    {
+      "heading": "Pasta rústica de palta fuerte y cebolla roja en cinco minutos",
+      "paragraphs": [
+        "Corta los 140 g de palta en un bol frío, rocía los 15 ml de limón sutil recién exprimido y aplasta ligeramente sin convertirlo en puré.",
+        "Suma los 35 g de cebolla roja en brunoise fino, previamente enjuagada 20 segundos en agua fría y bien escurrida para suavizar el picor azufrado."
+      ],
+      "callout": {
+        "label": "Orden térmico en el armado",
+        "text": "Coloca la palta sobre la corona del pan o sobre el cheddar justo al cerrar; nunca la apoyes junto a la base caliente para que no se entibie ni suelte aceite."
+      }
+    },
+    {
+      "heading": "Técnica de sartén fría para tocino seco y quebradizo",
+      "paragraphs": [
+        "Poner tocino en una plancha ya humeante quema los bordes mientras deja la veta blanca gomosa. Arranca con la sartén fría a fuego medio-bajo (165 °C).",
+        "Al subir el calor despacio, la grasa se funde por completo y fríe el tocino de manera uniforme durante 6 a 8 minutos. Escurre sobre rejilla metálica para conservar el crujido."
+      ]
+    },
+    {
+      "heading": "Blend 80/20 peruano y sellado smash en hierro fundido",
+      "paragraphs": [
+        "Mezcla mitad asado de tira y mitad aguja con 20 % de grasa total. Forma cuatro bolas sueltas de 80 g y refrigéralas hasta el momento de cocinar.",
+        "Precalienta la sartén seca entre 235 °C y 250 °C, apoya dos bolas, cubre con papel manteca y aplasta diez segundos con prensa o espátula firme hasta lograr 4 mm de espesor. Sazona con sal y pimienta solo arriba, raspa a los 75 segundos, voltea y funde el cheddar 45 segundos tapado."
+      ]
+    },
+    {
+      "heading": "Tostado del pan y montaje limpio sin deslizamientos",
+      "paragraphs": [
+        "Dora las caras internas del pan brioche durante 45 segundos con mantequilla a 175 °C para sellar la miga frente a la humedad.",
+        "Arma en orden: base tostada, primer disco con cheddar, tocino cortado en mitades cruzadas, segundo disco con cheddar, 70 g de pasta de palta fuerte y corona. El queso caliente fija el tocino e impide que la palta resbale al morder."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo práctico para clavar esta receta en casa",
+    "paragraphs": [
+      "Dos piezas marcan el salto de calidad: una sartén de hierro fundido amplia como la Lodge L10SK3 para sostener 235 °C al aplastar la carne, y un termómetro rápido como el ThermoPro TP19H para verificar 65 °C internos sin resecar el blend.",
+      "Si prefieres hacer medallones gruesos de 150 g en lugar de smash finas, un moldeador básico como el Cuisinart CSBP-100 te ayudará a igualar el grosor antes de pasarlos por la plancha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar palta Hass en lugar de palta fuerte?",
+      "answer": "Sí, aunque es algo más grasosa y blanda. Úsala apenas madura y añade 2 o 3 ml extra de limón sutil para mantener la frescura."
+    },
+    {
+      "question": "¿Cómo evitar que la palta se ponga negra si la preparo antes?",
+      "answer": "Mezcla con el limón sutil al instante y cubre el bol con film plástico tocando directamente la superficie de la palta en la nevera por máximo 20 minutos."
+    },
+    {
+      "question": "¿Qué queso sustituye bien al cheddar maduro en Perú?",
+      "answer": "El queso Edam o un Gouda semicurado funden de forma elástica y equilibran muy bien la sal del tocino sin tapar el sabor de la palta."
+    },
+    {
+      "question": "¿Por qué conviene hacer doble smash de 80 g en vez de una carne gruesa?",
+      "answer": "Porque duplica la costra crujiente de Maillard, aportando textura firme que contrasta mejor con la cremosidad de la palta fuerte."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

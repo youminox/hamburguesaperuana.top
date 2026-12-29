@@ -1,0 +1,228 @@
+{
+  "id": 395,
+  "slug": "receta-papas-loaded-tocino-cheddar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Papas Loaded con Salsa Cheddar Real, Tocino y Cebollita",
+  "metaDescription": "Prepara receta papas con cheddar y tocino con pesos en gramos y técnica paso a paso: Cómo mantener las papas crujientes bajo la salsa caliente de queso. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta papas con cheddar y tocino",
+  "secondaryKeywords": [
+    "como hacer papas con cheddar y tocino",
+    "receta papas con cheddar y tocino casera",
+    "receta papas con cheddar y tocino paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta papas con cheddar y tocino: Cómo mantener las papas crujientes bajo la salsa caliente de queso",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "700 g de papa blanca firme en bastones de 1 cm",
+      "15 g de maicena para espolvoreo previo a la segunda fritura",
+      "140 g de tocino ahumado en cubos de 1 cm",
+      "180 g de queso cheddar maduro en bloque recién rallado",
+      "180 ml de leche evaporada o entera",
+      "8 g de maicena para estabilizar la salsa",
+      "15 g de mantequilla + 4 g de mostaza Dijon",
+      "25 g de cebollita china picada fina",
+      "900 ml de aceite vegetal neutro + 5 g de sal fina"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1063,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr unas papas con cheddar y tocino que sigan crujientes bajo la salsa caliente, dora 140 g de tocino ahumado en hierro fundido, prepara una salsa sedosa mezclando 180 g de queso cheddar maduro rallado con 8 g de maicena y 180 ml de leche evaporada a 70 °C sin hervir, y viértela en hilos al momento sobre papas fritas en doble cocción a 190 °C.",
+  "comparisonTable": {
+    "caption": "Componentes, gramajes y temperaturas para evitar papas blandas",
+    "headers": [
+      "Componente",
+      "Cantidad",
+      "Temperatura",
+      "Estrategia anti-humedad"
+    ],
+    "rows": [
+      [
+        "Bastones de papa (1 cm)",
+        "700 g",
+        "145 °C luego 190 °C",
+        "Doble fritura con capa de maicena"
+      ],
+      [
+        "Salsa cheddar real",
+        "180 g + 180 ml leche",
+        "68 °C–72 °C",
+        "Emulsión fluida en hilos"
+      ],
+      [
+        "Tocino ahumado",
+        "140 g",
+        "Fuego medio-bajo",
+        "Desgrasado y seco en papel"
+      ],
+      [
+        "Cebollita china",
+        "25 g",
+        "Fría y escurrida",
+        "Toque fresco al final"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 30,5 cm",
+      "badge": "Tocino y montaje",
+      "bestFor": "Dejar el tocino ultra crocante y servir las papas loaded calientes",
+      "priceRange": "38 € – 52 € / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido de 30,5 cm con alta retención de calor",
+        "Paredes de 5 cm aptas para saltear tocino sin salpicar",
+        "Compatible con fuego directo, inducción, horno y grill"
+      ],
+      "pros": [
+        "Renderiza la grasa del tocino dejándolo seco y crocante",
+        "Mantiene las papas calientes si sirves en la misma sartén",
+        "Pasa directo a sellar smash burgers con prensa"
+      ],
+      "cons": [
+        "Pesa 3,6 kg vacía y calienta también el asa",
+        "Exige lavado rápido con agua caliente y secado al fuego"
+      ],
+      "analysis": "En unas buenas papas loaded, el tocino no puede quedar chicloso ni grasiento: debe romperse con un chasquido entre los dientes. La gran masa térmica de la Lodge L10SK3 permite empezar con los cubos de tocino desde sartén tibia y derretir su grasa poco a poco hasta lograr chicharrones ahumados parejos en siete minutos sin quemar los bordes. Además, gracias a sus 30,5 cm de diámetro amplio, puedes utilizar la misma sartén tibia como fuente de mesa para extender los bastones en una capa holgada donde la salsa cheddar en hilos cubra cada porción sin apelmazar el fondo. Terminado el plato o en paralelo sobre otra hornilla, su superficie precurada resiste 240 °C estables para aplastar smash burgers y tostar panes en mantequilla.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La arquitectura de la papa resistente a salsas calientes",
+      "paragraphs": [
+        "Si viertes queso caliente sobre papas delgadas y blandas, en cuatro minutos tendrás una masa húmeda. Corta bastones de 1 cm con papa blanca firme para dar rigidez estructural.",
+        "Realiza un pochado a 145 °C por 5 minutos, reposa 15 minutos, espolvorea ligeramente con 15 g de maicena y fríe 3 minutos a 190 °C para crear una coraza crujiente."
+      ],
+      "bullets": [
+        "Verifica los 190 °C con el ThermoPro TP19H antes de la segunda tanda.",
+        "Sala con 5 g de sal fina apenas salgan del aceite."
+      ]
+    },
+    {
+      "heading": "Salsa de queso cheddar real que no se corta ni forma grumos",
+      "paragraphs": [
+        "Evita el cheddar en bolsa ya rallado porque contiene antiaglomerantes que impiden fundir liso. Ralla 180 g de cheddar maduro en bloque y mézclalo en seco con 8 g de maicena.",
+        "Calienta 180 ml de leche evaporada con 15 g de mantequilla y 4 g de mostaza hasta 75 °C, retira del fuego y bate el queso en tres tandas hasta lograr crema brillante."
+      ],
+      "callout": {
+        "label": "Cuidado con el hervor",
+        "text": "Superar los 85 °C contrae las proteínas del queso, separa grasa amarilla y deja textura arenosa."
+      }
+    },
+    {
+      "heading": "Tocino ahumado crocante y cebollita china fresca",
+      "paragraphs": [
+        "Cocina 140 g de tocino en cubos de 1 cm desde sartén Lodge L10SK3 tibia a fuego medio-bajo durante 7 minutos para soltar toda la grasa sin quemar la carne. Escurre sobre papel y pica 25 g de cebollita china fina."
+      ],
+      "table": {
+        "headers": [
+          "Orden",
+          "Ingrediente",
+          "Cantidad",
+          "Motivo"
+        ],
+        "rows": [
+          [
+            "1. Base",
+            "Papas doble cocción",
+            "700 g extendidos",
+            "Evitar montones que atrapan vapor"
+          ],
+          [
+            "2. Salsa",
+            "Cheddar real (70 °C)",
+            "En hilos finos",
+            "Mantener puntas secas crocantes"
+          ],
+          [
+            "3. Proteína",
+            "Tocino crocante",
+            "140 g escurridos",
+            "Salinidad y chasquido firme"
+          ],
+          [
+            "4. Remate",
+            "Cebollita china",
+            "25 g cruda",
+            "Frescor que corta la grasa"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo servirlas sin que se enfríen ni pierdan textura",
+      "paragraphs": [
+        "Extiende las papas recién salidas de los 190 °C en una fuente ancha y distribuye la salsa cheddar en zigzag, dejando zonas secas visibles. Corona con el tocino y la cebollita.",
+        "Puedes añadir rodajas de jalapeño o un hilo suave de crema de ají para adaptar el plato al estilo peruano."
+      ],
+      "bullets": [
+        "Si la salsa espesa mientras fríes, tibíala 20 s con una cucharada de leche.",
+        "Sirve un cuenco extra de cheddar aparte para mojar bordes."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al preparar papas con cheddar y tocino",
+      "paragraphs": [
+        "Hacer una bechamel espesa con harina suele formar una pasta densa que se endurece en dos minutos. La combinación de leche evaporada con maicena mantiene fluidez mucho más tiempo.",
+        "No metas las papas ya cubiertas de salsa diez minutos al horno porque el vapor reblandece toda la corteza."
+      ],
+      "bullets": [
+        "Si gratinas, bastan 60 segundos bajo grill antes de poner el tocino.",
+        "Usa cheddar maduro real; las láminas procesadas solas carecen de profundidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo ideal para papas loaded y burger night en casa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 deja el tocino crujiente sin esfuerzo y luego sella tus smash burgers con la prensa Cuisinart CSBP-100 en cuestión de minutos.",
+      "Apóyate en el termómetro ThermoPro TP19H para clavar los 190 °C del aceite y vigilar que la salsa de queso no pase de 75 °C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué usar leche evaporada en lugar de leche fresca en la salsa?",
+      "answer": "Su mayor concentración de proteínas lácteas actúa como estabilizante natural e impide que la grasa del cheddar se separe al fundirse."
+    },
+    {
+      "question": "¿Cómo recaliento salsa cheddar sobrante sin que se corte?",
+      "answer": "A fuego muy bajo o baño María con una cucharada de leche, removiendo suave sin dejar que hierva."
+    },
+    {
+      "question": "¿Qué reemplaza bien a la cebollita china?",
+      "answer": "Ciboulette picado, cebolla roja en brunoise muy fina o jalapeños encurtidos en rodajas."
+    },
+    {
+      "question": "¿Cuánto duran crujientes tras montarlas?",
+      "answer": "Con doble fritura, toque de maicena y salsa en hilos sobre fuente ancha, aguantan crocantes de 12 a 15 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

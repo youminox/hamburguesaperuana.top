@@ -1,0 +1,192 @@
+{
+  "id": 75,
+  "slug": "como-calcular-food-cost-hamburguesa-peru",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Cómo Calcular el Food Cost, Merma y Precio de Venta de tu Burger",
+  "metaDescription": "Guía técnica completa sobre como calcular costo y precio de venta de una hamburguesa: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "como calcular costo y precio de venta de una hamburguesa",
+  "secondaryKeywords": [
+    "como calcular costo y precio de venta de una hamburguesa guia",
+    "como calcular costo y precio de venta de una hamburguesa peru",
+    "como calcular costo y precio de venta de una hamburguesa consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo como calcular costo y precio de venta de una hamburguesa con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1263,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el food cost de una hamburguesa en Perú suma el costo neto de cada ingrediente descontando su merma real de limpieza, incluye salsas y empaque, y divide ese monto entre tu porcentaje objetivo de costo (28 % a 32 %). Luego añade el 18 % de IGV si corresponde y aplica un ajuste diferenciado para cubrir comisiones de aplicaciones de delivery.",
+  "comparisonTable": {
+    "caption": "Escandallo técnico de una Doble Smash Cheeseburger en Lima (costos referenciales en S/)",
+    "headers": [
+      "Insumo",
+      "Peso bruto / unidad",
+      "Merma estimada",
+      "Costo neto (S/)"
+    ],
+    "rows": [
+      [
+        "Blend res 80/20 (aguja + pecho)",
+        "190 g (para 2 x 85 g)",
+        "10 % limpieza y molienda",
+        "S/ 4.75"
+      ],
+      [
+        "Pan brioche de papa artesanal",
+        "1 unidad (75 g)",
+        "3 % rotura almacén",
+        "S/ 1.75"
+      ],
+      [
+        "Queso cheddar americano (2 láminas)",
+        "36 g",
+        "2 % manipulación",
+        "S/ 1.55"
+      ],
+      [
+        "Salsa, pickles, cebolla y kit packaging",
+        "55 g + caja/papel",
+        "5 % dosificado",
+        "S/ 2.60"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne Eléctrica",
+      "badge": "Control de merma",
+      "bestFor": "Bajar costo por kilo moliendo cortes enteros con porcentaje exacto de grasa",
+      "priceRange": "140 € – 185 € / $155 – $210",
+      "keySpecs": [
+        "Potencia de bloqueo de 2000 W con flujo de hasta 3,5 kg/min",
+        "Tres discos en acero inoxidable (3 mm, 4,8 mm y 8 mm)",
+        "Función inversa para liberar nervios sin desarmar el cabezal"
+      ],
+      "pros": [
+        "Ahorra entre S/ 4 y S/ 7 por kilogramo frente a hamburguesas preformadas",
+        "Evita agua añadida que eleva la merma de cocción sobre la plancha",
+        "Aprovecha recortes limpios de asado de tira, aguja y pecho sin desperdicio"
+      ],
+      "cons": [
+        "Exige limpieza inmediata de cuchillas tras cada jornada",
+        "Requiere tiempo previo de porcionado y boleado manual"
+      ],
+      "analysis": "En cualquier hamburguesería rentable, la carne representa entre el 45 % y el 55 % del costo directo de la receta. Comprar medallones ya moldeados suele encarecer el kilogramo y esconder exceso de humedad o proteína de soya que dispara la merma de cocción por encima del 35 %. Con la Bosch ProPower MFW67440 puedes adquirir cortes enteros de aguja, pecho y asado de tira directamente en distribuidores mayoristas, retirar membranas duras y moler tu propio blend 80/20 con el disco de 4,8 mm en pocos minutos cada mañana. Ese control directo estabiliza el rendimiento real del corte, elimina variaciones de grasa entre lotes de proveedores y te permite rebajar el food cost entre tres y cinco puntos porcentuales desde el primer mes de uso intensivo. Además, la carne recién picada mantiene una textura suelta que se carameliza más rápido en plancha y mejora la percepción de calidad frente al cliente.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch ProPower MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-food-cost-peru",
+      "heading": "La fórmula real del food cost sin confundir el IGV",
+      "level": 2,
+      "paragraphs": [
+        "El food cost mide qué porcentaje del precio neto de venta (antes de impuestos) destinas a pagar ingredientes y empaque directo. En Perú, el objetivo saludable en hamburgueserías oscila entre 28 % y 32 % para salón, y entre 25 % y 29 % para marcas centradas en delivery.",
+        "Si tu Doble Smash cuesta S/ 10.65 (incluyendo caja y papel) y la vendes a S/ 34.90 con IGV incluido, tu valor venta sin IGV es S/ 29.58. Al dividir S/ 10.65 entre S/ 29.58 obtienes un food cost real del 36 %, demasiado ajustado si pagas comisiones de reparto."
+      ],
+      "bullets": [
+        "Food Cost (%) = (Costo Total de Receta / Precio de Venta sin IGV) x 100.",
+        "Precio sugerido sin IGV = Costo de Receta / 0.30 (objetivo 30 %).",
+        "Nunca dividas entre el precio con IGV: ese 18 % pertenece a SUNAT."
+      ]
+    },
+    {
+      "id": "merma-limpieza-vs-coccion",
+      "heading": "Merma de limpieza versus merma de cocción en carne y toppings",
+      "level": 2,
+      "paragraphs": [
+        "Pesar los ingredientes sin contar su rendimiento real arruina cualquier escandallo. Si compras 10 kg de aguja y pierdes 1,1 kg limpiando grasa dura o tendones antes de moler, tu costo útil por kilogramo sube un 12,3 % antes de encender la plancha.",
+        "En cambio, la merma de cocción —ese 22 % a 28 % de líquido y grasa que se pierde al cocinar la bola de 85 g— afecta al tamaño final servido, pero el costo se calcula siempre sobre el peso crudo porcionado."
+      ],
+      "callout": {
+        "label": "Error Frecuente",
+        "text": "1 kg de cebolla roja peruana rinde apenas 320 g tras caramelizarse en sartén. Calcula el costo de tus toppings cocidos usando su peso neto después de pochar o freír."
+      }
+    },
+    {
+      "id": "precios-salon-vs-apps-delivery",
+      "heading": "Cómo ajustar precios para Rappi y PedidosYa sin perder dinero",
+      "level": 2,
+      "paragraphs": [
+        "Mantener el mismo precio en canal directo y aplicaciones de reparto suele dejar márgenes mínimos. Cuando una plataforma cobra 26 % más IGV (30,68 % total sobre el precio público), una burger vendida a S/ 32.00 te deja solo S/ 17.30 líquidos antes de restar S/ 10.65 de receta.",
+        "La práctica estándar consiste en definir tu carta base para canal propio al 30 % de food cost y aplicar un incremento calibrado en apps para proteger la contribución neta en soles por pedido."
+      ],
+      "bullets": [
+        "En S/ 32.00 por canal propio ganas ~S/ 16.47 de margen bruto antes de gastos fijos.",
+        "Ajustando el mismo combo o burger a S/ 39.90 en apps mantienes ~S/ 10.91 de margen tras comisión."
+      ]
+    },
+    {
+      "id": "ingenieria-de-menu-papas-combos",
+      "heading": "Ingeniería de menú: usar combos y salsas para elevar rentabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Una hamburguesa doble artesanal rara vez baja del 30 % de costo cuando se vende sola. El equilibrio financiero llega al empaquetarla con papas fritas y bebida: una porción de 180 g de papa prefrita cuesta alrededor de S/ 2.10 con aceite y sal, pero aporta entre S/ 9 y S/ 12 adicionales al ticket.",
+        "De ese modo, el food cost ponderado del combo completo cae del 35 % al 26 %, generando mayor ganancia en soles por cada pedido despachado."
+      ],
+      "bullets": [
+        "Usa vasos o canastillas medidoras para controlar exactamente 180 g de papas por orden.",
+        "Desarrolla salsas con ají amarillo o rocoto que aportan diferenciación peruana con bajo costo."
+      ]
+    },
+    {
+      "id": "auditoria-semanal-desviaciones",
+      "heading": "Control semanal de inventario para detectar fugas en plancha",
+      "level": 2,
+      "paragraphs": [
+        "Un escandallo teórico sirve poco si el equipo porciona al ojo. Compara cada domingo el consumo teórico contra tu inventario físico real; si la desviación supera el 2 %, revisa bolas sin pesar, exceso de queso o mermas de pan vencido."
+      ],
+      "bullets": [
+        "Porciona todas las bolas de smash al gramo antes de iniciar el turno.",
+        "Actualiza costos de carne, queso y aceite cada quince días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios prácticos para fijar precios competitivos en Perú",
+    "paragraphs": [
+      "Nunca recortes el porcentaje de grasa de la carne ni sustituyas el queso real para bajar S/ 0.80 en receta: destruir la jugosidad reduce la recompra inmediata. Es mucho más rentable negociar compras por volumen de cortes enteros y eliminar desperdicios en cocina.",
+      "Revisa tus cuatro productos más vendidos cada trimestre: si una burger tiene alta demanda pero deja pocos soles de margen, ajusta su guarnición o promueve su versión combo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el porcentaje ideal de food cost para una hamburguesa en Perú?",
+      "answer": "El rango sano se sitúa entre 28 % y 32 % sobre el precio sin IGV para salón o canal propio, y entre 24 % y 28 % antes de comisiones si vendes principalmente en apps de delivery."
+    },
+    {
+      "question": "¿Cuánto peso pierde la carne de hamburguesa al cocinarse?",
+      "answer": "Una mezcla 80/20 pierde entre 22 % y 28 % de su peso crudo por evaporación de agua y grasa derretida, llegando cerca del 30 % en smash burgers muy finas; el costo siempre se calcula sobre el peso crudo."
+    },
+    {
+      "question": "¿El packaging debe incluirse en el costo de la receta?",
+      "answer": "Sí, en hamburgueserías con fuerte delivery debes sumar caja, papel antigrasa, potes de salsa y bolsa (S/ 1.55 – S/ 2.30) al costo directo de cada orden."
+    },
+    {
+      "question": "¿Cómo influye el régimen tributario (NRUS o MYPE) en el cálculo?",
+      "answer": "Si tributas en Régimen MYPE o General debes descontar el IGV antes de medir tu margen. En Nuevo RUS con cuota mensual fija no desagregas IGV en boletas y trabajas sobre el ingreso bruto."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "permisos-licencia-digesa-hamburgueseria-peru",
+    "mejores-prensas-smash-burger"
+  ]
+}

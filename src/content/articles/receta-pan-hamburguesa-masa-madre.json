@@ -1,0 +1,215 @@
+{
+  "id": 371,
+  "slug": "receta-pan-hamburguesa-masa-madre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Pan de Hamburguesa con Masa Madre Natural (Sourdough)",
+  "metaDescription": "Prepara receta pan hamburguesa masa madre con pesos en gramos y técnica paso a paso: Fermentación lenta en frío para hamburguesas artesanales de alto gramaje. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta pan hamburguesa masa madre",
+  "secondaryKeywords": [
+    "como hacer pan hamburguesa masa madre",
+    "receta pan hamburguesa masa madre casera",
+    "receta pan hamburguesa masa madre paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta pan hamburguesa masa madre: Fermentación lenta en frío para hamburguesas artesanales de alto gramaje",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 40,
+    "cookMinutes": 18,
+    "servings": 8,
+    "difficulty": "Avanzada",
+    "pattyWeight": "100 g por bollo crudo (para carnes de 160–200 g)",
+    "ingredients": [
+      "450 g de harina panadera de fuerza (12–13 % proteína)",
+      "110 g de masa madre activa al 100 % en su pico",
+      "190 ml de leche entera tibia y 40 ml de agua filtrada",
+      "55 g de huevo batido + 1 huevo con 15 ml leche para pincelar",
+      "65 g de mantequilla sin sal en pomada (20 °C)",
+      "35 g de azúcar rubia o miel y 9 g de sal marina",
+      "12 g de semillas de ajonjolí para decorar"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1042,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta pan hamburguesa masa madre para carnes de 180 g, amasa 450 g de harina de fuerza con 110 g de masa madre activa, leche, agua, huevo, azúcar y 65 g de mantequilla. Fermenta 4,5 horas a 25 °C, bolea en piezas de 100 g, refrigera 14 horas a 4 °C, atempera hasta duplicar y hornea a 200 °C por 17 minutos hasta 94 °C.",
+  "comparisonTable": {
+    "caption": "Cronograma técnico de fermentación en frío y horneado",
+    "headers": [
+      "Etapa",
+      "Temperatura",
+      "Tiempo",
+      "Indicador técnico"
+    ],
+    "rows": [
+      [
+        "Refresco masa madre",
+        "25 °C – 27 °C",
+        "4 – 5 horas",
+        "Duplica volumen con cúpula aireada"
+      ],
+      [
+        "Amasado + mantequilla",
+        "Masa a 25 °C",
+        "12 – 15 min",
+        "Prueba de membrana translúcida"
+      ],
+      [
+        "Fermentación en bloque",
+        "24 °C – 26 °C",
+        "4,5 horas",
+        "3 pliegues y 50 % más volumen"
+      ],
+      [
+        "Reposo lento en frío",
+        "4 °C en nevera",
+        "12 – 16 horas",
+        "Sabor complejo y miga estructurada"
+      ],
+      [
+        "Fermentación final",
+        "25 °C – 26 °C",
+        "2,5 – 3,5 horas",
+        "Bollos de 100 g doblan volumen"
+      ],
+      [
+        "Horneado y tostado",
+        "200 °C / 170 °C",
+        "17 min / 45 s",
+        "Miga a 93 °C – 95 °C; corte dorado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado de miga",
+      "bestFor": "Tostar con mantequilla las caras internas del pan sourdough antes de montar burgers jugosas",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido de 26 cm precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie de 26 cm para dos panes abiertos a la vez",
+        "Calor parejo de 170 °C sin quemar la corteza",
+        "Apta para cocina doméstica y horno"
+      ],
+      "pros": [
+        "Crea barrera dorada que frena jugos de carne y salsas",
+        "Usa la misma sartén donde luego sellarás las burgers",
+        "Tuesta en 45 segundos sin aplastar la miga elástica"
+      ],
+      "cons": [
+        "Requiere fuego medio-bajo para no quemar el azúcar",
+        "Pesa 2,4 kg, conviene manipular con manopla"
+      ],
+      "analysis": "Hornear un pan artesanal es solo la mitad del proceso cuando vas a servir hamburguesas de 160 a 200 gramos con queso fundido, salsas criollas o huevo a la inglesa. Si llevas la miga recién cortada al armado sin sellarla antes, los jugos penetran los alvéolos y terminan rompiendo la base del bollo al primer mordisco. La sartén de hierro fundido Lodge L10SK3 de 26 cm resuelve este paso final con precisión: precalentada a 170 °C con una película fina de mantequilla, dora de forma pareja toda la cara interna de dos panes cortados en apenas 45 segundos. Esa costra caramelizada actúa como escudo impermeable mientras la miga elástica de fermentación lenta conserva su suavidad tibia sin apelmazarse. Además, al terminar el tostado puedes subir la potencia de la misma sartén para sellar discos de carne con costra Maillard intensa, ahorrando tiempo de limpieza y utensilios durante el servicio en casa.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-masa-madre-en-hamburguesas-altas",
+      "heading": "Por qué el pan de masa madre soporta hamburguesas de alto gramaje",
+      "level": 2,
+      "paragraphs": [
+        "Los panes comerciales colapsan bajo el peso de una doble smash burger o una burger con salsas porque carecen de estructura de gluten desarrollada.",
+        "Esta receta pan hamburguesa masa madre combina harina de fuerza, huevo, leche y fermentación lenta en frío de hasta 16 horas para lograr miga elástica y firme."
+      ],
+      "bullets": [
+        "Bollos de 100 g en crudo (10 cm horneados) ideales para carnes de 160–200 g.",
+        "Acidez imperceptible usando la masa madre en su pico dulce."
+      ]
+    },
+    {
+      "id": "paso-1-amasado-y-mantequilla-pomada",
+      "heading": "Paso 1: Amasado estructurado e integración de la mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "Disuelve 110 g de masa madre en 190 ml de leche tibia, 40 ml de agua y 55 g de huevo. Agrega 450 g de harina de fuerza, 35 g de azúcar y 9 g de sal; amasa 6 minutos y reposa 15.",
+        "Integra 65 g de mantequilla en pomada en tres tandas amasando 9 minutos hasta lograr una membrana fina y elástica."
+      ],
+      "callout": {
+        "label": "Sin harina extra",
+        "text": "Al añadir la mantequilla la masa parece soltarse; sigue amasando sin agregar harina para mantener la miga tierna."
+      }
+    },
+    {
+      "id": "paso-2-fermentacion-en-bloque-y-frio",
+      "heading": "Paso 2: Fermentación en bloque, boleado y reposo nocturno en frío",
+      "level": 2,
+      "paragraphs": [
+        "Fermenta la masa aceitada a 25 °C durante 4,5 horas haciendo tres series de pliegues cada 45 minutos.",
+        "Divide en 8 bollos de 100 g, bolea tensando la superficie y refrigera tapados a 4 °C entre 12 y 16 horas."
+      ]
+    },
+    {
+      "id": "paso-3-atemperado-pincelado-y-horneado",
+      "heading": "Paso 3: Atemperado final, horneado a 200 °C y control interno",
+      "level": 2,
+      "paragraphs": [
+        "Saca del frío y fermenta tapado a 25 °C durante 2,5 a 3,5 horas hasta que los bollos dupliquen su volumen.",
+        "Pincela con huevo y leche, cubre con ajonjolí y hornea a 200 °C por 17 minutos hasta que el ThermoPro TP19H marque 93 °C – 95 °C en el centro."
+      ],
+      "bullets": [
+        "Enfría sobre rejilla 45 minutos antes de rebanar.",
+        "Cubre con aluminio al minuto 12 si dora muy rápido."
+      ]
+    },
+    {
+      "id": "paso-4-tostado-en-hierro-antes-de-armar",
+      "heading": "Paso 4: Tostado en hierro fundido para el armado perfecto",
+      "level": 2,
+      "paragraphs": [
+        "Corta por la mitad, unta mantequilla y apoya sobre la Lodge L10SK3 a 170 °C durante 45 segundos.",
+        "Apoya suavemente encima la prensa Cuisinart CSBP-100 usando solo su propio peso para asegurar contacto uniforme."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios clave para hornear y tostar panes de masa madre",
+    "paragraphs": [
+      "Verificar entre 93 °C y 95 °C internos con el termómetro ThermoPro TP19H evita retirar panes crudos por dentro o secos por fuera.",
+      "Tostar las caras cortadas en la sartén Lodge L10SK3 con el apoyo ligero de la prensa Cuisinart CSBP-100 crea una barrera impermeable perfecta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mis panes quedan ácidos en lugar de ligeramente dulces?",
+      "answer": "Sucede si usas la masa madre pasada de pico o fermentas demasiado tiempo con calor; úsala bien activa y mantén azúcar y leche en la fórmula."
+    },
+    {
+      "question": "¿Se puede hacer sin refrigeración nocturna?",
+      "answer": "Sí, tras bolear deja levar 3 a 4 horas a 25 °C y hornea directo, aunque el frío da mejor aroma y miga."
+    },
+    {
+      "question": "¿Cómo conservar y recalentar estos bollos?",
+      "answer": "En bolsa cerrada duran 3 días a temperatura ambiente o 2 meses congelados ya rebanados listos para tostar."
+    },
+    {
+      "question": "¿Qué gramaje de carne soporta un bollo de 100 g en crudo?",
+      "answer": "Soporta cómodamente burgers simples de 160–200 g o dobles smash burgers de 80 g por disco."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

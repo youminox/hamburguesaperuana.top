@@ -1,0 +1,224 @@
+{
+  "id": 361,
+  "slug": "receta-hamburguesa-berenjena-ahumada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Berenjena Ahumada Estilo Mediterráneo",
+  "metaDescription": "Prepara receta hamburguesa de berenjena con pesos en gramos y técnica paso a paso: Berenjena asada a la llama ligada con pan rallado, albahaca y queso feta. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de berenjena",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de berenjena",
+    "receta hamburguesa de berenjena casera",
+    "receta hamburguesa de berenjena paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de berenjena: Berenjena asada a la llama ligada con pan rallado, albahaca y queso feta",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 22,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "125 g por hamburguesa",
+    "ingredients": [
+      "650 g de berenjenas enteras (~280 g de pulpa asada y escurrida)",
+      "85 g de queso feta firme desmenuzado",
+      "75 g de pan rallado panko + 20 g extra si hace falta",
+      "50 g de huevo batido (1 M) o 12 g de linaza en 35 ml de agua",
+      "18 g de albahaca fresca picada fina",
+      "12 g de ajo asado en puré",
+      "15 ml de aceite de oliva virgen extra",
+      "3 g de orégano seco + 2 g de ralladura de limón",
+      "4 g de sal fina + 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1170,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta de hamburguesa de berenjena ahumada estilo mediterráneo sin exceso de humedad, asa 650 g de berenjenas enteras directo a la llama durante 14 minutos, escúrrelas 15 minutos en colador hasta dejar 280 g de pulpa, mezcla con 85 g de queso feta, 75 g de pan rallado, albahaca y huevo, refrigera 25 minutos y sella a 200 °C.",
+  "comparisonTable": {
+    "caption": "Control de merma, escurrido y temperaturas en berenjena asada",
+    "headers": [
+      "Etapa",
+      "Peso / medida",
+      "Tiempo / temperatura",
+      "Resultado técnico"
+    ],
+    "rows": [
+      [
+        "Asado a la llama",
+        "650 g berenjena entera",
+        "12–15 min girando",
+        "Piel quemada y humo natural"
+      ],
+      [
+        "Escurrido",
+        "~280 g pulpa limpia",
+        "15 min en colador",
+        "Elimina líquido amargo libre"
+      ],
+      [
+        "Ligado mediterráneo",
+        "85 g feta + 75 g panko",
+        "Reposo frío 25 min",
+        "El pan absorbe humedad restante"
+      ],
+      [
+        "Sellado en sartén",
+        "15 ml aceite de oliva",
+        "200 °C (3,5 min/cara)",
+        "Costra crocante y centro a 74 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 30,5 cm",
+      "badge": "Dorado sin pegarse",
+      "bestFor": "Sellar hamburguesas cremosas de berenjena y feta con costra firme",
+      "priceRange": "38 € – 52 € / $25 – $35",
+      "keySpecs": [
+        "Superficie amplia de 30,5 cm con calor homogéneo",
+        "Hierro fundido precurado que reduce adherencia",
+        "Paredes de 5 cm cómodas para voltear con espátula ancha"
+      ],
+      "pros": [
+        "Dora el panko antes de que el queso feta funda de más",
+        "Mantiene 200 °C para sellar cuatro discos en una tanda",
+        "Apta para terminar piezas gruesas directo en horno"
+      ],
+      "cons": [
+        "Pide 4 minutos de precalentado para evitar adherencia",
+        "Pesa 3,6 kg al manipularla y lavarla"
+      ],
+      "analysis": "La pulpa de berenjena asada a la llama conserva una textura cremosa y delicada que suele pegarse o deshacerse en sartenes comunes cuando falta inercia térmica inicial. La Lodge L10SK3 sostiene 200 °C constantes con apenas 15 ml de aceite de oliva virgen extra, sellando al instante la capa exterior de pan rallado panko para formar una coraza dorada y crujiente que protege el relleno de albahaca fresca, ajo asado y queso feta al momento de voltear. Sus 30,5 cm permiten cocinar los cuatro discos de 125 gramos de una sola vez con espacio libre para maniobrar una espátula ancha sin chocar con las paredes, logrando bordes secos y centro sedoso.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Asado directo a la llama para lograr sabor ahumado real",
+      "paragraphs": [
+        "Para dominar cómo hacer hamburguesa de berenjena con aroma profundo, evita hervirla. Pincha 650 g de berenjenas enteras con cuchillo y ásalas directo sobre la hornilla de gas o brasas.",
+        "Gira cada 3 minutos durante 12 a 15 minutos hasta carbonizar la piel y ablandar el interior. En inducción, ásalas partidas por la mitad bajo el grill del horno a 240 °C sumando pimentón ahumado."
+      ],
+      "bullets": [
+        "Retira la piel quemada en seco; nunca la enjuagues bajo el grifo.",
+        "Deja entibiar 10 minutos tapadas en un bol para pelar fácil."
+      ],
+      "callout": {
+        "label": "Escurrido clave",
+        "text": "Pica la pulpa y déjala 15 minutos en colador fino presionando suave: bajarás de 370 g húmedos a 280 g listos para ligar."
+      }
+    },
+    {
+      "heading": "Mezcla con queso feta, albahaca fresca y pan rallado",
+      "paragraphs": [
+        "Mezcla los 280 g de pulpa escurrida con 12 g de ajo asado, 50 g de huevo batido (o linaza hidratada), 18 g de albahaca picada, 3 g de orégano, 2 g de ralladura de limón, 4 g de sal y 2 g de pimienta.",
+        "Suma 75 g de panko y 85 g de queso feta firme desmenuzado en migas medianas sin triturarlo para conservar contrastes salinos."
+      ],
+      "bullets": [
+        "El pan panko absorbe humedad lento y aporta mejor corteza.",
+        "Reserva 20 g extra de pan rallado por si la berenjena estaba muy acuosa."
+      ]
+    },
+    {
+      "heading": "Moldeado parejo y reposo en frío de 25 minutos",
+      "paragraphs": [
+        "Divide en cuatro porciones de 125 g entre papel manteca y presiona suave con la prensa Cuisinart CSBP-100 hasta lograr discos de 10 cm y 1,8 cm de grosor.",
+        "Refrigera 25 minutos para que el panko hidrate por completo y el queso feta endurezca antes de tocar la plancha."
+      ],
+      "table": {
+        "headers": [
+          "Ajuste",
+          "Causa probable",
+          "Solución en gramos"
+        ],
+        "rows": [
+          [
+            "Masa pegajosa",
+            "Pulpa poco escurrida",
+            "Sumar 15 a 20 g de panko"
+          ],
+          [
+            "Punto muy salado",
+            "Feta en salmuera intensa",
+            "Bajar sal fina a 2 g"
+          ],
+          [
+            "Versión vegana",
+            "Sin huevo ni lácteos",
+            "12 g linaza + feta vegetal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sellado en hierro fundido a 200 °C y control térmico",
+      "paragraphs": [
+        "Precalienta la Lodge L10SK3 4 minutos a 200 °C con 15 ml de aceite de oliva. Sella los discos fríos 3 minutos y medio sin aplastarlos hasta dorar la base.",
+        "Voltea en un movimiento limpio, dora 3 minutos y medio más y confirma 74 °C internos con el ThermoPro TP19H por el huevo. Sirve en pan pita o brioche con tomate, rúcula y salsa tzatziki."
+      ],
+      "callout": {
+        "label": "Toque cítrico",
+        "text": "Unas gotas de jugo de limón fresco al salir de la sartén realzan el sabor ahumado y equilibran el queso feta."
+      }
+    },
+    {
+      "heading": "Errores comunes y conservación segura",
+      "paragraphs": [
+        "El error principal en esta receta paso a paso es voltear la pieza antes de los 3 minutos y medio iniciales: si no hay costra formada, la pulpa blanda se parte.",
+        "Cocidas duran 3 días refrigeradas y recuperan crocancia en 5 minutos de horno o freidora de aire a 180 °C."
+      ],
+      "bullets": [
+        "Pica la pulpa a cuchillo; no la proceses en licuadora.",
+        "Evita congelar con feta fresco, pues suelta suero al descongelar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo ideal para hamburguesas vegetales delicadas",
+    "paragraphs": [
+      "Las masas de vegetales asados exigen inercia térmica estable. La sartén Lodge L10SK3 precalentada a 200 °C sella rápido el panko sin adherencias, y la prensa Cuisinart CSBP-100 deja discos parejos sobre papel manteca.",
+      "El termómetro ThermoPro TP19H garantiza alcanzar 74 °C internos al usar huevo sin pasarse de tostado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo aso la berenjena sin cocina a gas?",
+      "answer": "Córtala por la mitad a lo largo, haz cortes en rejilla y hornea boca abajo a 230 °C por 30 minutos; añade 2 g de pimentón ahumado."
+    },
+    {
+      "question": "¿Puedo hacer esta receta de hamburguesa de berenjena vegana?",
+      "answer": "Sí, reemplaza el huevo por 12 g de linaza molida en 35 ml de agua y usa queso feta vegetal firme."
+    },
+    {
+      "question": "¿Por qué es obligatorio escurrir la pulpa?",
+      "answer": "La berenjena es 92% agua; escurrir 15 minutos en colador evita saturar la mezcla con pan rallado."
+    },
+    {
+      "question": "¿Qué queso reemplaza al feta si no lo encuentro?",
+      "answer": "Un queso fresco serrano prensado ligeramente salado o queso de cabra firme desmenuzado mantienen muy bien el equilibrio."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

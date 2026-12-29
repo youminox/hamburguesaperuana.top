@@ -1,0 +1,256 @@
+{
+  "id": 28,
+  "slug": "big-boy-smash-san-isidro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Big Boy Smash Burgers San Isidro: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Big Boy Smash Burgers San Isidro en San Isidro, Lima: prueba su Big Boy Double Bacon Smash, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "big boy smash burgers san isidro carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas san isidro, lima",
+    "big boy smash burgers san isidro mejores hamburguesas",
+    "como llegar big boy smash burgers san isidro"
+  ],
+  "searchIntentSummary": "Guía verificada de Big Boy Smash Burgers San Isidro (San Isidro, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Big Boy Double Bacon Smash en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Big Boy Smash Burgers",
+    "city": "Lima",
+    "district": "San Isidro",
+    "address": "Av. Dos de Mayo 561, San Isidro, Lima",
+    "lat": -12.1034,
+    "lng": -77.0345,
+    "priceRange": "S/ 32 – S/ 45",
+    "signatureBurger": "Big Boy Double Bacon Smash",
+    "styleTag": "Smash Doble & Tocino"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Big Boy Smash Burgers San Isidro se ubica en Av. Dos de Mayo 561, San Isidro, Lima, y sirve de serie smash dobles de 200 g totales desde S/ 32.00 individuales y combos desde S/ 41.90. Su burger insignia es la Big Bacon (Double Bacon Smash), a S/ 32.00 sola o S/ 44.90 en combo Bacon & Bacon, con doble cheddar, tocino ahumado y salsa Big Boy.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Big Boy Smash Burgers San Isidro",
+    "headers": [
+      "Hamburguesa / Combo",
+      "Ingredientes principales",
+      "Precio aprox. sola",
+      "Precio combo / notas"
+    ],
+    "rows": [
+      [
+        "Big Bacon (Double Bacon Smash)",
+        "Doble patty smash (100 g c/u), doble cheddar, smoked bacon y salsa Big Boy",
+        "S/ 32.00",
+        "Combo Bacon & Bacon: S/ 44.90"
+      ],
+      [
+        "American",
+        "Doble patty smash (100 g c/u), doble cheddar, pickles, cebolla, tomate, lechuga y Thousand Island",
+        "S/ 32.00",
+        "Combo Big Boy individual: S/ 41.90"
+      ],
+      [
+        "Crunchy Boy",
+        "Doble patty smash (100 g c/u), doble cheddar, cebolla crispy, smoked bacon y salsa Big Boy",
+        "S/ 35.00",
+        "Textura extra crocante"
+      ],
+      [
+        "Crispy Boy",
+        "Doble patty smash (100 g c/u), doble cheddar, cebolla crispy, bacon jam y Thousand Island",
+        "S/ 35.00",
+        "Mermelada dulce-ahumada de tocino"
+      ],
+      [
+        "Super Boy",
+        "Doble patty smash (100 g c/u), doble cheddar, cebolla caramelizada, smoked bacon y salsa Big Boy",
+        "S/ 35.00",
+        "Combo individual: S/ 41.90 aprox."
+      ],
+      [
+        "Triple B / Bacon Cheese Fries",
+        "Triple patty (300 g carne), triple cheddar y salsa Big Boy / Papas con queso y tocino",
+        "S/ 38.00 / S/ 15.00",
+        "Fries solas S/ 9.00; Combo para 2: S/ 79.90"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Plancha para doble tanda",
+      "bestFor": "Cocinar tocino ahumado crujiente y sellar dos discos de 100 g a la vez",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado con aceite vegetal natural",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa de 42,5 x 24,1 cm apta para dos hornallas",
+        "4,2 kg de masa térmica que sostiene el sellado sin enfriarse",
+        "Reversible: lado liso para smash y tocino; lado estriado para parrilla"
+      ],
+      "pros": [
+        "Permite dorar tiras de tocino y aprovechar esa grasa fina para tostar el pan",
+        "Gran tamaño para armar hamburguesas dobles de 200 g de carne total"
+      ],
+      "cons": [
+        "Requiere limpieza manual sin lavavajillas y secado inmediato",
+        "Necesita 8 minutos de precalentamiento previo"
+      ],
+      "analysis": "En una hamburguesa estilo Big Boy, el tocino ahumado y la doble carne de 100 gramos son inseparables. Con la Lodge LDP3 puedes empezar dorando las láminas de tocino en un extremo de la plancha lisa para extraer su grasa ahumada y luego aplastar ambos discos de carne justo en el centro caliente sin quedarte sin espacio. Su masa térmica mantiene la temperatura alta incluso con carnes más generosas.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart Kit de Smash Burger (Prensa Hierro + Espátula, ref. gama CSBP)",
+      "badge": "Compactado uniforme",
+      "bestFor": "Aplastar discos de 90 a 100 g sin perder simetría ni jugosidad",
+      "category": "Prensa smash burger",
+      "materialSpec": "Hierro fundido pesado con accesorios de acero inoxidable",
+      "originSpec": "EE. UU. (Cuisinart)",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Prensa de hierro fundido de ~15 cm con mango resistente",
+        "Incluye espátula de acero, dosificador de especias y papeles antiadherentes"
+      ],
+      "pros": [
+        "Fuerza pareja para medallones de 100 g que no se encogen en el centro",
+        "Papeles encerados incluidos para evitar que la grasa fría se pegue al hierro"
+      ],
+      "cons": [
+        "Secado obligatorio tras lavar",
+        "El borde en algunos kits frena el estirado ultrafino si buscas papel de fumar"
+      ],
+      "analysis": "Big Boy no hace discos tan translúcidos como los de 65 gramos, sino medallones dobles de 100 gramos que mantienen mordida carnosa junto a la costra exterior. La prensa de hierro de Cuisinart ofrece la anchura exacta de 15 cm para lograr ese espesor medio-fino con dorado uniforme.",
+      "queryES": "Cuisinart prensa smash burger hierro fundido",
+      "queryUS": "Cuisinart smash burger kit cast iron press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Palanca para doble carne",
+      "bestFor": "Levantar dos carnes de 100 g con cheddar fundido sin doblar la hoja",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable japonés rígido y mango resistente a 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja ancha rígida de 10 x 12,7 cm con borde biselado afilado",
+        "Mango texturizado antideslizante apto para calor prolongado"
+      ],
+      "pros": [
+        "Soporta sin flexionar el peso de una doble burger con doble cheddar y tocino",
+        "Despega la costra completa al primer paso"
+      ],
+      "cons": [
+        "Solo apta para planchas metálicas (hierro o acero), nunca teflón",
+        "Lavar a mano para preservar el mango"
+      ],
+      "analysis": "Mover un bloque doble de 200 gramos de carne con doble queso cheddar derretido pone a prueba cualquier espátula doméstica. La Mercer M18290 combina rigidez total con filo biselado para raspar la plancha y trasladar la torre al pan sin que se desarme.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-big-boy-san-isidro",
+      "heading": "Propuesta de Big Boy Smash Burgers en San Isidro: ración generosa y tocino protagonista",
+      "level": 2,
+      "paragraphs": [
+        "Big Boy (operando también bajo Big Boy Prime) se ha ganado a pulso una legión de seguidores en San Isidro gracias a una decisión muy clara frente a otras cadenas smash: aquí casi toda la carta arranca de base con doble carne de 100 gramos cada disco (200 gramos totales de res), evitando esa sensación de quedarte con hambre que a veces dejan las smash minimalistas de 60 gramos.",
+        "Su identidad gira en torno al contraste entre carne bien sellada, queso cheddar americano abundante, tocino ahumado crocante y salsas cremosas de perfil clásico americano como la salsa Big Boy y su versión de Thousand Island."
+      ],
+      "bullets": [
+        "Estándar generoso de 200 g de carne por hamburguesa doble (300 g en la Triple B).",
+        "Presencia constante de tocino ahumado en tiras crocantes o en formato bacon jam.",
+        "Combos muy completos pensados tanto para almuerzo ejecutivo como para compartir."
+      ]
+    },
+    {
+      "id": "analisis-double-bacon-smash-y-carta",
+      "heading": "Big Boy Double Bacon Smash y los otros hits obligatorios de su carta",
+      "level": 2,
+      "paragraphs": [
+        "La estrella indiscutible de la casa es la Big Bacon —conocida entre los fanáticos como Big Boy Double Bacon Smash— a S/ 32.00 sola o en su célebre Combo Bacon & Bacon (S/ 44.90) acompañada de bacon cheese fries y salsas. Combina doble patty de 100 g, doble queso cheddar fundido, tiras de smoked bacon bien secas y la salsa Big Boy, logrando un bocado redondo, salado y reconfortante.",
+        "Quienes buscan un giro más dulce o crocante tienen tres alternativas excelentes a S/ 35.00: la Crunchy Boy añade cebolla crispy sobre la base de tocino; la Crispy Boy reemplaza las tiras por mermelada de tocino (bacon jam) con salsa Thousand Island; y la Super Boy apuesta por cebolla caramelizada lenta. Si prefieres frescura clásica con lechuga y tomate, la American (S/ 32.00) cumple con nota."
+      ],
+      "callout": {
+        "label": "Combo recomendado para compartir",
+        "text": "Si pides para dos personas, revisa su Combo Para 2 Full (alrededor de S/ 79.90 en carta): incluye dos burgers a elección, dos porciones de papas, dos bebidas y salsas, resultando bastante más conveniente que pedir ítems sueltos."
+      }
+    },
+    {
+      "id": "ubicacion-y-acceso-san-isidro",
+      "heading": "Ubicación exacta en San Isidro, cómo llegar y acompañamientos",
+      "level": 2,
+      "paragraphs": [
+        "El local de San Isidro está ubicado en Av. Dos de Mayo 561, San Isidro, Lima, a pocas cuadras del cruce con la Av. Los Conquistadores y muy cerca de Camino Real. Es una arteria céntrica con fácil acceso en taxi o caminando desde las oficinas del centro financiero y la zona residencial de El Olivar.",
+        "Además de las hamburguesas, vale la pena mirar sus acompañamientos: las papas fritas clásicas cuestan S/ 9.00, suben a S/ 12.00 con queso fundido (Cheese Fries) y llegan a S/ 15.00 en su versión Bacon Cheese Fries. También ofrecen chicken chunks de 9 o 12 piezas (S/ 18.00 y S/ 22.00) y cobertura rápida en aplicaciones de delivery en San Isidro, Miraflores y Lince."
+      ],
+      "bullets": [
+        "Dirección Google Maps: Av. Dos de Mayo 561, San Isidro, Lima (zona Av. Conquistadores).",
+        "Acompañamiento top: Bacon Cheese Fries (S/ 15.00) para compartir en mesa.",
+        "Opción extrema: Triple B de 300 g de carne por S/ 38.00."
+      ]
+    },
+    {
+      "id": "como-replicar-double-bacon-smash-en-casa",
+      "heading": "Cómo replicar la Big Boy Double Bacon Smash en casa",
+      "level": 2,
+      "paragraphs": [
+        "Reproducir la sensación contundente de Big Boy en tu cocina exige respetar dos detalles que muchos pasan por alto: el gramaje de la carne y el punto exacto del tocino. En lugar de bolas pequeñas de 70 gramos, prepara dos bolas de 95 a 100 gramos de carne 80/20 muy fría. Así, al aplastarlas con la prensa Cuisinart hasta unos 6–7 milímetros de grosor, conservan un centro jugoso debajo de la costra.",
+        "Antes de tocar la carne, fríe el tocino ahumado en láminas a fuego medio sobre la plancha Lodge LDP3 hasta que pierda la humedad y quede realmente crocante al enfriarse sobre papel absorbente; reserva una cucharadita de esa grasa para tostar el pan brioche. Sella las carnes a fuego alto 75 segundos por lado, coloca cheddar americano sobre cada una al voltear para fundir, unta el pan inferior y superior con salsa estilo Big Boy (mayonesa, kétchup, pepinillos picados muy finos, un toque de mostaza, gotas de vinagre de sidra y cebolla en polvo) y monta las dos carnes coronadas con el tocino."
+      ],
+      "bullets": [
+        "Corta el tocino en tiras gruesas o mitades largas para que no se salga entero al primer mordisco.",
+        "Usa queso cheddar americano fundible: los quesos maduros muy duros no abrazan bien la doble carne."
+      ]
+    },
+    {
+      "id": "veredicto-big-boy-san-isidro",
+      "heading": "Veredicto final: cuándo ir a Big Boy San Isidro",
+      "level": 2,
+      "paragraphs": [
+        "Big Boy San Isidro destaca cuando buscas una smash burger con presencia real y sabor marcado a tocino y cheddar sin pagar precios elevados de steakhouse. La fórmula de doble carne de 100 gramos resuelve el punto débil de otras barras donde una burger individual deja con ganas de pedir otra.",
+        "Entre la contundencia de su Big Bacon, el dulzor ahumado de la Crispy Boy con bacon jam y la comodidad de su ubicación sobre Av. Dos de Mayo, se mantiene como una de las apuestas más confiables de San Isidro para calmar un antojo serio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la dirección de Big Boy Smash Burgers en San Isidro?",
+      "answer": "Su local en San Isidro está en Av. Dos de Mayo 561, San Isidro, Lima, a pocas cuadras de Av. Conquistadores."
+    },
+    {
+      "question": "¿Qué trae la hamburguesa Big Bacon de Big Boy?",
+      "answer": "Viene con doble smash patty de 100 g cada uno, doble queso cheddar americano, tocino ahumado crocante y salsa Big Boy en pan brioche."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Big Boy San Isidro?",
+      "answer": "Las hamburguesas dobles individuales cuestan entre S/ 32.00 y S/ 35.00 (S/ 38.00 la Triple B), mientras que los combos con papas y bebida rondan entre S/ 41.90 y S/ 44.90."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre la Crunchy Boy y la Crispy Boy?",
+      "answer": "La Crunchy Boy combina cebolla crispy, tocino ahumado y salsa Big Boy; la Crispy Boy lleva cebolla crispy, mermelada de tocino (bacon jam) y salsa Thousand Island."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

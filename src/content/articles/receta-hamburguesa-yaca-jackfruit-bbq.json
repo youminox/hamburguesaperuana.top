@@ -1,0 +1,218 @@
+{
+  "id": 365,
+  "slug": "receta-hamburguesa-yaca-jackfruit-bbq",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Vegana de Yaca (Jackfruit) Deshilachada BBQ",
+  "metaDescription": "Prepara receta hamburguesa jackfruit bbq con pesos en gramos y técnica paso a paso: Textura similar al pulled pork usando jackfruit verde en salmuera. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa jackfruit bbq",
+  "secondaryKeywords": [
+    "como hacer hamburguesa jackfruit bbq",
+    "receta hamburguesa jackfruit bbq casera",
+    "receta hamburguesa jackfruit bbq paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa jackfruit bbq: Textura similar al pulled pork usando jackfruit verde en salmuera",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 24,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "175 g de yaca deshilachada caramelizada por hamburguesa",
+    "ingredients": [
+      "400 g de yaca (jackfruit) verde joven en salmuera escurrida (peso neto escurrido, no en almíbar)",
+      "110 g de salsa BBQ ahumada espesa sin miel",
+      "50 g de cebolla roja en pluma fina y 8 g de pasta de ajo fresco",
+      "15 ml de aceite de oliva o vegetal neutro",
+      "4 g de páprika ahumada, 2 g de comino, 2 g de ajo en polvo y 3 g de sal marina",
+      "15 ml de vinagre de manzana y 10 ml de salsa de soya o tamari",
+      "2 panes de papa o brioche vegano (75 g c/u)",
+      "80 g de coleslaw (col en juliana con 20 g de mayonesa vegana y limón) y 25 g de pepinillos"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta hamburguesa jackfruit bbq con textura fibrosa idéntica al pulled pork, utiliza 400 g de yaca verde en salmuera bien lavada, prensada y deshilachada sin semillas duras. Dórala primero en hierro fundido a 205 °C durante 8 minutos para evaporar la humedad ácida, añade especias secas y glasea con 110 g de salsa BBQ hasta caramelizar las hebras.",
+  "comparisonTable": {
+    "caption": "Fases térmicas, gramajes por ración y control de humedad del jackfruit",
+    "headers": [
+      "Etapa / Componente",
+      "Gramaje por ración",
+      "Temperatura y técnica",
+      "Objetivo de textura"
+    ],
+    "rows": [
+      [
+        "Jackfruit verde en salmuera",
+        "200 g escurridos (175 g finales)",
+        "Lavado frío + prensado en paño",
+        "Quitar gusto a salmuera y agua libre"
+      ],
+      [
+        "Sellado seco + especias",
+        "15 ml aceite + 5 g especias",
+        "205 °C en sartén 8 min",
+        "Secar hebras y tostar puntas fibrosas"
+      ],
+      [
+        "Glaseado lento BBQ",
+        "55 g BBQ + 7 ml vinagre",
+        "155 °C – 165 °C durante 10 min",
+        "Caramelizar sin quemar el azúcar"
+      ],
+      [
+        "Coleslaw crujiente",
+        "40 g",
+        "En frío a 4 °C",
+        "Aportar frescor ácido y crocancia"
+      ],
+      [
+        "Pan vegano de papa",
+        "75 g",
+        "170 °C con aceite suave",
+        "45 s para sellar la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Caramelización BBQ",
+      "bestFor": "Evaporar humedad del jackfruit y caramelizar puntas con salsa BBQ espesa",
+      "priceRange": "€35 – €48 / $25 – $35",
+      "keySpecs": [
+        "Superficie amplia de 26 cm para extender las fibras en una capa",
+        "Gran masa térmica que no se enfría al añadir fruta húmeda",
+        "Paredes de 4,8 cm que contienen el glaseado espeso"
+      ],
+      "pros": [
+        "Seca y tuesta las fibras antes de glasear sin hervirlas",
+        "Apta para terminar 4 min bajo el grill del horno",
+        "Prepara las dos raciones completas en una sola tanda"
+      ],
+      "cons": [
+        "El azúcar de la salsa requiere remojo breve al lavar",
+        "Pesa 2,4 kg"
+      ],
+      "analysis": "La diferencia entre una hamburguesa de yaca aguada de sabor ácido y un auténtico símil vegetal de pulled pork está en evaporar por completo el agua de la lata antes de añadir salsa. En una sartén delgada de aluminio, la superficie pierde temperatura al recibir fruta húmeda y el jackfruit termina hirviendo en su propio líquido sin dorarse. La Lodge L10SK3 acumula suficiente masa térmica para secar esa humedad en pocos minutos y tostar los extremos de las hebras con bordes firmes y caramelizados. Una vez incorporada la salsa BBQ espesa, sus paredes altas de 4,8 cm permiten reducir la mezcla a fuego suave sin salpicaduras en la cocina, e incluso trasladar la sartén cuatro minutos bajo el gratinador del horno para replicar esas puntas ahumadas y crujientes típicas de una parrilla lenta.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Yaca verde en salmuera vs. madura en almíbar: cómo elegir la lata correcta",
+      "paragraphs": [
+        "El fallo más común en una receta hamburguesa jackfruit bbq es usar yaca amarilla madura en almíbar dulce, cuyo sabor tropical arruina cualquier plato salado.",
+        "Compra siempre yaca verde joven en salmuera o agua (Young Green Jackfruit in Brine). En ese punto su sabor es neutro y sus fibras replican la carne desmechada."
+      ],
+      "bullets": [
+        "Enjuaga los 400 g bajo el grifo 30 segundos y exprímelos dentro de un paño limpio.",
+        "Pica fino la parte triangular firme y deshilacha las fibras suaves retirando las semillas.",
+        "Evita comprar presentaciones ya marinadas con exceso de azúcar o conservantes."
+      ]
+    },
+    {
+      "heading": "Paso 1: Adobo seco y sellado previo en hierro a 205 °C",
+      "paragraphs": [
+        "Mezcla la yaca deshilachada con la páprika ahumada, comino, ajo en polvo, sal y tamari para que absorba sabor durante 5 minutos.",
+        "Precalienta la sartén Lodge L10SK3 a 205 °C con 15 ml de aceite, saltea la cebolla roja 2 minutos y extiende la yaca en una capa fina durante 8 minutos hasta dorar las hebras."
+      ],
+      "callout": {
+        "label": "Toque de textura a la brasa",
+        "text": "Puedes presionar brevemente las hebras contra el hierro con la prensa Cuisinart CSBP-100 durante 4 segundos para multiplicar las puntas doradas."
+      }
+    },
+    {
+      "heading": "Paso 2: Reducción controlada con salsa BBQ y vinagre",
+      "paragraphs": [
+        "Cuando las hebras estén secas y tostadas en los bordes, incorpora la pasta de ajo, 15 ml de vinagre de manzana, 55 g de salsa BBQ y 30 ml de agua.",
+        "Baja a 155 °C – 160 °C y reduce 9 minutos hasta que la fibra ablande. Agrega los 55 g finales de salsa BBQ en los últimos 2 minutos vigilando con el ThermoPro TP19H que no supere 165 °C."
+      ]
+    },
+    {
+      "heading": "Paso 3: Ensalada coleslaw crujiente y pepinillos para equilibrar",
+      "paragraphs": [
+        "Mezcla 80 g de col blanca y morada cortada muy fina con 20 g de mayonesa vegana, jugo de limón sutil y sal justo cinco minutos antes de servir.",
+        "Añade 25 g de pepinillos en láminas para aportar acidez refrescante frente al perfil dulce y ahumado de la salsa BBQ."
+      ],
+      "table": {
+        "headers": [
+          "Variante de perfil",
+          "Toque en la salsa",
+          "Acompañamiento ideal"
+        ],
+        "rows": [
+          [
+            "Clásica sureña",
+            "BBQ ahumada + vinagre + páprika",
+            "Coleslaw y pepinillos"
+          ],
+          [
+            "Fusión criolla peruana",
+            "BBQ + 15 g pasta de ají panca + comino",
+            "Sarsa criolla fina con limón"
+          ],
+          [
+            "Picante ahumada",
+            "BBQ + 10 g de rocoto molido",
+            "Láminas de palta fuerte"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso 4: Tostado del pan vegano y montaje estable",
+      "paragraphs": [
+        "Tuesta las caras internas de los panes veganos de papa durante 45 segundos a 170 °C con gotas de aceite para sellar la miga frente a la salsa.",
+        "Sirve 175 g de yaca BBQ caliente sobre la base, acomoda los pepinillos y corona con 40 g de coleslaw fría debajo de la tapa superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué utensilios ayudan a lograr textura pulled sin carne animal",
+    "paragraphs": [
+      "El éxito de la yaca deshilachada depende de evaporar rápido el agua y caramelizar puntas sin hervirlas. La sartén Lodge L10SK3 ofrece retención térmica amplia para extender todas las hebras de una vez.",
+      "Complementar con una prensa Cuisinart CSBP-100 para dorar hebras y el termómetro ThermoPro TP19H al recalentar porciones asegura resultados consistentes en cualquier cocina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El jackfruit deshilachado aporta mucha proteína?",
+      "answer": "No. Aporta unos 2 a 3 g de proteína por ración porque es una fruta rica en fibra. Si buscas más proteína, combina con pan proteico o un aderezo a base de soya o garbanzos."
+    },
+    {
+      "question": "¿Dónde se compra el jackfruit verde en salmuera?",
+      "answer": "Se consigue enlatado en tiendas asiáticas, comercios veganos, pasillos internacionales de grandes supermercados y tiendas online como Young Green Jackfruit in Brine."
+    },
+    {
+      "question": "¿Qué hago con la base triangular dura de cada trozo?",
+      "answer": "Pícala en cubitos de 3 mm con cuchillo antes de cocinarla; al estofarse con la salsa BBQ se ablanda por completo y suma cuerpo al relleno."
+    },
+    {
+      "question": "¿Se puede preparar la yaca BBQ el día anterior?",
+      "answer": "Sí, incluso concentra mejor los aromas tras 24 horas en frío. Caliéntala en sartén de hierro con dos cucharadas de agua durante 5 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

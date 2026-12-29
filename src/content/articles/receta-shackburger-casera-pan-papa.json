@@ -1,0 +1,210 @@
+{
+  "id": 277,
+  "slug": "receta-shackburger-casera-pan-papa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de ShackBurger Casera: Blend, Pan de Papa y ShackSauce",
+  "metaDescription": "Prepara receta shackburger casera con pesos en gramos y técnica paso a paso: Réplica exacta del icono neoyorquino con hoja de lechuga verde y tomate firme. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta shackburger casera",
+  "secondaryKeywords": [
+    "como hacer shackburger casera",
+    "receta shackburger casera casera",
+    "receta shackburger casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta shackburger casera: Réplica exacta del icono neoyorquino con hoja de lechuga verde y tomate firme",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "115 g por burger simple (o 2 × 90 g en versión doble)",
+    "ingredients": [
+      "230 g de carne molida 80/20 (aguja, pecho y bife ancho) en 2 bolas de 115 g",
+      "60 g de queso cheddar americano real en 2 lonjas",
+      "2 panes de papa tipo Potato Roll (70 g c/u) + 14 g de mantequilla",
+      "40 g de hoja de lechuga verde (green leaf) escurrida + 70 g de tomate firme en 4 rodajas",
+      "70 g de mayonesa + 18 g de kétchup + 12 g de mostaza amarilla",
+      "12 ml de salmuera de pepinillos dill + 3 g de pepinillo picado fino",
+      "1,5 g de ajo en polvo + 1,5 g de pimentón dulce + 0,5 g de cayena",
+      "4 g de sal kosher + 2 g de pimienta negra molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta shackburger casera fiel al icono neoyorquino, usa un blend 80/20 en bolas frías de 115 g aplastadas sobre hierro fundido a 245 °C hasta formar bordes crujientes. Cubre con cheddar americano, monta en pan de papa tostado con mantequilla y corona con hoja de lechuga verde fresca, tomate firme sazonado y ShackSauce emulsionada con salmuera de pepinillos.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos exactos para clavar la ShackBurger en casa",
+    "headers": [
+      "Componente",
+      "Gramaje por burger",
+      "Temperatura / Punto",
+      "Clave de ejecución"
+    ],
+    "rows": [
+      [
+        "Blend 80/20",
+        "115 g (bola a 4 °C)",
+        "Plancha a 245 °C",
+        "Prensar 10 s dejando centro jugoso y bordes dorados"
+      ],
+      [
+        "Cheddar americano",
+        "30 g (1 lonja)",
+        "70 °C residual",
+        "Colocar al voltear para fundir sobre la costra"
+      ],
+      [
+        "Pan de papa",
+        "70 g + 7 g mantequilla",
+        "Tostado a 175 °C",
+        "Dorar cara interna 35 s para sellar el poro"
+      ],
+      [
+        "ShackSauce",
+        "25 g en la tapa",
+        "Frío a 4 °C",
+        "Reposar 30 min para integrar pepinillo y especias"
+      ],
+      [
+        "Lechuga y tomate",
+        "20 g green leaf + 35 g tomate",
+        "Fríos de nevera",
+        "Secar el tomate con papel antes de montar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Costra Maillard real",
+      "bestFor": "Alcanzar 245 °C estables para aplastar discos de 115 g con bordes dorados",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso precurado con aceite vegetal",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro total de 26 cm con base plana útil de 20,5 cm",
+        "Retención térmica alta ideal para sellado smash sin caída de temperatura",
+        "Apta para raspado firme con espátula de acero inoxidable",
+        "Compatible con gas, inducción, vitrocerámica y parrilla"
+      ],
+      "pros": [
+        "Genera costra uniforme en 70 segundos sin hervir la carne",
+        "Permite tostar primero el pan de papa y luego subir potencia para la res",
+        "Superficie indestructible libre de teflón a altas temperaturas"
+      ],
+      "cons": [
+        "Su peso de 2,4 kg requiere buen guante térmico al manipular",
+        "Solo entra una bola de 115 g aplastada por tanda para dejar espacio al raspado"
+      ],
+      "analysis": "La ShackBurger original se apoya en una técnica híbrida llamada sear-and-smash: a diferencia de una smash extrema de 50 gramos seca, la pieza de 115 gramos conserva núcleo rosado y jugoso mientras su base forma una costra crujiente de bordes irregulares. En sartenes delgadas de aluminio o teflón doméstico, al presionar 115 gramos de carne fría a 4 °C la temperatura cae por debajo de 160 °C y la grasa termina guisando el disco en su propio jugo. La Lodge L10SK3 evita esa caída gracias a su pared gruesa de hierro fundido precurado. Precalentada seis minutos hasta marcar 245 °C, absorbe el choque térmico de la res fría, resiste la presión vertical firme de la prensa Cuisinart CSBP-100 durante diez segundos y permite raspar toda la costra caramelizada con espátula metálica rígida sin rayar recubrimientos sintéticos ni perder un gramo de sabor. Al terminar, basta limpiarla en tibio con agua y una gota de aceite neutro para mantener el curado listo para otra tanda."
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-shackburger-neoyorquina",
+      "heading": "Qué diferencia a la ShackBurger del resto de smash burgers",
+      "level": 2,
+      "paragraphs": [
+        "La ShackBurger destaca por su equilibrio: res con sabor limpio sin sobrecocción, pan de papa dulce que cede al mordisco y una sola salsa ligeramente ácida y especiada.",
+        "Respeta tres texturas precisas: costra salada, cheddar americano fundido y frescura de lechuga verde tierna con tomate rojo firme."
+      ],
+      "bullets": [
+        "Pan de papa suave en lugar de brioche denso.",
+        "Lechuga green leaf flexible, nunca iceberg rígida.",
+        "Tomate rojo en rodajas delgadas apenas salado."
+      ]
+    },
+    {
+      "id": "blend-carne-shacksauce",
+      "heading": "Paso 1: El blend 80/20 de inspiración Pat LaFrieda y la ShackSauce",
+      "level": 2,
+      "paragraphs": [
+        "Pide al carnicero un picado único grueso (5 mm) con 50 % aguja o asado de tira, 30 % pecho y 20 % bife ancho. Forma dos bolas sueltas de 115 g sin amasar y refrigéralas a 4 °C durante 30 minutos.",
+        "Emulsiona la ShackSauce con 70 g de mayonesa, 18 g de kétchup, 12 g de mostaza amarilla, 12 ml de salmuera de pepinillos, 3 g de pepinillo picado fino, 1,5 g de ajo en polvo, 1,5 g de pimentón y 0,5 g de cayena. Reserva en frío."
+      ],
+      "callout": {
+        "label": "Por qué no usar picado doble fino",
+        "text": "Un molido único de grano medio mantiene pequeños bolsones de aire entre las fibras musculares, reteniendo jugos al presionar y logrando una mordida tierna."
+      }
+    },
+    {
+      "id": "tostado-pan-papa-tecnica-smash",
+      "heading": "Paso 2: Tostado del pan de papa y sellado en hierro fundido",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la Lodge L10SK3 a 175 °C, unta 7 g de mantequilla por pan y tuéstalos 35 segundos hasta dorar apenas el borde. Retíralos y sube la sartén a 245 °C en seco.",
+        "Apoya una bola fría de 115 g, cubre con papel manteca y presiona 10 segundos con la Cuisinart CSBP-100 hasta lograr 12 cm de diámetro. Salpimienta arriba y sella 75 segundos."
+      ]
+    },
+    {
+      "id": "volteo-queso-y-montaje-exacto",
+      "heading": "Paso 3: Volteo con raspado limpio, queso y orden de montaje",
+      "level": 2,
+      "paragraphs": [
+        "Raspa el hierro en ángulo raso con espátula rígida para conservar toda la costra Maillard. Voltea, pon 30 g de cheddar americano y cocina 45 segundos hasta que el ThermoPro TP19H marque 63–65 °C.",
+        "Monta en orden: base de pan de papa, carne con queso fundido, dos rodajas secas de tomate saladas, hoja doblada de lechuga verde y 25 g de ShackSauce en la tapa."
+      ],
+      "bullets": [
+        "La carne en la base impide que el tomate resbale al morder.",
+        "El pan sellado con mantequilla absorbe jugos sin desarmarse."
+      ]
+    },
+    {
+      "id": "adaptacion-peruana-pan-de-papa",
+      "heading": "Cómo conseguir o adaptar el pan de papa en Perú",
+      "level": 2,
+      "paragraphs": [
+        "En Perú varias panaderías elaboran potato buns con puré de papa amarilla, logrando una miga elástica ideal para esta receta.",
+        "En la ShackSauce puedes sustituir la cayena por 1 g de ají limo seco molido sin alterar el color asalmonado ni tapar la acidez."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo indispensable para replicar el sellado estilo Madison Square",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 junto con la prensa Cuisinart CSBP-100 mantiene 245 °C estables al comprimir carne fría sin hervirla.",
+      "Completa el equipo con el termómetro ThermoPro TP19H para retirar el disco de 115 g a 64 °C exactos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pan brioche si no encuentro pan de papa para mi ShackBurger casera?",
+      "answer": "Sí funciona como reemplazo, aunque cambia la textura: el brioche aporta más mantequilla y estructura más firme, mientras que el pan de papa tiene menos corteza y una miga más esponjosa y ligeramente dulce que cede sin aplastar la carne."
+    },
+    {
+      "question": "¿La ShackSauce lleva cebolla o pepinillos en trozos grandes?",
+      "answer": "No. La salsa original es lisa y homogénea; si añades pepinillo, debe ir rallado o picado muy fino y combinado con su propia salmuera para aportar acidez limpia sin tropezones."
+    },
+    {
+      "question": "¿Por qué la ShackBurger lleva lechuga green leaf y no iceberg?",
+      "answer": "La lechuga green leaf tiene hojas flexibles con nervadura suave que se doblan sin romper la arquitectura del pan de papa, mientras que la iceberg rígida aporta demasiado volumen acuoso para una burger de tamaño compacto."
+    },
+    {
+      "question": "¿Qué temperatura interna recomienda el termómetro para no secar el disco de 115 g?",
+      "answer": "Retira la carne entre 63 °C y 65 °C en el centro si usas res fresca molida del día; el calor residual mientras funde el queso y reposa en el pan la llevará a un punto jugoso de 67 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

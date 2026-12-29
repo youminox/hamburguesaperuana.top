@@ -1,0 +1,193 @@
+{
+  "id": 105,
+  "slug": "organizar-linea-armado-despacho-smash-3-minutos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Cómo Organizar tu Línea Mise en Place para Despachar en 3 Minutos",
+  "metaDescription": "Guía técnica completa sobre como organizar cocina de hamburgueseria rapida: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "como organizar cocina de hamburgueseria rapida",
+  "secondaryKeywords": [
+    "como organizar cocina de hamburgueseria rapida guia",
+    "como organizar cocina de hamburgueseria rapida peru",
+    "como organizar cocina de hamburgueseria rapida consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo como organizar cocina de hamburgueseria rapida con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 963,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para despachar una smash burger doble en 3 minutos divide la línea en tres estaciones consecutivas sin cruces: zona fría (bolas porcionadas a 2–4 °C), plancha con dos temperaturas (215–230 °C para sellar y 170 °C para pan) y mesa de armado con salsas en biberones, queso atemperado y empaque abierto. El flujo lineal elimina tiempos muertos.",
+  "comparisonTable": {
+    "caption": "Cronograma de línea para despacho de smash burger en 180 segundos",
+    "headers": [
+      "Tiempo",
+      "Estación",
+      "Acción operativa",
+      "Estándar térmico"
+    ],
+    "rows": [
+      [
+        "0 – 15 s",
+        "Frío + Tostado",
+        "Pan con mantequilla a plancha y tomar 2 bolas de 85 g",
+        "Pan 170 °C / Carne 2–4 °C"
+      ],
+      [
+        "15 – 75 s",
+        "Plancha principal",
+        "Prensar con papel manteca y salar cara expuesta",
+        "Zona sellado 215–230 °C"
+      ],
+      [
+        "75 – 120 s",
+        "Plancha + Armado",
+        "Voltear raspando costra, sumar cheddar y retirar pan",
+        "Queso a 15–18 °C funde en 30 s"
+      ],
+      [
+        "120 – 150 s",
+        "Mesa de toppings",
+        "Aplicar salsa base, pickles, cebolla y apilar discos",
+        "Biberones de boquilla ancha"
+      ],
+      [
+        "150 – 180 s",
+        "Pase y empaque",
+        "Envolver en papel antigrasa y caja ventilada",
+        "Núcleo > 70 °C / Ticket"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de línea",
+      "bestFor": "Auditar bolas en cámara fría y núcleo durante hora pico",
+      "category": "Termómetro plegable",
+      "materialSpec": "Carcasa sellada IP65 con imán trasero",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 segundos (±0,5 °C)",
+        "Imán trasero para fijar en mesa fría",
+        "Protección IP65 lavable bajo grifo"
+      ],
+      "pros": [
+        "Verifica en segundos que la carne siga bajo 4 °C",
+        "Pantalla auto-rotatoria desde cualquier ángulo",
+        "Evita mermas en cambios de turno"
+      ],
+      "cons": [
+        "No mide temperatura superficial de plancha",
+        "Usa pila AAA reemplazable"
+      ],
+      "analysis": "En una hamburguesería rápida o dark kitchen, los fallos aparecen cuando la mesa fría sube de temperatura en pleno servicio o cambia el planchero. Fijar un ThermoPro TP19H en el marco metálico permite auditar que las bolas sigan entre 2 °C y 4 °C y confirmar cocción segura sin frenar el despacho.",
+      "queryES": "ThermoPro TP19H termometro digital carne",
+      "queryUS": "ThermoPro TP19H instant read meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "flujo-lineal-sin-cruces",
+      "heading": "Arquitectura de estación única: flujo lineal de izquierda a derecha",
+      "level": 2,
+      "paragraphs": [
+        "Despachar rápido no consiste en correr detrás del mostrador, sino en suprimir pasos innecesarios. Si el cocinero camina por el pan, gira por el queso y cruza por el empaque, una smash de tres minutos sube a siete.",
+        "La línea eficiente sigue un trazo unidireccional: refrigeración bajo barra con bolas pesadas, plancha dividida en dos zonas térmicas, mesa de toppings en insertos gastronorm y área seca de empaque. En pruebas caseras o pop-ups, una plancha amplia de hierro como la Lodge LDP3 permite replicar esa doble zona."
+      ],
+      "bullets": [
+        "Regla de un paso: todo insumo frecuente queda al alcance del brazo sin girar el torso.",
+        "Cero contaminación cruzada: pinzas exclusivas para carne cruda antes de prensar.",
+        "Producción previa de blend: una picadora como la Bosch ProPower MFW67440 agiliza lotes frescos de 3 a 5 kg antes de abrir."
+      ]
+    },
+    {
+      "id": "preparacion-previa-mise-en-place",
+      "heading": "Mise en place previo al servicio: qué dejar listo antes de abrir",
+      "level": 2,
+      "paragraphs": [
+        "El objetivo de 180 segundos solo se cumple si el 80 % del trabajo terminó antes de la primera comanda. Las bolas de 85 g deben descansar separadas con papel manteca en bandejas frías para no pegarse.",
+        "El pan brioche o de papa se corta previamente y el queso cheddar se apila escalonado a temperatura controlada para fundir en 25 segundos al contacto."
+      ],
+      "callout": {
+        "label": "Truco de barra profesional",
+        "text": "Ten cuadros de papel manteca de 12 x 12 cm junto a la prensa: evitan limpiar el prensador entre pedidos y protegen la costra."
+      }
+    },
+    {
+      "id": "secuencia-coreografiada-plancha",
+      "heading": "Coreografía de plancha: tostado, prensado y fundido paralelo",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso en hora pico es cocinar en serie. Apenas cae el ticket, el pan entra en la zona tibia (170 °C) en el mismo segundo en que las bolas tocan la zona de sellado (220 °C).",
+        "Mientras la carne carameliza durante 60 segundos, el pan ya pasa dorado a la mesa de armado para recibir salsa y encurtidos."
+      ],
+      "bullets": [
+        "Cara 1: prensa firme 10 segundos y sella sin mover durante un minuto.",
+        "Volteo: raspa pegado al metal con espátula rígida biselada para llevar toda la costra.",
+        "Cara 2: coloca queso de inmediato y monta directo sobre la base del pan."
+      ]
+    },
+    {
+      "id": "cuellos-botella-delivery-lima",
+      "heading": "Cuellos de botella comunes en dark kitchens y cómo eliminarlos",
+      "level": 2,
+      "paragraphs": [
+        "En delivery urbano limeño el retraso casi siempre nace fuera de la plancha: papas fritas lentas, salsas aplicadas con cuchara y bolsas sin prearmar.",
+        "Cambiar cucharas por biberones de doble boquilla ahorra 15 segundos por unidad y estandariza costos, mientras sincronizar la segunda fritura de papas (2:30 min a 180 °C) al caer la carne entrega todo caliente a la vez."
+      ]
+    },
+    {
+      "id": "mantenimiento-termico-limpieza-expres",
+      "heading": "Recuperación térmica de la plancha entre tandas seguidas",
+      "level": 2,
+      "paragraphs": [
+        "Prensar doce bolas en el mismo punto enfría el acero y genera cocción gris al vapor. Alterna carriles (izquierda, centro, derecha) y raspa grasa carbonizada tras cada tanda para que la plancha recupere temperatura en 20 segundos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento mínimo para montar una estación rápida funcional",
+    "paragraphs": [
+      "Prioriza masa térmica antes que menús largos: una plancha gruesa comercial o de hierro como la Lodge LDP3, insertos gastronorm para toppings, mamilas de boca ancha, un termómetro rápido ThermoPro TP19H y una picadora fiable como la Bosch ProPower MFW67440 para tu mise en place diaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas personas hacen falta para despachar en menos de 3 minutos?",
+      "answer": "Hasta 30 hamburguesas por hora, un solo cocinero organizado cumple los 3 minutos. Superando las 50 por hora conviene dividir en planchero y armador."
+    },
+    {
+      "question": "¿Se pueden dejar las smash burgers ya prensadas en crudo?",
+      "answer": "No es recomendable: pierden humedad y no crean los bordes de encaje al apoyarlas. Lo ideal es porcionar en bola y prensar en caliente."
+    },
+    {
+      "question": "¿A qué temperatura debe estar la plancha para smash rápida?",
+      "answer": "Entre 215 °C y 230 °C en la zona de sellado de carne y entre 165 °C y 175 °C para dorar el pan."
+    },
+    {
+      "question": "¿Cómo evitar que las papas retrasen el despacho?",
+      "answer": "Aplicando doble fritura: blanqueado previo a 140 °C antes del servicio y golpe final a 180 °C durante 2 minutos y medio al entrar la comanda."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

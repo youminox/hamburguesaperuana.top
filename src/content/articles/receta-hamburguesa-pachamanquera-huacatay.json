@@ -1,0 +1,224 @@
+{
+  "id": 136,
+  "slug": "receta-hamburguesa-pachamanquera-huacatay",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Pachamanquera con Chincho y Queso Serrano",
+  "metaDescription": "Prepara receta hamburguesa pachamanquera con pesos en gramos y técnica paso a paso: Aromatizada con huacatay, chincho, ají panca y queso andino fundido. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa pachamanquera",
+  "secondaryKeywords": [
+    "como hacer hamburguesa pachamanquera",
+    "receta hamburguesa pachamanquera casera",
+    "receta hamburguesa pachamanquera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa pachamanquera: Aromatizada con huacatay, chincho, ají panca y queso andino fundido",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "170 g por hamburguesa (patty grueso de 170 g)",
+    "ingredients": [
+      "340 g de carne molida 80/20 (240 g asado de tira de res + 100 g panceta de cerdo sin cuero)",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "60 g de queso andino firme o queso paria en 2 láminas",
+      "12 g de hojas frescas de huacatay picadas (y 10 g para la crema)",
+      "10 g de hojas frescas de chincho picadas",
+      "20 g de pasta de ají panca y 10 g de pasta de ají amarillo",
+      "6 g de ajo molido, 2 g de comino y 15 ml de chicha de jora",
+      "45 g de mayonesa casera con 5 ml de limón sutil",
+      "60 g de camote amarillo en láminas finas crocantes",
+      "4 g de sal marina, 2 g de pimienta negra y 15 g de mantequilla"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar esta hamburguesa pachamanquera combina 240 g de res con 100 g de panceta de cerdo molida (dos patties de 170 g) y prepara una reducción fría de ají panca, ají amarillo, ajo, comino, chicha de jora, huacatay y chincho. Sella en hierro fundido a 230 °C hasta los 71 °C internos, funda queso andino y sirve con crema de huacatay y camote crocante.",
+  "comparisonTable": {
+    "caption": "Control exacto de gramajes, temperaturas y tiempos",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura",
+      "Tiempo y técnica"
+    ],
+    "rows": [
+      [
+        "Blend res y cerdo 80/20",
+        "170 g",
+        "230 °C plancha / 71 °C int.",
+        "2,5 min por cara con glaseado final"
+      ],
+      [
+        "Reducción pachamanquera",
+        "22 g",
+        "130 °C fuego suave",
+        "3 min hasta evaporar líquido y enfriar"
+      ],
+      [
+        "Queso paria o andino",
+        "30 g",
+        "Calor residual tapado",
+        "40 s bajo campana tras voltear"
+      ],
+      [
+        "Crema de huacatay",
+        "25 g",
+        "En frío (4 °C)",
+        "Untar en base y tapa del pan"
+      ],
+      [
+        "Pan brioche o papa",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s hasta sellar la miga"
+      ],
+      [
+        "Chips de camote",
+        "30 g",
+        "175 °C aceite / 200 °C aire",
+        "2 min aceite u 8 min air fryer"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Calor de piedra",
+      "bestFor": "Sellar sin quemar hierbas andinas ni hervir la carne",
+      "priceRange": "35 € – 52 € / $20 – $32",
+      "keySpecs": [
+        "Diámetro de 26 cm (10,25\") con paredes altas",
+        "Hierro fundido precurado de alta masa térmica",
+        "Apta para gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "Replica el calor continuo de la piedra caliente de pachamanca",
+        "Sus 2,4 kg evitan caídas bruscas de temperatura",
+        "Mantiene calor residual perfecto para fundir queso paria"
+      ],
+      "cons": [
+        "Asa metálica que exige protector térmico",
+        "Secar al fuego tras lavar para evitar óxido"
+      ],
+      "analysis": "La pachamanca tradicional cocina bajo piedras volcánicas ardientes que transfieren calor parejo. En casa, la sartén de hierro fundido Lodge L10SK3 de 26 cm imita esa inercia térmica: sella rápido los 170 g de res y panceta creando costra Maillard mientras sus paredes altas concentran el aroma de chincho y huacatay al pincelar la reducción final.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet 10.25 inch"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Seguridad 100 %",
+      "bestFor": "Verificar 71 °C exactos al combinar res con panceta de cerdo",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura en 2 – 3 segundos con sonda fina inoxidable",
+        "Pantalla retroiluminada giratoria de 180 grados",
+        "Resistencia al agua IP65 y parte trasera imantada"
+      ],
+      "pros": [
+        "Imprescindible al trabajar cerdo molido sin pasarse de cocción",
+        "Evita resecar la mezcla dejando textura arenosa",
+        "Se guarda adherido a la campana extractora"
+      ],
+      "cons": [
+        "Sonda requiere desinfección entre mediciones",
+        "Funciona con pila AAA estándar"
+      ],
+      "analysis": "Incluir panceta de cerdo molida aporta el sabor genuino de la pachamanca andina, pero exige rigor térmico: nunca debe quedar cruda ni superar los 80 °C perdiendo toda su grasa. Con el ThermoPro TP19H pinchas el centro lateral y retiras la hamburguesa justo a 71 °C – 73 °C manteniendo toda la jugosidad.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H instant read meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto del aderezo pachamanquero sin aguar la hamburguesa",
+      "paragraphs": [
+        "Mezclar chicha de jora líquida y pastas de ají crudas dentro de la carne molida arruina el sellado: el exceso de agua atrapa el calor a 100 °C, cociendo el disco al vapor y quemando el ajo antes de dorar.",
+        "La técnica profesional reduce el aderezo aparte durante tres minutos hasta formar una pasta espesa brillante. Pincela ese glaseado sobre la carne ya sellada al voltear."
+      ],
+      "bullets": [
+        "Pica el huacatay y el chincho al final para no oxidar sus aceites esenciales.",
+        "Combina 70 % asado de tira de res y 30 % panceta de cerdo para jugosidad natural."
+      ]
+    },
+    {
+      "heading": "Paso 1: Reducción aromática de ají panca, huacatay y chincho",
+      "paragraphs": [
+        "Sofríe en una sartén pequeña los 6 g de ajo molido con 20 g de ají panca, 10 g de ají amarillo y 2 g de comino a fuego medio-bajo durante noventa segundos hasta intensificar su color.",
+        "Agrega los 15 ml de chicha de jora y cocina hasta evaporar el líquido libre. Fuera del fuego incorpora el huacatay y chincho picados y deja enfriar la pasta por completo."
+      ]
+    },
+    {
+      "heading": "Paso 2: Crema verde de huacatay y láminas crocantes de camote",
+      "paragraphs": [
+        "Emulsiona los 45 g de mayonesa con 10 g de hojas de huacatay muy finas, 5 ml de limón sutil y una pizca de sal para equilibrar con acidez fresca la riqueza del queso andino.",
+        "Corta los 60 g de camote amarillo en láminas de 1,5 mm y fríelas a 175 °C dos minutos (o en air fryer a 200 °C por 8 minutos) hasta dejarlas crocantes."
+      ],
+      "callout": {
+        "label": "Sustitución si cocinas fuera de Perú",
+        "text": "Si no encuentras chincho fresco en tu ciudad, mezcla 60 % cilantro fresco y 40 % menta o hierbabuena junto al huacatay en pasta para reproducir el perfil herbal andino."
+      }
+    },
+    {
+      "heading": "Paso 3: Formado, sellado en hierro fundido y fundido del queso paria",
+      "paragraphs": [
+        "Divide los 340 g de carne fría en dos discos de 170 g (puedes usar un molde Cuisinart CSBP-100 o formarlos a mano con leve hoyuelo central). Tuesta los panes brioche con mantequilla en la Lodge L10SK3 a 170 °C durante 45 segundos.",
+        "Calienta el hierro a 230 °C, salpimienta por fuera y sella 2,5 minutos sin mover. Voltea, pincela la cara dorada con la reducción pachamanquera, cubre con queso paria y tapa 40 segundos hasta alcanzar 71 °C internos."
+      ]
+    },
+    {
+      "heading": "Paso 4: Armado equilibrado y contraste de texturas",
+      "paragraphs": [
+        "Unta 15 g de crema de huacatay en la base del pan tostado para proteger la miga y apoya el disco glaseado con queso serrano fundido.",
+        "Corona al instante con los chips crocantes de camote amarillo, suma 10 g más de crema verde en la tapa superior y sirve caliente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para hamburguesas de fusión peruana",
+    "paragraphs": [
+      "Las pastas de ajíes peruanos caramelizan rápido; una sartén gruesa de hierro fundido como la Lodge L10SK3 sostiene el calor parejo y se limpia en dos minutos con agua tibia y espátula rígida.",
+      "Añadir un termómetro rápido ThermoPro TP19H asegura cocciones seguras en mezclas con cerdo o rellenos andinos moldeados en Cuisinart CSBP-100."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta receta solo con carne de res sin cerdo?",
+      "answer": "Sí, usando un corte con 20 % de grasa como asado de tira y aguja, aunque perderás la nota dulce característica de la panceta."
+    },
+    {
+      "question": "¿Qué queso sustituye al queso paria o andino fuera de Perú?",
+      "answer": "Un queso latino fresco firme de freír, queso panela, halloumi fino o provolone suave resisten bien el calor sin licuarse."
+    },
+    {
+      "question": "¿Sirve usar pasta de huacatay en frasco?",
+      "answer": "Sí; utiliza unos 15 g en la reducción y modera la sal final porque las pastas comerciales suelen llevar sal añadida."
+    },
+    {
+      "question": "¿Se puede adaptar a técnica smash burger?",
+      "answer": "Sí, usando dos bolas de 85 g aplastadas a 245 °C por 75 segundos y pincelando el aderezo justo antes de fundir el queso."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

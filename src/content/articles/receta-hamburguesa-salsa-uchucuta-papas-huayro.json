@@ -1,0 +1,247 @@
+{
+  "id": 226,
+  "slug": "receta-hamburguesa-salsa-uchucuta-papas-huayro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Andina con Salsa Uchucuta y Papas Huayro",
+  "metaDescription": "Prepara receta hamburguesa salsa uchucuta con pesos en gramos y técnica paso a paso: Uchucuta tradicional cusqueña con queso paria y carne a la parrilla. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa salsa uchucuta",
+  "secondaryKeywords": [
+    "como hacer hamburguesa salsa uchucuta",
+    "receta hamburguesa salsa uchucuta casera",
+    "receta hamburguesa salsa uchucuta paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa salsa uchucuta: Uchucuta tradicional cusqueña con queso paria y carne a la parrilla",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 20,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "180 g por hamburguesa",
+    "ingredients": [
+      "360 g de carne molida 80/20 (mitad asado de tira y mitad aguja)",
+      "2 panes brioche o pan chapla suave (80 g c/u)",
+      "90 g de queso paria andino en 2 láminas de 8 mm",
+      "300 g de papas huayro lavadas en gajos de 1,5 cm",
+      "120 g de rocoto rojo limpio sin venas ni pepas",
+      "25 g de hojas de huacatay fresco y 8 g de culantro",
+      "50 g de cebolla roja, 10 g de ajo (2 dientes) y 30 g de maní tostado sin sal",
+      "60 g de queso fresco serrano, 35 ml de aceite vegetal y 20 ml de leche evaporada",
+      "15 g de mantequilla sin sal, 5 g de sal marina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una auténtica receta de hamburguesa con salsa uchucuta forma medallones de 180 g con carne 80/20 y cocínalos en hierro fundido o parrilla a 220 °C hasta alcanzar 63 °C internos. Corona con queso paria dorado a la plancha, sirve 45 g de uchucuta cusqueña emulsionada con rocoto soasado, huacatay, maní tostado y queso fresco, y acompaña con papas huayro crocantes al horno.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos por componente",
+    "headers": [
+      "Componente",
+      "Porción",
+      "Temperatura",
+      "Tiempo y punto ideal"
+    ],
+    "rows": [
+      [
+        "Medallón 80/20",
+        "180 g (2 cm)",
+        "220 °C hierro o brasa",
+        "3 min por lado (63 °C – 65 °C internos)"
+      ],
+      [
+        "Queso paria",
+        "45 g (8 mm)",
+        "190 °C sartén",
+        "45 s por lado hasta dorar sin deshacer"
+      ],
+      [
+        "Salsa uchucuta",
+        "45 – 50 g",
+        "Sofrito 150 °C / frío",
+        "4 min sofrito + molienda rústica"
+      ],
+      [
+        "Papas huayro",
+        "150 g",
+        "215 °C horno",
+        "22 min hasta piel crocante"
+      ],
+      [
+        "Pan brioche",
+        "80 g",
+        "170 °C mantequilla",
+        "50 s hasta sellar la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Sellado y dorado de queso",
+      "bestFor": "Sellar medallones de 180 g y dorar queso paria en la misma base",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm para dos burgers gruesas simultáneas",
+        "Calor uniforme para dorar queso paria sin pegarse"
+      ],
+      "pros": [
+        "Retiene calor al apoyar carne fría",
+        "Apta para gas, inducción y parrilla"
+      ],
+      "cons": [
+        "Pesa 2,4 kg",
+        "Exige secado al fuego"
+      ],
+      "analysis": "El queso paria no se derrite como el cheddar: brilla dorado por fuera y elástico por dentro. La Lodge L10SK3 mantiene 220 °C constantes para sellar la carne y luego dorar las láminas de queso andino en 45 segundos sin adherencias.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Moldeador 3 en 1",
+      "badge": "Formado en frío",
+      "bestFor": "Armar discos parejos de 180 g sin deformar bordes antes de la parrilla",
+      "category": "Moldeador de carne",
+      "materialSpec": "Polímero antiadherente BPA-free",
+      "originSpec": "EE. UU.",
+      "priceRange": "15 € – 24 € / $12 – $20",
+      "keySpecs": [
+        "Base móvil para desmoldar limpio",
+        "Desmontable y apto lavavajillas"
+      ],
+      "pros": [
+        "Grosor uniforme para cocción pareja",
+        "Rápido para preparar tandas"
+      ],
+      "cons": [
+        "Solo uso en frío sobre tabla",
+        "No apretar en exceso"
+      ],
+      "analysis": "Los medallones gruesos requieren grosor homogéneo para llegar juntos a 63 °C. Con el Cuisinart CSBP-100 y papel vegetal formas discos de 180 g sin compactar fibras.",
+      "queryES": "Cuisinart CSBP-100 molde hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto exacto",
+      "bestFor": "Medir 63 °C internos en burgers de 2 cm sin perder jugos",
+      "category": "Termómetro digital",
+      "materialSpec": "Sonda fina inox IP65",
+      "originSpec": "EE. UU.",
+      "priceRange": "20 € – 30 € / $16 – $25",
+      "keySpecs": [
+        "Lectura en 2–3 s con ±0,5 °C",
+        "Pantalla retroiluminada plegable"
+      ],
+      "pros": [
+        "Evita sobrecocer discos gruesos",
+        "Sirve también para aceite de papas"
+      ],
+      "cons": [
+        "No dejar dentro del horno",
+        "Usa pila AAA"
+      ],
+      "analysis": "Pinchar de lado con el ThermoPro TP19H permite retirar la burger exactamente a 63 °C para que repose a 65 °C conservando toda su jugosidad frente al rocoto.",
+      "queryES": "ThermoPro TP19H termometro digital",
+      "queryUS": "ThermoPro TP19H digital thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-andino-uchucuta-paria",
+      "heading": "Por qué la uchucuta cusqueña y el queso paria elevan una burger gruesa",
+      "level": 2,
+      "paragraphs": [
+        "En Cusco la uchucuta (del quechua uchu, ají, y cuta, molido) une rocoto soasado, huacatay aromático, maní tostado y queso fresco sobre papas nativas y carnes a la brasa.",
+        "Llevarla a una hamburguesa pide un medallón grueso de 180 g sellado en hierro o parrilla: su jugosidad sostiene el picor herbal del huacatay y la salinidad del queso paria dorado."
+      ],
+      "bullets": [
+        "Contraste de temperatura entre queso paria caliente y uchucuta fresca.",
+        "Mezcla 80/20 de asado de tira y aguja con sabor profundo.",
+        "Papa huayro harinosa en gajos para recoger la salsa."
+      ]
+    },
+    {
+      "id": "paso-1-salsa-uchucuta",
+      "heading": "Paso 1: Salsa uchucuta tradicional sin amargar el huacatay",
+      "level": 2,
+      "paragraphs": [
+        "Limpia 120 g de rocoto quitando semillas y venas. Sofríe cuatro minutos en 15 ml de aceite la cebolla roja, el ajo y el rocoto hasta ablandar sin quemar.",
+        "Apaga el fuego y añade las hojas de huacatay y culantro solo con el calor residual para liberar aroma sin oscurecerlas. Muele en batán o licuadora con pulsos cortos junto al maní tostado, queso fresco y un toque de leche evaporada."
+      ],
+      "callout": {
+        "label": "Textura auténtica de batán",
+        "text": "No licúes la uchucuta hasta volverla crema fina. Dejar trocitos de maní y huacatay mejora el agarre sobre el queso paria."
+      }
+    },
+    {
+      "id": "paso-2-papas-huayro-crocantes",
+      "heading": "Paso 2: Papas huayro crocantes por fuera y cremosas por dentro",
+      "level": 2,
+      "paragraphs": [
+        "Lava 300 g de papas huayro con piel y córtalas en gajos de 1,5 cm. Blanquéalas seis minutos en agua hirviendo con sal, escúrrelas y deja evaporar dos minutos.",
+        "Mezcla con 20 ml de aceite y hornea a 215 °C por 22 minutos (o airfryer a 200 °C por 16 minutos) hasta dorar bordes."
+      ]
+    },
+    {
+      "id": "paso-3-carne-queso-paria",
+      "heading": "Paso 3: Cocción del medallón de 180 g y dorado del queso paria",
+      "level": 2,
+      "paragraphs": [
+        "Divide 360 g de carne 80/20 fría en dos discos de 180 g con leve depresión central y salpimienta por fuera. Precalienta la Lodge L10SK3 o parrilla a 220 °C.",
+        "Cocina 3 minutos por lado hasta marcar 63 °C en el ThermoPro TP19H y deja reposar 2 minutos. Dora las láminas de queso paria 45 segundos por cara y tuesta el pan con mantequilla."
+      ]
+    },
+    {
+      "id": "paso-4-montaje-errores",
+      "heading": "Paso 4: Montaje ordenado y errores habituales",
+      "level": 2,
+      "paragraphs": [
+        "Coloca en la base tostada el medallón reposado, encima la lámina dorada de queso paria y 45 g de uchucuta cusqueña. Añade si quieres dos aros finos de cebolla roja sin tomate aguado.",
+        "El error más común es hervir el huacatay junto al sofrito o pasarse de 70 °C en la carne: ambos apagan frescura y jugosidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué sustituyo el huacatay si cocino fuera del Perú?",
+      "answer": "Combina partes iguales de hojas de menta y cilantro fresco con una pizca de estragón seco para acercarte a su nota herbal."
+    },
+    {
+      "question": "¿Qué queso reemplaza bien al queso paria andino?",
+      "answer": "Queso latino de freír, halloumi desalado o queso panela firme, todos capaces de dorarse sin fundirse en líquido."
+    },
+    {
+      "question": "¿Puedo preparar esta receta en formato smash doble?",
+      "answer": "Sí, aplastando dos bolas de 85 g a 250 °C y usando láminas más finas de queso paria de 4 mm."
+    },
+    {
+      "question": "¿Cuánto dura la uchucuta sobrante en refrigeración?",
+      "answer": "Entre 2 y 3 días en frasco cerrado a menos de 4 °C por llevar queso fresco y leche evaporada."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

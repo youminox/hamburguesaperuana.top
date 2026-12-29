@@ -1,0 +1,203 @@
+{
+  "id": 56,
+  "slug": "receta-blend-brisket-chuck-80-20",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta del Blend de Carnicería 80/20: Brisket (Pecho) y Chuck (Aguja)",
+  "metaDescription": "Prepara receta blend brisket chuck hamburguesas con pesos en gramos y técnica paso a paso: Proporciones exactas para moler carne en casa y lograr el sabor de NY y Lima. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta blend brisket chuck hamburguesas",
+  "secondaryKeywords": [
+    "como hacer blend brisket chuck hamburguesas",
+    "receta blend brisket chuck hamburguesas casera",
+    "receta blend brisket chuck hamburguesas paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta blend brisket chuck hamburguesas: Proporciones exactas para moler carne en casa y lograr el sabor de NY y Lima",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 6,
+    "servings": 6,
+    "difficulty": "Media",
+    "pattyWeight": "1000 g de blend total (6 discos de 165 g o 12 bolas smash de 83 g)",
+    "ingredients": [
+      "500 g de aguja de res o chuck (equivalente en Perú a aguja, cogote o paleta con grasa intermuscular)",
+      "350 g de pecho de res o brisket sin hueso (con capa moderada de grasa blanca firme)",
+      "150 g de asado de tira deshuesado o falda con grasa blanca (opcional para elevar jugosidad si el pecho es magro)",
+      "12 g de sal kosher o sal de maras fina (añadir solo por fuera al cocinar, nunca dentro de la mezcla)",
+      "4 g de pimienta negra recién molida en grano medio (para la costra exterior)",
+      "Agua helada o cubos de hielo en un bol para enfriar piezas de la picadora si mueles en casa"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1158,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La receta blend brisket chuck hamburguesas estándar de Nueva York y Lima combina 50 % aguja (chuck), 35 % pecho (brisket) y 15 % asado de tira para lograr un 80/20 real. Corta en cubos de 3 cm, enfría junto a la picadora hasta 0 °C – 2 °C y muele una sola vez con disco de 4,5 mm sin salar.",
+  "comparisonTable": {
+    "caption": "Proporciones del blend 80/20 por corte, función sensorial y equivalente peruano",
+    "headers": [
+      "Corte inglés / internacional",
+      "Equivalente en carnicería peruana",
+      "Porcentaje en 1 kg",
+      "Aporte técnico al blend"
+    ],
+    "rows": [
+      [
+        "Chuck (aguja / paleta)",
+        "Aguja, cogote o paleta",
+        "50 % (500 g)",
+        "Músculo jugoso con grasa intramuscular (marbling) y estructura"
+      ],
+      [
+        "Brisket (pecho)",
+        "Pecho sin hueso",
+        "35 % (350 g)",
+        "Sabor bovino profundo, textura firme y dulzor de grasa blanca"
+      ],
+      [
+        "Short rib (costilla)",
+        "Asado de tira deshuesado",
+        "15 % (150 g)",
+        "Colágeno suave y grasa untuosa para sensación cremosa en boca"
+      ],
+      [
+        "Ratio final objetivo",
+        "80 % magro / 20 % grasa",
+        "100 % (1000 g)",
+        "Costra Maillard intensa sin encoger ni soltar charcos de aceite"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de cadena fría",
+      "bestFor": "Verificar los 0–2 °C antes de moler y el punto interno exacto de cocción (63–66 °C)",
+      "category": "Termómetro digital rápido",
+      "materialSpec": "Carcasa sellada IP65 + sonda de acero inoxidable 304",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "18 € – 26 € / $17 – $23",
+      "keySpecs": [
+        "Rango de -50 °C a 300 °C apto tanto para congelador como para sartén ardiente",
+        "Lectura estabilizada en 2 a 3 segundos con precisión ±0,5 °C",
+        "Pantalla retroiluminada con rotación automática de 180°",
+        "Lavable bajo el grifo gracias a sellado IP65"
+      ],
+      "pros": [
+        "Controla la temperatura crítica de la carne antes de pasar por la picadora",
+        "Mide el núcleo exacto en pruebas de cocción de discos gruesos",
+        "Punta fina de 1,6 mm que no rompe la estructura del patty"
+      ],
+      "cons": [
+        "Funciona con una pila AAA en lugar de batería recargable USB",
+        "No debe dejarse dentro del horno ni sobre la plancha"
+      ],
+      "analysis": "Quien prepara su propio blend de carnicería en casa descubre rápido que la temperatura manda en dos momentos opuestos del proceso: primero antes de picar, y después sobre el hierro caliente. Si la grasa del pecho y la aguja supera los 5 °C durante el molido, la fricción de las cuchillas la derrite y forma una pasta grumosa que suelta grasa en la sartén y deja la hamburguesa seca y apelmazada. El ThermoPro TP19H permite comprobar en dos segundos que los cubos semienfriados en el congelador están exactamente entre 0 °C y 2 °C —firmes al tacto pero sin cristalizar en hielo duro— antes de iniciar la molienda. Más tarde, al probar tu tanda en la sartén Lodge L10SK3, su punta fina verifica en tres segundos los 63 °C a 65 °C internos si moldeaste discos gruesos de 165 gramos. Gracias a su certificación IP65 se lava directamente bajo el chorro tras tocar carne cruda sin riesgos.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-brisket-y-chuck",
+      "heading": "Por qué el blend de chuck y brisket supera al lomo fino",
+      "level": 2,
+      "paragraphs": [
+        "Moler lomo fino o cuadril da burgers pálidas y secas apenas pasan de 60 °C. El hombro y el pecho acumulan mioglobina, colágeno y vetas grasas que liberan sabor profundo.",
+        "La aguja aporta mordida tierna, el pecho suma nota de mantequilla tostada y el asado de tira completa el 20 % de grasa."
+      ],
+      "bullets": [
+        "Para smash burgers sube la grasa al 25 % con pecho extra.",
+        "Evita carne pre-molida de súper con agua añadida."
+      ]
+    },
+    {
+      "id": "cadena-de-frio-0-grados",
+      "heading": "Paso 1: Limpieza de tendones y choque térmico antes de moler",
+      "level": 2,
+      "paragraphs": [
+        "Retira membranas plateadas y cartílagos dejando la grasa blanca firme. Corta en cubos de 3 cm sin apretarlos en una bandeja.",
+        "Congela 25 minutos junto al tubo, cuchilla y disco de 4,5 mm hasta verificar 0 °C – 2 °C con el ThermoPro TP19H."
+      ],
+      "callout": {
+        "label": "Regla de oro de la picadora",
+        "text": "Si las piezas metálicas están a temperatura ambiente, los primeros 150 g de grasa se untan en el sinfín y tapan los orificios del disco."
+      }
+    },
+    {
+      "id": "molienda-unica-y-formado",
+      "heading": "Paso 2: Molienda única de 4,5 mm y formado sin compactar",
+      "level": 2,
+      "paragraphs": [
+        "Alterna cubos fríos en una sola pasada por disco de 4,5 mm sobre un bol apoyado en hielo, sin remoler.",
+        "Toma porciones sueltas de 83 g para smash o 165 g para parrilla; usa el moldeador Cuisinart CSBP-100 o redondea sin apelmazar."
+      ]
+    },
+    {
+      "id": "prueba-de-sellado-en-sarten",
+      "heading": "Paso 3: Prueba de cocción y salado externo en hierro fundido",
+      "level": 2,
+      "paragraphs": [
+        "Salar por dentro disuelve proteínas y vuelve la carne gomosa. Aplica sal de maras y pimienta negra solo por fuera 30 segundos antes de apoyar en la Lodge L10SK3.",
+        "Cocina piezas de 165 g a 215 °C por 3 minutos cada lado hasta 63 °C – 65 °C internos, o smash de 83 g a 250 °C."
+      ],
+      "bullets": [
+        "Reposa piezas gruesas 2 minutos antes de servir.",
+        "Congela discos con papel manteca máximo 60 días."
+      ]
+    },
+    {
+      "id": "como-pedirlo-al-carnicero-en-peru",
+      "heading": "Cómo pedir este blend en mercados o carnicerías de Perú",
+      "level": 2,
+      "paragraphs": [
+        "Pide al carnicero cortar 500 g de aguja o paleta, 350 g de pecho sin hueso y 150 g de asado de tira deshuesado en una sola molienda gruesa tras limpiar nervios.",
+        "Refrigera bien frío y cocina dentro de las primeras 36 horas para conservar color y jugos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios que elevan el resultado de tu blend casero",
+    "paragraphs": [
+      "El ThermoPro TP19H vigila tanto los 0 °C – 2 °C previos al molido como el núcleo de cocción sobre la Lodge L10SK3.",
+      "Para discos de 165 g parejos sin apretar fibras, el moldeador Cuisinart CSBP-100 agiliza el armado en frío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no debo poner sal dentro de la carne molida al hacer el blend?",
+      "answer": "La sal extrae proteínas solubles que se entrelazan al mezclar y vuelven la hamburguesa compacta y gomosa, perdiendo la textura suelta y jugosa propia de una buena carnicería. Sala siempre por fuera justo antes de cocinar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre moler una vez y moler dos veces?",
+      "answer": "Una sola pasada por disco de 4,5 mm conserva pequeños canales de aire donde se alojan los jugos y la grasa fundida, dando una mordida más tierna. Doble molienda deja una pasta mucho más densa."
+    },
+    {
+      "question": "¿Puedo hacer el blend solo con brisket y chuck sin asado de tira?",
+      "answer": "Sí, basta usar 60 % aguja (600 g) y 40 % pecho (400 g) asegurándote de que el pecho conserve una capa blanca de grasa equivalente al 20 % del peso total."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta fresco un blend molido en casa?",
+      "answer": "Refrigerado entre 1 °C y 3 °C en envase hermético dura de 24 a 36 horas en estado óptimo; más allá conviene formar discos y congelar al vacío o envueltos en film."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 389,
+  "slug": "receta-cebolla-crispy-frita-crocante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Cebolla Crispy (Crispy Onions) Ultra Crocante sin Aceite",
+  "metaDescription": "Prepara receta cebolla crispy crocante con pesos en gramos y técnica paso a paso: Remojo en leche, harina especiada y fritura limpia a 175 °C. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta cebolla crispy crocante",
+  "secondaryKeywords": [
+    "como hacer cebolla crispy crocante",
+    "receta cebolla crispy crocante casera",
+    "receta cebolla crispy crocante paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta cebolla crispy crocante: Remojo en leche, harina especiada y fritura limpia a 175 °C",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 10,
+    "servings": 6,
+    "difficulty": "Media",
+    "ingredients": [
+      "350 g de cebolla blanca o amarilla firme en aros o tiras de 2,5 mm",
+      "240 ml de leche entera mezclada con 10 ml de zumo de limón",
+      "90 g de harina de trigo todo uso",
+      "30 g de maicena (fécula de maíz)",
+      "6 g de sal fina y 4 g de pimentón dulce o ahumado",
+      "2 g de ajo en polvo y 2 g de pimienta negra molida",
+      "600 ml de aceite neutro de alto punto de humo (girasol o canola)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer esta receta de cebolla crispy crocante sin que absorba grasa, remoja 350 g de cebolla en tiras de 2,5 mm en leche acidificada por 30 minutos, escúrrela y rebózala en 90 g de harina con 30 g de maicena y especias. Fríe en tandas pequeñas a 175 °C durante 2 a 3 minutos y enfría sobre rejilla metálica.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de cobertura, temperatura y secado según el método",
+    "headers": [
+      "Método de cocción",
+      "Temperatura y tiempo",
+      "Mezcla seca",
+      "Textura y grasa residual"
+    ],
+    "rows": [
+      [
+        "Fritura en hierro fundido",
+        "175 °C por 2 – 2,5 min",
+        "75 % harina / 25 % maicena",
+        "Crujiente seco, aireado y sin aceite al tacto"
+      ],
+      [
+        "Freidora de aire",
+        "185 °C por 15 min (12 ml spray)",
+        "70 % harina / 30 % maicena",
+        "Crocante parejo, menos grasa pero más denso"
+      ],
+      [
+        "Solo harina sin fécula",
+        "175 °C por 3 min",
+        "100 % harina de trigo",
+        "Cobertura pesada que ablanda en 20 minutos"
+      ],
+      [
+        "Aceite por debajo de 160 °C",
+        "150 °C por 4 – 5 min",
+        "75 % harina / 25 % maicena",
+        "Cebolla aceitosa, oscura y flácida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Estabilidad térmica",
+      "bestFor": "Mantener el aceite estable a 175 °C sin caídas bruscas en cada tanda",
+      "category": "Sartén profunda de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm y paredes de 4,8 cm",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes de 4,8 cm ideales para fritura poco profunda",
+        "Alta masa térmica que estabiliza el aceite",
+        "Doble pico vertedor lateral",
+        "Apta para gas, vitrocerámica e inducción"
+      ],
+      "pros": [
+        "Recupera 175 °C rápido entre tandas",
+        "Logra cebolla crispy seca sin sensación grasa",
+        "Sirve después para sellar smash burgers"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, requiere manejo firme",
+        "Conviene medir aceite con termómetro externo"
+      ],
+      "analysis": "La diferencia entre una cebolla crispy crocante de restaurante y una masa empapada de aceite depende casi por completo de la estabilidad térmica de la sartén. Al sumergir cebolla fría enharinada en una sartén liviana de aluminio, el aceite cae 25 °C en cinco segundos, frena la evaporación rápida del agua superficial y permite que la grasa penetre en la harina. La Lodge L10SK3 de paredes de 4,8 cm acumula suficiente energía térmica en su hierro fundido para amortiguar ese choque y sostener el baño alrededor de 175 °C durante toda la tanda. Si verificas la temperatura con el termómetro ThermoPro TP19H antes de cada lote, obtienes tiras doradas, aireadas y totalmente secas al tacto que no se reblandecen al instante sobre el plato. Una vez decantado el aceite por su doble vertedor, la misma sartén queda lista para sellar tus discos prensados con la Cuisinart CSBP-100 y coronarlos con cebolla crujiente.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-para-cebolla-sin-exceso-de-grasa",
+      "heading": "El secreto técnico de una cebolla crispy seca al tacto",
+      "level": 2,
+      "paragraphs": [
+        "Lograr cebolla crujiente sin sensación aceitosa no depende de evitar la fritura, sino de evaporar con rapidez el agua superficial. A 175 °C constantes, el vapor que escapa de la cebolla crea una barrera que impide entrar al aceite.",
+        "Combinar harina de trigo con un 25 % de maicena reduce el gluten elástico y genera una película fina vitrificada que mantiene su chasquido sobre queso fundido."
+      ],
+      "bullets": [
+        "La leche con limón suaviza el picor crudo y adhiere la mezcla seca sin grumos.",
+        "La maicena absorbe humedad superficial para un acabado quebradizo.",
+        "Escurrir en rejilla abierta evita que el vapor inferior humedezca las tiras."
+      ]
+    },
+    {
+      "id": "corte-y-bano-en-buttermilk-casero",
+      "heading": "Paso 1: Corte parejo de 2,5 mm y remojo en leche acidificada",
+      "level": 2,
+      "paragraphs": [
+        "Corta los 350 g de cebolla blanca o amarilla en tiras finas o aros de 2,5 mm y separa cada anillo con los dedos para que no queden bloques húmedos.",
+        "Mezcla 240 ml de leche entera con 10 ml de limón, espera 5 minutos a que espese y sumerge la cebolla 30 minutos."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Sacude bien el exceso de harina en un colador antes de freír; los restos sueltos se carbonizan en el fondo y amargan las tandas finales."
+      }
+    },
+    {
+      "id": "rebozado-seco-con-maicena-y-especias",
+      "heading": "Paso 2: Mezcla seca especiada con doble proporción de almidón",
+      "level": 2,
+      "paragraphs": [
+        "Combina 90 g de harina, 30 g de maicena, 6 g de sal, 4 g de pimentón, 2 g de ajo en polvo y 2 g de pimienta negra.",
+        "Escurre la cebolla por puñados, reboza hasta cubrir cada tira, sacude en colador y extiende en bandeja sin apilar mientras calientas el aceite."
+      ]
+    },
+    {
+      "id": "fritura-limpia-a-175-grados",
+      "heading": "Paso 3: Fritura por tandas a 175 °C y secado en rejilla",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 3 cm de aceite neutro en tu Lodge L10SK3 hasta marcar 175 °C en el ThermoPro TP19H. Fríe en cuatro tandas separadas de 2 a 2,5 minutos moviendo con espumadera hasta un dorado avellana claro.",
+        "Retira sobre rejilla metálica y espera 45 segundos entre tandas para recuperar la temperatura. Si usas freidora de aire, rocía 12 ml de aceite y cocina 15 minutos a 185 °C."
+      ],
+      "bullets": [
+        "Retira un tono antes del dorado final porque el calor residual sigue tostando.",
+        "Corona smash burgers prensadas con la Cuisinart CSBP-100 justo antes de cerrar el pan."
+      ]
+    },
+    {
+      "id": "conservacion-y-usos-en-burgers-peruanas",
+      "heading": "Conservación crujiente y maridaje con burgers peruanas",
+      "level": 2,
+      "paragraphs": [
+        "Deja enfriar por completo 20 minutos sobre la rejilla antes de envasar; el calor atrapado ablanda el rebozado al instante.",
+        "En frasco hermético con papel absorbente abajo dura 4 días crujiente. Brilla sobre hamburguesa anticuchera con Cheddar o una smash doble con BBQ."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Por qué el hierro fundido y el termómetro evitan frituras pesadas",
+    "paragraphs": [
+      "La masa térmica de la sartén Lodge L10SK3 y la lectura rápida del ThermoPro TP19H aseguran entrar siempre a 175 °C sin empapar la cebolla.",
+      "Después de filtrar el aceite, usa esa misma sartén y tu prensa Cuisinart CSBP-100 para sellar hamburguesas dobles con bordes crocantes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer cebolla crispy en freidora de aire sin aceite?",
+      "answer": "Sin nada de grasa la harina queda cruda; rocía 10 a 12 ml en spray sobre la tanda rebozada y cocina 15 minutos a 185 °C."
+    },
+    {
+      "question": "¿Qué cebolla queda mejor: blanca, amarilla o roja?",
+      "answer": "La blanca o amarilla dulce dora parejo y permite ver el punto exacto antes de quemarse, aunque la roja también funciona."
+    },
+    {
+      "question": "¿Por qué se ablanda al enfriar?",
+      "answer": "Por freír demasiada cebolla junta debajo de 160 °C, omitir la maicena o apilar las tiras tibias sobre papel en vez de rejilla."
+    },
+    {
+      "question": "¿Cómo revivir sobras del día anterior?",
+      "answer": "Extiende en freidora de aire u horno a 180 °C por 2 a 3 minutos y deja templar un minuto al aire."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": 286,
+  "slug": "receta-cuarto-de-libra-con-queso-casera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Cuarto de Libra con Queso Casera (113 g Exactos)",
+  "metaDescription": "Prepara receta cuarto de libra con queso casera con pesos en gramos y técnica paso a paso: Medallón de 113 g, doble cheddar, cebolla en tiras, pepinillos y mostaza. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta cuarto de libra con queso casera",
+  "secondaryKeywords": [
+    "como hacer cuarto de libra con queso casera",
+    "receta cuarto de libra con queso casera casera",
+    "receta cuarto de libra con queso casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta cuarto de libra con queso casera: Medallón de 113 g, doble cheddar, cebolla en tiras, pepinillos y mostaza",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 8,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "113 g en crudo (un cuarto de libra exacto) por hamburguesa",
+    "ingredients": [
+      "226 g de carne molida 80/20 fresca sin congelar en 2 porciones de 113 g",
+      "2 panes tipo brioche suave o pan con ajonjolí de 70 – 75 g",
+      "4 láminas (68 g) de queso cheddar americano amarillo procesado",
+      "30 g de cebolla blanca fresca cortada en tiras finas de 2 mm",
+      "25 g de pepinillos agridulces en rodajas",
+      "30 g de kétchup clásico + 16 g de mostaza amarilla suave",
+      "15 g de mantequilla sin sal para tostar el pan",
+      "4 g de sal fina y 1,5 g de pimienta negra molida gruesa"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de Cuarto de Libra con queso casera necesitas exactamente 113 g de carne molida 80/20 fresca por persona, sellada en hierro fundido a 225 °C hasta lograr 66 °C internos, acompañada por dos láminas de cheddar americano (una arriba y otra abajo de la carne), cebolla blanca en tiras finas, pepinillos, mostaza amarilla y kétchup en pan tostado.",
+  "comparisonTable": {
+    "caption": "Ficha técnica de gramajes, tiempos y temperaturas del Cuarto de Libra casero",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura / técnica",
+      "Regla clave"
+    ],
+    "rows": [
+      [
+        "Medallón 80/20",
+        "113 g crudo (85 g cocido)",
+        "225 °C plancha; 66 °C internos",
+        "Carne fresca prensada a 11,5 cm"
+      ],
+      [
+        "Doble cheddar",
+        "34 g (2 x 17 g)",
+        "Calor residual + 10 s tapa",
+        "Una lámina abajo y otra arriba"
+      ],
+      [
+        "Cebolla blanca",
+        "15 g",
+        "Cruda en tiras de 2 mm",
+        "En tiras largas (slivers), no cubitos"
+      ],
+      [
+        "Pepinillos",
+        "12 – 15 g (3 rodajas)",
+        "Escurridos a temperatura ambiente",
+        "Alineados sin superponerse"
+      ],
+      [
+        "Kétchup + mostaza",
+        "15 g + 8 g",
+        "En frío sobre la corona",
+        "Sin mayonesa ni lechuga"
+      ],
+      [
+        "Pan con ajonjolí",
+        "70 – 75 g",
+        "170 °C con mantequilla",
+        "Tostado 45 s para contener jugos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 30,5 cm",
+      "badge": "Sartén clásica 113 g",
+      "bestFor": "Sellar medallones frescos de 113 g con costra pareja sin hervir sus jugos",
+      "priceRange": "38 € – 52 € / $25 – $35",
+      "keySpecs": [
+        "Superficie amplia de 30,5 cm para cocinar dos discos de 11,5 cm a la vez",
+        "Hierro fundido precurado de alta densidad térmica",
+        "Compatible con gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Mantiene el calor firme cuando entra carne fresca de 113 g fría",
+        "Permite caramelizar bordes sin secar el centro del medallón",
+        "Espacio suficiente para tostar los panes en mantequilla antes"
+      ],
+      "cons": [
+        "Peso de 3,6 kg para manipular con una sola mano",
+        "Lavado manual y secado inmediato en hornalla"
+      ],
+      "analysis": "A diferencia de los discos ultra finos de 45 g, un cuarto de libra de 113 gramos conserva grosor suficiente para ofrecer centro jugoso cuando se prepara con carne fresca. En una sartén delgada antiadherente, esa masa fría enfría la base y termina cociendo la carne en su propio líquido. La Lodge L10SK3 sostiene los 225 °C durante los dos minutos por lado necesarios, formando una costra Maillard intensa que equilibra sal, pimienta, mostaza y kétchup.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué 113 gramos exactos y carne fresca marcan la diferencia",
+      "paragraphs": [
+        "Un cuarto de libra equivale exactamente a 113,4 gramos en crudo. Ese gramaje encaja perfecto con un pan brioche de 75 g: es bastante grueso para entregar mordida jugosa, pero lo suficientemente plano para cocinarse en cuatro minutos totales.",
+        "El gran secreto de las versiones modernas es trabajar con carne 80/20 fresca refrigerada —nunca congelada— y salpimentar únicamente por fuera al apoyar el disco sobre la sartén. Así las fibras conservan soltura y ternura."
+      ],
+      "bullets": [
+        "En carnicería peruana pide 70% aguja (o bife ancho) y 30% asado de tira molidos una vez.",
+        "Nivela el disco crudo a 11,5 cm con una prensa plana Cuisinart CSBP-100 y papel manteca."
+      ],
+      "callout": {
+        "label": "Regla de sazonado",
+        "text": "Añade sal y pimienta gruesa siempre en la plancha, nunca mezcladas dentro de la carne cruda."
+      }
+    },
+    {
+      "heading": "El truco del doble queso arriba y abajo",
+      "paragraphs": [
+        "Lo que distingue a un Cuarto de Libra bien hecho es colocar una lámina de cheddar americano directamente sobre la base tostada y la segunda fundida arriba de la carne caliente.",
+        "Al apoyar el medallón recién salido de la Lodge L10SK3 sobre la lámina inferior, el calor residual la derrite en diez segundos, sellando el pan y envolviendo la carne en queso por ambos lados."
+      ],
+      "bullets": [
+        "El cheddar americano procesado funde cremoso sin cortar grasa.",
+        "Rota la lámina superior 45° para que sus esquinas asomen parejas."
+      ]
+    },
+    {
+      "heading": "Cebolla en tiras, pepinillos y salsas sin mayonesa",
+      "paragraphs": [
+        "La fórmula clásica prescinde de lechuga, tomate y mayonesa. Su balance depende de cinco elementos precisos: carne salpimentada, doble cheddar, cebolla blanca en tiras finas (slivers), pepinillos agridulces y dúo de kétchup con mostaza amarilla.",
+        "Corta la cebolla blanca en bastoncitos finos de 2 mm por 3 cm. Si pica demasiado, remójala cinco minutos en agua helada y sécala con papel absorbente."
+      ],
+      "table": {
+        "headers": [
+          "Orden (base a cima)",
+          "Ingrediente",
+          "Cantidad",
+          "Función"
+        ],
+        "rows": [
+          [
+            "1. Base",
+            "Pan tostado",
+            "1 mitad",
+            "Soporte firme"
+          ],
+          [
+            "2. Primera capa",
+            "Cheddar americano",
+            "17 g",
+            "Sella la miga"
+          ],
+          [
+            "3. Núcleo",
+            "Carne 113 g + cheddar",
+            "113 g + 17 g",
+            "Centro jugoso"
+          ],
+          [
+            "4. Textura",
+            "Pepinillos + cebolla tiras",
+            "3 rodajas + 15 g",
+            "Contraste crocante"
+          ],
+          [
+            "5. Cierre",
+            "Mostaza + kétchup + tapa",
+            "8 g + 15 g",
+            "Acidez y dulzor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cocción paso a paso en sartén de hierro fundido",
+      "paragraphs": [
+        "Precalienta la Lodge L10SK3 a fuego medio-alto 5 minutos. Tuesta los panes con mantequilla 45 segundos y coloca la primera lámina de cheddar sobre cada base tibia.",
+        "Sube a 225 °C, apoya los dos medallones de 113 g separados entre sí y salpimenta arriba. Cocina 2 minutos sin mover, voltea, salpimenta el lado cocido, agrega el segundo cheddar y cocina 90 a 120 segundos más hasta medir 66 °C internos con el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Tapa 10 segundos al final si quieres fundir más rápido la lámina superior.",
+        "Unta mostaza, kétchup, pepinillos y cebolla en la corona antes de cerrar sobre la carne."
+      ]
+    },
+    {
+      "heading": "Errores que arruinan un Cuarto de Libra casero",
+      "paragraphs": [
+        "El fallo más repetido es armar discos altos y estrechos que se encogen como pelotas en la sartén, dejando bordes vacíos de carne. Respeta los 11,5 cm de ancho inicial.",
+        "Tampoco añadas exceso de kétchup ni tomate fresco: el agua y el azúcar cubren la pimienta gruesa y la mostaza amarilla."
+      ],
+      "callout": {
+        "label": "Doble Cuarto de Libra",
+        "text": "Para versión doble usa dos medallones de 113 g intercalando las láminas de cheddar, manteniendo las mismas cantidades de cebolla y salsas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios recomendados para este clásico de 113 g",
+    "paragraphs": [
+      "Una sartén pesada como la Lodge L10SK3 garantiza dorados intensos sin enfriarse al recibir carne fresca de 113 g, mientras la prensa Cuisinart CSBP-100 nivela el diámetro exacto.",
+      "El termómetro instantáneo ThermoPro TP19H cierra el equipo ideal para clavar esos 66 °C internos con jugosidad garantizada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos tiene exactamente un cuarto de libra de carne?",
+      "answer": "Equivale a 113,4 gramos en crudo antes de cocinarla (alrededor de 85 gramos cocida tras perder humedad y grasa)."
+    },
+    {
+      "question": "¿El Cuarto de Libra lleva lechuga o mayonesa?",
+      "answer": "La versión clásica original no lleva lechuga, tomate ni mayonesa; solo carne salpimentada, doble cheddar, cebolla en tiras, pepinillos, kétchup y mostaza amarilla."
+    },
+    {
+      "question": "¿Por qué va una lámina de queso debajo de la carne y otra arriba?",
+      "answer": "Poner una lámina sobre el pan base y otra arriba del medallón permite que ambas caras tengan queso fundido y protege la miga del pan."
+    },
+    {
+      "question": "¿Qué porcentaje de grasa debo pedir para esta receta?",
+      "answer": "Usa carne molida 80/20 (80% magra y 20% grasa). Cortes más magros se resecan rápido en sartén caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

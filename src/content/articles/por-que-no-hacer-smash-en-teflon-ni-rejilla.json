@@ -1,0 +1,215 @@
+{
+  "id": 261,
+  "slug": "por-que-no-hacer-smash-en-teflon-ni-rejilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Por Qué No Debes Hacer Smash Burgers en Sartén de Teflón ni Rejilla",
+  "metaDescription": "Guía técnica completa sobre se puede hacer smash burger en sarten de teflon: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "se puede hacer smash burger en sarten de teflon",
+  "secondaryKeywords": [
+    "se puede hacer smash burger en sarten de teflon guia",
+    "se puede hacer smash burger en sarten de teflon peru",
+    "se puede hacer smash burger en sarten de teflon consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo se puede hacer smash burger en sarten de teflon con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No conviene hacer smash burger en sartén de teflón ni en rejilla de parrilla. El teflón (PTFE) empieza a degradarse por encima de 260 °C, hace patinar la carne sin formar costra Maillard y se raya al raspar con espátula metálica. En rejilla abierta, al aplastar la bola cruda se cuela entre los barrotes y su grasa provoca llamaradas.",
+  "comparisonTable": {
+    "caption": "Respuesta de superficies al intentar hacer smash burgers a 245 °C",
+    "headers": [
+      "Superficie",
+      "Contacto Maillard",
+      "Límite térmico",
+      "Raspado acero",
+      "Resultado en el disco"
+    ],
+    "rows": [
+      [
+        "Teflón (PTFE)",
+        "Bajo: carne resbala",
+        "250 °C – 260 °C máx.",
+        "Prohibido (raya capa)",
+        "Color gris hervido sin encaje"
+      ],
+      [
+        "Rejilla de parrilla",
+        "Parcial (~25 % área)",
+        "> 400 °C",
+        "No aplica",
+        "Carne partida y fuego de grasa"
+      ],
+      [
+        "Hierro fundido (Lodge LDP3)",
+        "Total (100 % contacto)",
+        "> 350 °C estable",
+        "Sí: despegue limpio",
+        "Encaje oscuro crujiente y jugoso"
+      ],
+      [
+        "Acero carbono / inox grueso",
+        "Total (100 % contacto)",
+        "> 350 °C estable",
+        "Sí: apto uso diario",
+        "Costra pareja y rápida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Superficie ideal",
+      "bestFor": "Reemplazar sartenes de teflón y cubrir rejillas de barbacoa para lograr costra",
+      "priceRange": "45 € – 65 € / $39 – $50",
+      "keySpecs": [
+        "Superficie lisa continua de 42,5 x 24,1 cm precurada",
+        "Resiste 250 °C – 280 °C sin recubrimientos sintéticos"
+      ],
+      "pros": [
+        "Acepta prensas y espátulas metálicas sin rayarse",
+        "Funciona en cocina doméstica o encima de la parrilla"
+      ],
+      "cons": [
+        "Pesa 4,2 kg y exige secado al calor",
+        "Tarda 5 minutos en estabilizar temperatura"
+      ],
+      "analysis": "Pasar del teflón a la Lodge LDP3 permite precalentar a 250 °C sin degradar polímeros y raspar el fondo con acero para llevar toda la costra Maillard al pan.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto exacto",
+      "bestFor": "Controlar el centro de la carne al cocinar en planchas de alta temperatura",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 2 – 3 segundos (±0,5 °C)",
+        "Cuerpo IP65 con pantalla giratoria 180°"
+      ],
+      "pros": [
+        "Evita sobrecocer discos al pasar a hierro de 250 °C",
+        "Mide también aceite para papas fritas"
+      ],
+      "cons": [
+        "No mide temperatura superficial del metal",
+        "Usa pila AAA"
+      ],
+      "analysis": "En planchas calientes de hierro, unos segundos de sobra secan la hamburguesa. El ThermoPro TP19H confirma al instante si las piezas dobles alcanzaron 63 °C o 71 °C.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H instant read thermometer"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne 2000 W",
+      "badge": "Grasa 80/20 real",
+      "bestFor": "Picar cortes con 20 % de grasa para evitar que la carne se pegue en hierro",
+      "priceRange": "135 € – 175 € / $145 – $185",
+      "keySpecs": [
+        "Motor 2000 W con discos de 3 mm, 4,8 mm y 8 mm",
+        "Hasta 3,5 kg/min con función reversible"
+      ],
+      "pros": [
+        "Asegura 20 % de grasa natural que lubrica el hierro",
+        "Textura suelta ideal para bordes encaje"
+      ],
+      "cons": [
+        "Exige enfriar carne y cabezal antes de picar",
+        "Ocupa espacio en cocina"
+      ],
+      "analysis": "Quien teme dejar el teflón suele usar carne magra 90/10 que se pega al hierro. Picar pecho y asado de tira en la Bosch MFW67440 libera grasa suficiente en 15 segundos para sellar sin charcos de aceite.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Límite térmico del teflón: qué pasa arriba de 260 °C",
+      "paragraphs": [
+        "Al buscar si se puede hacer smash burger en sarten de teflon aparece primero el problema del calor. El sellado smash exige precalentar el metal en seco a 240–255 °C, umbral en el que una sartén delgada de aluminio con PTFE cruza rápido los 260 °C.",
+        "Sobre esa marca el recubrimiento comienza a deteriorarse y, cerca de 300 °C, desprende vapores irritantes. Además, su poca masa térmica hace que la sartén caiga por debajo de 150 °C al aplastar carne fría, cociéndola al vapor."
+      ],
+      "bullets": [
+        "El aluminio fino con teflón pierde calor al primer contacto con la carne.",
+        "Los fabricantes prohíben precalentar antiadherentes vacíos a llama máxima."
+      ]
+    },
+    {
+      "heading": "Patinaje, ausencia de costra y daño por espátula metálica",
+      "paragraphs": [
+        "Para crear bordes crujientes oscuros, la carne molida necesita adherirse brevemente al metal desnudo mientras la grasa funde. En teflón la bola resbala al prensar en lugar de estirarse en lámina fina.",
+        "Al voltear, necesitas raspar el fondo con una espátula rígida biselada para no dejar el sabor pegado. En PTFE esa maniobra raya el recubrimiento en el primer uso."
+      ],
+      "callout": {
+        "label": "Regla del acero",
+        "text": "Si tienes que usar pala blanda de silicona para proteger la sartén, nunca podrás despegar íntegra la costra Maillard de una smash burger."
+      }
+    },
+    {
+      "heading": "Por qué tampoco funciona aplastar smash burgers en rejilla",
+      "paragraphs": [
+        "Sobre una parrilla de carbón o gas con barrotes abiertos solo hay entre 20 % y 30 % de contacto metálico. Si aplastas una bola suelta con la prensa, la carne cruda atraviesa los huecos y se desgarra.",
+        "Al mismo tiempo, la grasa 80/20 gotea directo a las brasas generando llamaradas de hollín amargo en lugar de freír los bordes finos del disco."
+      ]
+    },
+    {
+      "heading": "Superficies que sí funcionan en casa o parrilla",
+      "paragraphs": [
+        "Cambia el teflón por hierro fundido (como la Lodge LDP3), acero al carbono o acero inoxidable grueso de fondo triple. Todos resisten 255 °C sin tóxicos y aceptan raspado metálico firme.",
+        "Si cocinas en barbacoa exterior, basta apoyar una plancha lisa de hierro sobre la rejilla caliente para transformar la parrilla al instante."
+      ]
+    },
+    {
+      "heading": "Qué hacer hoy si solo tienes teflón o parrilla de barrotes",
+      "paragraphs": [
+        "En sartén de teflón, moldea discos finos de 1 cm en frío antes de cocinar, sella a fuego medio-alto con unas gotas de aceite neutro y voltea con silicona sin raspar.",
+        "En rejilla abierta, forma medallones clásicos de 160 g compactados y ásalos sin presionarlos nunca con la espátula."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo equiparte para pasar del teflón al smash real",
+    "paragraphs": [
+      "Invierte primero en una superficie lisa pesada como la Lodge LDP3 capaz de sostener 250 °C tanto en cocina de gas como en barbacoa.",
+      "Combínala con carne 80/20 (picada en casa con la Bosch MFW67440), espátula biselada de acero y el termómetro ThermoPro TP19H."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es peligroso hacer smash burgers en teflón rayado?",
+      "answer": "Sí conviene evitarlo: calentar PTFE en seco sobre 260 °C deteriora el recubrimiento y el raspado libera partículas de la capa dañada."
+    },
+    {
+      "question": "¿Sirven las sartenes de cerámica o granito para smash?",
+      "answer": "Tampoco son recomendables: los recubrimientos minerales se rayan al raspar con espátula metálica y pierden antiadherencia rápido a 250 °C."
+    },
+    {
+      "question": "¿Funciona una sartén de acero inoxidable común?",
+      "answer": "Sí, si es de base gruesa multicapa. Precaliéntala hasta pasar la prueba de la gota de agua, añade unas gotas de aceite y raspa con espátula metálica."
+    },
+    {
+      "question": "¿Cómo hacer smash burgers en parrilla de carbón?",
+      "answer": "Apoya una plancha lisa de hierro fundido encima de la rejilla caliente sobre las brasas para mantener superficie continua y evitar llamaradas."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

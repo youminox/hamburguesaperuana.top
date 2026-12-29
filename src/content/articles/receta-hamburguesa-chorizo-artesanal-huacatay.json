@@ -1,0 +1,203 @@
+{
+  "id": 163,
+  "slug": "receta-hamburguesa-chorizo-artesanal-huacatay",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Chorizo Artesanal y Chimichurri de Huacatay",
+  "metaDescription": "Prepara receta hamburguesa chorizo chimichurri huacatay con pesos en gramos y técnica paso a paso: Blend 60% res y 40% chorizo criollo fresco a las brasas con huacatay. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa chorizo chimichurri huacatay",
+  "secondaryKeywords": [
+    "como hacer hamburguesa chorizo chimichurri huacatay",
+    "receta hamburguesa chorizo chimichurri huacatay casera",
+    "receta hamburguesa chorizo chimichurri huacatay paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa chorizo chimichurri huacatay: Blend 60% res y 40% chorizo criollo fresco a las brasas con huacatay",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "175 g por hamburguesa",
+    "ingredients": [
+      "420 g de carne molida de res (asado de tira o aguja con 20 % de grasa)",
+      "280 g de chorizo criollo artesanal fresco sin tripa",
+      "4 panes brioche o pan de papa suave (75 g c/u)",
+      "120 g de queso Edam o andino en 4 láminas",
+      "35 g de hojas frescas de huacatay",
+      "20 g de perejil fresco picado fino",
+      "8 g de ajo picado y 15 g de ají amarillo picado sin venas",
+      "90 ml de aceite de oliva virgen extra y 25 ml de vinagre tinto",
+      "40 g de cebolla roja en aros finos",
+      "30 g de mantequilla sin sal, 4 g de sal y 3 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1029,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de chorizo y chimichurri de huacatay mezcla un blend 60 % carne de res y 40 % chorizo criollo fresco sin tripa en discos de 175 g. Asa sobre brasas o hierro fundido a 220 °C hasta alcanzar 71 °C internos por el cerdo, cubre con queso Edam y corona con chimichurri fresco de huacatay, ajo y vinagre.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos por componente (4 raciones)",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura objetivo",
+      "Tiempo y punto ideal"
+    ],
+    "rows": [
+      [
+        "Blend 60 % res / 40 % chorizo",
+        "175 g (105 g res + 70 g chorizo)",
+        "220 °C – 240 °C",
+        "3,5 – 4 min por lado (71 °C internos)"
+      ],
+      [
+        "Chimichurri de huacatay",
+        "25 – 30 g",
+        "En frío (15 °C – 20 °C)",
+        "Macerar 20 min antes de servir"
+      ],
+      [
+        "Queso Edam o andino",
+        "30 g",
+        "Calor residual con tapa",
+        "40 s en el último minuto"
+      ],
+      [
+        "Pan brioche o papa",
+        "75 g",
+        "175 °C con mantequilla",
+        "45 – 60 s hasta dorar cara interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Calor constante",
+      "bestFor": "Replicar en cocina el sellado de brasas con costra profunda",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm con paredes altas antisalpicaduras",
+        "Hierro fundido grueso precurado apto para gas, inducción y brasas"
+      ],
+      "pros": [
+        "Carameliza especias del chorizo sin perder calor",
+        "Vida útil indefinida con secado rápido"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y requiere manopla térmica"
+      ],
+      "analysis": "Sin parrilla de carbón disponible, la Lodge L10SK3 es el mejor sustituto térmico para un blend con chorizo criollo. Retiene más de 215 °C al apoyar discos fríos de 175 g y transforma la grasa especiada en una costra crujiente uniforme.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Seguridad alimentaria",
+      "bestFor": "Clavar los 71 °C internos obligatorios al usar chorizo de cerdo",
+      "priceRange": "22 € – 32 € / $18 – $26",
+      "keySpecs": [
+        "Lectura en 3–4 segundos con precisión de ±0,5 °C",
+        "Sonda plegable de 11 cm y cuerpo resistente al agua IP65"
+      ],
+      "pros": [
+        "Evita carne de cerdo poco hecha o medallones resecos",
+        "Pantalla retroiluminada auto-rotatoria"
+      ],
+      "cons": [
+        "Funciona con 1 pila AAA"
+      ],
+      "analysis": "Un blend con 40 % de chorizo criollo fresco exige llegar a 71 °C en el centro por seguridad alimentaria. Medir de lado con el ThermoPro TP19H te permite retirar las piezas exactas antes de que pierdan jugosidad.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La proporción 60 % res y 40 % chorizo criollo que equilibra sabor y textura",
+      "paragraphs": [
+        "Preparar hamburguesas solo con relleno de chorizo deja una mordida densa y salada. Mezclar 60 % de res picada —asado de tira o aguja con 20 % de grasa— con 40 % de chorizo criollo fresco sin tripa reparte bolsas aromáticas de pimentón, ajo y comino dentro de una carne tierna y suelta.",
+        "Integra ambas carnes en frío (3 °C) con las yemas de los dedos sin amasar y añade apenas una pizca de sal extra, ya que el chorizo viene curado en sabor."
+      ],
+      "bullets": [
+        "Res recomendada: asado de tira o pecho con grasa veteada.",
+        "Chorizo: criollo fresco artesanal crudo, nunca curado seco."
+      ]
+    },
+    {
+      "heading": "Chimichurri peruano de huacatay: fresco, herbal y con acidez limpia",
+      "paragraphs": [
+        "Para cortar la untuosidad del chorizo funciona mejor un chimichurri herbal que una mayonesa pesada. Las hojas de huacatay —conocidas por su aroma balsámico andino— se pican a cuchillo junto a perejil plano, ajo y ají amarillo en brunoise fina, emulsionados a mano con aceite de oliva y vinagre tinto."
+      ],
+      "callout": {
+        "label": "Secado de hojas",
+        "text": "Seca bien las hojas de huacatay tras lavarlas; la humedad oxida rápido la clorofila y aguachina la salsa."
+      }
+    },
+    {
+      "heading": "Preparación paso a paso: del armado al sellado en brasas o hierro",
+      "paragraphs": [
+        "Macera el chimichurri 20 minutos mientras formas cuatro medallones de 175 g con una leve hendidura central para evitar que se abomben. Precalienta la parrilla o una sartén Lodge L10SK3 a 225 °C.",
+        "Asa 3,5 a 4 minutos por cara sin aplastar los jugos. En el último minuto cubre con queso Edam y tapa 40 segundos hasta marcar 71 °C internos; sirve sobre pan brioche tostado con mantequilla, cebolla roja y chimichurri."
+      ],
+      "bullets": [
+        "Paso 1: Pica el chimichurri a cuchillo y deja reposar 20 minutos.",
+        "Paso 2: Une 420 g de res y 280 g de chorizo sin apretar en 4 discos.",
+        "Paso 3: Sella a 225 °C hasta 71 °C internos, funde queso y arma al instante."
+      ]
+    },
+    {
+      "heading": "Temperatura interna obligatoria y fallos habituales",
+      "paragraphs": [
+        "Por contener cerdo picado, este blend no debe servirse rojo a 58 °C: exige 71 °C internos medidos con sonda. Además, tuesta siempre el pan brioche con mantequilla para que el jugo del chorizo y el aceite del chimichurri no rompan la miga."
+      ]
+    },
+    {
+      "heading": "Guarniciones y variante smash doble en sartén",
+      "paragraphs": [
+        "Acompaña con papas amarillas crocantes o camotes fritos y aros de cebolla roja macerados en limón. Si buscas borde más crujiente en sartén de hierro, divide cada ración en dos bolas de 88 g para smash doble de 90 segundos por cara."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo recomendado para clavar esta receta en casa",
+    "paragraphs": [
+      "Una sartén Lodge L10SK3 de 26 cm mantiene calor uniforme para cuatro raciones sin hervir la carne, mientras un termómetro ThermoPro TP19H asegura los 71 °C exactos y un molde Cuisinart CSBP-100 ayuda a igualar grosores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve chorizo parrillero ahumado o precocido?",
+      "answer": "No es recomendable porque sus proteínas ya están cocidas y el medallón tiende a deshacerse; usa siempre chorizo criollo fresco crudo."
+    },
+    {
+      "question": "¿Cómo sustituyo el huacatay fresco fuera de Perú?",
+      "answer": "Combina partes iguales de albahaca, cilantro y unas hojas de hierbabuena, o integra una cucharada de pasta de huacatay reduciendo la sal."
+    },
+    {
+      "question": "¿Puedo preparar la mezcla el día anterior?",
+      "answer": "Es mejor unir res y chorizo máximo 2 horas antes; si reposa toda la noche la sal vuelve elástica la carne."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

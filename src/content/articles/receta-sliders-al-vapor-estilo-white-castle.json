@@ -1,0 +1,219 @@
+{
+  "id": 318,
+  "slug": "receta-sliders-al-vapor-estilo-white-castle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Sliders al Vapor sobre Cama de Cebolla (White Castle)",
+  "metaDescription": "Prepara receta sliders al vapor cebolla con pesos en gramos y técnica paso a paso: Carne fina perforada cocinada en el vapor aromático de cebolla picada. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta sliders al vapor cebolla",
+  "secondaryKeywords": [
+    "como hacer sliders al vapor cebolla",
+    "receta sliders al vapor cebolla casera",
+    "receta sliders al vapor cebolla paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta sliders al vapor cebolla: Carne fina perforada cocinada en el vapor aromático de cebolla picada",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "50 g cuadrados de 7 x 7 cm por slider (8 sliders en total)",
+    "ingredients": [
+      "400 g de carne molida de res 80/20 muy fría (dividida en 8 láminas cuadradas de 50 g)",
+      "240 g de cebolla blanca finamente picada en brunoise de 3 mm (o rehidratada con caldo)",
+      "8 panes cuadrados tipo slider o pan de papa suave de 35 g c/u",
+      "120 g de queso Americano o Cheddar procesado de fundido rápido (8 lonjas finas)",
+      "60 ml de caldo de res suave o agua tibia para activar el vapor en la cama de cebolla",
+      "48 g de pepinillos encurtidos en rodajas finas (2 rodajas por slider)",
+      "40 g de mostaza amarilla clásica o kétchup opcional para untar",
+      "5 g de sal fina y 2 g de pimienta blanca o negra molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta sliders al vapor cebolla estilo White Castle extiende 400 g de carne molida 80/20 en una lámina de 4 mm, córtala en 8 cuadrados de 50 g y perfóralos con 5 orificios. Cocínalos sin voltear a 175 °C sobre una cama húmeda de 240 g de cebolla picada con 60 ml de caldo, cubiertos con queso y el pan encima para que el vapor impregne todo.",
+  "comparisonTable": {
+    "caption": "Parámetros exactos de gramaje, vapor y temperatura para 8 sliders",
+    "headers": [
+      "Elemento",
+      "Gramaje (8 unidades)",
+      "Temperatura en plancha",
+      "Tiempo y función técnica"
+    ],
+    "rows": [
+      [
+        "Cuadrados de res 80/20",
+        "400 g (8 x 50 g)",
+        "170 °C – 180 °C fuego medio",
+        "3,5 – 4 min sin voltear; cocción por vapor ascendente"
+      ],
+      [
+        "Cama de cebolla picada",
+        "240 g + 60 ml caldo",
+        "170 °C – 180 °C",
+        "2 min previos para sudar + 4 min liberando vapor"
+      ],
+      [
+        "Queso Americano / Cheddar",
+        "120 g (8 lonjas de 15 g)",
+        "Calor húmedo bajo tapa",
+        "60 s finales para fundirse dentro de los orificios"
+      ],
+      [
+        "Panecillos slider",
+        "280 g (8 x 35 g)",
+        "Vapor directo de cebolla",
+        "Últimos 45 – 60 s sobre la carne para ablandar la miga"
+      ],
+      [
+        "Pepinillos encurtidos",
+        "48 g (16 rodajas)",
+        "En frío al montar",
+        "Aportan contraste ácido limpio al pan vaporizado"
+      ],
+      [
+        "Sal y pimienta",
+        "5 g + 2 g",
+        "Sobre carne cruda",
+        "Espolvorear justo antes de apoyar sobre la cebolla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Cocción uniforme",
+      "bestFor": "Mantener un lecho parejo de cebolla húmeda y generar vapor constante sin quemar el fondo",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm con doble pico vertedor",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm capaz de albergar 4 sliders por tanda",
+        "Paredes de 4,8 cm que contienen la cama de cebolla y el caldo",
+        "Retención homogénea a fuego medio (175 °C) sin puntos fríos",
+        "Apta para gas, vitrocerámica, inducción y horno"
+      ],
+      "pros": [
+        "Evita que el azúcar natural de la cebolla se queme rápidamente",
+        "Su base pesada vaporiza el caldo de forma gradual y constante",
+        "Se limpia fácilmente desglasando con agua tibia"
+      ],
+      "cons": [
+        "Alcanza 2,4 kg de peso",
+        "Necesita una tapa metálica o campana del diámetro adecuado"
+      ],
+      "analysis": "Los sliders al vapor exigen fuego medio estable para sudar la cebolla y evaporar el caldo gradualmente sin quemar el fondo. La Lodge L10SK3 brilla a 175 °C: reparte el calor por todo el hierro evitando puntos ardientes que amarguen la cebolla picada, y sus paredes de 4,8 cm forman una cámara cerrada eficaz para cocinar cuatro cuadrados de 50 g con sus panes arriba.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-sliders-al-vapor",
+      "heading": "Por qué los sliders estilo White Castle nunca se voltean",
+      "level": 2,
+      "paragraphs": [
+        "La técnica original de Ohio rompe la regla de la costra Maillard: la carne nunca toca el metal directo, sino que reposa sobre un lecho aromático de cebolla hidratada.",
+        "Perforar cinco orificios en cada cuadrado de 50 g deja subir el vapor de cebolla a través de la carne, cociéndola pareja mientras perfuma el pan."
+      ],
+      "bullets": [
+        "Cero volteos: el vapor perfora la carne en 3,5 a 4 minutos sin secarla.",
+        "Láminas delgadas de 4 mm cortadas en cuadrados de 7 x 7 cm.",
+        "La cebolla picada debe mantenerse húmeda, nunca frita ni crocante."
+      ]
+    },
+    {
+      "id": "preparacion-laminas-y-perforado",
+      "heading": "Paso 1: Cómo laminar y perforar los cuadrados de carne de 50 g",
+      "level": 2,
+      "paragraphs": [
+        "Coloca los 400 g de carne molida 80/20 fría entre dos láminas de papel manteca y aplánala de forma uniforme con un rodillo o usando la prensa Cuisinart CSBP-100 hasta lograr un rectángulo de 14 x 28 cm y 4 mm de grosor.",
+        "Corta ocho cuadrados exactos de 7 x 7 cm con el canto de una espátula. Usando una brocheta gruesa o el mango de una cuchara de madera, abre cinco agujeros limpios en patrón de dado en cada porción y refrigera 15 minutos."
+      ],
+      "callout": {
+        "label": "Truco del perforado",
+        "text": "Los cinco orificios evitan que el cuadrado de carne se encoja y abombe hacia el centro; además canalizan el vapor de cebolla hacia el queso y el pan."
+      }
+    },
+    {
+      "id": "cama-cebolla-y-vaporizacion",
+      "heading": "Paso 2: Cómo hacer sliders al vapor cebolla en sartén de hierro",
+      "level": 2,
+      "paragraphs": [
+        "Pica 240 g de cebolla blanca en cubitos minúsculos de 3 mm. Precalienta la Lodge L10SK3 a 175 °C (fuego medio), esparce la mitad de la cebolla formando un colchón parejo en toda la base y vierte 30 ml de caldo de res o agua.",
+        "Suda la cebolla 2 minutos hasta que burbujee suave, apoya cuatro cuadrados de carne salpimentados encima y cubre la sartén con tapa durante 2 minutos y 30 segundos. Verás cómo el color rosado desaparece de abajo hacia arriba."
+      ],
+      "bullets": [
+        "Trabaja en dos tandas de 4 sliders para no saturar la sartén.",
+        "Si la cebolla empieza a secarse, añade 10 ml extra de agua tibia por un costado.",
+        "Comprueba con el termómetro ThermoPro TP19H que la carne alcance 71 °C seguros al ser láminas muy delgadas."
+      ]
+    },
+    {
+      "id": "vaporizado-pan-y-queso",
+      "heading": "Paso 3: Queso fundido y panecillos vaporizados en la misma sartén",
+      "level": 2,
+      "paragraphs": [
+        "Cuando los sliders suelten jugo por los orificios, coloca 15 g de queso americano sobre cada cuadrado.",
+        "Abre los panecillos y acomódalos encima aprovechando el vapor. Tapa 50 segundos más hasta que el queso selle los agujeros y la miga quede tibia y esponjosa."
+      ]
+    },
+    {
+      "id": "servicio-y-variaciones-caseras",
+      "heading": "Presentación clásica y ajustes de sabor para compartir",
+      "level": 2,
+      "paragraphs": [
+        "Desliza la espátula bajo la cama de cebolla para levantar cada slider con su base jugosa y agrega dos rodajas de pepinillo con mostaza amarilla.",
+        "Para un guiño criollo suave en reuniones, reemplaza la mostaza por tártara ligera o ají de pollería bien emulsionado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para replicar la técnica del vapor en casa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 entrega el calor suave y constante necesario para mantener la cama de cebolla en ebullición ligera sin quemarla, mientras la prensa Cuisinart CSBP-100 ayuda a compactar las planchas de carne de 4 mm antes de cortarlas.",
+      "Apóyate en el termómetro ThermoPro TP19H para verificar que el vapor haya cocinado el centro de las láminas hasta 71 °C sin pasarse de tiempo ni secar los bordes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué la receta original usa cebolla deshidratada rehidratada?",
+      "answer": "La versión de cadena emplea cebolla deshidratada porque absorbe caldo de forma muy regular. En casa, la cebolla blanca fresca picada fina con un poco de caldo logra un dulzor superior."
+    },
+    {
+      "question": "¿Se puede usar pan brioche normal en vez de panecillos cuadrados?",
+      "answer": "Sí, aunque conviene elegir panecillos pequeños de textura muy blanda y poco densa (tipo pan de papa o bollos de leche). Los panes artesanales de corteza dura absorben mal el vapor y pierden la mordida suave característica del slider."
+    },
+    {
+      "question": "¿Qué porcentaje de grasa funciona mejor para sliders al vapor?",
+      "answer": "Usa estrictamente mezcla 80/20. Una carne más magra (90/10) se reseca con rapidez durante la cocción al vapor y carece del sabor profundo que se mezcla con el caldo de cebolla."
+    },
+    {
+      "question": "¿Cuántos sliders se recomiendan por persona?",
+      "answer": "Al pesar apenas 50 g de carne por unidad, la ración estándar para una comida principal es de 3 a 4 sliders por persona, o 2 como entrada para compartir."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

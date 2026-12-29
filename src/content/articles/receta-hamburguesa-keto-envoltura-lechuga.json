@@ -1,0 +1,244 @@
+{
+  "id": 346,
+  "slug": "receta-hamburguesa-keto-envoltura-lechuga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Keto (Protein Style) en Lechuga y Portobello",
+  "metaDescription": "Prepara receta hamburguesa keto baja en carbohidratos con pesos en gramos y técnica paso a paso: Cero harina y máximo sabor: cómo envolver en lechuga iceberg sin desarmarse. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa keto baja en carbohidratos",
+  "secondaryKeywords": [
+    "como hacer hamburguesa keto baja en carbohidratos",
+    "receta hamburguesa keto baja en carbohidratos casera",
+    "receta hamburguesa keto baja en carbohidratos paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa keto baja en carbohidratos: Cero harina y máximo sabor: cómo envolver en lechuga iceberg sin desarmarse",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "160 g totales (2 discos smash de 80 g) por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida 75/25 o 80/20 en 4 bolas frías de 80 g",
+      "140 g de hojas externas grandes de lechuga iceberg frías y secas",
+      "2 sombreros grandes de portobello (160 g) sin tallo ni láminas oscuras",
+      "4 láminas (80 g) de queso cheddar maduro o suizo sin almidones",
+      "60 g de tocino ahumado crocante + 70 g de palta fuerte en láminas",
+      "40 g de mayonesa de palta sin azúcar + 10 g de mostaza Dijon",
+      "5 g de sal marina + 2 g de pimienta negra + 10 g de mantequilla clarificada (ghee)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1188,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa keto baja en carbohidratos que no se desarme, usa un soporte doble: sella sombreros de portobello sin humedad en mantequilla clarificada como base firme bajo dos discos smash 80/20 de 80 g con cheddar fundido, y envuelve todo en capas superpuestas de lechuga iceberg helada sujetas con papel manteca en forma de bolsillo.",
+  "comparisonTable": {
+    "caption": "Macros aproximados, gramajes por ración y técnica de armado sin pan",
+    "headers": [
+      "Componente keto",
+      "Peso por ración",
+      "Carbohidratos netos",
+      "Rol estructural"
+    ],
+    "rows": [
+      [
+        "Doble smash 80/20",
+        "160 g (2 x 80 g)",
+        "0 g",
+        "Costra Maillard con alta saciedad"
+      ],
+      [
+        "Lechuga iceberg",
+        "70 g (4 hojas grandes)",
+        "~1,5 g",
+        "Envoltura fresca tipo bolsillo"
+      ],
+      [
+        "Base de portobello",
+        "80 g (1 sombrero limpio)",
+        "~1,8 g",
+        "Soporte cálido que absorbe jugos"
+      ],
+      [
+        "Queso cheddar maduro",
+        "40 g (2 láminas)",
+        "~0,6 g",
+        "Pegamento térmico entre capas"
+      ],
+      [
+        "Palta, tocino y mayo",
+        "35 g + 30 g + 25 g",
+        "~1,4 g",
+        "Grasas saludables y contraste salino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Kit de Prensa y Espátula Pesada",
+      "badge": "Smash y portobello",
+      "bestFor": "Prensar los discos de 80 g y drenar humedad del portobello en la plancha",
+      "priceRange": "32 € – 44 € / $24 – $34",
+      "keySpecs": [
+        "Prensa plana de hierro fundido de 16,5 cm con base lisa",
+        "Espátula rígida de acero inoxidable para raspar bordes finos",
+        "Salero metálico incluido para sazonar en cada paso"
+      ],
+      "pros": [
+        "Aplasta bolas de 80 g hasta bordes de encaje ultracrocantes",
+        "Comprime brevemente el portobello para evaporar agua excedente",
+        "Traslada la torre doble entera sobre la cama de lechuga"
+      ],
+      "cons": [
+        "Usa papel manteca al prensar el hongo para no ensuciar el hierro",
+        "No apta para lavavajillas por la base de fundición"
+      ],
+      "analysis": "Al quitar el pan de una hamburguesa, el verdadero enemigo es el agua: el líquido del hongo y la grasa caliente ablandan las hojas hasta desarmar el bocado. El kit Cuisinart CSBP-100 resuelve ambos retos. Su prensa pesada comprime el portobello sobre sartén ardiente para expulsar humedad y luego aplasta las bolas de 80 g generando una costra crujiente que reemplaza la textura del pan tostado.",
+      "queryES": "Cuisinart CSBP-100 kit hamburguesas prensa espatula",
+      "queryUS": "Cuisinart CSBP-100 smash burger kit"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué fallan las hamburguesas keto y cómo evitar que se desarmen",
+      "paragraphs": [
+        "Muchos intentos sin pan apilan hojas blandas de lechuga con carne pesada y salsa suelta. Al primer mordisco la hoja se quiebra y terminas usando tenedor.",
+        "La técnica Protein Style usa dos trucos mecánicos: elegir hojas externas firmes de lechuga iceberg helada (recortando la vena gruesa en V) y envolver la base en un bolsillo de papel manteca."
+      ],
+      "bullets": [
+        "Sumerge las hojas en agua con hielo 10 minutos y sécalas por completo antes de armar.",
+        "Usa un sombrero de portobello dorado como base si buscas mordida más firme."
+      ],
+      "callout": {
+        "label": "Macros reales bajo control",
+        "text": "Esta receta aporta alrededor de 5,3 g de carbohidratos netos por hamburguesa doble con unos 42 g de proteína y 48 g de grasas."
+      }
+    },
+    {
+      "heading": "Preparación del hongo portobello sin exceso de humedad",
+      "paragraphs": [
+        "Retira los tallos de dos hongos portobello grandes y raspa suave las láminas oscuras internas con una cucharilla para evitar líquido terroso.",
+        "Calienta una sartén Lodge L10SK3 a 220 °C con 10 g de ghee, apoya los sombreros boca abajo y presiona 10 segundos con la prensa Cuisinart sobre papel manteca. Dora 2 minutos por lado y sala al final."
+      ],
+      "bullets": [
+        "No sales los hongos antes de sellar; la sal anticipada extrae agua.",
+        "Si prefieres keto sin hongos, omite el portobello y añade una quinta hoja de iceberg."
+      ]
+    },
+    {
+      "heading": "Doble smash 80/20 para sustituir el crujido del pan",
+      "paragraphs": [
+        "Sin pan tostado necesitas textura crocante en la propia carne. Sube la Lodge L10SK3 a 240 °C y coloca dos bolas frías de 80 g por tanda.",
+        "Aplasta 10 segundos hasta lograr discos finos con encaje, sazona, cocina 60 segundos, raspa, voltea, cubre con cheddar maduro sin fécula y retira a los 45 segundos."
+      ],
+      "table": {
+        "headers": [
+          "Capa (abajo a arriba)",
+          "Elemento",
+          "Temperatura",
+          "Función en el agarre"
+        ],
+        "rows": [
+          [
+            "Capa 1 (exterior)",
+            "2 hojas iceberg superpuestas",
+            "Bien frías (4 °C)",
+            "Copa sujeta con papel manteca"
+          ],
+          [
+            "Capa 2",
+            "Mayo-Dijon (15 g)",
+            "Fría",
+            "Aislante graso sobre la hoja"
+          ],
+          [
+            "Capa 3",
+            "Portobello sellado",
+            "Tibio (55 °C)",
+            "Base esponjosa que retiene jugos"
+          ],
+          [
+            "Capa 4",
+            "Doble smash + cheddar + tocino",
+            "Calientes (70 °C+)",
+            "Núcleo fundente unido por queso"
+          ],
+          [
+            "Capa 5 (cierre)",
+            "Palta + 2 hojas iceberg",
+            "Frescas",
+            "Cremosa y sellada por encima"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Técnica de envoltura firme en lechuga iceberg",
+      "paragraphs": [
+        "Extiende un cuadrado de papel manteca de 30 x 30 cm. En el centro superpone dos hojas cóncavas de lechuga mirando arriba formando un nido de 12 cm.",
+        "Unta mayo con Dijon, apoya el portobello tibio, encima el doble smash con queso y tocino, suma láminas de palta y tapa con dos hojas invertidas. Dobla las solapas inferiores del papel dejando libre solo la mitad superior."
+      ],
+      "callout": {
+        "label": "Seguridad térmica",
+        "text": "Si prefieres discos keto gruesos de 150 g en vez de smash, verifica con el ThermoPro TP19H los 71 °C internos."
+      }
+    },
+    {
+      "heading": "Aderezos sin azúcar y toque peruano bajo en carbohidratos",
+      "paragraphs": [
+        "Revisa las etiquetas de aderezos comerciales: muchos kétchups, mostazas y mayonesas esconden azúcar o almidones que rompen la cetosis.",
+        "Prepara en dos minutos una mayonesa casera con huevo, aceite de palta, limón sutil, sal y un toque de ají amarillo fresco sin venas (0,5 g netos) para un sabor limeño vibrante."
+      ],
+      "bullets": [
+        "Evita cebollas caramelizadas o BBQ azucaradas en días keto estrictos.",
+        "Para más crujido, cambia la palta por un disco fino de queso parmesano dorado en sartén."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas prácticas para hamburguesas sin pan",
+    "paragraphs": [
+      "Lograr bordes crocantes en discos smash y secar bien un portobello exige hierro pesado y prensado plano. La Lodge L10SK3 sostiene 240 °C sin hervir la carne ni los hongos, mientras el kit Cuisinart CSBP-100 aplasta y despega discos finos limpios.",
+      "Para variantes gruesas rellenas de queso, el ThermoPro TP19H garantiza jugosidad exacta en segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar lechuga romana o americana orgánica en lugar de iceberg?",
+      "answer": "La iceberg es superior por su copa rígida. Con romana o mantecosa necesitarás cuatro hojas dobles y envoltorio de papel bien ajustado."
+    },
+    {
+      "question": "¿El queso cheddar comercial tiene carbohidratos?",
+      "answer": "El queso en bloque maduro aporta menos de 0,5 g por lámina; el queso rallado en bolsa suele llevar fécula de papa para no pegarse."
+    },
+    {
+      "question": "¿Cuántos carbohidratos netos suma esta receta hamburguesa keto baja en carbohidratos?",
+      "answer": "Con portobello, iceberg y palta ronda los 5,3 g de carbohidratos netos por porción doble; sin el hongo baja a 3,5 g."
+    },
+    {
+      "question": "¿Se puede asar el portobello a la parrilla en vez de en sartén?",
+      "answer": "Sí, pincélalo con ghee y ásalo 3 minutos por lado sobre fuego medio-alto sin pasarte de tiempo para que conserve firmeza."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": 100,
+  "slug": "receta-hamburguesa-salsa-ocopa-papas-nativas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa con Salsa Ocopa de Huacatay y Maní Tostado",
+  "metaDescription": "Prepara receta hamburguesa salsa ocopa con pesos en gramos y técnica paso a paso: Huacatay fresco, ají mirasol, queso serrano y chips de papa huayro. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa salsa ocopa",
+  "secondaryKeywords": [
+    "como hacer hamburguesa salsa ocopa",
+    "receta hamburguesa salsa ocopa casera",
+    "receta hamburguesa salsa ocopa paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa salsa ocopa: Huacatay fresco, ají mirasol, queso serrano y chips de papa huayro",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 15,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g) por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 (asado de tira y paleta)",
+      "2 panes brioche o pan de papa suaves (75 g c/u)",
+      "80 g de queso fresco serrano o queso paria en 2 láminas",
+      "15 g de hojas frescas de huacatay sin tallos",
+      "35 g de ají mirasol hidratado y despepitado",
+      "30 g de maní tostado sin sal pelado",
+      "25 g de galletas de vainilla o soda trituradas",
+      "40 g de cebolla roja y 5 g de ajo pelado",
+      "55 ml de leche evaporada entera y 20 ml de aceite neutro",
+      "140 g de papa huayro nativa en láminas de 1,5 mm",
+      "20 g de mantequilla sin sal para el pan",
+      "5 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1095,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa con salsa ocopa necesitas 160 g de carne 80/20 por ración en dos discos smash de 80 g, 40 g de queso serrano y 45 g de ocopa emulsionada con 15 g de huacatay fresco, 35 g de ají mirasol soasado, 30 g de maní tostado y leche evaporada. Corona con chips de papa huayro sobre brioche tostado.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos exactos para 2 hamburguesas",
+    "headers": [
+      "Componente",
+      "Gramaje / ración",
+      "Temperatura",
+      "Tiempo y punto"
+    ],
+    "rows": [
+      [
+        "Salsa ocopa",
+        "45–50 g",
+        "Sofrito 160 °C",
+        "3 min sofrito + 90 s licuado denso"
+      ],
+      [
+        "Carne 80/20",
+        "160 g (2 x 80 g)",
+        "225 °C – 235 °C",
+        "90 s + 45 s (64 °C internos)"
+      ],
+      [
+        "Queso serrano / paria",
+        "40 g",
+        "Calor residual",
+        "30 s para ablandar sin fundir líquido"
+      ],
+      [
+        "Chips papa huayro",
+        "70 g crudo",
+        "165 °C aceite",
+        "2,5–3 min hasta crujido dorado"
+      ],
+      [
+        "Pan brioche",
+        "75 g",
+        "170 °C mantequilla",
+        "45 s hasta sello dorado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido de 26 cm",
+      "badge": "Calor estable",
+      "bestFor": "Sofrito del ají mirasol y sellado Maillard a 230 °C",
+      "category": "Sartén hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 26 cm",
+      "originSpec": "EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Fondo útil de 21 cm para dos smash juntas",
+        "Retención térmica alta sin hervir la carne",
+        "Apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Sofreí el ají y luego sella la carne en la misma pieza",
+        "Mantiene calor al prensar carne fría"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y requiere secado al fuego"
+      ],
+      "analysis": "La Lodge L10SK3 resuelve dos fases de esta receta: primero dora a temperatura controlada la cebolla, el ajo y el ají mirasol sin quemarlos, y luego acumula suficiente masa térmica a 230 °C para sellar dos discos smash de 80 g con costra tostada.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Smashed Burger Press",
+      "badge": "Prensado parejo",
+      "bestFor": "Aplastar discos de 80 g dentro de sartenes de 26 cm",
+      "category": "Prensa smash",
+      "materialSpec": "Hierro fundido liso",
+      "originSpec": "EE. UU.",
+      "priceRange": "22 € – 32 € / $16 – $24",
+      "keySpecs": [
+        "Diámetro de 16 cm",
+        "Base completamente lisa",
+        "Peso de 1,1 kg"
+      ],
+      "pros": [
+        "Bordes crujientes que sostienen la salsa cremosa",
+        "Encaja cómoda en la Lodge de 26 cm"
+      ],
+      "cons": [
+        "Requiere papel manteca para cero adherencia"
+      ],
+      "analysis": "La Cuisinart CSBP-100 aplasta cada bola de 80 g en 10 segundos hasta dejar un disco fino de costra firme capaz de equilibrar la cremosidad de la salsa ocopa.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 cast iron smashed burger press"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital",
+      "badge": "Control de fritura y carne",
+      "bestFor": "Clavar 165 °C en aceite para chips y 64 °C internos",
+      "category": "Termómetro digital",
+      "materialSpec": "Sonda fina inoxidable IP65",
+      "originSpec": "EE. UU.",
+      "priceRange": "20 € – 29 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 segundos",
+        "Rango -50 °C a 300 °C"
+      ],
+      "pros": [
+        "Evita quemar la papa huayro rica en azúcares",
+        "Confirma punto jugoso de la carne"
+      ],
+      "cons": [
+        "No dejar sumergido en fritura continua"
+      ],
+      "analysis": "La papa huayro se oscurece rápido si el aceite supera 175 °C. El ThermoPro TP19H clava los 165 °C exactos de fritura y luego verifica los 64 °C internos en los discos smash.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-arequipeno-en-burger",
+      "heading": "Equilibrio arequipeño entre huacatay, maní y carne sellada",
+      "level": 2,
+      "paragraphs": [
+        "Para funcionar entre panes, la ocopa arequipeña debe quedar más densa que la versión de entrada: el maní tostado y la galleta ligan la emulsión para que no resbale.",
+        "El aroma herbal del huacatay y el ají mirasol contrastan con la costra Maillard, el queso serrano tibio y el crujido seco de la papa huayro."
+      ],
+      "bullets": [
+        "Descarta tallos gruesos del huacatay para evitar notas amargas.",
+        "Usa maní tostado sin sal para controlar tú el punto salino."
+      ]
+    },
+    {
+      "id": "paso-1-salsa-ocopa-estable",
+      "heading": "Paso 1: Emulsión de la salsa ocopa densa",
+      "level": 2,
+      "paragraphs": [
+        "Sofríe 3 minutos en la Lodge L10SK3 con 10 ml de aceite la cebolla roja, el ajo y el ají mirasol previamente hidratado sin venas ni pepas.",
+        "Licúa 90 segundos ese sofrito con las hojas de huacatay, el maní, la galleta, la leche evaporada, 10 ml de aceite y 30 g del queso serrano hasta lograr crema untable firme; ajusta con 2 g de sal."
+      ],
+      "callout": {
+        "label": "Ajuste de textura",
+        "text": "Si queda fluida tras licuar, agrega media galleta extra y pulsa 5 segundos: debe sostenerse firme en cuchara."
+      }
+    },
+    {
+      "id": "paso-2-chips-papa-huayro",
+      "heading": "Paso 2: Chips crujientes de papa huayro sin quemar",
+      "level": 2,
+      "paragraphs": [
+        "Lamina los 140 g de papa huayro a 1,5 mm conservando su piel, enjuaga 2 minutos en agua fría para quitar almidón y seca por completo con paño limpio.",
+        "Fríe en aceite a 165 °C medidos con el ThermoPro TP19H durante 2,5 a 3 minutos hasta lograr chips dorados y crocantes; escurre en papel y sala al instante."
+      ]
+    },
+    {
+      "id": "paso-3-smash-y-queso-serrano",
+      "heading": "Paso 3: Sellado de la carne 80/20 y queso serrano",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes brioche con mantequilla 45 segundos a 170 °C en la Lodge L10SK3 y retíralos. Sube la sartén a 230 °C, apoya dos bolas de 80 g salpimentadas y prénsalas 10 segundos con la Cuisinart CSBP-100 usando papel manteca.",
+        "Dora 90 segundos, voltea raspando la costra, apoya una lámina de queso serrano o paria por disco y cocina 45 segundos hasta 64 °C internos."
+      ]
+    },
+    {
+      "id": "paso-4-ensamblaje-crocante",
+      "heading": "Paso 4: Montaje para conservar el crujido",
+      "level": 2,
+      "paragraphs": [
+        "Unta 25 g de ocopa en la base del brioche, acomoda los discos dobles con queso tibio y añade 20 g de salsa encima.",
+        "Coloca un puñado de chips de papa huayro justo bajo la tapa superior para aislarlos del vapor de la carne y servir con crujido intacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para clavar la receta en casa",
+    "paragraphs": [
+      "La Lodge L10SK3 y la prensa Cuisinart CSBP-100 garantizan costra Maillard uniforme en 90 segundos, mientras el termómetro ThermoPro TP19H clava los 165 °C del aceite para chips perfectos y los 64 °C de la carne."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo sustituyo el huacatay o ají mirasol fuera del Perú?",
+      "answer": "En tiendas latinas venden pasta de huacatay y ají mirasol en frasco; en emergencia extrema mezcla 10 g de menta y 5 g de cilantro fresco."
+    },
+    {
+      "question": "¿El queso fresco serrano funde como el cheddar?",
+      "answer": "No se vuelve líquido: se ablanda manteniendo cuerpo firme y suave como el queso frito tradicional; el queso paria funde algo más."
+    },
+    {
+      "question": "¿Puedo hacer la salsa ocopa el día anterior?",
+      "answer": "Sí, reposada en nevera toma mejor cuerpo. Sácala 15 minutos antes y aligera con una cucharadita de leche evaporada si espesó."
+    },
+    {
+      "question": "¿Qué papa usar si no consigo papa huayro?",
+      "answer": "Usa papa amarilla peruana, peruanita o variedades firmes secas como Agria o Monalisa laminadas muy finas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

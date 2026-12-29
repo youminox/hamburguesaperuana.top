@@ -1,0 +1,203 @@
+{
+  "id": 325,
+  "slug": "receta-hamburguesa-asado-de-tira-y-aguja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Asado de Tira (Short Rib) y Aguja",
+  "metaDescription": "Prepara receta hamburguesa asado de tira y aguja con pesos en gramos y técnica paso a paso: Blend de alta intensidad cárnica ideal para smash doble y parrilla. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa asado de tira y aguja",
+  "secondaryKeywords": [
+    "como hacer hamburguesa asado de tira y aguja",
+    "receta hamburguesa asado de tira y aguja casera",
+    "receta hamburguesa asado de tira y aguja paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa asado de tira y aguja: Blend de alta intensidad cárnica ideal para smash doble y parrilla",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "160 g (2 discos smash de 80 g) o 180 g a la parrilla",
+    "ingredients": [
+      "160 g de asado de tira sin hueso (short rib) picado o molido a 4,5 mm",
+      "160 g de aguja de res (chuck) con buena infiltración grasa",
+      "2 panes de papa suave o brioche clásico (75 g c/u)",
+      "60 g de queso Cheddar americano fundente en 4 láminas finas",
+      "40 g de cebolla blanca cortada en láminas ultrafinas de 1 mm (estilo Oklahoma opcional)",
+      "30 g de pepinillos encurtidos en rodajas y 20 g de mantequilla sin sal para el pan",
+      "40 g de salsa burger clásica (25 g mayonesa, 10 g kétchup, 5 g mostaza amarilla y gotas de vinagre de pepinillos)",
+      "5 g de sal fina marina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La receta hamburguesa asado de tira y aguja combina 50 % asado de tira sin hueso por su sabor bovino intenso y 50 % aguja por su textura equilibrada 80/20. Forma cuatro bolas de 80 g para smash doble en hierro fundido a 235 °C prensando 10 segundos, o dos medallones de 180 g a la parrilla hasta 63 °C internos.",
+  "comparisonTable": {
+    "caption": "Versatilidad del blend 50/50 Asado de Tira y Aguja según método de cocción",
+    "headers": [
+      "Método elegido",
+      "Peso y formato",
+      "Temperatura superficie",
+      "Tiempo y resultado en boca"
+    ],
+    "rows": [
+      [
+        "Smash doble en plancha",
+        "2 bolas de 80 g por burger",
+        "235 °C – 245 °C hierro seco",
+        "90 s cara 1 (10 s prensa) + 45 s cara 2: bordes encaje crujientes"
+      ],
+      [
+        "Medallón clásico en sartén",
+        "1 disco de 180 g (2 cm)",
+        "220 °C hierro fundido",
+        "3 min por lado (63 °C internos): mordida jugosa y uniforme"
+      ],
+      [
+        "Parrilla al carbón",
+        "1 disco de 180 g – 200 g",
+        "Brases medias-altas (240 °C)",
+        "3,5 min por lado: aroma ahumado sin resecar la aguja"
+      ],
+      [
+        "Pan de papa sellado",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s: miga suave que abraza el blend sin romperse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido para Smash Burger",
+      "badge": "Encaje crujiente uniforme",
+      "bestFor": "Aplastar discos de 80 g de asado de tira y aguja con contacto total en la plancha",
+      "priceRange": "20 € – 30 € / $18 – $25",
+      "keySpecs": [
+        "Base circular lisa de hierro fundido de 16,5 cm",
+        "Peso de 1,3 kg para presión pareja con una mano",
+        "Mango en espiral que disipa calor"
+      ],
+      "pros": [
+        "Aplana bolas de 80 g de forma simétrica con bordes encaje",
+        "Mantiene la carne pegada al hierro los 10 s iniciales",
+        "Fácil de limpiar y sin tornillos en la base"
+      ],
+      "cons": [
+        "Conviene usar papel manteca sobre la carne",
+        "Su diámetro exige sartenes de al menos 25 cm"
+      ],
+      "analysis": "Un blend 50 % asado de tira y 50 % aguja posee la proporción ideal de grasa colagenosa para caramelizar al instante, pero aplastarlo con una espátula flexible común genera un disco desigual. La prensa Cuisinart CSBP-100 distribuye 1,3 kg de presión vertical exacta sobre una base lisa de 16,5 cm. Al prensar las bolas de 80 g durante diez segundos sobre papel manteca, fuerzas toda la grasa del short rib contra el hierro a 240 °C, logrando bordes oscuros y crocantes mientras el interior conserva la jugosidad de la aguja.",
+      "queryES": "Cuisinart CSBP-100 prensa hierro fundido hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-short-rib-y-aguja",
+      "heading": "Por qué el 50 % asado de tira y 50 % aguja es el blend dorado de las hamburgueserías",
+      "level": 2,
+      "paragraphs": [
+        "Esta pareja de cortes explica el sabor profundo de las hamburgueserías especializadas. El asado de tira sin hueso aporta grasa intermuscular rica en notas tostadas.",
+        "La aguja equilibra con fibra magra tierna y buena cohesión natural sin huevo ni pan rallado, logrando un 80/20 exacto."
+      ],
+      "bullets": [
+        "Retira cartílagos y hueso del asado de tira antes de moler.",
+        "Pide molido de 4,5 mm para smash o 6 mm para parrilla.",
+        "Mantén el blend por debajo de 4 °C antes de aplastar."
+      ]
+    },
+    {
+      "id": "preparacion-salsa-y-bolas",
+      "heading": "Paso 1: Salsa burger, láminas de cebolla y porcionado exacto",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla mayonesa, kétchup, mostaza amarilla y cinco gotas de vinagre de pepinillos; refrigera mientras cocinas.",
+        "Divide los 320 g fríos en cuatro bolas sueltas de 80 g para smash doble o en dos medallones de 160 g para parrilla sin compactar en exceso."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Precalienta la base de la prensa Cuisinart CSBP-100 apoyándola 30 segundos en la sartén antes de usar papel manteca."
+      }
+    },
+    {
+      "id": "tecnica-smash-y-parrilla",
+      "heading": "Paso 2: Ejecución en smash doble (y alternativa en parrilla)",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes en la Lodge L10SK3 con 20 g de mantequilla por 45 segundos y retira. Sube el hierro a 235 °C – 240 °C en seco.",
+        "Apoya dos bolas de 80 g, salpimienta, cubre con papel manteca y presiona 10 segundos con la Cuisinart CSBP-100. Cocina 90 s, raspa la costra con espátula rígida, voltea, suma Cheddar y termina 45 s."
+      ],
+      "bullets": [
+        "En parrilla con discos de 160 g – 180 g, sella 3 minutos por lado sin prensar.",
+        "Mide con el ThermoPro TP19H en formato grueso para retirar a 63 °C internos.",
+        "Para estilo Oklahoma, presiona 20 g de cebolla fina sobre la carne al aplastar."
+      ]
+    },
+    {
+      "id": "armado-doble-cheddar",
+      "heading": "Paso 3: Montaje clásico de doble disco para mordida perfecta",
+      "level": 2,
+      "paragraphs": [
+        "Unta 20 g de salsa en la base tostada y coloca cuatro rodajas de pepinillo para aportar acidez crujiente.",
+        "Apila ambos discos smash con Cheddar fundido entre capas, agrega salsa en la corona y presiona suavemente dos segundos."
+      ]
+    },
+    {
+      "id": "conservacion-y-ajustes",
+      "heading": "Cómo congelar el blend y ajustes de sabor peruano",
+      "level": 2,
+      "paragraphs": [
+        "Si mueles 1 kg, congela las bolas de 80 g envueltas individualmente en film; descongelan en nevera manteniendo la textura.",
+        "Para un giro criollo, sustituye el kétchup de la salsa por 10 g de crema de ají amarillo y gotas de limón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "El trío técnico para dominar el blend short rib y aguja",
+    "paragraphs": [
+      "La Lodge L10SK3 transfiere calor violento a 240 °C y la prensa Cuisinart CSBP-100 aplasta las bolas de 80 g de forma simétrica para lograr bordes encaje.",
+      "En formato medallón grueso para parrilla, utiliza el termómetro ThermoPro TP19H para clavar 63 °C internos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre asado de tira y aguja en una hamburguesa?",
+      "answer": "El asado de tira (short rib) aporta grasa intermuscular muy sabrosa y un aroma intenso a carne asada, mientras la aguja (chuck) brinda fibra tierna, buena proporción de carne magra y estructura estable para que el disco no se desarme."
+    },
+    {
+      "question": "¿Sirve este blend si quiero hacer hamburguesas gruesas a la parrilla en lugar de smash?",
+      "answer": "Sí, es uno de los blends más versátiles que existen. Para parrilla solo pide molido de 6 mm, forma medallones de 180 a 200 g sin compactar demasiado y retíralos entre 60 °C y 63 °C internos."
+    },
+    {
+      "question": "¿Necesito añadir grasa adicional a la sartén para hacer smash con short rib?",
+      "answer": "No. La sartén debe estar completamente seca al apoyar las bolas de carne; el propio 20 % de grasa del asado de tira y la aguja se fundirá en cinco segundos y facilitará el caramelizado directo contra el hierro."
+    },
+    {
+      "question": "¿Por qué mis discos smash se encogen mucho al tocar la sartén?",
+      "answer": "Suele ocurrir si retiras la prensa antes de completar los 8 a 10 segundos de presión constante o si la sartén está por debajo de 210 °C, impidiendo que la proteína se adhiera y selle rápido sobre el metal."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

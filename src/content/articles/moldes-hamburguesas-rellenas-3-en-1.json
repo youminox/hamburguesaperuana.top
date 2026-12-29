@@ -1,0 +1,285 @@
+{
+  "id": 90,
+  "slug": "moldes-hamburguesas-rellenas-3-en-1",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "contentFormat": "transactional",
+  "cluster": "prensas-y-kits-smash",
+  "title": "Mejores Moldes 3 en 1 para Hamburguesas Rellenas Juicy Lucy",
+  "metaDescription": "Compara los mejores moldes antiadherentes 3 en 1 para hacer hamburguesas rellenas de queso cheddar, clásicas de 180 g y mini sliders.",
+  "primaryKeyword": "molde hamburguesas rellenas 3 en 1",
+  "secondaryKeywords": [
+    "molde hamburguesas rellenas 3 en 1 amazon",
+    "molde hamburguesas rellenas 3 en 1 opiniones",
+    "molde hamburguesas rellenas 3 en 1 calidad precio",
+    "Cuisinart CABP-300"
+  ],
+  "searchIntentSummary": "Comparativa comercial y análisis técnico de molde hamburguesas rellenas 3 en 1 en Amazon.es y Amazon.com",
+  "amazonBrandsModels": [
+    "Cuisinart CABP-300",
+    "Weston Burger Express",
+    "Grillart 3-in-1 Press",
+    "Bellemain Stuffed Press"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1634,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores moldes 3 en 1 para hamburguesas rellenas Juicy Lucy integran base desmontable, cavidad profunda para queso fundido y adaptador de mini sliders en plástico libre de BPA o aluminio fundido antiadherente. El Cuisinart CABP-300 lidera por su sellado hermético de bordes, Grillart 3-in-1 Press destaca por incluir papel encerado y Bellemain Stuffed Press sobresale en firmeza.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores moldes 3 en 1 para hamburguesas rellenas y sliders en Amazon",
+    "headers": [
+      "Modelo",
+      "Material principal",
+      "Funciones incluidas",
+      "Capacidad de carne",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Cuisinart CABP-300",
+        "Plástico ABS grado alimentario antiadherente",
+        "Rellena Juicy Lucy + clásica 180 g + slider 65 g",
+        "110 g a 230 g",
+        "Borde sellador preciso sin fugas de queso"
+      ],
+      [
+        "Grillart 3-in-1 Burger Press",
+        "ABS reforzado libre de BPA",
+        "Rellena + clásica estriada + mini slider",
+        "100 g a 225 g",
+        "Incluye 100 discos de papel antiadherente"
+      ],
+      [
+        "Bellemain Stuffed Burger Press",
+        "ABS grueso texturizado",
+        "Rellena profunda + clásica + slider",
+        "115 g a 250 g",
+        "Cavidad amplia para rellenos generosos"
+      ],
+      [
+        "Weston Burger Express (aluminio)",
+        "Aluminio fundido antiadherente",
+        "Hamburguesa clásica regulable (6 a 38 mm)",
+        "110 g a 450 g",
+        "Construcción metálica con expulsión por resorte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CABP-300 Stuffed Burger Press 3 en 1",
+      "badge": "Ganador Juicy Lucy",
+      "bestFor": "Preparar hamburguesas rellenas herméticas sin que el cheddar explote en la parrilla",
+      "priceRange": "18 € – 26 € / $14 – $20",
+      "keySpecs": [
+        "Diseño modular 3 en 1: rellenas, clásicas de 110–225 g y mini sliders",
+        "Base con fondo removible que libera el medallón sin deformarlo",
+        "Plástico ABS libre de BPA apto para rejilla superior de lavavajillas"
+      ],
+      "pros": [
+        "El accesorio de cavidad deja paredes laterales de grosor constante",
+        "Sella muy bien la tapa superior de carne sobre la base evitando grietas",
+        "Cambio rápido entre modo slider y modo clásico sin piezas frágiles"
+      ],
+      "cons": [
+        "No incluye discos de papel manteca de serie en todas las ediciones",
+        "Las estrías internas requieren cepillo suave para limpiar grasa fría"
+      ],
+      "analysis": "El mayor riesgo en una Juicy Lucy rellena de cheddar o queso paria es que el borde lateral se abra al calentarse y derrame el relleno en la sartén. El Cuisinart CABP-300 resuelve este fallo con dos prensas calibradas: el émbolo estrecho excava un pozo uniforme manteniendo doce milímetros de pared lateral, y el prensador ancho sella la tapa superior sobre el perímetro. Su base móvil empuja la pieza terminada desde abajo sin deformar la costura, y al quitar el inserto central produce mini sliders de sesenta y cinco gramos en segundos.",
+      "queryES": "Cuisinart CABP-300 molde hamburguesas",
+      "queryUS": "Cuisinart CABP-300 Stuffed Burger Press"
+    },
+    {
+      "name": "Grillart 3-in-1 Hamburger Patty Maker (con 100 papeles)",
+      "badge": "Kit más completo",
+      "bestFor": "Quienes desean empezar de inmediato con papeles separadores para congelar lotes",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Tres moldes en un cuerpo: rellenas, estándar hasta 225 g y sliders",
+        "Incluye 100 hojas circulares de papel encerado antiadherente",
+        "Superficie interior ranurada antiadherente libre de BPA"
+      ],
+      "pros": [
+        "El paquete de 100 papeles evita que la carne se pegue al molde o entre sí",
+        "Precio muy competitivo para el conjunto completo de accesorios",
+        "Peso ligero y desmontaje en cuatro piezas fáciles de lavar"
+      ],
+      "cons": [
+        "Plástico ligeramente más liviano que el aluminio fundido de Weston",
+        "Las estrías dejan marcas decorativas que reducen contacto en plancha lisa"
+      ],
+      "analysis": "Grillart resuelve desde la caja el problema de que la carne cruda se pegue al plástico al incluir cien discos de papel encerado cortados al diámetro exacto del molde. Esto permite preparar tandas completas de hamburguesas rellenas listas para refrigerar o apilar en el congelador sin romper los bordes. Su mecánica de tres funciones —rellena, clásica y mini slider— funciona igual de ágil que modelos más caros, aunque conviene presionar con fuerza moderada sobre la mezcla 80/20 para no compactar en exceso.",
+      "queryES": "Grillart 3-in-1 Burger Press",
+      "queryUS": "Grillart 3-in-1 Burger Press"
+    },
+    {
+      "name": "Bellemain Stuffed Burger Press 3-in-1",
+      "badge": "Mayor cavidad",
+      "bestFor": "Rellenos abundantes de doble queso, jalapeños, cebolla caramelizada o champiñones",
+      "priceRange": "19 € – 27 € / $15 – $21",
+      "keySpecs": [
+        "Polímero ABS de pared gruesa resistente a presión manual fuerte",
+        "Cavidad profunda pensada para porciones de hasta 250 g",
+        "Base desmontable y adaptador interno para mini hamburguesas"
+      ],
+      "pros": [
+        "Permite rellenos más generosos sin adelgazar demasiado el fondo",
+        "Mango ancho anatómico que reparte mejor la fuerza de la palma",
+        "Muy estable sobre la encimera durante el prensado"
+      ],
+      "cons": [
+        "Las hamburguesas rellenas resultantes quedan bastante altas y pesadas",
+        "Menor disponibilidad puntual en Amazon España frente a Cuisinart"
+      ],
+      "analysis": "Para rellenos generosos que combinan queso cheddar, cebolla caramelizada y tocino crocante, la Bellemain Stuffed Burger Press ofrece paredes más altas y una cavidad profunda superior al promedio. Esto evita que el fondo quede demasiado fino al sellar piezas de hasta 250 gramos. Su cuerpo de ABS grueso transmite solidez sobre la encimera cuando trabajas con carne bien fría, y el modo clásico estandariza hamburguesas de parrilla conservando una mordida suelta si evitas apretar en exceso.",
+      "queryES": "Bellemain Stuffed Burger Press molde",
+      "queryUS": "Bellemain Stuffed Burger Press"
+    },
+    {
+      "name": "Weston Burger Express (Aluminio Fundido Antiadherente)",
+      "badge": "Construcción metálica",
+      "bestFor": "Quienes priorizan durabilidad metálica en hamburguesas clásicas de grosor regulable frente al relleno",
+      "priceRange": "28 € – 39 € / $24 – $34",
+      "keySpecs": [
+        "Cuerpo de aluminio fundido pesado con recubrimiento antiadherente",
+        "Botón superior de resorte que eleva la placa para extraer el disco",
+        "Regulación de peso continua entre 110 g y 450 g (6 a 38 mm)"
+      ],
+      "pros": [
+        "Solidez metálica muy superior a cualquier molde plástico",
+        "Sistema de expulsión con resorte rápido para preparar docenas de discos",
+        "Permite ajustar el grosor exacto girando la tuerca del émbolo"
+      ],
+      "cons": [
+        "No trae inserto específico para excavar rellenos ni modo mini slider",
+        "Debe lavarse a mano para cuidar el revestimiento antiadherente"
+      ],
+      "analysis": "Aunque el Weston Burger Express no incluye cavidad 3 en 1 para Juicy Lucy ni mini sliders, destaca como alternativa de aluminio fundido frente al plástico ABS. Su placa eyectora con resorte permite ajustar grosores desde seis hasta treinta y ocho milímetros para producir decenas de hamburguesas clásicas idénticas. Para rellenarlas con el Weston debes unir dos discos finos manualmente alrededor del queso; si priorizas Juicy Lucy rápidas gana Cuisinart, pero en durabilidad metálica pura Weston dura décadas.",
+      "queryES": "Weston Burger Express prensa hamburguesas",
+      "queryUS": "Weston Burger Express hamburger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-molde-3en1-vs-prensa-smash",
+      "heading": "Molde 3 en 1 vs. prensa plana smash: cuándo usar cada herramienta",
+      "level": 2,
+      "paragraphs": [
+        "Un molde 3 en 1 sirve para dar forma en frío sobre la tabla a hamburguesas rellenas, medallones de 180 g o sliders; una prensa smash de acero trabaja en caliente directo sobre la plancha.",
+        "Nunca acerques un molde plástico ABS al fuego: úsalo únicamente para porcionar y sellar antes de cocinar en sartén o parrilla."
+      ],
+      "bullets": [
+        "Molde 3 en 1: ideal para rellenos de queso fundido, sliders uniformes y tandas de congelado.",
+        "Prensa smash de acero 304 o hierro: obligatoria para discos finos de 80 g con bordes crujientes.",
+        "Usar moldes en frío evita quemaduras y permite armar doce piezas en diez minutos."
+      ]
+    },
+    {
+      "id": "como-sellar-juicy-lucy-sin-fugas",
+      "heading": "Técnica exacta para sellar una Juicy Lucy sin que explote el queso",
+      "level": 2,
+      "paragraphs": [
+        "Las fugas ocurren por bordes mal sellados o quesos con exceso de humedad libre como mozzarella fresca sin escurrir.",
+        "Usa 130 g de carne fría en la base ahuecada, coloca máximo 30 g de cheddar, edam o gouda en el centro, cubre con 65 g de carne y sella el borde con el prensador ancho."
+      ],
+      "callout": {
+        "label": "Regla térmica del queso relleno",
+        "text": "Después de armar la Juicy Lucy en el molde, refrigérala 20 minutos antes de llevarla al fuego y evita aplastarla con la espátula mientras se cocina."
+      }
+    },
+    {
+      "id": "peso-ideal-y-mezcla-de-carne",
+      "heading": "Gramajes ideales para rellenas, clásicas y sliders según el molde",
+      "level": 2,
+      "paragraphs": [
+        "Sobrecargar la cavidad genera bordes rebosados que se abren en parrilla; respetar los gramajes mantiene costuras limpias y cocción pareja.",
+        "Trabaja siempre con carne 80/20 fría (2–4 °C) sin añadir huevo ni pan rallado, pues la grasa fría une naturalmente el contorno."
+      ],
+      "table": {
+        "headers": [
+          "Modo del molde 3 en 1",
+          "Peso carne base",
+          "Relleno / tapa",
+          "Tiempo sugerido en sartén o parrilla"
+        ],
+        "rows": [
+          [
+            "Juicy Lucy rellena",
+            "120 g – 130 g",
+            "30 g queso + 65 g tapa",
+            "4,5 min por lado a 185 °C (70 °C internos)"
+          ],
+          [
+            "Hamburguesa clásica",
+            "170 g – 190 g",
+            "Sin relleno",
+            "3,5 min por lado a 200 °C (65 °C internos)"
+          ],
+          [
+            "Mini slider",
+            "60 g – 70 g",
+            "Sin relleno",
+            "2 min por lado a 210 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-encerado-y-congelacion",
+      "heading": "Uso de papeles separadores para preparar lotes y congelar sin roturas",
+      "level": 2,
+      "paragraphs": [
+        "Poner un disco de papel encerado en el fondo removible antes de cargar la carne acelera el armado y evita raspar el molde.",
+        "Coloca otro papel encima al terminar para apilar tandas completas y congelarlas hasta tres meses sin que se peguen."
+      ]
+    },
+    {
+      "id": "errores-coccion-hamburguesas-rellenas",
+      "heading": "Tres errores al cocinar hamburguesas de molde que arruinan la jugosidad",
+      "level": 2,
+      "paragraphs": [
+        "Evita comprimir la carne con demasiada fuerza dentro del molde; basta una presión moderada para sellar el contorno sin apelmazar el interior.",
+        "En la parrilla, nunca pinches la carne ni la sirvas sin tres minutos de reposo, o perderás el queso fundido y te quemarás el paladar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para elegir el mejor molde 3 en 1 en Amazon",
+    "paragraphs": [
+      "Si buscas el mejor sellado para Juicy Lucy y facilidad de desmontaje, el Cuisinart CABP-300 ofrece la geometría más equilibrada del mercado a un precio muy contenido. Si prefieres un paquete listo para usar con cien hojas separadoras desde el primer día, elige el Grillart 3-in-1.",
+      "Para rellenos muy abundantes opta por la cavidad profunda de Bellemain, y reserva el aluminio fundido del Weston Burger Express solo si tu prioridad absoluta son hamburguesas clásicas sin relleno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un molde 3 en 1 para hacer smash burgers?",
+      "answer": "No directamente en caliente, porque estos moldes son de plástico ABS diseñados para formar medallones gruesos, rellenos o sliders en frío. Para smash burgers necesitas una prensa plana de acero inoxidable o hierro fundido."
+    },
+    {
+      "question": "¿Qué queso funciona mejor dentro de una hamburguesa rellena Juicy Lucy?",
+      "answer": "Funcionan mejor los quesos semicurados o fundentes de baja humedad libre como cheddar maduro, edam, gouda o queso paria en cubos pequeños, evitando quesos muy acuosos que sueltan suero al calentar."
+    },
+    {
+      "question": "¿Cómo evitar que la carne se pegue al molde de plástico?",
+      "answer": "Coloca un disco de papel encerado o manteca en la base del molde y otro debajo del émbolo superior antes de presionar, o humedece ligeramente las paredes del molde con agua fría."
+    },
+    {
+      "question": "¿Cuánto reposo necesita una hamburguesa rellena tras salir de la parrilla?",
+      "answer": "Debe reposar entre 3 y 4 minutos fuera del fuego sobre rejilla o tabla antes de morderla, para que los jugos de la carne se redistribuyan y el núcleo de queso fundido baje a una temperatura agradable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-smash-burger",
+    "mejores-kits-smash-burger-amazon",
+    "prensas-smash-acero-inoxidable-304",
+    "mejores-planchas-para-hamburguesas"
+  ]
+}

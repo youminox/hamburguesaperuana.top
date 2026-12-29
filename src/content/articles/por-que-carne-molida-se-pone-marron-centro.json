@@ -1,0 +1,179 @@
+{
+  "id": 175,
+  "slug": "por-que-carne-molida-se-pone-marron-centro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Por Qué la Carne Molida se Pone Marrón en el Centro: Oxidación vs Daño",
+  "metaDescription": "Guía técnica completa sobre carne molida marron por dentro esta mala: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "carne molida marron por dentro esta mala",
+  "secondaryKeywords": [
+    "carne molida marron por dentro esta mala guia",
+    "carne molida marron por dentro esta mala peru",
+    "carne molida marron por dentro esta mala consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo carne molida marron por dentro esta mala con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que la carne molida se vea marrón o grisácea por dentro mientras luce rojo brillante por fuera suele ser normal y no significa que esté malograda. Ocurre porque el oxígeno no penetra al centro del paquete, impidiendo formar oximioglobina roja y dejando la mioglobina en estado reducido u oxidado. Solo debes descartarla si tiene olor ácido o amoniacal, textura viscosa o fecha vencida.",
+  "comparisonTable": {
+    "caption": "Diagnóstico visual y sensorial: oxidación normal vs carne malograda",
+    "headers": [
+      "Color observado",
+      "Pigmento / causa",
+      "Olor y tacto",
+      "¿Es segura?"
+    ],
+    "rows": [
+      [
+        "Rojo cereza exterior",
+        "Oximioglobina con oxígeno",
+        "Limpio, firme y húmedo",
+        "Sí, óptima para hamburguesa"
+      ],
+      [
+        "Púrpura al vacío",
+        "Deoximioglobina sin oxígeno",
+        "Neutro, enrojece al airear",
+        "Sí, si estuvo bajo 4 °C"
+      ],
+      [
+        "Marrón / gris en el centro",
+        "Baja presión de oxígeno (metamioglobina)",
+        "Olor cárnico normal, sin baba",
+        "Sí, cocinar a 71 °C internos"
+      ],
+      [
+        "Marrón verdoso o opaco",
+        "Proliferación bacteriana",
+        "Olor agrio o amoniacal; babosa",
+        "No, desechar de inmediato"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control sanitario",
+      "bestFor": "Verificar 71 °C internos en carne molida comercial y medir cadena de frío",
+      "category": "Termómetro de sonda",
+      "materialSpec": "Sonda de acero inoxidable impermeable IP65",
+      "originSpec": "EE. UU.",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura rápida en 3 – 4 segundos con precisión ±0,5 °C",
+        "Rango de -50 °C a 300 °C para refrigeración y plancha",
+        "Pantalla retroiluminada giratoria e imán trasero"
+      ],
+      "pros": [
+        "Confirma los 71 °C seguros sin sobrecocinar medallones",
+        "Permite comprobar que tu nevera conserve 0 °C – 4 °C",
+        "Lavable bajo el grifo gracias a su sellado IP65"
+      ],
+      "cons": [
+        "No mide temperatura superficial sin contacto",
+        "Funciona con pila AAA"
+      ],
+      "analysis": "Cuando cocinas carne molida envasada con el núcleo marrón por falta de oxígeno, la regla clave es no servirla cruda en el centro. El ThermoPro TP19H verifica en tres segundos que tus burgers hayan alcanzado 71 °C internos, garantizando inocuidad sin secar innecesariamente el bocado.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H instant read meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La ciencia del color: oximioglobina fuera y núcleo sin oxígeno",
+      "paragraphs": [
+        "El tono rojo cereza de la carne no viene de la sangre, sino de la mioglobina, una proteína que almacena oxígeno en el músculo. Al entrar en contacto con el aire a través de películas plásticas permeables, la superficie forma oximioglobina de color rojo vivo.",
+        "En el centro de un paquete compacto el oxígeno no llega más allá de unos milímetros. Con baja concentración de oxígeno, el hierro de la mioglobina se oxida hacia metamioglobina y adquiere un tono marrón o grisáceo totalmente inofensivo."
+      ],
+      "bullets": [
+        "Es un cambio físico-químico normal, no señal automática de putrefacción.",
+        "Se aprecia más en bandejas apretadas o con dos días de exhibición fría.",
+        "En carne al vacío el color natural completo es púrpura oscuro hasta abrir la bolsa."
+      ]
+    },
+    {
+      "heading": "Por qué la bandeja de supermercado se ve roja por fuera y marrón por dentro",
+      "paragraphs": [
+        "Las bandejas cubiertas con film PVC dejan pasar oxígeno hacia la capa externa expuesta a las luces del refrigerador, manteniendo el rojo atractivo a la vista mientras el interior queda aislado del aire.",
+        "Al abrir el bloque en casa, ambas zonas tienen exactamente la misma edad y frescura si la cadena de frío se respetó por debajo de 4 °C."
+      ],
+      "callout": {
+        "label": "Prueba de aireación en 15 minutos",
+        "text": "Si el centro está marrón pero huele limpio y está bien frío, suelta la carne en un bol refrigerado 15 minutos: parte del pigmento volverá a oxigenarse y recuperará tono rojizo."
+      }
+    },
+    {
+      "heading": "Señales reales de que la carne molida sí está malograda",
+      "paragraphs": [
+        "El color aislado nunca determina seguridad alimentaria. Cuando las bacterias proliferan por rotura de frío o exceso de días, generan olores y texturas inconfundibles.",
+        "Evalúa siempre estos tres indicadores antes de salar o formar las bolas:"
+      ],
+      "bullets": [
+        "Olor: debe ser suave y limpio; un aroma agrio, rancio, sulfuroso o a amoníaco obliga a tirarla.",
+        "Tacto: nunca debe sentirse pegajosa, resbaladiza ni formar hilos viscosos entre los dedos.",
+        "Envase: si la bolsa o film está inflado como globo por gases internos, descártala sin abrir."
+      ]
+    },
+    {
+      "heading": "Temperatura segura y ventaja de la técnica smash en hierro fundido",
+      "paragraphs": [
+        "Al moler carne, las bacterias superficiales se reparten por toda la mezcla. Por eso, con carne picada comercial de supermercado se recomienda alcanzar 71 °C internos al cocinar.",
+        "Con discos smash de 80 g aplastados a 4 mm sobre una plancha Lodge LDP3 a 240 °C superas esa temperatura en menos de dos minutos mientras disfrutas bordes crocantes y centro jugoso."
+      ]
+    },
+    {
+      "heading": "Cómo moler y conservar blends en casa para evitar oxidación",
+      "paragraphs": [
+        "La carne molida fresca dura solo 24 a 48 horas en la balda más fría del refrigerador (0 °C – 4 °C). Si no la usarás pronto, aplánala en bolsas herméticas sin aire y congela hasta tres meses.",
+        "Para máxima frescura y rojo uniforme, muele cortes enteros de asado de tira y aguja en casa minutos antes de cocinar usando una picadora potente como la Bosch ProPower MFW67440 con disco de 4,8 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramientas evitan dudas de frescura y cocción en hamburguesas",
+    "paragraphs": [
+      "Invertir en un termómetro digital instantáneo como el ThermoPro TP19H elimina conjeturas al medir tanto la temperatura interna de la burger como el frío real de tu refrigerador.",
+      "Si haces hamburguesas cada semana, moler tus propios cortes con una picadora eléctrica de cabezal metálico reduce la exposición al oxígeno y te permite controlar el 20 % de grasa con total higiene."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace daño comer carne molida si está gris o marrón por dentro?",
+      "answer": "No hace daño si estuvo refrigerada bajo 4 °C, está en fecha y no tiene mal olor ni textura babosa. El tono marrón interno suele deberse solo a falta de oxígeno."
+    },
+    {
+      "question": "¿Cuántos días dura la carne molida cruda en la nevera?",
+      "answer": "Máximo de 1 a 2 días entre 0 °C y 4 °C. Pasado ese tiempo conviene congelarla bien sellada sin aire."
+    },
+    {
+      "question": "¿Por qué cambia de color la carne al vacío?",
+      "answer": "Sin oxígeno en la bolsa la mioglobina adopta tono púrpura oscuro. Al abrir el empaque y airear unos 15 minutos vuelve al rojo cereza."
+    },
+    {
+      "question": "¿Sirve lavar o cocinar más fuerte carne con olor agrio?",
+      "answer": "No. Algunas toxinas bacterianas resisten el calor y lavar la carne esparce contaminación por la cocina. Ante olor ácido o textura viscosa, deséchala."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

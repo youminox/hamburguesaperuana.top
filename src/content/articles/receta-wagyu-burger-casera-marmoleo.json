@@ -1,0 +1,209 @@
+{
+  "id": 324,
+  "slug": "receta-wagyu-burger-casera-marmoleo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Wagyu Burger Casera sin Perder su Grasa Intramuscular",
+  "metaDescription": "Prepara receta wagyu burger casera con pesos en gramos y técnica paso a paso: Temperatura controlada, sal maldon y acompañamientos mínimos para Wagyu. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta wagyu burger casera",
+  "secondaryKeywords": [
+    "como hacer wagyu burger casera",
+    "receta wagyu burger casera casera",
+    "receta wagyu burger casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta wagyu burger casera: Temperatura controlada, sal maldon y acompañamientos mínimos para Wagyu",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g de carne Wagyu por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida Wagyu (o mezcla 70 % aguja Wagyu / 30 % picaña Wagyu con marmoleo 70/30)",
+      "2 panes brioche japoneses estilo shokupan o brioche de papa muy tierno (75 g c/u)",
+      "4 g de sal en escamas Maldon (2 g por medallón aplicados justo al sellar)",
+      "2 g de pimienta negra Tellicherry recién molida gruesa",
+      "50 g de queso Cheddar maduro inglés o Comté suave en 2 láminas finas (opcional, sin tapar la carne)",
+      "60 g de cebolla dulce blanca caramelizada lentamente en su propio azúcar",
+      "20 g de mantequilla clarificada o de la misma grasa Wagyu derretida para el pan",
+      "30 g de mayonesa ligera con 5 g de mostaza Dijon suave o salsa tare ligera"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta wagyu burger casera sin perder su grasa intramuscular, mantén la carne a 2 °C – 4 °C antes de cocinar, forma discos sueltos de 160 g y séllalos en hierro fundido a 210 °C sin prensar. Retira a 55 °C – 57 °C internos, sazona con sal Maldon y acompaña con pan brioche tostado y cebolla pochada.",
+  "comparisonTable": {
+    "caption": "Parámetros térmicos críticos para Wagyu Burger frente a res convencional",
+    "headers": [
+      "Variable técnica",
+      "Wagyu Burger (marmoleo alto)",
+      "Res 80/20 convencional",
+      "Impacto en el plato final"
+    ],
+    "rows": [
+      [
+        "Punto de fusión de la grasa",
+        "25 °C – 28 °C (ácido oleico alto)",
+        "40 °C – 45 °C",
+        "Si manipulas mucho el Wagyu, la grasa se funde en tus manos"
+      ],
+      [
+        "Temperatura de plancha",
+        "205 °C – 215 °C (calor controlado)",
+        "225 °C – 240 °C",
+        "Evita llamaradas y pérdida brusca de lípidos nobles"
+      ],
+      [
+        "Temperatura interna objetivo",
+        "55 °C – 57 °C (término medio-rojo)",
+        "62 °C – 65 °C",
+        "Conserva textura mantecosa en boca"
+      ],
+      [
+        "Uso de prensa smash",
+        "No recomendable (o toque mínimo)",
+        "Prensado firme 10 s",
+        "Comprimir el Wagyu exprime hasta 35 % de su grasa"
+      ],
+      [
+        "Condimento principal",
+        "Sal en escamas Maldon al final",
+        "Sal fina + pimienta + salsas intensas",
+        "Respeta el perfil umami y dulce de la carne"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Cocción en sus propios lípidos",
+      "bestFor": "Sellar carne Wagyu sin rejillas abiertas para que no gotee su grasa intramuscular al fuego",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base continua de hierro fundido de 26 cm sin ranuras",
+        "Distribuye calor uniforme entre 200 °C y 220 °C",
+        "Curado vegetal natural libre de recubrimientos sintéticos"
+      ],
+      "pros": [
+        "Evita que la grasa del Wagyu caiga a las brasas y genere humo amargo",
+        "Dora la carne en su propio aceite oleico sin grasa extra",
+        "Permite tostar el pan en la película residual de sabor"
+      ],
+      "cons": [
+        "Requiere precalentamiento moderado sin pasar de 220 °C",
+        "Peso de 2,4 kg que exige agarradera térmica"
+      ],
+      "analysis": "Cocinar una Wagyu burger en parrilla abierta es un error frecuente: la grasa intramuscular del Wagyu funde apenas a 25 °C y gotea sobre el carbón, provocando llamaradas que ahúman de amargor la carne mientras resecan el interior. La sartén continua Lodge L10SK3 convierte esa fragilidad en ventaja. Al retener toda la grasa oleica dentro del hierro a 210 °C, cada medallón se sella en una fina película de su propio jugo, logrando una costra pareja y delicada. Además, esa misma grasa aromática sirve después para tostar el pan brioche sin mantequilla adicional.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-grasa-intramuscular",
+      "heading": "Por qué la grasa del Wagyu exige menos temperatura y menos manipulación",
+      "level": 2,
+      "paragraphs": [
+        "El Wagyu concentra ácidos grasos monoinsaturados cuyo punto de fusión ronda los 25 °C. Por eso una receta wagyu burger casera ofrece textura mantecosa al paladar, pero también pierde su marmoleo si se manipula en tibio.",
+        "Si amasas la carne con las manos templadas más de veinte segundos, la grasa se funde antes de tocar la sartén y escapa durante el sellado."
+      ],
+      "bullets": [
+        "Enfría el bol y el plato en la nevera diez minutos antes de formar los discos.",
+        "Trabaja con medallones de 160 g de 1,8 cm de grosor en lugar de smash finos.",
+        "Evita tocino ahumado o salsas picantes que tapen el aroma del marmoleo."
+      ]
+    },
+    {
+      "id": "preparado-previo-y-cebolla",
+      "heading": "Paso 1: Cebolla dulce pochada y formado delicado en frío",
+      "level": 2,
+      "paragraphs": [
+        "Pocha los 60 g de cebolla blanca a fuego mínimo durante 18 minutos con pizca de sal y gotas de agua hasta lograr dorado ámbar natural.",
+        "Divide los 320 g de Wagyu frío (2 °C – 4 °C) en dos discos de 160 g con toques suaves en menos de quince segundos y refrigera hasta cocinar."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Salpimienta cinco segundos antes de sellar y reserva la mitad de la sal Maldon para espolvorear al retirar del fuego: conservará un crujido mineral limpio."
+      }
+    },
+    {
+      "id": "sellado-preciso-wagyu",
+      "heading": "Paso 2: Sellado controlado a 210 °C y medición exacta con sonda",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la Lodge L10SK3 entre 205 °C y 215 °C sin aceite. Cocina los medallones fríos 2 minutos y 20 segundos por la primera cara sin presionar.",
+        "Voltea, añade la lámina de Comté o Cheddar maduro y cocina 2 minutos más. Mide con el ThermoPro TP19H: retira a 55 °C – 56 °C y reposa 3 minutos."
+      ],
+      "bullets": [
+        "Evita tapar por tiempo prolongado para no cocer al vapor los bordes.",
+        "Tuesta el pan brioche 40 segundos en dos cucharadas de la grasa Wagyu residual.",
+        "No superes 60 °C internos si deseas conservar el marmoleo fundente."
+      ]
+    },
+    {
+      "id": "armado-minimalista",
+      "heading": "Paso 3: Montaje minimalista con máximo protagonismo cárnico",
+      "level": 2,
+      "paragraphs": [
+        "Unta la base del pan tostado con una capa fina (15 g) de mayonesa con mostaza Dijon para aportar acidez sutil.",
+        "Apoya el medallón de 160 g, suma los cristales de sal Maldon y 30 g de cebolla pochada, y cierra sin tomate frío."
+      ]
+    },
+    {
+      "id": "origen-y-maridaje",
+      "heading": "Wagyu japonés frente a Wagyu peruano o americano y maridaje",
+      "level": 2,
+      "paragraphs": [
+        "La carne molida de Wagyu cruzado (F1 o americano) con balance 70/30 funciona mejor en hamburguesa que un A5 puro, que resulta empalagoso en 160 g.",
+        "Acompaña con papas delgadas saladas con sal de Maras y una cerveza Pilsner seca o Pinot Noir ligero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para no desperdiciar un corte premium",
+    "paragraphs": [
+      "La sartén continua Lodge L10SK3 atrapa toda la grasa noble del Wagyu sin generar llamas, mientras el termómetro ThermoPro TP19H detiene el fuego exactamente a 56 °C internos.",
+      "Reserva la prensa Cuisinart CSBP-100 para hamburguesas smash de cortes convencionales más magros, nunca sobre medallones de Wagyu."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Conviene hacer smash burger con carne Wagyu?",
+      "answer": "Al aplastar una carne con 30 % o más de grasa oleica sobre plancha muy caliente se libera demasiada grasa líquida de golpe, perdiendo peso y dejando una lámina demasiado fina. Funciona mucho mejor en medallón de 150 a 170 g sellado con suavidad."
+    },
+    {
+      "question": "¿Puedo usar Wagyu A5 japonés para preparar hamburguesas?",
+      "answer": "No suele compensar el precio: un corte A5 puro tiene tanta grasa que al molerlo y calentarlo se deshace casi en su totalidad. Una mezcla con Wagyu americano, australiano o cruces peruanos 70/30 ofrece mejor mordida y equilibrio."
+    },
+    {
+      "question": "¿Por qué no lleva tomate ni lechuga abundante esta receta?",
+      "answer": "El tomate frío suelta agua sobre la grasa tibia y baja la temperatura del bocado, mientras la lechuga abundante distrae de la textura sedosa y el aroma dulce característico del Wagyu."
+    },
+    {
+      "question": "¿Qué sustituye a la sal Maldon si no tengo escamas en casa?",
+      "answer": "La sal de Maras peruana en cristal grueso o flor de sal marina aportan un crujido similar y mineralidad limpia sin resultar agresivas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

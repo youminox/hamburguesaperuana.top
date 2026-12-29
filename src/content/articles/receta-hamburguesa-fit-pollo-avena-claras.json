@@ -1,0 +1,223 @@
+{
+  "id": 362,
+  "slug": "receta-hamburguesa-fit-pollo-avena-claras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Fit de Pechuga, Avena y Claras (Macros)",
+  "metaDescription": "Prepara receta hamburguesa fit alta en proteina con pesos en gramos y técnica paso a paso: Más de 35 g de proteína magra y menos de 320 kcal por hamburguesa completa. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa fit alta en proteina",
+  "secondaryKeywords": [
+    "como hacer hamburguesa fit alta en proteina",
+    "receta hamburguesa fit alta en proteina casera",
+    "receta hamburguesa fit alta en proteina paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa fit alta en proteina: Más de 35 g de proteína magra y menos de 320 kcal por hamburguesa completa",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "165 g por hamburguesa cruda",
+    "ingredients": [
+      "260 g de pechuga de pollo limpia picada o molida sin piel ni grasa visible",
+      "50 g de clara de huevo líquida pasteurizada",
+      "30 g de hojuelas de avena molidas hasta obtener harina gruesa",
+      "40 g de cebolla blanca en brunoise muy fina",
+      "20 g de ají amarillo fresco sin venas ni pepas picado en cubos de 3 mm",
+      "6 g de pasta de ajo, 4 g de mostaza Dijon, 2 g de páprika ahumada y 3 g de sal marina",
+      "2 panes integrales ligeros tipo thins o pita fina (40 g c/u)",
+      "60 g de yogur griego 0 % grasa con 8 g de jugo de limón sutil y cilantro",
+      "30 g de espinaca fresca, 40 g de tomate en rodajas y 4 ml de aceite de oliva"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1245,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa fit alta en proteina con más de 35 g de proteína magra y menos de 320 kcal por unidad completa, mezcla 130 g de pechuga molida, 25 g de clara de huevo y 15 g de harina de avena por ración. Sella el medallón en hierro fundido a 195 °C durante 4 minutos por lado hasta alcanzar exactamente 74 °C internos sin resecar la fibra.",
+  "comparisonTable": {
+    "caption": "Tabla de macros, gramajes y temperaturas exactas por hamburguesa completa",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Proteína / Kcal",
+      "Temperatura y tiempo clave"
+    ],
+    "rows": [
+      [
+        "Pechuga de pollo molida",
+        "130 g",
+        "29,5 g / 145 kcal",
+        "195 °C en sartén, 4 min por lado (74 °C internos)"
+      ],
+      [
+        "Clara de huevo + avena",
+        "25 g + 15 g",
+        "4,6 g / 68 kcal",
+        "Reposo de hidratación de 15 min en frío"
+      ],
+      [
+        "Pan integral ligero",
+        "40 g",
+        "4,0 g / 95 kcal",
+        "170 °C en seco durante 40 s"
+      ],
+      [
+        "Salsa yogur griego 0 %",
+        "30 g",
+        "3,0 g / 18 kcal",
+        "En frío sobre base y corona tras el tostado"
+      ],
+      [
+        "Espinaca y tomate",
+        "35 g",
+        "0,6 g / 8 kcal",
+        "Bien escurridos para no humedecer el pan"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Precisión térmica",
+      "bestFor": "Clavar los 74 °C internos en pechuga magra sin secar la carne",
+      "priceRange": "€16 – €22 / $14 – $19",
+      "keySpecs": [
+        "Lectura completa en 2 a 3 segundos con sonda fina",
+        "Pantalla retroiluminada auto-rotativa para ambos brazos",
+        "Cuerpo resistente al agua IP65 con imán trasero"
+      ],
+      "pros": [
+        "Evita pasar el pollo de 74 °C y perder la jugosidad retenida",
+        "Punta fina que no rompe la matriz de avena ni libera jugos",
+        "Lavable bajo el grifo tras manipular pollo crudo"
+      ],
+      "cons": [
+        "No debe dejarse dentro del horno cerrado",
+        "Funciona con pila AAA que conviene revisar al año"
+      ],
+      "analysis": "Cocinar una hamburguesa de pechuga de pollo sin grasa añadida deja un margen térmico diminuto entre un centro inseguro y una pieza seca como cartón. Con menos de 1,5 % de grasa intramuscular, superar los 78 °C expulsa rápidamente la poca humedad retenida por la harina de avena y las claras batidas. El termómetro digital ThermoPro TP19H resuelve ese punto crítico entregando una lectura estable en menos de tres segundos justo en el núcleo geométrico del medallón. Al retirar la hamburguesa exactamente a 73 °C o 74 °C, el calor residual termina de estabilizar las proteínas mientras conserva una mordida tierna y jugosa sin necesidad de añadir salsas pesadas. Su pantalla retroiluminada auto-rotativa facilita la lectura desde cualquier ángulo sin quemarse sobre la sartén caliente, y su cuerpo sellado IP65 permite lavarlo bajo el grifo después de manipular carne avícola cruda con total higiene diaria.",
+      "queryES": "ThermoPro TP19H termometro cocina lectura instantanea",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué falla la hamburguesa fit tradicional y cómo equilibrar sus macros",
+      "paragraphs": [
+        "La mayoría de las hamburguesas de pollo fracasan porque la pechuga apenas supera 1,5 g de grasa por cada 100 g y se contrae al calentarse.",
+        "Combinar 30 g de harina de avena con 50 g de clara por cada 260 g de pollo retiene la humedad natural con apenas 310 kcal por unidad."
+      ],
+      "bullets": [
+        "Macros reales por unidad completa: 37 g de proteína, 26 g de carbohidratos complejos y 4,5 g de grasa.",
+        "Usa pechuga fresca picada al momento; las bandejas comerciales suelen traer agua añadida.",
+        "El ají amarillo en brunoise aporta aroma peruano sin sumar calorías relevantes."
+      ]
+    },
+    {
+      "heading": "Paso 1: Hidratación de la mezcla y reposo obligatorio en frío",
+      "paragraphs": [
+        "Mezcla en un bol los 260 g de pollo molido con la cebolla blanca picada muy fina, el ají amarillo, la pasta de ajo, la mostaza Dijon, la páprika ahumada y los 3 g de sal marina sin amasar en exceso.",
+        "Incorpora los 50 g de clara ligeramente batida y los 30 g de avena molida. Cubre y refrigera 15 minutos exactos para que el almidón absorba el líquido libre antes de armar dos discos de 165 g."
+      ],
+      "callout": {
+        "label": "Regla de formado",
+        "text": "Forma discos de 1,8 cm de grosor con un ligero hoyuelo central para evitar que se abomben al sellarse en la sartén."
+      }
+    },
+    {
+      "heading": "Paso 2: Sellado en hierro fundido y lectura exacta de 74 °C",
+      "paragraphs": [
+        "Precalienta la sartén Lodge L10SK3 a 195 °C durante 4 minutos y pincela apenas 4 ml de aceite de oliva. Apoya los dos discos y sella 4 minutos sin moverlos; puedes asentarlos 3 segundos suavemente con la prensa Cuisinart CSBP-100 sin aplastarlos.",
+        "Voltea con espátula fina y cocina otros 3,5 a 4 minutos a fuego medio. Mide el centro con el ThermoPro TP19H y retira al alcanzar exactamente 74 °C, dejando reposar 2 minutos sobre rejilla."
+      ]
+    },
+    {
+      "heading": "Paso 3: Salsa ligera de yogur griego y montaje estable",
+      "paragraphs": [
+        "Bate 60 g de yogur griego 0 % con 8 g de jugo de limón sutil, cilantro picado y pizca de sal para sustituir la mayonesa tradicional con solo 18 kcal por ración.",
+        "Tuesta las caras internas del pan integral fino durante 40 segundos en la sartén tibia. Unta la base con salsa, coloca espinaca fresca seca, el medallón caliente, tomate en rodajas finas y la tapa superior."
+      ],
+      "table": {
+        "headers": [
+          "Formato de pan",
+          "Peso por ración",
+          "Kcal totales",
+          "Proteína total"
+        ],
+        "rows": [
+          [
+            "Pan thins o pita integral fina",
+            "40 g",
+            "308 kcal",
+            "37,2 g"
+          ],
+          [
+            "Pan integral clásico",
+            "55 g",
+            "349 kcal",
+            "39,3 g"
+          ],
+          [
+            "Envoltura de lechuga romana",
+            "45 g",
+            "226 kcal",
+            "34,5 g"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Adaptación para meal prep semanal y cocción desde congelado",
+      "paragraphs": [
+        "Puedes triplicar la receta y congelar discos crudos separados con papel manteca por 60 días.",
+        "Cocínalos desde congelado a 175 °C tapados parcialmente 6 minutos por lado hasta los 74 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué utensilios marcan la diferencia en cocina alta en proteínas",
+    "paragraphs": [
+      "Trabajar con cortes magros exige controlar dos variables: no pasarse de aceite y no pasarse de temperatura. La sartén Lodge L10SK3 permite dorar con apenas 4 ml de aceite gracias a su retención térmica estable.",
+      "El complemento decisivo es el termómetro ThermoPro TP19H junto a la prensa Cuisinart CSBP-100 para lograr cocción pareja y retirar el pollo exactamente a 74 °C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se usan claras y avena en lugar de huevo entero y pan rallado?",
+      "answer": "La clara aporta proteína pura sin los 5 g de grasa de la yema, y la avena molida entrega fibra soluble que retiene el agua dentro del pollo con menor carga glucémica."
+    },
+    {
+      "question": "¿Se puede hacer esta hamburguesa fit en freidora de aire?",
+      "answer": "Sí. Rocía ligeramente la cesta, cocina a 190 °C durante 10 a 11 minutos volteando al minuto 6 y verifica los 74 °C internos. La sartén de hierro consigue mejor dorado exterior."
+    },
+    {
+      "question": "¿Cómo mantener la hamburguesa completa por debajo de 320 kcal?",
+      "answer": "Usa un pan fino integral de 40 g (unos 95 kcal), mantén el disco en 130 g de pechuga magra y emplea salsa de yogur griego 0 % en lugar de aderezos grasos."
+    },
+    {
+      "question": "¿Cuánto duran los medallones cocidos en refrigeración?",
+      "answer": "En envase hermético entre 2 °C y 4 °C duran 3 días. Recaliéntalos 45 segundos por lado en sartén tapada con unas gotas de agua para conservar la ternura."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

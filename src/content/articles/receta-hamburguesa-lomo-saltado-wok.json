@@ -1,0 +1,258 @@
+{
+  "id": 82,
+  "slug": "receta-hamburguesa-lomo-saltado-wok",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Lomo Saltado Flameada con Sillao y Cebolla",
+  "metaDescription": "Prepara receta hamburguesa lomo saltado con pesos en gramos y técnica paso a paso: Salteado de cebolla roja, tomate, ají amarillo, vinagre y sillao sobre res. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa lomo saltado",
+  "secondaryKeywords": [
+    "como hacer hamburguesa lomo saltado",
+    "receta hamburguesa lomo saltado casera",
+    "receta hamburguesa lomo saltado paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa lomo saltado: Salteado de cebolla roja, tomate, ají amarillo, vinagre y sillao sobre res",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida 80/20 (mitad asado de tira, mitad bife ancho)",
+      "2 panes brioche o ciabatta suave (75 g c/u)",
+      "140 g de cebolla roja en gajos de 1,5 cm",
+      "130 g de tomate firme sin semillas en gajos",
+      "35 g de ají amarillo en tiras sin venas",
+      "30 ml de sillao (salsa de soya) y 15 ml de vinagre tinto peruano",
+      "15 ml de pisco quebranta (opcional para flamear)",
+      "8 g de ajo picado, 5 g de kion rallado y 15 g de culantro",
+      "180 g de papa amarilla en bastones",
+      "20 g de mantequilla, 20 ml de aceite y 30 g de mayo-ají amarillo",
+      "4 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa lomo saltado auténtica, sella 160 g de carne 80/20 por ración en hierro fundido a 225 °C hasta 63 °C internos. Aparte, saltea a fuego vivo 70 g de cebolla roja, 65 g de tomate sin semillas y tiras de ají amarillo por 90 segundos con 15 ml de sillao y 7,5 ml de vinagre tinto para coronar el pan sellado sin mojarlo.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas y tiempos por componente",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura",
+      "Tiempo y punto"
+    ],
+    "rows": [
+      [
+        "Carne de res 80/20",
+        "160 g",
+        "225 °C / 63 °C internos",
+        "2 min por lado; centro jugoso"
+      ],
+      [
+        "Cebolla roja + ají",
+        "70 g + 17 g",
+        "245 °C fuego máximo",
+        "45 s; bordes tostados y crocantes"
+      ],
+      [
+        "Tomate sin semillas",
+        "65 g",
+        "Fuego vivo final",
+        "25 s; firme sin soltar agua"
+      ],
+      [
+        "Sillao + vinagre",
+        "15 ml + 7,5 ml",
+        "220 °C al borde",
+        "15 s reduciendo hasta glasear"
+      ],
+      [
+        "Papas amarillas",
+        "90 g fritas",
+        "175 °C en aceite",
+        "4 min hasta quedar crujientes"
+      ],
+      [
+        "Pan brioche",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s; base impermeable sellada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido de 26 cm",
+      "badge": "Calor de wok",
+      "bestFor": "Sellar carne 80/20 y saltear cebolla sin que hierva en su jugo",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base de 26 cm con paredes altas de 4,8 cm",
+        "Inercia térmica estable por encima de 230 °C",
+        "Doble pico vertedor lateral"
+      ],
+      "pros": [
+        "No pierde calor al echar cebolla y tomate fríos",
+        "Resiste flameado y choque ácido del vinagre"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y requiere secado rápido tras lavar"
+      ],
+      "analysis": "Sin quemador industrial de chifa, una sartén delgada baja a 130 °C al tocar las verduras y convierte el salteado en guiso. La Lodge L10SK3 almacena suficiente energía para sellar primero los medallones y, sobre esa grasa tostada, dorar cebolla y ají en menos de un minuto evaporando el sillao al instante.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Punto exacto",
+      "bestFor": "Retirar medallones a 63 °C internos y medir aceite de papas",
+      "category": "Termómetro culinario",
+      "materialSpec": "Sonda de acero inoxidable impermeable IP65",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "18 € – 26 € / $16 – $22",
+      "keySpecs": [
+        "Lectura en 2–3 segundos con pantalla retroiluminada",
+        "Precisión de ±0,5 °C y cuerpo magnético"
+      ],
+      "pros": [
+        "Evita sobrecocer la carne bajo el calor del salteado",
+        "Mide también los 175 °C del aceite para papas"
+      ],
+      "cons": [
+        "Usa pila AAA en lugar de batería recargable"
+      ],
+      "analysis": "Al coronar un medallón grueso con salteado recién salido del fuego, el calor residual sigue subiendo unos grados tras armar la burger. Con el ThermoPro TP19H retiras la carne exactamente a 62–63 °C para asegurar jugosidad limpia frente al vinagre y sillao.",
+      "queryES": "ThermoPro TP19H termometro lectura instantanea",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Moldeador de Hamburguesas",
+      "badge": "Base estable",
+      "bestFor": "Formar medallones planos capaces de sostener el salteado",
+      "category": "Moldeador en frío",
+      "materialSpec": "Polímero antiadherente libre de BPA",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Cavidad de 11,4 cm con base extraíble",
+        "Grosor uniforme para cocción pareja"
+      ],
+      "pros": [
+        "Evita que cebolla y tomate resbalen al primer bocado",
+        "Limpieza inmediata tras moldear en frío"
+      ],
+      "cons": [
+        "Nunca debe tocar la sartén caliente"
+      ],
+      "analysis": "La versión lomo saltado exige un medallón plano por arriba para sujetar cebolla, tomate y papas sin volcarse. El Cuisinart CSBP-100 forma discos simétricos en frío con ligera depresión central que impide abombamientos.",
+      "queryES": "Cuisinart CSBP-100 moldeador hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "claves-fusion-peruana",
+      "heading": "Cómo evitar que el jugo del lomo saltado deshaga el pan",
+      "level": 2,
+      "paragraphs": [
+        "El fallo clásico al llevar el lomo saltado a una hamburguesa es acumular demasiado caldo de soya en la base del pan. Dentro de un brioche, la humedad excesiva rompe la miga en treinta segundos.",
+        "La solución combina dos pasos: retirar por completo semillas y pulpa acuosa del tomate antes de cortarlo, y reducir el sillao con vinagre tinto durante quince segundos a fuego máximo hasta conseguir un glaseado brillante adherido a la cebolla."
+      ],
+      "bullets": [
+        "Elige carne 80/20 de asado de tira y bife ancho para sabor firme.",
+        "Corta cebolla y tomate en gajos de 1,5 cm para conservar mordida.",
+        "Tuesta el interior del pan con mantequilla como barrera."
+      ]
+    },
+    {
+      "id": "mise-en-place-papas",
+      "heading": "Mise en place y fritura previa de las papas amarillas",
+      "level": 2,
+      "paragraphs": [
+        "El salteado dura menos de dos minutos, así que junta en un vaso los 30 ml de sillao, los 15 ml de vinagre tinto y el pisco antes de encender el fuego. Tener todo pesado evita quemar el ajo.",
+        "Fríe primero los bastones de papa amarilla a 175 °C durante 4 minutos hasta dorar, escúrrelos con sal fina y resérvalos tibios para coronar o acompañar."
+      ]
+    },
+    {
+      "id": "sellado-y-salteado-wok",
+      "heading": "Sellado de la carne y salteado ahumado paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la sartén Lodge a 225 °C, salpimienta los medallones de 160 gramos y séllalos 2 minutos por cara hasta lograr 63 °C internos. Pásalos a un plato tibio mientras salteas.",
+        "En la misma sartén a fuego máximo con aceite vegetal, saltea cebolla roja, ají amarillo, ajo y kion por 45 segundos. Suma el pisco con cuidado si deseas flamear, agrega el tomate y vierte sillao con vinagre por el borde ardiente del metal. Apaga, mezcla culantro fresco y retira."
+      ],
+      "callout": {
+        "label": "Truco de Experto",
+        "text": "Vierte el sillao y el vinagre directamente contra la pared desnuda y ardiente de la sartén: ese choque térmico libera el aroma ahumado del wok en segundos."
+      }
+    },
+    {
+      "id": "armado-estrategico",
+      "heading": "Orden de armado para morder sin derrames",
+      "level": 2,
+      "paragraphs": [
+        "Unta base y tapa del pan tostado con mayonesa mezclada con crema de ají amarillo para repeler humedad. Coloca encima el medallón reposado y corona con el salteado usando pinzas sin recoger líquido suelto del fondo.",
+        "Añade un puñado corto de papas fritas encima si buscas el guiño criollo clásico antes de cerrar."
+      ]
+    },
+    {
+      "id": "variantes-queso-y-smash",
+      "heading": "Variantes: versión smash doble y queso Edam",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres textura crujiente, divide cada ración en dos bolas de 80 gramos aplastadas a smash con una lámina de queso Edam en medio. El Edam suaviza la acidez del vinagre sin tapar el ají amarillo ni el culantro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo para clavarla en hornilla doméstica",
+    "paragraphs": [
+      "Una sartén de hierro fundido pesada como la Lodge L10SK3 sustituye la potencia de un quemador de chifa gracias a su retención térmica. Acompáñala del termómetro ThermoPro TP19H para respetar los 63 °C internos y del moldeador Cuisinart CSBP-100 para lograr discos planos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Conviene usar lomo fino molido para esta hamburguesa?",
+      "answer": "No solo, porque es muy magro y queda seco. Funciona mucho mejor un blend 80/20 de asado de tira y aguja o bife ancho."
+    },
+    {
+      "question": "¿Es obligatorio flamear con pisco?",
+      "answer": "No; si cocinas bajo campana baja puedes omitirlo. Tostar el sillao en el borde caliente del hierro ya da el aroma ahumado."
+    },
+    {
+      "question": "¿Qué pan aguanta mejor el salteado?",
+      "answer": "Pan brioche firme o ciabatta suave tostada en mantequilla; evita panes muy esponjosos sin sellado previo."
+    },
+    {
+      "question": "¿Lleva queso la hamburguesa lomo saltado?",
+      "answer": "Es opcional, pero una lámina de queso Edam o gouda suave funde muy bien sin chocar con el sillao."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

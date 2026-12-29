@@ -1,0 +1,218 @@
+{
+  "id": 364,
+  "slug": "receta-hamburguesa-coliflor-crispy-buffalo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Coliflor Crocante con Salsa Buffalo",
+  "metaDescription": "Prepara receta hamburguesa coliflor crispy con pesos en gramos y técnica paso a paso: Filete de coliflor asado y glaseado con salsa picante y aderezo cremoso. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa coliflor crispy",
+  "secondaryKeywords": [
+    "como hacer hamburguesa coliflor crispy",
+    "receta hamburguesa coliflor crispy casera",
+    "receta hamburguesa coliflor crispy paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa coliflor crispy: Filete de coliflor asado y glaseado con salsa picante y aderezo cremoso",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 22,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "170 g (filete central de coliflor de 2 cm)",
+    "ingredients": [
+      "340 g de filetes centrales de coliflor fresca cortados en 2 láminas de 2 cm con tallo",
+      "45 g de harina de trigo y 30 g de panko grueso",
+      "80 ml de leche o bebida vegetal sin azúcar con 5 g de ajo en polvo y 3 g de páprika",
+      "20 ml de aceite vegetal de alto punto de humo",
+      "50 g de salsa Buffalo (35 g de salsa picante roja + 15 g de mantequilla derretida)",
+      "60 g de queso crema o yogur espeso con 25 g de queso azul desmenuzado",
+      "2 panes brioche o de papa (75 g c/u) tostados con 15 g de mantequilla",
+      "35 g de apio en láminas finas, 25 g de lechuga y 4 g de sal marina"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa coliflor crispy con costra crocante y centro tierno, corta dos filetes centrales de 170 g y 2 cm de grosor conservando el tronco. Rebózalos en masa especiada con panko, séllalos en hierro fundido a 205 °C durante 4 minutos por lado, termina en horno a 210 °C hasta los 88 °C internos y glasea al final con salsa Buffalo tibia.",
+  "comparisonTable": {
+    "caption": "Control técnico de gramajes, temperaturas y tiempos para coliflor crocante",
+    "headers": [
+      "Fase / Componente",
+      "Gramaje por ración",
+      "Temperatura objetivo",
+      "Tiempo y resultado esperado"
+    ],
+    "rows": [
+      [
+        "Filete central de coliflor",
+        "170 g (2 cm)",
+        "205 °C sartén + 210 °C horno",
+        "4 min/lado + 10 min horno (88 °C al tallo)"
+      ],
+      [
+        "Batido húmedo + panko",
+        "40 ml + 35 g",
+        "195 °C – 205 °C aceite",
+        "Costra firme que no se ablanda al glasear"
+      ],
+      [
+        "Glaseado Buffalo tibio",
+        "25 g",
+        "60 °C – 65 °C",
+        "Pincelar al salir del horno para mantener crunch"
+      ],
+      [
+        "Crema de queso azul",
+        "40 g",
+        "En frío (4 °C – 8 °C)",
+        "Contraste lácteo que equilibra el picor"
+      ],
+      [
+        "Pan brioche o de papa",
+        "75 g",
+        "170 °C con mantequilla",
+        "45 s hasta sellar la miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm",
+      "badge": "Sartén y horno",
+      "bestFor": "Dorar ambos filetes de coliflor en panko y pasar directo al horno",
+      "priceRange": "€35 – €48 / $25 – $35",
+      "keySpecs": [
+        "Resiste temperaturas de horno superiores a 260 °C sin plásticos",
+        "Base plana gruesa que dora el panko con mínimo aceite",
+        "26 cm de diámetro útiles para dos filetes centrales"
+      ],
+      "pros": [
+        "Pasa directo del fuego al horno en una sola pieza",
+        "Genera costra seca y crocante sin empapar el rebozado",
+        "Conserva el calor al recibir aceite y coliflor fría"
+      ],
+      "cons": [
+        "El mango de hierro se calienta al rojo en horno: exige manopla",
+        "Conviene limpiarla en tibio antes de que el glaseado se pegue"
+      ],
+      "analysis": "Un filete grueso de coliflor necesita dos tipos de calor distintos para lograr un bocado memorable: conducción intensa inicial para dorar el panko sin que absorba aceite como una esponja, y convección seca de horno para ablandar el tallo central fibroso sin quemar la cobertura crujiente. La sartén de hierro fundido Lodge L10SK3 cumple ambos papeles en un solo movimiento porque carece de mangos plásticos y resiste perfectamente los 210 °C del horno doméstico sin deformarse. Precalentada con apenas 20 ml de aceite vegetal neutro, sella ambas caras del filete con un dorado uniforme y seco; al trasladarla directamente al horno, el hierro grueso sigue irradiando calor constante desde la base para que los floretes inferiores nunca queden húmedos ni pastosos antes de recibir el glaseado Buffalo final.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto del corte central para que el filete no se desarme",
+      "paragraphs": [
+        "Cortar rodajas desde los bordes laterales de la coliflor siempre falla porque esos trozos carecen de eje leñoso y se sueltan apenas tocan la sartén.",
+        "Retira las hojas verdes, recorta la base seca y corta verticalmente por el centro en dos láminas de 170 g y 2 cm de grosor conservando el tronco intacto."
+      ],
+      "bullets": [
+        "Seca los filetes con papel absorbente antes de pasar por harina para que el batido adhiera.",
+        "Los 2 cm exactos garantizan cocción interna tierna en 10 minutos de horno.",
+        "Aprovecha los ramilletes laterales sobrantes para una guarnición asada."
+      ]
+    },
+    {
+      "heading": "Paso 1: Doble adherencia con mezcla especiada y panko crujiente",
+      "paragraphs": [
+        "Bate 80 ml de leche o bebida vegetal con 30 g de harina, el ajo en polvo, la páprika y 3 g de sal hasta formar una crema fluida.",
+        "Pasa cada filete primero por los 15 g de harina seca, luego por el batido líquido y finalmente presiona con firmeza sobre los 30 g de panko grueso."
+      ],
+      "callout": {
+        "label": "Por qué panko y no pan rallado fino",
+        "text": "Las escamas aireadas del panko japonés conservan el crujido audible incluso después de recibir el glaseado Buffalo tibio."
+      }
+    },
+    {
+      "heading": "Paso 2: Sellado inicial en hierro y horneado hasta 88 °C internos",
+      "paragraphs": [
+        "Precalienta el horno a 210 °C. Lleva la sartén Lodge L10SK3 a 205 °C con 20 ml de aceite neutro y dora ambos filetes 4 minutos por la primera cara y 2 minutos por la segunda.",
+        "Traslada la misma sartén al horno durante 10 minutos y pincha el tallo con el termómetro ThermoPro TP19H: al leer entre 86 °C y 88 °C está tierno y firme."
+      ]
+    },
+    {
+      "heading": "Paso 3: Glaseado Buffalo equilibrado y crema fría de queso azul",
+      "paragraphs": [
+        "Mezcla 35 g de salsa picante roja con 15 g de mantequilla derretida y pincela la coliflor justo al sacarla del horno para no ablandar la costra con vapor.",
+        "Para el contraste frío, bate 60 g de queso crema o yogur espeso con 25 g de queso azul desmenuzado, gotas de limón y pimienta negra."
+      ],
+      "table": {
+        "headers": [
+          "Ajuste de picor / dieta",
+          "Glaseado recomendado",
+          "Aderezo frío"
+        ],
+        "rows": [
+          [
+            "Clásico Buffalo",
+            "35 g salsa cayena + 15 g mantequilla",
+            "Crema de queso azul"
+          ],
+          [
+            "Fusión peruana",
+            "25 g ají limo suave + miel y mantequilla",
+            "Crema de huacatay con yogur"
+          ],
+          [
+            "100 % vegano",
+            "35 g salsa picante + 15 g aceite de oliva",
+            "Mayonesa vegetal y cebollino"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso 4: Montaje rápido para conservar el contraste crujiente",
+      "paragraphs": [
+        "Tuesta las caras internas del pan brioche o de papa 45 segundos con mantequilla a 170 °C. Unta la base con crema de queso azul y coloca lechuga fresca para aislar la miga.",
+        "Apoya encima el filete recién glaseado, suma láminas finísimas de apio para un toque crujiente y cubre con la tapa untada. Sirve dentro de los primeros 5 minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios recomendados para conseguir un crispy vegetal sin fritura profunda",
+    "paragraphs": [
+      "Lograr textura crocante sin sumergir la coliflor en un litro de aceite requiere pasar de la hornilla al horno sin perder calor. La sartén Lodge L10SK3 dora el panko con apenas dos cucharadas de aceite y termina el asado de forma pareja.",
+      "Complementar con la sonda ThermoPro TP19H elimina dudas frente al grosor variable del tallo; recuerda evitar la prensa Cuisinart CSBP-100 en esta receta para no quebrar los floretes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo preparar esta hamburguesa de coliflor en freidora de aire?",
+      "answer": "Sí. Rocía ligeramente el filete empanizado en panko con aceite y cocina a 195 °C durante 14 a 16 minutos volteando a mitad de tiempo antes de glasear fuera de la cesta."
+    },
+    {
+      "question": "¿Cómo evitar que el rebozado se suelte al morder?",
+      "answer": "Seca bien la coliflor, aplica una capa fina de harina seca previa al batido húmedo y presiona el panko suavemente con la mano antes de sellar en hierro caliente."
+    },
+    {
+      "question": "¿La salsa Buffalo pica demasiado?",
+      "answer": "Tiene un picor medio equilibrado por la mantequilla. Puedes suavizarla aumentando la mantequilla o mezclando mitad salsa Buffalo y mitad pasta de ají amarillo."
+    },
+    {
+      "question": "¿Se puede aplastar el filete de coliflor con prensa smash?",
+      "answer": "No conviene aplicar peso con prensa porque fractura los floretes unidos al tallo. Basta apoyar con espátula suave 3 segundos para asegurar contacto."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

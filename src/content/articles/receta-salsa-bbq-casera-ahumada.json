@@ -1,0 +1,199 @@
+{
+  "id": 380,
+  "slug": "receta-salsa-bbq-casera-ahumada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Salsa BBQ Casera Ahumada Espesa en 20 Minutos",
+  "metaDescription": "Prepara receta salsa bbq casera hamburguesas con pesos en gramos y técnica paso a paso: Azúcar rubia, vinagre de manzana, pimentón ahumado y melaza sin jarabe de maíz. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta salsa bbq casera hamburguesas",
+  "secondaryKeywords": [
+    "como hacer salsa bbq casera hamburguesas",
+    "receta salsa bbq casera hamburguesas casera",
+    "receta salsa bbq casera hamburguesas paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta salsa bbq casera hamburguesas: Azúcar rubia, vinagre de manzana, pimentón ahumado y melaza sin jarabe de maíz",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "servings": 10,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "240 g de tomate triturado natural o passata espesa",
+      "65 g de azúcar rubia peruana (azúcar moreno)",
+      "60 g de vinagre de sidra de manzana",
+      "35 g de melaza oscura de caña o miel de chancaca",
+      "20 g de salsa inglesa (Worcestershire)",
+      "15 g de mostaza Dijon o amarilla suave",
+      "10 g de pimentón dulce ahumado",
+      "6 g de ajo en polvo y 4 g de cebolla en polvo",
+      "6 g de sal fina y 3 g de pimienta negra",
+      "15 g de mantequilla fría final (opcional)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1034,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta salsa bbq casera hamburguesas sin jarabe de maíz en 20 minutos, mezcla en sartén 240 g de passata de tomate, 65 g de azúcar rubia, 60 g de vinagre de manzana, 35 g de melaza o miel de chancaca, 20 g de salsa inglesa y 10 g de pimentón ahumado. Reduce entre 92 °C y 96 °C durante 12 minutos hasta napar la cuchara.",
+  "comparisonTable": {
+    "caption": "Fases de reducción térmica para espesar la salsa BBQ sin quemar el azúcar",
+    "headers": [
+      "Etapa",
+      "Temperatura",
+      "Tiempo",
+      "Indicador visual"
+    ],
+    "rows": [
+      [
+        "Disolución inicial",
+        "80 °C – 85 °C",
+        "3 min",
+        "Azúcar rubia y melaza disueltas en tomate"
+      ],
+      [
+        "Activación especias",
+        "90 °C – 92 °C",
+        "2 min",
+        "Pimentón ahumado integrado sin grumos"
+      ],
+      [
+        "Reducción lenta",
+        "92 °C – 96 °C",
+        "10 min",
+        "Burbuja densa; reduce 20 % de volumen"
+      ],
+      [
+        "Montado brillo",
+        "75 °C sin fuego",
+        "1 min",
+        "Brillo espejo que napa la cuchara"
+      ],
+      [
+        "Reposo frío",
+        "4 °C en frasco",
+        "20 min",
+        "Espesa un punto adicional sin volverse goma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Reducción estable",
+      "bestFor": "Reducir salsas BBQ espesas de manera uniforme sin quemar azúcares y sellar burgers ahumadas",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Base ancha de 26 cm que acelera la evaporación del tomate",
+        "Paredes de 4,8 cm que contienen burbujas espesas",
+        "Calor homogéneo sin puntos ardientes en el fondo"
+      ],
+      "pros": [
+        "Logra en 15 minutos la textura que en olla estrecha toma 35",
+        "Evita que la melaza y azúcar se peguen en esquinas",
+        "Pasa a sellar burgers doble tocino tras enjuagarse"
+      ],
+      "cons": [
+        "No dejar salsa ácida almacenada dentro del hierro al enfriar",
+        "Pide fuego bajo al empezar la reducción espesa"
+      ],
+      "analysis": "Hacer una salsa BBQ casera espesa en 20 minutos suele fallar por dos errores opuestos: usar una cacerola estrecha que evapora lento o usar un fondo fino que quema la melaza en los bordes. La sartén de hierro fundido Lodge L10SK3 ofrece una superficie amplia de 26 cm que multiplica la evaporación de la passata de tomate y sostiene un hervor suave entre 92 °C y 96 °C sin picos térmicos bruscos ni puntos quemados. Sus paredes de casi cinco centímetros frenan las salpicaduras densas típicas de las reducciones con azúcar rubia y vinagre de manzana mientras remueves con la espátula. Al terminar el montado con mantequilla, solo necesitas pasar la salsa BBQ a un frasco de vidrio para proteger el curado del hierro frente a la acidez del vinagre, enjuagar con agua caliente y dejar la Lodge L10SK3 lista para sellar hamburguesas doble tocino prensadas con la Cuisinart CSBP-100.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué evitar el jarabe de maíz y usar melaza o chancaca",
+      "paragraphs": [
+        "Las salsas BBQ industriales espesan con jarabe de maíz y almidones que dejan una textura pegajosa y dulzor plano. En casa sustituyes ese perfil por azúcar rubia de caña y melaza oscura o miel de chancaca.",
+        "Al unirlas con vinagre de sidra de manzana y pimentón ahumado real, consigues un equilibrio agridulce con notas tostadas que respeta la carne."
+      ],
+      "bullets": [
+        "Sin jarabe de maíz ni humo líquido artificial agresivo.",
+        "Color caoba natural por la melaza y el pimentón.",
+        "Pensada para burgers con tocino, cebolla crispy y Cheddar."
+      ]
+    },
+    {
+      "heading": "Paso 1: Pesaje en frío e integración sin grumos",
+      "paragraphs": [
+        "Para saber cómo hacer salsa bbq casera hamburguesas sin grumos de especias, mezcla todo en frío antes de encender la hornalla.",
+        "Combina en la Lodge L10SK3 los 240 g de tomate triturado, 65 g de azúcar rubia, 60 g de vinagre de manzana, 35 g de melaza, 20 g de salsa inglesa, 15 g de mostaza, 10 g de pimentón ahumado, ajo, cebolla, sal y pimienta."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Elige pimentón ahumado español auténtico; aporta aroma limpio de leña sin el sabor metálico de ciertos extractos líquidos."
+      }
+    },
+    {
+      "heading": "Paso 2: Reducción controlada entre 92 °C y 96 °C",
+      "paragraphs": [
+        "Calienta a fuego medio 3 minutos hasta disolver el azúcar rubia a 85 °C y baja enseguida al mínimo para sostener entre 92 °C y 96 °C.",
+        "Reduce de 10 a 12 minutos removiendo bordes y centro hasta que la salsa cubra el dorso de la cuchara con capa firme."
+      ]
+    },
+    {
+      "heading": "Paso 3: Brillo espejo y ajuste de acidez fuera del fuego",
+      "paragraphs": [
+        "Retira del quemador, deja bajar a 75 °C e incorpora 15 g de mantequilla fría en cubos para dar brillo espejo y redondear el vinagre.",
+        "Pasa a frasco de vidrio resistente al calor; al enfriar a 20 °C espesará un punto más."
+      ],
+      "bullets": [
+        "Añade 2 g de ají charapita en polvo si deseas perfil picante.",
+        "Dura hasta 3 semanas refrigerada a 4 °C en frasco hermético."
+      ]
+    },
+    {
+      "heading": "Cómo aplicarla en hamburguesas Western y Smash con tocino",
+      "paragraphs": [
+        "Pincela 10 g sobre discos aplastados con la Cuisinart CSBP-100 justo al voltearlos antes del queso Cheddar para glasear sin quemar el azúcar.",
+        "Comprueba 64 °C internos con el ThermoPro TP19H, suma tocino crocante, aros de cebolla y otros 15 g en la tapa del brioche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo para reducir salsas densas y sellar burgers BBQ",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 y la prensa Cuisinart CSBP-100 cubren tanto la reducción rápida de salsas como el sellado de discos dobles con tocino.",
+      "El termómetro ThermoPro TP19H confirma los 64 °C internos antes de que el glaseado dulce se reseque."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué reemplazo la melaza?",
+      "answer": "En Perú puedes sustituir los 35 g de melaza por la misma cantidad de miel de chancaca espesa."
+    },
+    {
+      "question": "¿Por qué no reducir la BBQ a fuego alto?",
+      "answer": "Porque los azúcares superan 110 °C en los bordes de la sartén, se queman rápido y amargan toda la salsa."
+    },
+    {
+      "question": "¿Sirve para glasear costillas al horno?",
+      "answer": "Sí, aplicándola solo en los últimos 10 minutos por debajo de 175 °C para evitar que el azúcar rubia se carbonice."
+    },
+    {
+      "question": "¿Cuánto dura esta salsa BBQ casera?",
+      "answer": "En frasco hermético a 4 °C se conserva perfecta entre 2 y 3 semanas gracias al vinagre de manzana."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

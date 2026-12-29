@@ -1,0 +1,261 @@
+{
+  "id": 30,
+  "slug": "mad-burger-jaime-pesaque-miraflores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Mad Burger Miraflores: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Mad Burger Miraflores en Miraflores, Lima: prueba su Mad Bacon Cheeseburger pan de papa, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "mad burger miraflores carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "mad burger miraflores mejores hamburguesas",
+    "como llegar mad burger miraflores"
+  ],
+  "searchIntentSummary": "Guía verificada de Mad Burger Miraflores (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Mad Bacon Cheeseburger pan de papa en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Mad Burger",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Av. Mariscal La Mar 1244, Miraflores, Lima",
+    "lat": -12.1095,
+    "lng": -77.0491,
+    "priceRange": "S/ 19 – S/ 36",
+    "signatureBurger": "Mad Bacon Cheeseburger (Pan de Papa)",
+    "styleTag": "Chef Burger & Pan de Papa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mad Burger Miraflores, la hamburguesería de Jaime Pesaque, se ubica en Av. Mariscal La Mar 1244, Miraflores, Lima, con terraza pet-friendly. Sus hamburguesas cuestan desde S/ 19.00 (Classic) hasta S/ 29.00 (Pitbull), y puedes armar combo por unos S/ 9.90 adicionales. Su sello es la Mad Burger / Mad Bacon Cheeseburger (S/ 26.00) servida en suave pan de papa tostado con mantequilla clarificada, tocino, cheddar, cebollas crocantes y salsa Mad.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Mad Burger Miraflores",
+    "headers": [
+      "Hamburguesa / Extra",
+      "Ingredientes principales",
+      "Precio sola",
+      "Notas / Combo (+S/ 9.90 aprox.)"
+    ],
+    "rows": [
+      [
+        "Mad Burger (Mad Bacon)",
+        "Carne de res de la casa, tocino crocante, queso cheddar, bacon mayo, cebollas crocantes y salsa Mad en pan de papa",
+        "S/ 26.00",
+        "Emblemática de Jaime Pesaque"
+      ],
+      [
+        "Cheese Burger",
+        "Carne a la plancha, queso cheddar fundido, lechuga, tomate, pickles y salsa Mad",
+        "S/ 24.00",
+        "Combo aprox. S/ 33.90"
+      ],
+      [
+        "Classic Burger",
+        "Carne de res, lechuga fresca, tomate, pickles encurtidos y salsa Mad en pan de papa",
+        "S/ 19.00",
+        "Mejor puerta de entrada en precio"
+      ],
+      [
+        "BBQ Burger",
+        "Carne de res, tocino, cheddar, lechuga, tomate, pickles y salsa BBQ de la casa",
+        "S/ 26.00",
+        "Perfil ahumado clásico"
+      ],
+      [
+        "Messy Burger",
+        "Cheddar, lechuga, tomate, pickles, búfalo mayo, sweet relish y papas al hilo",
+        "S/ 26.00",
+        "Toque crujiente y picante suave"
+      ],
+      [
+        "Crispy Chicken / Veggie Mushroom",
+        "Pollo crocante con coleslaw o portobellos crujientes con pickles y salsa Mad",
+        "S/ 19.00 / S/ 25.00",
+        "Papas clásicas S/ 9.00; Milkshake S/ 16.00"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Dorado uniforme en mantequilla",
+      "bestFor": "Tostar pan de papa con mantequilla clarificada y sellar carne en una sola superficie",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de alta retención térmica",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Placa plana de 42,5 x 24,1 cm para dos hornallas",
+        "4,2 kg de hierro sin puntos fríos",
+        "Doble cara: lisa para burgers y estriada"
+      ],
+      "pros": [
+        "Dora el pan de papa parejo sin quemar bordes",
+        "Permite trabajar carne y tocino a la vez"
+      ],
+      "cons": [
+        "Requiere precalentamiento de 8 minutos",
+        "Limpieza manual sin detergentes abrasivos"
+      ],
+      "analysis": "En Mad Burger el secreto arranca en el pan de papa pintado con mantequilla clarificada. La Lodge LDP3 permite mantener una zona tibia para caramelizar esa miga aireada y otra ardiente para sellar la carne al instante.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa Smash Burger",
+      "badge": "Costra limpia y pareja",
+      "bestFor": "Lograr discos delgados de sellado rápido para doble o simple cheeseburger",
+      "category": "Prensa smash burger",
+      "materialSpec": "Hierro fundido pesado con mango de agarre firme",
+      "originSpec": "EE. UU. (Cuisinart)",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Base de hierro fundido de ~15 cm",
+        "Presión firme y uniforme en toda la carne"
+      ],
+      "pros": [
+        "Asegura contacto total con la plancha ardiente",
+        "Reduce cocción evitando que el centro se seque"
+      ],
+      "cons": [
+        "Interponer papel vegetal para evitar adherencia",
+        "Secar tras lavar"
+      ],
+      "analysis": "Mad Burger trabaja medallones bien sellados que calcen exacto en el pan de papa. La prensa Cuisinart CSBP-100 estandariza el diámetro y garantiza una costra pareja en menos de 90 segundos.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger",
+      "queryUS": "Cuisinart CSBP-100 smash burger press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Control de plancha",
+      "bestFor": "Despegar carne sellada con queso cheddar fundido manteniendo la costra",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable rígido y mango termorresistente a 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida de 10 x 12,7 cm con filo biselado",
+        "Mango antideslizante resistente a 232 °C"
+      ],
+      "pros": [
+        "Raspa la superficie conservando el dorado",
+        "Rigidez exacta para cheeseburgers dobles"
+      ],
+      "cons": [
+        "Prohibida en sartenes de teflón",
+        "No apta para lavavajillas"
+      ],
+      "analysis": "La diferencia entre una burger casera y una barra de chef está en no dejar la costra pegada a la sartén. La Mercer Hell's Handle M18290 entra limpia bajo la carne y conserva intacto el sellado.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-jaime-pesaque-mad-burger",
+      "heading": "La apuesta de Jaime Pesaque en Mad Burger: precisión de alta cocina en formato burger joint",
+      "level": 2,
+      "paragraphs": [
+        "Creada en 2020 por el chef Jaime Pesaque (al frente de Mayta), Mad Burger elevó el formato de hamburguesería americana afinando tres básicos: blend de carne jugoso, encurtidos propios y un pan de papa esponjoso.",
+        "La carta prioriza ejecuciones limpias, porciones manejables y precios muy competitivos para la avenida Mariscal La Mar."
+      ],
+      "bullets": [
+        "Pan de papa sellado en mantequilla clarificada para proteger la miga.",
+        "Salsa Mad y pickles artesanales con acidez equilibrada.",
+        "Precios accesibles para Miraflores: entre S/ 19.00 y S/ 29.00."
+      ]
+    },
+    {
+      "id": "mad-bacon-cheeseburger-y-carta",
+      "heading": "Mad Bacon Cheeseburger en pan de papa y los hits de su menú",
+      "level": 2,
+      "paragraphs": [
+        "La estrella es la Mad Burger —conocida como Mad Bacon Cheeseburger— a S/ 26.00: carne jugosa, cheddar fundido, tocino crocante, bacon mayo, salsa Mad y cebollas crocantes en pan de papa.",
+        "Para algo más directo están la Classic (S/ 19.00) o Cheese Burger (S/ 24.00); la Messy Burger (S/ 26.00) suma papas al hilo y búfalo mayo, y el milkshake de lúcuma (S/ 16.00) cierra con sello peruano."
+      ],
+      "callout": {
+        "label": "Combinación ganadora de mesa",
+        "text": "Convierte tu Mad Burger en combo sumando unos S/ 9.90 para incluir papas clásicas, chicha o bebida y salsa adicional, o sube directamente a las Bacon Cheese Fries (S/ 16.00)."
+      }
+    },
+    {
+      "id": "ubicacion-la-mar-miraflores",
+      "heading": "Ubicación en Av. Mariscal La Mar 1244, terraza y horario",
+      "level": 2,
+      "paragraphs": [
+        "El local miraflorino está en Av. Mariscal La Mar 1244, cerca del cruce con Comandante Espinar y a pasos de Mayta. Ofrece terraza al aire libre y ambiente pet-friendly.",
+        "El mayor movimiento ocurre entre las 13:00 y 15:00 h y desde las 19:30 h; si llegas en auto conviene estacionar en las calles transversales hacia Mendiburu."
+      ],
+      "bullets": [
+        "Dirección Google Maps: Av. Mariscal La Mar 1244, Miraflores, Lima.",
+        "Extras: Camote Fries (S/ 11.00), Onion Rings (S/ 22.00) y Milkshake de Lúcuma (S/ 16.00)."
+      ]
+    },
+    {
+      "id": "como-replicar-mad-bacon-pan-papa",
+      "heading": "Cómo replicar la Mad Bacon Cheeseburger con pan de papa en casa",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso es usar pan de papa (potato bun) real, untarlo con mantequilla clarificada y tostarlo en la Lodge LDP3 a fuego medio-bajo para sellar la miga frente a las salsas.",
+        "Forma bolas frías de blend 80/20 de 90–100 g, aplasta parejo con la Cuisinart CSBP-100 y sella 90 segundos por lado. Voltea con la Mercer M18290, funde cheddar americano y arma con pickles finos, tocino seco, cebolla crocante y salsa rosa con páprika ahumada."
+      ],
+      "bullets": [
+        "La mantequilla clarificada no contiene suero lácteo: dora el pan de papa sin quemarlo ni oscurecerlo.",
+        "Agrega las cebollas crocantes justo antes de cerrar el pan para que no pierdan ligereza."
+      ]
+    },
+    {
+      "id": "veredicto-mad-burger-miraflores",
+      "heading": "Veredicto final: por qué Mad Burger mantiene su lugar en La Mar",
+      "level": 2,
+      "paragraphs": [
+        "Mad Burger logra algo poco común en la avenida Mariscal La Mar: ofrecer técnica cuidada con firma de chef reconocido manteniendo un ticket muy aterrizado frente a restaurantes vecinos.",
+        "Si buscas una cheeseburger con tocino equilibrada, pan de papa impecable y acompañamientos peruanos como camote frito o milkshake de lúcuma, es una apuesta segura tanto en salón como por delivery."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué utensilios priorizar para dominar el pan de papa y el sellado",
+    "paragraphs": [
+      "Un pan de papa delicado se quema en sartenes finas por calor irregular. Una plancha de hierro como la Lodge LDP3 dora parejo con mantequilla clarificada, y junto a una prensa y una espátula rígida asegura costra limpia sin resecar la carne."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda Mad Burger en Miraflores?",
+      "answer": "Su local principal está en Av. Mariscal La Mar 1244, Miraflores, Lima, cerca del cruce con Av. Comandante Espinar, y cuenta con terraza pet-friendly."
+    },
+    {
+      "question": "¿Quién es el chef detrás de Mad Burger?",
+      "answer": "Mad Burger fue creada en 2020 por el reconocido chef peruano Jaime Pesaque, también fundador del restaurante Mayta en Lima."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en Mad Burger Miraflores?",
+      "answer": "Las hamburguesas individuales van de S/ 19.00 a S/ 29.00 (la Mad Burger cuesta S/ 26.00) y puedes convertirlas en combo con papas y bebida por aproximadamente S/ 9.90 adicionales."
+    },
+    {
+      "question": "¿Por qué usan pan de papa en sus hamburguesas?",
+      "answer": "El pan de papa aporta una textura esponjosa y ligeramente elástica que abraza la carne sin deshacerse; en Mad Burger lo tuestan con mantequilla clarificada para proteger la miga de las salsas."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

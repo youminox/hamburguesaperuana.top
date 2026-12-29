@@ -1,0 +1,213 @@
+{
+  "id": 54,
+  "slug": "receta-juicy-lucy-rellena-de-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Juicy Lucy Original de Minneapolis Rellena de Cheddar",
+  "metaDescription": "Prepara receta juicy lucy hamburguesa rellena con pesos en gramos y técnica paso a paso: Sellado hermético de bordes para lograr volcán de queso fundido sin fugas. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta juicy lucy hamburguesa rellena",
+  "secondaryKeywords": [
+    "como hacer juicy lucy hamburguesa rellena",
+    "receta juicy lucy hamburguesa rellena casera",
+    "receta juicy lucy hamburguesa rellena paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta juicy lucy hamburguesa rellena: Sellado hermético de bordes para lograr volcán de queso fundido sin fugas",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "200 g por hamburguesa (2 tapas de 100 g + 45 g de relleno)",
+    "ingredients": [
+      "400 g de carne molida de res 80/20 (mitad aguja o chuck, mitad pecho o brisket)",
+      "60 g de queso cheddar americano real en 4 láminas dobladas o cubos de 30 g por burger",
+      "30 g de queso cheddar maduro rallado fino (opcional para potenciar sabor junto al americano)",
+      "2 panes brioche o pan de papa suave (aprox. 75 g c/u)",
+      "40 g de cebolla blanca cortada en brunoise o cubitos de 3 mm",
+      "30 g de pepinillos dill en rodajas finas",
+      "25 g de mantequilla sin sal para tostar el pan",
+      "30 g de kétchup, 20 g de mayonesa y 15 g de mostaza amarilla americana",
+      "6 g de sal fina marina y 3 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta juicy lucy hamburguesa rellena sin fugas de queso, divide 200 g de carne 80/20 por ración en dos tapas de 100 g. Coloca 45 g de cheddar doblado en el centro dejando 1,5 cm de borde limpio, sella herméticamente y cocina en hierro fundido a 205 °C durante 4 minutos por lado hasta alcanzar 65 °C internos.",
+  "comparisonTable": {
+    "caption": "Control técnico de pesos, sellado y temperaturas para una Juicy Lucy sin fugas",
+    "headers": [
+      "Componente / Fase",
+      "Gramaje o medida",
+      "Temperatura clave",
+      "Tiempo y objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Tapas de carne 80/20",
+        "2 × 100 g por burger",
+        "4 °C antes de armar",
+        "Discos de 11 cm diámetro y 6 mm grosor"
+      ],
+      [
+        "Relleno de cheddar",
+        "45 g (30 g americano + 15 g maduro)",
+        "En frío / ambiente",
+        "Doblado en cuadrado de 4,5 × 4,5 cm centrado"
+      ],
+      [
+        "Reposo post-sellado",
+        "Sellado de 1,5 cm perimetral",
+        "2 °C – 4 °C en nevera",
+        "15 min para reafirmar la grasa del borde"
+      ],
+      [
+        "Cocción en hierro",
+        "1 vuelta única",
+        "200 °C – 210 °C en sartén",
+        "4 a 4,5 min por lado hasta 65 °C en el borde de carne"
+      ],
+      [
+        "Reposo obligatorio",
+        "Sobre rejilla tibia",
+        "Descenso a ~68 °C en núcleo",
+        "3 min exactos antes de morder para evitar quemaduras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa y Moldeador 3 en 1 para Hamburguesas Rellenas",
+      "badge": "Especial Juicy Lucy",
+      "bestFor": "Formar cavidades simétricas y sellar bordes sin grietas en hamburguesas rellenas",
+      "category": "Moldeador de hamburguesas rellenas",
+      "materialSpec": "Polímero libre de BPA con base removible antiadherente",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Inserto especial para cavidad profunda de queso o toppings",
+        "Base desmontable para extraer la pieza sin romper el sellado",
+        "Compatible con porciones de 115 g hasta 225 g",
+        "Apta para lavavajillas en bandeja superior"
+      ],
+      "pros": [
+        "Genera paredes laterales uniformes que evitan roturas al voltear",
+        "Acelera el formado cuando preparas cuatro o seis piezas a la vez",
+        "Sirve también para discos clásicos o sliders si retiras el inserto"
+      ],
+      "cons": [
+        "Es un moldeador en frío, no una prensa térmica para plancha",
+        "Conviene humedecer ligeramente el aro para que la carne no se adhiera"
+      ],
+      "analysis": "El mayor fracaso al intentar una Juicy Lucy casera ocurre antes de encender la hornilla: si la tapa inferior queda más delgada que la superior o si queda aire atrapado junto al queso, el vapor interno abre una fisura en la sartén y el cheddar termina quemándose sobre el metal. El moldeador Cuisinart CSBP-100 resuelve este punto crítico porque está diseñado específicamente para trabajar la carne en frío en tres pasos mecánicos. Primero compacta de forma pareja la base de 100 gramos; luego su accesorio de cavidad hunde el centro dejando un anillo perimetral intacto de grosor homogéneo donde alojar los 45 gramos de queso cheddar; finalmente permite sellar la tapa superior presionando con fuerza uniforme. Gracias a su base extraíble, la hamburguesa sale limpia y simétrica hacia la sartén Lodge L10SK3 sin deformar el cierre con los dedos. Además, puedes desmontarlo en piezas simples para higienizarlo tras manipular carne cruda.",
+      "queryES": "Cuisinart CSBP-100 prensa hamburguesas rellenas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "historia-y-ciencia-juicy-lucy",
+      "heading": "Por qué la Juicy Lucy de Minneapolis exige ingeniería de sellado",
+      "level": 2,
+      "paragraphs": [
+        "Nacida en Minneapolis en los años cincuenta, la Juicy Lucy encierra el queso dentro de la carne cruda. En la sartén caliente, el queso funde y libera presión de vapor.",
+        "Un borde fino o con aire atrapado rompe al instante y vacía el relleno. El sellado perimetral uniforme importa más que cualquier condimento."
+      ],
+      "bullets": [
+        "Usa carne 80/20 recién molida para sellar bordes sin grietas.",
+        "Mezcla queso americano con cheddar maduro para fluidez elástica.",
+        "No aplastes la pieza con la espátula mientras cocina."
+      ]
+    },
+    {
+      "id": "formado-y-sellado-hermetico",
+      "heading": "Paso 1: Formado en frío, cavidad y cierre hermético de bordes",
+      "level": 2,
+      "paragraphs": [
+        "Divide 400 g de carne fría (4 °C) en cuatro porciones de 100 g. Arma discos de 11 cm o forma la cavidad con el moldeador Cuisinart CSBP-100 humedecido.",
+        "Pon en el centro 30 g de cheddar americano y 15 g de cheddar maduro dejando 1,5 cm libres. Cubre, expulsa el aire, pellizca la unión y refrigera 15 minutos."
+      ],
+      "callout": {
+        "label": "Truco del borde sin aire",
+        "text": "Pasa una gota de agua fría con el dedo por el anillo exterior de la carne antes de cerrar las dos tapas: ayuda a cohesionar las proteínas del borde como un sellado natural."
+      }
+    },
+    {
+      "id": "coccion-en-hierro-sin-fugas",
+      "heading": "Paso 2: Cocción controlada en sartén de hierro y lectura térmica",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes brioche con 25 g de mantequilla en la Lodge L10SK3 durante 50 segundos y resérvalos. Precalienta la sartén a 205 °C.",
+        "Salpimienta por fuera y cocina 4 minutos por lado sin presionar. Mide con el ThermoPro TP19H en diagonal por el borde de carne hasta leer 65 °C sin pinchar el queso."
+      ],
+      "bullets": [
+        "Si ves una burbuja arriba, baja el fuego para evitar fugas.",
+        "No pinches el centro verticalmente con la sonda."
+      ]
+    },
+    {
+      "id": "reposo-y-montaje-clasico",
+      "heading": "Paso 3: El reposo de 3 minutos y montaje estilo Minneapolis",
+      "level": 2,
+      "paragraphs": [
+        "Reposa las piezas sobre rejilla 3 minutos exactos: el queso central supera los 80 °C en sartén y ese descanso evita quemaduras.",
+        "Unta mayonesa y mostaza amarilla en la base tostada, añade pepinillos dill y cebolla blanca picada, apoya la carne y corona con kétchup."
+      ]
+    },
+    {
+      "id": "version-criolla-peruana-rellena",
+      "heading": "Adaptación limeña: queso andino, rocoto y ají amarillo",
+      "level": 2,
+      "paragraphs": [
+        "En locales limeños como Juicy Lucy de Surco, este formato admite toques locales. Mezcla queso paria arequipeño o Edam con 15 g de cheddar americano para mantener fluidez.",
+        "Suma media cucharadita de ají amarillo en la mayonesa o cebollita al sillao para un perfil criollo equilibrado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para dominar hamburguesas rellenas en casa",
+    "paragraphs": [
+      "Tres apoyos aseguran una Juicy Lucy limpia: el moldeador Cuisinart CSBP-100 para cavidades simétricas, la sartén Lodge L10SK3 a 205 °C estables y un termómetro rápido.",
+      "El ThermoPro TP19H confirma los 65 °C en el anillo muscular sin perforar el volcán de queso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se me sale el queso de la Juicy Lucy cuando la frío?",
+      "answer": "Casi siempre ocurre por tres causas: dejar aire atrapado junto al queso al cerrar, dejar menos de 1 cm de margen sellado en el contorno o cocinar a fuego demasiado alto (más de 230 °C), lo que hace hervir la humedad del queso antes de que la carne forme una costra firme."
+    },
+    {
+      "question": "¿Qué queso funde mejor dentro de una hamburguesa rellena?",
+      "answer": "El queso cheddar americano en lonjas es el estándar porque contiene citratos emulsionantes que se derriten en una crema espesa y uniforme. Puedes mezclarlo con un 30 % de cheddar maduro o queso Edam para sumar sabor sin perder textura fluida."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de comer una Juicy Lucy?",
+      "answer": "Al menos 3 minutos sobre plato o rejilla tibia. El queso fundido en el centro conserva altísima energía térmica y puede salir a chorro si la muerdes recién salida de la sartén."
+    },
+    {
+      "question": "¿Se puede hacer Juicy Lucy con carne molida magra 90/10?",
+      "answer": "No es recomendable. La carne 90/10 se contrae más rápido, tiende a abrir grietas en la costura lateral y deja una capa exterior seca tras los 8 a 9 minutos necesarios para fundir el núcleo."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

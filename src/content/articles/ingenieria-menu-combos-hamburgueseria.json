@@ -1,0 +1,219 @@
+{
+  "id": 186,
+  "slug": "ingenieria-menu-combos-hamburgueseria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Ingeniería de Menú en Hamburgueserías: Carta Corta y Combos Rentables",
+  "metaDescription": "Guía técnica completa sobre como disenar carta de hamburgueseria rentable: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "como disenar carta de hamburgueseria rentable",
+  "secondaryKeywords": [
+    "como disenar carta de hamburgueseria rentable guia",
+    "como disenar carta de hamburgueseria rentable peru",
+    "como disenar carta de hamburgueseria rentable consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo como disenar carta de hamburgueseria rentable con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 999,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Diseñar una carta de hamburguesería rentable exige acotar el menú a 4–6 burgers con insumos compartidos para sostener un food cost entre 26% y 32%, clasificar cada plato por margen y ventas reales (matriz de ingeniería de menú) y elevar el ticket medio con combos de papas fritas, bebidas y extras de alto margen como doble queso o tocino.",
+  "comparisonTable": {
+    "caption": "Matriz de Ingeniería de Menú aplicada a hamburgueserías",
+    "headers": [
+      "Cuadrante",
+      "Ventas",
+      "Margen",
+      "Ejemplo",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Estrellas",
+        "Altas",
+        "Alto",
+        "Doble Smash Queso + salsa de casa",
+        "Destacar con foto y posición principal"
+      ],
+      [
+        "Caballos de batalla",
+        "Altas",
+        "Bajo",
+        "Cheese Burger simple económica",
+        "Empaquetar en combo o ajustar precio sutil"
+      ],
+      [
+        "Rompecabezas",
+        "Bajas",
+        "Alto",
+        "Burger especial de queso azul o trufa",
+        "Mejorar descripción o vender por tiempo limitado"
+      ],
+      [
+        "Perros",
+        "Bajas",
+        "Bajo",
+        "Receta compleja con insumos únicos",
+        "Eliminar de la carta para evitar mermas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne (2000 W)",
+      "badge": "Control de escandallo",
+      "bestFor": "Validar blends 80/20 propios y medir mermas reales en cocina piloto",
+      "priceRange": "135 € – 175 € / $150 – $200",
+      "keySpecs": [
+        "Motor de 2000 W hasta 3,5 kg/min",
+        "Discos de acero inoxidable en 3 / 4,8 / 8 mm",
+        "Tamaño práctico para pruebas antes de escalar"
+      ],
+      "pros": [
+        "Reduce 20%–35% el costo frente a medallones prehechos",
+        "Control exacto de grasa y rendimiento por corte",
+        "Desmontaje rápido entre ensayos de recetas"
+      ],
+      "cons": [
+        "No diseñada para turnos industriales sobre 20 kg diarios",
+        "Exige trabajar cortes bien fríos"
+      ],
+      "analysis": "La carne supone casi la mitad del costo directo de una burger. Probar cortes enteros de aguja y pecho con la Bosch ProPower MFW67440 permite calcular el costo neto real tras limpieza antes de fijar precios en la carta.",
+      "queryES": "Bosch ProPower MFW67440 picadora de carne",
+      "queryUS": "Bosch MFW67440 meat grinder"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Estandarización",
+      "bestFor": "Fijar tiempos exactos de plancha y fritura para evitar devoluciones",
+      "priceRange": "20 € – 28 € / $16 – $23",
+      "keySpecs": [
+        "Lectura instantánea en 2–3 segundos",
+        "Cuerpo resistente a salpicaduras IP65",
+        "Trasera magnética de acceso rápido"
+      ],
+      "pros": [
+        "Evita mermas por pedidos mal cocinados",
+        "Acelera la capacitación de nuevos plancheros",
+        "Mide también temperatura del aceite de papas"
+      ],
+      "cons": [
+        "Requiere pila botón estándar",
+        "En producción rápida se trabaja por cronómetro calibrado"
+      ],
+      "analysis": "Cada burger devuelta destruye el margen de tres ventas buenas. Usar el ThermoPro TP19H al crear las fichas técnicas permite estandarizar segundos exactos de cocción y temperatura de fritura en hora punta.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital thermometer"
+    },
+    {
+      "name": "Lodge LDP3 Plancha de Hierro Fundido Reversible",
+      "badge": "Pruebas de I+D",
+      "bestFor": "Testear prototipos de carta, quesos y resistencia del pan en caja",
+      "priceRange": "55 € – 78 € / $40 – $55",
+      "keySpecs": [
+        "Hierro fundido de 42,5 × 24 cm",
+        "Alta retención térmica sobre hornillas de gas",
+        "Cara lisa ideal para pruebas smash"
+      ],
+      "pros": [
+        "Mide encogimiento real del medallón en plancha",
+        "Inversión baja para validar nuevos lanzamientos",
+        "Durabilidad extrema en pruebas diarias"
+      ],
+      "cons": [
+        "Solo apta para pruebas y micro-lotes",
+        "Exige secado cuidadoso"
+      ],
+      "analysis": "Antes de lanzar una burger nueva en apps de delivery, valida peso crudo versus cocido y humedad en empaque usando una placa estable como la Lodge LDP3 para detectar si una salsa aguada humedece el pan.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron griddle"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una carta corta de 4 a 6 burgers maximiza el margen",
+      "paragraphs": [
+        "Abrir con quince hamburguesas diferentes parece atractivo, pero multiplica compras, caducidades y demoras en cocina. Un insumo exclusivo usado en una sola receta poco vendida termina en la basura elevando la merma.",
+        "Las hamburgueserías rentables operan con 4 a 6 recetas sobre una misma arquitectura: un único pan, bolas de carne de gramaje estándar (por ejemplo 85 g para simple, doble o triple) y tres o cuatro salsas base combinables."
+      ],
+      "bullets": [
+        "Mayor rotación de inventarios y frescura constante.",
+        "Despacho ágil por debajo de siete minutos en hora pico.",
+        "Subir de simple a doble añade margen neto con la misma mano de obra."
+      ]
+    },
+    {
+      "heading": "Clasifica tu carta según margen y rotación real",
+      "paragraphs": [
+        "Cruza cada mes dos métricas reales de tu caja: el margen de contribución unitario (precio neto menos costo de insumos) y el volumen vendido. Así ubicarás cada burger en Estrellas, Caballos de batalla, Rompecabezas o Perros.",
+        "Concentra tu visibilidad en las Estrellas, empaqueta los Caballos de batalla en combos rentables y retira sin apego los Perros que frenan la línea fría."
+      ],
+      "callout": {
+        "label": "Regla financiera",
+        "text": "Mira el margen en dinero neto, no solo el porcentaje de food cost: una doble o triple puede tener mayor porcentaje de costo y aun así dejar más soles o euros limpios en caja."
+      }
+    },
+    {
+      "heading": "Combos rentables: papas, bebidas y extras que pagan el local",
+      "paragraphs": [
+        "En aplicaciones como Rappi, PedidosYa o Uber Eats —con comisiones del 22% al 32%—, vender hamburguesas sueltas económicas suele dejar muy poco margen tras restar el empaque.",
+        "Un combo inteligente no regala descuento sino que suma acompañamientos de alto margen (papas bien porcionadas, bebida y salsas extra) o cajas dúo que elevan el ticket promedio y diluyen el costo de envío y packaging."
+      ]
+    },
+    {
+      "heading": "Diseño visual de carta y psicología de precios",
+      "paragraphs": [
+        "Ubica una opción superior de alto valor al inicio para crear efecto ancla y resaltar la Doble Estrella justo debajo. Evita alinear precios en columnas con puntos que fomentan comparar cifras antes que sabores.",
+        "En apps de reparto redacta descripciones sensoriales cortas en tres líneas y activa modificadores claros: doble carne, tocino ahumado, huevo o queso extra."
+      ],
+      "bullets": [
+        "Destaca máximo dos productos como «Favoritos» para guiar la elección.",
+        "Revisa escandallos cada trimestre frente a alzas de res o quesos."
+      ]
+    },
+    {
+      "heading": "Control de gramajes y empaque en hora punta",
+      "paragraphs": [
+        "Pesar el 100% de las bolas de carne en producción previa con báscula y dosificar salsas en botellas medidas o envases de 30 ml frena fugas invisibles de inventario.",
+        "Incluye siempre el costo completo de cajas ventiladas, papel antigrasa y bolsas dentro del escandallo de cada combo de delivery."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el food cost ideal en una hamburguesería?",
+      "answer": "Entre el 26% y el 32% en venta directa. En canales de delivery con comisiones altas conviene trabajar por debajo del 28% o ajustar precios de carta digital."
+    },
+    {
+      "question": "¿Cuántas hamburguesas debería tener una carta nueva?",
+      "answer": "Entre cuatro y seis opciones principales bien diferenciadas que compartan pan, blend de carne y salsas base."
+    },
+    {
+      "question": "¿Cómo hacer rentables los combos en delivery?",
+      "answer": "Combinando burgers estelares con papas, bebidas y adicionales de bajo costo unitario que suban el ticket medio sin sacrificar margen neto."
+    },
+    {
+      "question": "¿Cada cuánto revisar precios y escandallos?",
+      "answer": "Al menos cada trimestre, o de inmediato cuando cortes de res, quesos o aceite suban más de un 8%–10%."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

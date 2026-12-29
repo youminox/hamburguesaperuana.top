@@ -1,0 +1,245 @@
+{
+  "id": 270,
+  "slug": "el-patron-burgers-arequipa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "El Patrón Arequipa: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de El Patrón Arequipa en Yanahuara, Arequipa: prueba su Angus con queso paria y rocoto, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "el patrón arequipa carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas yanahuara, arequipa",
+    "el patrón arequipa mejores hamburguesas",
+    "como llegar el patrón arequipa"
+  ],
+  "searchIntentSummary": "Guía verificada de El Patrón Arequipa (Yanahuara, Arequipa): carta, precios en soles, dirección Google Maps y cómo replicar su Angus con queso paria y rocoto en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "El Patrón Burgers Arequipa",
+    "city": "Arequipa",
+    "district": "Cercado / límite Yanahuara",
+    "address": "Calle Jerusalén 309-B, Cercado de Arequipa",
+    "lat": -16.3958,
+    "lng": -71.5357,
+    "priceRange": "S/ 17 – S/ 35",
+    "signatureBurger": "2Much Burger / Angus con queso paria y rocoto",
+    "styleTag": "Artesanal Arequipeña & Gourmet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Patrón Burgers en Arequipa atiende en Calle Jerusalén 309-B (Cercado de Arequipa, junto a San Lázaro y muy cerca del circuito gastronómico de Yanahuara). Sus hamburguesas artesanales cuestan entre S/ 17.00 y S/ 35.00, destacando la 2Much Burger, La Mítica, Bacon N Cheese y versiones regionales con carne Angus o alpaca, queso paria y crema de rocoto.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de El Patrón Arequipa",
+    "headers": [
+      "Hamburguesa / Plato",
+      "Ingredientes principales",
+      "Precio aprox.",
+      "Perfil"
+    ],
+    "rows": [
+      [
+        "2Much Burger",
+        "Doble carne artesanal, doble queso, tocino y salsa de la casa",
+        "S/ 28.00 – S/ 35.00",
+        "La más contundente"
+      ],
+      [
+        "La Mítica / All The Toppings",
+        "Carne artesanal jugosa, queso fundido y toppings completos",
+        "S/ 24.00 – S/ 30.00",
+        "Ideal primera visita"
+      ],
+      [
+        "Bacon N Cheese / Meet N Cheese",
+        "Medallón de res, cheddar fundido y tocino crocante",
+        "S/ 22.00 – S/ 27.00",
+        "Clásico directo"
+      ],
+      [
+        "Regional Angus / Alpaca y Paria",
+        "Corte local o Angus con queso paria y toque de rocoto",
+        "S/ 26.00 – S/ 34.00",
+        "Sello arequipeño"
+      ],
+      [
+        "Hot Dogs / Alitas + papas",
+        "Salchicha artesanal o alitas con papas fritas",
+        "S/ 18.00 – S/ 24.00",
+        "Para compartir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Calor de casona",
+      "bestFor": "Sellar carne Angus jugosa y dorar queso paria al lado",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie de 42,5 x 24,1 cm con cara lisa y acanalada",
+        "Hierro fundido grueso precurado"
+      ],
+      "pros": [
+        "Dora láminas de queso paria sin desarmarlas",
+        "Sostiene más de 230 °C al apoyar carne fría"
+      ],
+      "cons": [
+        "Pesa más de 4 kg",
+        "Exige secado inmediato tras lavar"
+      ],
+      "analysis": "Replicar una burger estilo arequipeño con Angus y queso paria requiere una superficie firme que tueste el queso en segundos. La cara lisa de la Lodge LDP3 dora el paria por fuera mientras sella la carne al costado.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa y Molde para Hamburguesas",
+      "badge": "Medallón parejo",
+      "bestFor": "Armar medallones artesanales de 150 g – 170 g sin grietas",
+      "priceRange": "20 € – 32 € / $18 – $28",
+      "keySpecs": [
+        "Molde compacto antiadherente para discos uniformes",
+        "Fácil limpieza tras formar las piezas"
+      ],
+      "pros": [
+        "Uniforma el grosor para lograr cocción pareja al centro",
+        "Evita que el disco se rompa al voltear"
+      ],
+      "cons": [
+        "Solo sirve para moldear en frío antes de cocinar",
+        "Pensada para burger gruesa, no smash ultrafina"
+      ],
+      "analysis": "El Patrón trabaja medallones artesanales jugosos de buena altura. La Cuisinart CSBP-100 ayuda a compactar suavemente carne 80/20 en discos de 150 g con leve depresión central para que no se abomben.",
+      "queryES": "Cuisinart CSBP-100 molde prensa hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 stuffed burger press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Palanca firme",
+      "bestFor": "Despegar carne sellada y queso paria dorado sin doblarse",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de 10 x 12,7 cm en acero inox",
+        "Mango resistente hasta 232 °C"
+      ],
+      "pros": [
+        "Soporta torres dobles y queso denso sin flexar",
+        "Filo ideal para rescatar toda la costra del hierro"
+      ],
+      "cons": [
+        "No usar en sartenes antiadherentes",
+        "Lavar a mano"
+      ],
+      "analysis": "Al dorar queso paria sobre la plancha o voltear medallones altos, una espátula blanda rompe la pieza. La Mercer M18290 entra limpia al ras del metal y traslada todo sin pérdidas.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "propuesta-el-patron-arequipa",
+      "heading": "Propuesta de El Patrón en Arequipa: hamburguesería artesanal en casona tradicional",
+      "level": 2,
+      "paragraphs": [
+        "En Arequipa, El Patrón se distingue del formato rápido comercial al servir hamburguesas artesanales de buen tamaño dentro de una casona colonial, con pan suave, carne jugosa y papas fritas abundantes.",
+        "Su estilo cruza clásicos americanos cargados de cheddar y tocino con toques regionales propios del sur peruano, incluyendo carne Angus o alpaca, quesos serranos como el paria y cremas picantes de rocoto."
+      ],
+      "bullets": [
+        "Hamburguesas artesanales servidas con papas fritas y salsas caseras.",
+        "Precios individuales entre S/ 17.00 y S/ 35.00.",
+        "Parada habitual entre el centro histórico y Yanahuara."
+      ]
+    },
+    {
+      "id": "carta-y-precios-arequipa",
+      "heading": "Carta, precios en soles y hamburguesas recomendadas",
+      "level": 2,
+      "paragraphs": [
+        "El consumo promedio por persona ronda entre S/ 25.00 y S/ 40.00 con bebida incluida (tienen chicha morada y gaseosas). Entre sus opciones más pedidas destacan la 2Much Burger, La Mítica, All The Toppings, Bacon N Cheese y Meet N Cheese.",
+        "Completan la carta hot dogs artesanales, pollo crispy y alitas para compartir antes de los fondos."
+      ],
+      "callout": {
+        "label": "Tip en salón",
+        "text": "Pregunta por las ediciones con carne de alpaca o Angus y pide la crema de rocoto aparte para graduar el picor."
+      }
+    },
+    {
+      "id": "ubicacion-cercado-yanahuara",
+      "heading": "Ubicación exacta, cercanía a Yanahuara y opciones de delivery",
+      "level": 2,
+      "paragraphs": [
+        "Muchos comensales buscan el local en Yanahuara por su cercanía al tradicional puente y barrio de San Lázaro, pero su sede principal está en Calle Jerusalén 309-B, Cercado de Arequipa (a pasos del Colegio de Abogados).",
+        "Desde el mirador de Yanahuara llegas caminando en unos 15 minutos o en menos de 6 minutos en taxi. También cubren Yanahuara, Cayma y Cercado vía Rappi y PedidosYa."
+      ],
+      "bullets": [
+        "Dirección Google Maps: Calle Jerusalén 309-B, Cercado de Arequipa.",
+        "Delivery activo en Rappi y PedidosYa."
+      ]
+    },
+    {
+      "id": "como-replicar-angus-paria-rocoto",
+      "heading": "Cómo replicar una Angus con queso paria y rocoto estilo Arequipa en casa",
+      "level": 2,
+      "paragraphs": [
+        "Usa 160 g de carne Angus o asado de tira con pecho 80/20 formada con la Cuisinart CSBP-100 en un disco de 1,8 cm. Sella sobre la Lodge LDP3 a 230 °C durante 3 minutos por lado hasta alcanzar 64 °C internos.",
+        "Dora al lado dos láminas de queso paria de 8 mm por 40 segundos cada cara, colócalas sobre la carne con la espátula Mercer M18290 y sirve en pan brioche tostado con crema de rocoto (mayonesa, rocoto despepitado y blanqueado, ajo y limón)."
+      ],
+      "bullets": [
+        "Blanquea el rocoto dos veces si buscas aroma frutal sin picor excesivo.",
+        "El paria dorado suma textura firme que equilibra la jugosidad Angus."
+      ]
+    },
+    {
+      "id": "veredicto-el-patron-arequipa",
+      "heading": "Balance final: cuándo visitar El Patrón en Arequipa",
+      "level": 2,
+      "paragraphs": [
+        "El Patrón cumple con nota si buscas porciones generosas, sabor casero marcado y precios razonables frente a locales puramente turísticos.",
+        "Su cercanía al eje Yanahuara – Centro lo vuelve una apuesta segura tanto en salón como por delivery."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios clave para recrear una burger arequipeña en casa",
+    "paragraphs": [
+      "El queso paria necesita hierro bien caliente como la Lodge LDP3 para dorar sin deshacerse. Completa el proceso con el molde Cuisinart CSBP-100 y la espátula rígida Mercer M18290 para levantar carne y queso intactos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda El Patrón Burgers en Arequipa?",
+      "answer": "En Calle Jerusalén 309-B, Cercado de Arequipa, a pocas cuadras de San Lázaro y del límite con Yanahuara."
+    },
+    {
+      "question": "¿Cuánto cuesta comer en El Patrón Arequipa?",
+      "answer": "Las hamburguesas individuales van de S/ 17.00 a S/ 35.00, con gasto promedio de S/ 25.00 a S/ 40.00 por persona."
+    },
+    {
+      "question": "¿Cuál es la hamburguesa más recomendada?",
+      "answer": "La 2Much Burger para quienes buscan doble carne contundente, junto a La Mítica y las variantes regionales."
+    },
+    {
+      "question": "¿Llegan por delivery a Yanahuara?",
+      "answer": "Sí, reparten hacia Yanahuara y distritos céntricos a través de Rappi y PedidosYa."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

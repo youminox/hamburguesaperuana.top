@@ -1,0 +1,206 @@
+{
+  "id": 335,
+  "slug": "receta-hamburguesa-pavo-espinaca-jugosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Pavo y Espinaca Jugosa y Ligera",
+  "metaDescription": "Prepara receta hamburguesa de pavo jugosa con pesos en gramos y técnica paso a paso: Truco del calabacín rallado y aceite de oliva para evitar pavo seco. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de pavo jugosa",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de pavo jugosa",
+    "receta hamburguesa de pavo jugosa casera",
+    "receta hamburguesa de pavo jugosa paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de pavo jugosa: Truco del calabacín rallado y aceite de oliva para evitar pavo seco",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 16,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "165 g de mezcla enriquecida por hamburguesa",
+    "ingredients": [
+      "260 g de carne molida de muslo y pechuga de pavo (preferible 70% muslo / 30% pechuga)",
+      "65 g de calabacín (zapallito italiano) rallado fino y exprimido suavemente",
+      "30 g de hojas de espinaca fresca picadas muy finas",
+      "15 g de aceite de oliva virgen extra (para hidratar la mezcla)",
+      "2 panes integrales suaves de papa o brioche ligero (aprox. 75 g c/u)",
+      "50 g de queso mozzarella fresco o queso fresco serrano en 2 láminas",
+      "45 g de salsa ligera de yogur griego natural, zumo de limón sutil, eneldo o culantro picado y 10 g de cebolla blanca picada",
+      "30 g de tomate firme en rodajas finas sin semillas",
+      "4 g de sal marina fina, 2 g de ajo en polvo y 1,5 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para preparar una receta de hamburguesa de pavo jugosa consiste en mezclar 260 g de pavo molido (idealmente muslo y pechuga) con 65 g de calabacín rallado y escurrido, 30 g de espinaca picada y 15 g de aceite de oliva virgen extra. Cocina discos de 165 g en sartén a 205 °C y retíralos exactamente a 73 °C internos medidos con termómetro para evitar que se resequen.",
+  "comparisonTable": {
+    "caption": "Control técnico de hidratación, gramajes y temperatura del pavo",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura clave",
+      "Tiempo y efecto técnico"
+    ],
+    "rows": [
+      [
+        "Mezcla de pavo hidratada",
+        "165 g (130 g pavo + vegetales/AOVE)",
+        "205 °C sartén / 73 °C – 74 °C centro",
+        "3,5 min cara 1 + 3 min cara 2"
+      ],
+      [
+        "Calabacín rallado escurrido",
+        "32,5 g integrados",
+        "En crudo dentro del mix",
+        "Libera vapor lento durante la cocción"
+      ],
+      [
+        "Espinaca fresca picada",
+        "15 g integrados",
+        "En crudo sin tallos",
+        "Aporta color, fibra y retención húmeda"
+      ],
+      [
+        "Queso mozzarella / fresco",
+        "25 g",
+        "Calor residual con tapa",
+        "45 s sin deshidratar la carne"
+      ],
+      [
+        "Salsa yogur y limón",
+        "22,5 g",
+        "4 °C – 6 °C refrigerada",
+        "Frescor ácido y textura cremosa ligera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Cero pavo seco",
+      "bestFor": "Clavar exactamente los 74 °C en carne de ave sin pasarse ni un minuto",
+      "priceRange": "20 € – 30 € / $16 – $25",
+      "keySpecs": [
+        "Respuesta en 2 a 3 segundos con precisión de ±0,5 °C",
+        "Sonda delgada que no deja perforaciones grandes en el pavo",
+        "Función de bloqueo de lectura para medir lejos del vapor"
+      ],
+      "pros": [
+        "Evita cocinar el pavo de más por miedo sanitario",
+        "Permite retirar la pieza justo a 72 °C – 73 °C antes del reposo",
+        "Cuerpo resistente al agua y fácil de guardar con su imán"
+      ],
+      "cons": [
+        "Hay que limpiar la punta entre mediciones de ave cruda y cocida",
+        "No sirve para dejar clavado dentro del horno"
+      ],
+      "analysis": "Con carne de res existe un margen amplio entre 58 °C y 68 °C, pero la carne molida de pavo pasa de tierna a reseca en apenas noventa segundos una vez superados los 76 °C. El termómetro digital instantáneo ThermoPro TP19H ofrece una lectura precisa en dos a tres segundos para retirar los medallones exactamente al rozar los 73 °C, dejando que la inercia térmica complete los 74 °C recomendados durante el reposo. Gracias a su sonda delgada de acero inoxidable no deforma ni rompe la delicada mezcla hidratada con calabacín y aceite de oliva virgen extra. Frente a termómetros analógicos lentos que obligan a mantener la sartén tapada perdiendo tiempo crítico, su respuesta rápida permite controlar varias tandas seguidas sin sobrecocinar ninguna pieza. Además, su sellado impermeable IP65 facilita higienizar la sonda inmediatamente después de medir carne cruda y cocida con total seguridad.",
+      "queryES": "ThermoPro TP19H termometro digital cocina lectura instantanea",
+      "queryUS": "ThermoPro TP19H digital instant read meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-pavo-jugoso-calabacin",
+      "heading": "Por qué el calabacín rallado y el aceite de oliva salvan al pavo molido",
+      "level": 2,
+      "paragraphs": [
+        "El pavo comercial suele molerse casi exclusivamente de pechuga, con menos del 5 % de grasa, lo que provoca que pierda agua libre apenas toca una plancha caliente.",
+        "Combinar un corte con mayor proporción de muslo junto a 65 g de calabacín (zapallito italiano) rallado y 15 g de aceite de oliva virgen extra crea bolsas microscópicas de emulsión vegetal que retienen la humedad durante el sellado."
+      ],
+      "bullets": [
+        "Pide en carnicería 70 % muslo deshuesado y 30 % pechuga de pavo molidos una sola vez.",
+        "Escurre el calabacín rallado con paño limpio para quitar exceso de agua libre, dejando solo su pulpa húmeda.",
+        "El aceite de oliva virgen extra aporta grasa monoinsaturada que suaviza la textura final."
+      ]
+    },
+    {
+      "id": "preparacion-mix-y-reposo-frio",
+      "heading": "Paso 1: Integración de espinaca, especias y reposo en frío",
+      "level": 2,
+      "paragraphs": [
+        "Retira los tallos gruesos de la espinaca fresca y pícala en tiras muy finas para que se reparta sin formar paquetes húmedos que rompan el medallón.",
+        "Mezcla en un bol el pavo frío, calabacín escurrido, espinaca, aceite de oliva, sal, ajo en polvo y pimienta negra. Forma dos discos de 165 g de 1,8 cm de espesor y refrigera 20 minutos para que asienten."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Evita aplastar esta mezcla como un smash fino con la Cuisinart CSBP-100; el pavo necesita cuerpo de medallón clásico para no expulsar el jugo del calabacín."
+      }
+    },
+    {
+      "id": "sellado-controlado-y-temperatura",
+      "heading": "Paso 2: Sellado a fuego medio-alto y medición exacta a 73 °C",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 a 205 °C con una película ligera de aceite de oliva. Una temperatura excesiva de 250 °C quemaría la espinaca exterior antes de cocer el centro.",
+        "Cocina 3,5 minutos por la primera cara hasta lograr dorado uniforme, voltea con espátula ancha, cubre con las láminas de mozzarella o queso fresco y tapa durante los últimos 45 segundos."
+      ],
+      "bullets": [
+        "Mide el centro con el ThermoPro TP19H: retira al alcanzar 72 °C – 73 °C.",
+        "Deja reposar 2 minutos sobre tabla tibia para alcanzar los 74 °C de seguridad por inercia.",
+        "Tuesta ligeramente los panes en la misma sartén con unas gotas de aceite."
+      ]
+    },
+    {
+      "id": "salsa-yogur-ligera-y-montaje",
+      "heading": "Paso 3: Salsa cremosa de yogur griego y montaje fresco",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 45 g de yogur griego natural espeso con media cucharadita de zumo de limón sutil, cebolla blanca picada en brunoise diminuta, culantro o eneldo picado y una pizca de sal.",
+        "Unta la base del pan integral o brioche tostado, acomoda rodajas finas de tomate sin semillas, apoya el medallón de pavo con queso fundido y añade otra cucharada de salsa de yogur bajo la corona."
+      ]
+    },
+    {
+      "id": "conservacion-y-variantes-fitness",
+      "heading": "Cómo conservar discos listos para la semana y variantes de sabor",
+      "level": 2,
+      "paragraphs": [
+        "Puedes formar los discos crudos separados por papel manteca y congelarlos hasta 30 días, descongelando en refrigeración la noche previa antes de llevarlos a la sartén.",
+        "Para un matiz mediterráneo o peruano-fusión, añade 10 g de aceituna negra picada al yogur o espolvorea un toque de orégano seco de Tacna en la carne."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios recomendados para cocinar aves molidas sin secarlas",
+    "paragraphs": [
+      "El pavo molido agradece sartenes que mantengan temperatura moderada constante como la Lodge L10SK3, evitando bajadas bruscas que provoquen pérdida de jugos.",
+      "Sin duda, la herramienta decisiva es el termómetro ThermoPro TP19H, indispensable para detener la cocción en el segundo exacto en que el ave queda jugosa y segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota el sabor del calabacín dentro de la hamburguesa de pavo?",
+      "answer": "No. El calabacín rallado tiene un sabor muy neutro; al cocinarse se funde prácticamente con el pavo y solo se percibe una textura mucho más tierna y húmeda."
+    },
+    {
+      "question": "¿Puedo usar solo pechuga de pavo molida si no encuentro muslo?",
+      "answer": "Sí, aunque en ese caso conviene subir el aceite de oliva virgen extra de 15 g a 22 g y vigilar con mayor cuidado el termómetro para no superar los 73 °C al retirar del fuego."
+    },
+    {
+      "question": "¿Se puede cocinar esta receta en freidora de aire?",
+      "answer": "Sí: precalienta a 190 °C y cocina los discos rociados con aceite durante 10 a 12 minutos volteando a mitad de tiempo, comprobando siempre 74 °C internos antes de servir."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

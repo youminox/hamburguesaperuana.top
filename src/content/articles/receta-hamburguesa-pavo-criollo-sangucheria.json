@@ -1,0 +1,219 @@
+{
+  "id": 234,
+  "slug": "receta-hamburguesa-pavo-criollo-sangucheria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Pavo Criollo Estilo Sanguchería Limeña",
+  "metaDescription": "Prepara receta hamburguesa pavo criollo con pesos en gramos y técnica paso a paso: Pavo jugoso macerado con ají panca y naranja agria con zarza criolla. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa pavo criollo",
+  "secondaryKeywords": [
+    "como hacer hamburguesa pavo criollo",
+    "receta hamburguesa pavo criollo casera",
+    "receta hamburguesa pavo criollo paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa pavo criollo: Pavo jugoso macerado con ají panca y naranja agria con zarza criolla",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g por medallón (320 g de carne preparada)",
+    "ingredients": [
+      "300 g de muslo de pavo molido grueso (con ~15 % de grasa natural)",
+      "25 g de pasta de ají panca sin picante",
+      "20 ml de jugo de naranja agria (o 12 ml naranja + 8 ml limón sutil)",
+      "10 ml de sillao claro o vinagre tinto",
+      "6 g de ajo molido y 2 g de comino molido",
+      "15 g de mantequilla fría rallada para retener jugosidad",
+      "2 panes franceses crocantes o ciabatta (85 g c/u)",
+      "90 g de cebolla roja en pluma fina para zarza criolla",
+      "15 ml de limón sutil, 10 g de ají limo y 6 g de culantro picado",
+      "45 g de mayo-ají amarillo y 4 g de sal fina"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 967,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta de hamburguesa de pavo criollo jugosa estilo sanguchería limeña usa 300 g de muslo de pavo molido —nunca pechuga sola— macerado 30 minutos con 25 g de pasta de ají panca, 20 ml de naranja agria, ajo y comino. Sella los medallones de 160 g en hierro fundido a 205 °C hasta lograr exactamente 74 °C internos y corona con zarza criolla.",
+  "comparisonTable": {
+    "caption": "Control de gramajes, temperaturas y tiempos para pavo criollo",
+    "headers": [
+      "Componente",
+      "Gramaje / ración",
+      "Temperatura",
+      "Tiempo y punto"
+    ],
+    "rows": [
+      [
+        "Medallón de pavo",
+        "160 g",
+        "200 °C – 210 °C",
+        "3,5 min por lado (74 °C centro)"
+      ],
+      [
+        "Adobo panca-cítrico",
+        "30 g",
+        "4 °C en nevera",
+        "30 min de reposo"
+      ],
+      [
+        "Zarza criolla",
+        "55 g",
+        "En frío",
+        "Aliñar 3 min antes de armar"
+      ],
+      [
+        "Pan francés / ciabatta",
+        "85 g",
+        "175 °C mantequilla",
+        "60 s hasta sellar corteza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Clave en aves",
+      "bestFor": "Medir 74 °C exactos en el pavo molido sin sobrecocerlo ni perder jugos",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos con precisión ±0,5 °C",
+        "Sonda fina de acero inoxidable y cuerpo IP65",
+        "Pantalla retroiluminada giratoria con imán trasero"
+      ],
+      "pros": [
+        "Seguridad alimentaria precisa sin secar la hamburguesa",
+        "Evita cortar la carne en la sartén para mirar el punto"
+      ],
+      "cons": [
+        "Usa pila AAA en lugar de batería USB",
+        "No debe dejarse dentro del horno cerrado"
+      ],
+      "analysis": "El pavo molido exige alcanzar 74 °C internos por seguridad, pero pasarse a 84 °C lo vuelve seco en apenas 90 segundos. El ThermoPro TP19H clava el punto exacto en dos segundos conservando todo el adobo de ají panca jugoso.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof meat thermometer"
+    },
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido de 26 cm",
+      "badge": "Mejor sellado",
+      "bestFor": "Caramelizar el adobo de ají panca sin hervir el medallón",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido grueso precurado de 26 cm (10.25\")",
+        "Retención térmica estable sobre gas o inducción"
+      ],
+      "pros": [
+        "Evapora rápido la humedad del adobo y forma costra dorada",
+        "Tuesta el pan francés con mantequilla al instante"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y requiere secado manual"
+      ],
+      "analysis": "El adobo líquido de naranja agria haría hervir la carne en sartenes delgadas. La masa térmica de la Lodge L10SK3 sella el exterior al contacto y protege la ternura interior.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido",
+      "badge": "Contacto parejo",
+      "bestFor": "Asentar suavemente el pavo para una cocción uniforme",
+      "priceRange": "22 € – 32 € / $18 – $26",
+      "keySpecs": [
+        "Base pesada de hierro fundido (~1,3 kg)",
+        "Diámetro compacto ideal para sartenes de 26 cm"
+      ],
+      "pros": [
+        "Evita abombamientos y cocción desigual",
+        "Acelera el sellado con menos pérdida de humedad"
+      ],
+      "cons": [
+        "Conviene no aplastar fuerte para no exprimir el pavo"
+      ],
+      "analysis": "Con aves molidas basta apoyar la Cuisinart CSBP-100 sin hacer fuerza excesiva durante los primeros segundos para garantizar contacto pleno con la plancha.",
+      "queryES": "Cuisinart CSBP-100 prensa hierro fundido hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 cast iron burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué usar muslo de pavo y mantequilla rallada evita que se seque",
+      "paragraphs": [
+        "Las sangucherías tradicionales de Lima logran pavo jugoso eligiendo cortes con tejido conectivo y grasa natural. Usar solo pechuga molida produce un disco seco y harinoso.",
+        "Moler muslo de pavo (15 % grasa aprox.) e incorporar 15 g de mantequilla fría rallada crea microbolsas de sabor que protegen la carne mientras carameliza por fuera."
+      ],
+      "bullets": [
+        "Elige muslo o encuentro deshuesado en lugar de pechuga pura.",
+        "Integra mantequilla muy fría sin amasar demasiado la carne."
+      ]
+    },
+    {
+      "heading": "Preparación del adobo criollo con ají panca y naranja agria",
+      "paragraphs": [
+        "Mezcla la pasta de ají panca, el jugo de naranja agria, el sillao, el ajo y el comino hasta obtener un adobo espeso. Incorpora suavemente al pavo con la sal, forma dos medallones de 160 g y refrigera 30 minutos tapados.",
+        "No marines más de cuatro horas porque el cítrico curaría en exceso las proteínas del ave."
+      ],
+      "callout": {
+        "label": "Sustituto de naranja agria",
+        "text": "Combina 12 ml de naranja dulce con 8 ml de limón sutil peruano para replicar la acidez aromática original."
+      }
+    },
+    {
+      "heading": "Cocción controlada en hierro fundido hasta 74 °C exactos",
+      "paragraphs": [
+        "Precalienta la sartén Lodge a 205 °C con una cucharadita de aceite neutro. Cocina los medallones 3,5 minutos por el primer lado hasta dorar el ají panca, voltea y cocina 3 minutos más.",
+        "Inserta el termómetro lateralmente: al marcar 74 °C en el centro, retira de inmediato y deja reposar dos minutos."
+      ]
+    },
+    {
+      "heading": "Zarza criolla crocante y crema mayo-ají amarillo",
+      "paragraphs": [
+        "Remoja la cebolla roja en pluma cinco minutos en agua helada y sécala bien. Aliña con limón sutil, sal, culantro y ají limo justo antes de servir para conservar su frescura crocante frente al calor del pavo."
+      ]
+    },
+    {
+      "heading": "Armado en pan francés o ciabatta estilo sanguchería",
+      "paragraphs": [
+        "Tuesta el pan partido durante 60 segundos sobre la mantequilla residual de la sartén para sellar la miga. Unta crema de ají amarillo, coloca el pavo caliente, corona con zarza criolla generosa y cierra al momento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pechuga de pavo molida?",
+      "answer": "Sí, añadiendo 25 g de mantequilla fría rallada o 30 g de tocino picado fino por cada 300 g de pechuga para compensar la falta de grasa."
+    },
+    {
+      "question": "¿Cuánto tiempo debo macerar el pavo con naranja agria?",
+      "answer": "Entre 30 y 60 minutos en nevera; superar las 4 horas endurece la textura por acción del ácido cítrico."
+    },
+    {
+      "question": "¿Lleva queso esta hamburguesa criolla?",
+      "answer": "La versión clásica de sanguchería prioriza zarza criolla y ají amarillo sin queso, aunque el queso fresco serrano dorado combina muy bien."
+    },
+    {
+      "question": "¿Cuál es la temperatura interna segura del pavo molido?",
+      "answer": "Exactamente 74 °C (165 °F) medidos en el centro con termómetro digital antes de servir."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

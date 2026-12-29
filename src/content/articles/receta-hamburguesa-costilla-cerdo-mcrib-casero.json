@@ -1,0 +1,239 @@
+{
+  "id": 345,
+  "slug": "receta-hamburguesa-costilla-cerdo-mcrib-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Costilla Deshuesada Estilo McRib Artesanal",
+  "metaDescription": "Prepara receta mcrib casero costilla cerdo con pesos en gramos y técnica paso a paso: Costilla tierna laqueada en BBQ ahumada con pepinillos y cebolla blanca. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mcrib casero costilla cerdo",
+  "secondaryKeywords": [
+    "como hacer mcrib casero costilla cerdo",
+    "receta mcrib casero costilla cerdo casera",
+    "receta mcrib casero costilla cerdo paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mcrib casero costilla cerdo: Costilla tierna laqueada en BBQ ahumada con pepinillos y cebolla blanca",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 150,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "180 g de costilla limpia deshuesada por sándwich",
+    "ingredients": [
+      "1200 g de costillar de cerdo St. Louis o baby back (~720 g limpios sin hueso)",
+      "4 panes alargados suaves tipo sub, ciabatta blanda o pan francés de 90 g",
+      "180 g de salsa BBQ ahumada espesa",
+      "12 g de rub seco (6 g sal, 3 g pimentón dulce, 2 g ajo en polvo, 1 g pimienta)",
+      "60 g de cebolla blanca en tiras finas o aros crujientes",
+      "60 g de pepinillos encurtidos en láminas largas",
+      "20 g de mantequilla derretida para tostar el pan",
+      "80 ml de caldo de pollo o jugo de manzana"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta mcrib casero costilla cerdo sin carne procesada, hornea un costillar real con rub seco a 150 °C tapado con jugo de manzana durante 2 horas hasta alcanzar 94 °C internos y retirar los huesos limpios. Corta bloques de 180 g, laquea con salsa BBQ espesa a fuego fuerte y sirve en pan largo tostado con pepinillos ácidos y cebolla blanca.",
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas de colágeno y montaje del McRib artesanal de costilla real",
+    "headers": [
+      "Componente",
+      "Cantidad por porción",
+      "Temperatura / técnica",
+      "Clave artesanal"
+    ],
+    "rows": [
+      [
+        "Costilla St. Louis",
+        "180 g limpia (300 g cruda)",
+        "150 °C hasta 94 °C internos",
+        "Huesos salen deslizando intactos"
+      ],
+      [
+        "Rub seco",
+        "3 g por porción",
+        "Previo al horneado",
+        "Base aromática sin quemar azúcar"
+      ],
+      [
+        "Laqueado BBQ",
+        "45 g por bloque",
+        "215 °C en hierro fundido",
+        "Glaseado caramelizado en 3–4 min"
+      ],
+      [
+        "Pan alargado",
+        "90 g tostado con mantequilla",
+        "170 °C por 40 s",
+        "Miga firme que soporta la salsa"
+      ],
+      [
+        "Pepinillo y cebolla",
+        "15 g + 15 g",
+        "Crudos y fríos",
+        "Acidez y crujido frente al cerdo dulce"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Prueba de terneza",
+      "bestFor": "Verificar la ruptura del colágeno entre 92 °C y 95 °C en las costillas",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Rango amplio hasta 300 °C válido para horno y parrilla",
+        "Punta fina para pinchar entre costillas sin chocar con el hueso",
+        "Lectura instantánea de 2–3 segundos con pantalla giratoria"
+      ],
+      "pros": [
+        "Confirma el punto exacto para deshuesar en placa entera",
+        "Evita abrir el horno de más perdiendo humedad acumulada",
+        "Útil también para controlar aceite y salsas calientes"
+      ],
+      "cons": [
+        "No apoyes la sonda contra un hueso o dará lectura errónea",
+        "Requiere limpiar la grasa de la punta entre mediciones"
+      ],
+      "analysis": "El mayor error al preparar un McRib casero con costilla real es sacar el costillar a los 80 °C: a esa temperatura el cerdo está cocido, pero las fibras siguen firmes pegadas al hueso y al morder arrastras todo el trozo. Con el ThermoPro TP19H buscas el umbral de 93–95 °C entre costillas, instante en que el colágeno se vuelve gelatina y los huesos salen limpios dejando un lingote entero jugoso.",
+      "queryES": "ThermoPro TP19H termometro digital carne",
+      "queryUS": "ThermoPro TP19H instant read thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Costilla real entera frente a pasta prensada industrial",
+      "paragraphs": [
+        "La versión comercial usa recortes molidos prensados en molde. Hacerla artesanal con un costillar St. Louis o baby back real transforma el bocado: conservas fibras largas, grasa entreverada fundida y sabor profundo a cerdo asado.",
+        "El objetivo técnico es detener la cocción justo cuando los huesos se sueltan sin que la carne colapse en hebras sueltas, logrando bloques rectangulares firmes de 180 gramos."
+      ],
+      "bullets": [
+        "Retira la membrana blanca trasera del costillar ayudándote con papel absorbente.",
+        "Elige costillares carnosos parejos sin extremos demasiado finos."
+      ],
+      "callout": {
+        "label": "Salsa BBQ casera rápida",
+        "text": "Mezcla 120 g de kétchup, 30 g de vinagre de manzana, 20 g de miel de caña, 10 g de mostaza y 3 g de ají panca o chipotle."
+      }
+    },
+    {
+      "heading": "Cocción lenta tapada hasta los 94 °C internos",
+      "paragraphs": [
+        "Frota el costillar con los 12 g de rub seco sin azúcar para que no ennegrezca. Ponlo en bandeja con 80 ml de jugo de manzana o caldo y sella hermético con doble aluminio.",
+        "Hornea a 150 °C durante 2 horas a 2 horas 15 minutos. Pincha entre huesos con el ThermoPro TP19H hasta marcar 93–95 °C y sentir cero resistencia."
+      ],
+      "table": {
+        "headers": [
+          "Temperatura en hueso",
+          "Estado del colágeno",
+          "Deshuesado",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "75 °C",
+            "Carne segura pero tensa",
+            "Imposible sin romper",
+            "Seguir horneando tapado"
+          ],
+          [
+            "85 °C",
+            "Colágeno comenzando a ceder",
+            "Se pega al cartílago",
+            "Esperar 20–25 min más"
+          ],
+          [
+            "93–95 °C",
+            "Gelatinizado ideal",
+            "Huesos salen limpios",
+            "Reposar 10 min y deshuesar"
+          ],
+          [
+            "98 °C+",
+            "Demasiado deshecho",
+            "Se rompe en hebras",
+            "Prensar y enfriar 30 min"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo deshuesar sin romper el bloque de hamburguesa",
+      "paragraphs": [
+        "Deja templar el costillar diez minutos tras destaparlo para que la fibra recupere firmeza. Gira cada hueso un cuarto de vuelta y tira hacia afuera; saldrá limpio.",
+        "Retira cualquier cartílago blanco del borde inferior y corta la placa en cuatro bloques de 180 g adaptados al largo del pan."
+      ],
+      "bullets": [
+        "Si quedó muy blando, prensa la placa en nevera 30 minutos antes de cortar.",
+        "Puedes compactar suavemente cada bloque con la prensa Cuisinart CSBP-100 en frío."
+      ]
+    },
+    {
+      "heading": "Laqueado feroz en sartén Lodge y caramelizado de BBQ",
+      "paragraphs": [
+        "Calienta una sartén Lodge L10SK3 a 215 °C con mínima película de aceite neutro. Dora los bloques 90 segundos por cara.",
+        "Baja a fuego medio, pincela ambas caras con los 180 g de BBQ ahumada y cocina un minuto por lado volteando con la espátula ancha Cuisinart hasta formar un glaseado brillante."
+      ],
+      "callout": {
+        "label": "Limpieza rápida",
+        "text": "Al retirar el cerdo laqueado, vierte medio vaso de agua en la sartén caliente fuera del fuego para despegar el azúcar al instante."
+      }
+    },
+    {
+      "heading": "Pan alargado, pepinillos y cebolla blanca cruda",
+      "paragraphs": [
+        "La acidez y el crujido equilibran la untuosidad de la costilla. Pincela cuatro panes largos con mantequilla y tuéstalos 40 segundos.",
+        "Coloca cada bloque laqueado en la base, añade un toque extra de BBQ, suma láminas largas de pepinillo ácido y remata con tiras finas de cebolla blanca."
+      ],
+      "bullets": [
+        "El pan francés blando peruano o pan sub artesanal aguantan sin deshacerse.",
+        "Prescinde del queso; la grasa de costilla y la salsa cubren toda la cremosidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para bloques tiernos y glaseado firme",
+    "paragraphs": [
+      "Clavar el punto de deshuesado separa un lingote entero de un plato desmenuzado. El ThermoPro TP19H mide entre huesos en dos segundos para sacar la bandeja justo a 94 °C.",
+      "Para el acabado final, la Lodge L10SK3 sella bloques sin partirlos y carameliza la BBQ de forma uniforme junto con la pala ancha Cuisinart CSBP-100."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta receta mcrib casero costilla cerdo en olla lenta o parrilla?",
+      "answer": "Sí. En parrilla con tapa cocina en zona indirecta a 140 °C envuelto en aluminio hasta los 94 °C; en olla lenta lleva 5–6 horas en bajo."
+    },
+    {
+      "question": "¿Qué corte compro si no encuentro costillar St. Louis?",
+      "answer": "Pide costillar entero de cerdo o panceta con costilla retirando el cuero grueso exterior si viniera incluido."
+    },
+    {
+      "question": "¿Por qué lleva cebolla blanca cruda y pepinillos en lugar de lechuga?",
+      "answer": "El pepinillo avinagrado y la cebolla crujiente cortan la densidad dulce y grasa de la costilla mejor que la lechuga."
+    },
+    {
+      "question": "¿Se puede adelantar la cocción el día anterior?",
+      "answer": "Sí. Deshuesa en caliente, prensa en nevera toda la noche, corta bloques limpios al día siguiente y laquea directo en sartén."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

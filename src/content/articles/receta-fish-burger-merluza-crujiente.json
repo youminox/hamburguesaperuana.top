@@ -1,0 +1,212 @@
+{
+  "id": 339,
+  "slug": "receta-fish-burger-merluza-crujiente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Fish Burger Crujiente de Merluza o Bacalao Gourmet",
+  "metaDescription": "Prepara receta fish burger pescado crujiente con pesos en gramos y técnica paso a paso: Rebozado aireado a la cerveza, queso cheddar y salsa tártara casera. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta fish burger pescado crujiente",
+  "secondaryKeywords": [
+    "como hacer fish burger pescado crujiente",
+    "receta fish burger pescado crujiente casera",
+    "receta fish burger pescado crujiente paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta fish burger pescado crujiente: Rebozado aireado a la cerveza, queso cheddar y salsa tártara casera",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "150 g de lomo limpio de merluza o bacalao por porción",
+    "ingredients": [
+      "300 g de lomos de merluza o bacalao fresco sin piel ni espinas (2 x 150 g)",
+      "110 g de harina de trigo común (85 g para la masa + 25 g para enharinar)",
+      "25 g de maicena para lograr corteza vítrea y crocante",
+      "160 ml de cerveza rubia lager bien fría (2 °C – 4 °C)",
+      "3 g de polvo de hornear y 4 g de sal fina",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "2 láminas de queso Cheddar suave (35 g)",
+      "65 g de mayonesa, 15 g de pepinillos picados y 8 g de alcaparras para la tártara",
+      "8 ml de zumo de limón sutil y 5 g de perejil o eneldo picado",
+      "30 g de lechuga iceberg en tiras finas",
+      "400 ml de aceite vegetal neutro para fritura",
+      "15 g de mantequilla sin sal para tostar el pan"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1267,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de fish burger de pescado crujiente corta 300 g de lomo de merluza o bacalao en dos piezas de 150 g, sécalas bien y enharínalas en seco. Mezcla 85 g de harina, 25 g de maicena, polvo de hornear y 160 ml de cerveza helada justo antes de freír, sumerge el pescado y cocina a 180 °C durante 4 minutos hasta alcanzar 62 °C internos.",
+  "comparisonTable": {
+    "caption": "Control técnico de temperaturas, masas y tiempos para Fish Burger",
+    "headers": [
+      "Componente",
+      "Proporción / peso",
+      "Temperatura exacta",
+      "Tiempo y acabado ideal"
+    ],
+    "rows": [
+      [
+        "Lomo de merluza o bacalao",
+        "150 g por burger (2 cm grosor)",
+        "4 °C – 8 °C bien seco",
+        "Salado previo y secado con papel antes de enharinar"
+      ],
+      [
+        "Masa aireada a la cerveza",
+        "85 g harina + 25 g maicena + 160 ml cerveza",
+        "2 °C – 4 °C (muy fría)",
+        "Mezcla rápida con pequeños grumos, sin sobrebatir"
+      ],
+      [
+        "Baño de aceite vegetal",
+        "400 ml en hierro fundido",
+        "180 °C – 185 °C",
+        "4 min hasta dorar parejo y 62 °C – 63 °C en centro"
+      ],
+      [
+        "Queso Cheddar fundente",
+        "1 lámina (17,5 g) por pieza",
+        "Calor residual",
+        "Apoyar sobre el pescado recién escurrido"
+      ],
+      [
+        "Pan brioche tostado",
+        "75 g + 7,5 g mantequilla",
+        "170 °C en sartén",
+        "45 s para sellar la miga frente a la tártara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Calor de fritura constante",
+      "bestFor": "Sostener los 180 °C del aceite para que el rebozado a la cerveza sufle al instante",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes de 4,8 cm que contienen 400 ml de aceite con margen seguro",
+        "Fondo grueso de hierro fundido con excelente recuperación térmica",
+        "Diámetro de 26 cm cómodo para dos porciones de 150 g"
+      ],
+      "pros": [
+        "Genera choque térmico inmediato que infla el gas de la cerveza",
+        "Evita rebozados aceitosos o blandos en la cara inferior",
+        "Sirve antes para tostar los panes con mantequilla"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, conviene manejarla con ambas manos al enfriar",
+        "Exige termómetro para vigilar no pasar de 195 °C"
+      ],
+      "analysis": "Un rebozado líquido a la cerveza necesita un golpe de calor inmediato apenas toca el aceite; si la sartén se enfría al entrar el pescado frío, la masa resbala al fondo y se despega del lomo dejando partes descubiertas. La Lodge L10SK3 conserva intacta la energía térmica del precalentamiento y sostiene el baño entre 180 °C y 185 °C sin oscilaciones bruscas. Eso expande el gas carbónico de la masa aireada en segundos creando una cáscara fina, ligera y ruidosa al corte mientras el centro de merluza cuece protegido en lascas perladas y húmedas. Gracias a sus paredes de 4,8 cm y su base ancha de 26 cm puedes freír ambos filetes a la vez gastando una fracción del aceite de una cubeta profunda. Con la sonda fina del termómetro ThermoPro TP19H confirmas los 180 °C del aceite antes de sumergir y verificas los 62 °C internos del pescado al instante.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cerveza-helada-y-maicena",
+      "heading": "La física del rebozado aireado: cerveza helada y maicena",
+      "level": 2,
+      "paragraphs": [
+        "El clásico rebozado crujiente depende de tres factores: el gas carbónico de la cerveza helada, el polvo de hornear y los 25 g de maicena sobre 85 g de harina para limitar el gluten elástico.",
+        "Al chocar la masa a 3 °C con el aceite a 180 °C, el vapor y el gas expanden microburbujas formando una corteza porosa que conserva su crujido incluso quince minutos después."
+      ],
+      "bullets": [
+        "Elige lomos gruesos de al menos 2 cm de merluza, bacalao desalado o perico firme.",
+        "Seca el pescado con papel absorbente tras salarlo para que la harina seca se adhiera bien.",
+        "Prepara la masa de cerveza justo dos minutos antes de freír."
+      ]
+    },
+    {
+      "id": "paso-1-salsa-tartara-y-pan",
+      "heading": "Paso 1: Salsa tártara casera equilibrada y sellado del pan",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 65 g de mayonesa con 15 g de pepinillos picados, 8 g de alcaparras, 5 g de perejil o eneldo y 8 ml de limón sutil; refrigera mientras cocinas.",
+        "Tuesta las caras internas del pan brioche con los 15 g de mantequilla en la Lodge L10SK3 a 170 °C durante 45 segundos para impermeabilizar la miga."
+      ],
+      "callout": {
+        "label": "Nota de acidez",
+        "text": "Un poco de ralladura fina de limón en la tártara realza el sabor del pescado blanco sin necesidad de agregar más sal."
+      }
+    },
+    {
+      "id": "paso-2-preparacion-del-pescado-y-masa",
+      "heading": "Paso 2: Secado del lomo y preparación del batido frío",
+      "level": 2,
+      "paragraphs": [
+        "Corta el lomo en dos rectángulos de 150 g adaptados al tamaño del pan, sala ambos lados, espera cinco minutos y vuelve a secar suavemente con papel.",
+        "En un bol junta 85 g de harina, 25 g de maicena, 3 g de polvo de hornear y pizca de sal. Incorpora los 160 ml de cerveza helada removiendo diez segundos dejando pequeños grumos."
+      ]
+    },
+    {
+      "id": "paso-3-fritura-y-control-de-temperatura",
+      "heading": "Paso 3: Fritura a 180 °C y punto exacto a 62 °C internos",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 400 ml de aceite en la Lodge L10SK3 hasta que el ThermoPro TP19H marque 180 °C. Pasa el pescado por los 25 g de harina seca, sumerge en la masa líquida y escurre dos segundos.",
+        "Fríe 2 minutos por cara hasta lograr dorado intenso y 62 °C internos medidos con la sonda. Escurre sobre rejilla metálica y apoya enseguida la lámina de Cheddar para que funda con el calor residual."
+      ],
+      "bullets": [
+        "En filetes de más de 3 cm baja ligeramente el fuego tras el primer minuto para cocer el centro sin oscurecer el exterior.",
+        "No cubras el pescado frito o el vapor reblandecerá la costra."
+      ]
+    },
+    {
+      "id": "ensamblaje-y-variantes",
+      "heading": "Paso 4: Montaje clásico y variaciones con perfil peruano",
+      "level": 2,
+      "paragraphs": [
+        "Unta tártara abundante en la base del pan tostado, añade lechuga iceberg en tiras finas, acomoda el pescado rebozado con el Cheddar fundido y cierra con más salsa en la tapa.",
+        "Para una versión marina peruana, cambia la tártara por salsa golf con crema de rocoto y reemplaza la lechuga por sarza criolla ligera de cebolla roja y culantro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el equipo para fritura crujiente en casa",
+    "paragraphs": [
+      "La Lodge L10SK3 mantiene la fritura viva gastando menos aceite que una freidora profunda.",
+      "Con el ThermoPro TP19H sumerges a 180 °C y retiras la merluza a 62 °C con lascas jugosas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede hacer el rebozado sin cerveza usando agua con gas?",
+      "answer": "Sí. Cambia los 160 ml de cerveza por agua mineral muy gasificada a 2 °C; conservará la ligereza crujiente aunque sin el matiz suave de malta."
+    },
+    {
+      "question": "¿Qué otros pescados blancos funcionan bien en este Fish Burger?",
+      "answer": "Funcionan excelente el perico (mahi-mahi), la corvina, el lenguado grueso o el abadejo. Evita filetes muy delgados que se resecan rápido."
+    },
+    {
+      "question": "¿Por qué se pone queso Cheddar en un Fish Burger?",
+      "answer": "Una lámina fina de Cheddar suave aporta salinidad cremosa y contraste lácteo frente al crujido seco del rebozado, igual que en los clásicos sándwiches marinos."
+    },
+    {
+      "question": "¿Puedo preparar este pescado en freidora de aire?",
+      "answer": "El batido líquido escurre por la rejilla; para air fryer conviene pasar el lomo por harina, huevo y panko con spray de aceite a 195 °C por 11 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "id": 210,
+  "slug": "panguche-sangucheria-san-isidro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Pánguche San Isidro: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Pánguche San Isidro en San Isidro, Lima: prueba su Burger Pánguche artesanal, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "pánguche san isidro carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas san isidro, lima",
+    "pánguche san isidro mejores hamburguesas",
+    "como llegar pánguche san isidro"
+  ],
+  "searchIntentSummary": "Guía verificada de Pánguche San Isidro (San Isidro, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Burger Pánguche artesanal en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Pánguche",
+    "city": "Lima",
+    "district": "San Isidro",
+    "address": "Av. Manuel Bañón 234, San Isidro, Lima",
+    "lat": -12.0942,
+    "lng": -77.0402,
+    "priceRange": "S/ 27 – S/ 48",
+    "signatureBurger": "Burger Pánguche artesanal (Doble Panburger)",
+    "styleTag": "Sanguchería Street Food de Autor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pánguche San Isidro atiende en Av. Manuel Bañón 234, San Isidro, Lima, con la propuesta street food del chef James Berckemeyer. Sus sánguches individuales cuestan entre S/ 27.00 y S/ 33.00 —destacando la Doble Panburger artesanal a S/ 32.00 con doble carne, salsa cheddar y mayonesa especiada—, además de packs completos desde S/ 40.00 a S/ 48.00.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Pánguche San Isidro",
+    "headers": [
+      "Sándwich / Combo",
+      "Ingredientes principales",
+      "Precio individual",
+      "Pack / Notas"
+    ],
+    "rows": [
+      [
+        "Doble Panburger (Burger Pánguche)",
+        "Doble carne sellada, salsa cheddar y mayonesa especiada",
+        "S/ 32.00",
+        "S/ 48.00 en Pack"
+      ],
+      [
+        "Philly Steak",
+        "Asado de tira 24 h, queso fundido y salsa de champiñones",
+        "S/ 33.00",
+        "S/ 48.00 en Pack"
+      ],
+      [
+        "Pánguche de Pollo Crispy",
+        "Pollo crocante con salsa cajún especiada",
+        "S/ 28.00",
+        "S/ 40.00 en Pack"
+      ],
+      [
+        "Pánguche de Bondiola",
+        "Bondiola de cerdo jugosa con toque criollo",
+        "S/ 27.00",
+        "S/ 40.00 en Pack"
+      ],
+      [
+        "Pánguche de Pavo",
+        "Pavo horneado estilo sanguchería limeña",
+        "S/ 27.00",
+        "S/ 40.00 en Pack"
+      ],
+      [
+        "Camotes en Rejilla + Rocoto",
+        "Camote crocante en rejilla / Salsa de rocoto",
+        "S/ 17.00 / S/ 3.00",
+        "Acompañamiento estrella"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Calor de barra",
+      "bestFor": "Sellar dos discos y tostar pan en mantequilla a la vez",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa amplia de 42,5 x 24,1 cm para dos quemadores",
+        "4,2 kg de hierro precurado sin recubrimientos sintéticos"
+      ],
+      "pros": [
+        "Mantiene 235 °C estables en tandas dobles",
+        "Espacio suficiente para pan y discos a la vez"
+      ],
+      "cons": [
+        "Tarda 8–10 minutos en precalentar y requiere secado manual"
+      ],
+      "analysis": "Para clavar el sellado de la Burger Pánguche artesanal en casa necesitas masa térmica real. La Lodge LDP3 dora ambos discos sin hervir la carne ni perder temperatura.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Despegue perfecto",
+      "bestFor": "Levantar discos sellados conservando íntegra la costra caramelizada",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de acero japonés de 10 x 12,7 cm",
+        "Mango térmico resistente hasta 232 °C"
+      ],
+      "pros": [
+        "Raspa al ras sin perder la costra tostada",
+        "Soporta hamburguesas dobles pesadas sin doblarse"
+      ],
+      "cons": [
+        "No usar sobre sartenes antiadherentes delicadas"
+      ],
+      "analysis": "Al montar una doble burger con salsa cheddar tibia, la rigidez de la Mercer M18290 garantiza volteos limpios y emplatado intacto.",
+      "queryES": "Mercer Hell Handle espatula M18290",
+      "queryUS": "Mercer Hell's Handle fish turner M18290"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde 3 en 1 para Hamburguesas",
+      "badge": "Uniformidad en crudo",
+      "bestFor": "Formar medallones simétricos en frío antes de plancha",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Molde plástico libre de BPA desmontable y apto lavavajillas"
+      ],
+      "pros": [
+        "Diámetro idéntico en ambos discos de una doble burger"
+      ],
+      "cons": [
+        "Solo uso en tabla en frío; nunca sobre plancha"
+      ],
+      "analysis": "Útil para preparar medallones de grosor parejo antes de llevarlos a la plancha caliente si prefieres estilo artesanal medio.",
+      "queryES": "Cuisinart CSBP-100 molde hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 3 in 1 burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ubicación en San Isidro, ambiente y cómo llegar a Pánguche",
+      "paragraphs": [
+        "Pánguche atiende en Av. Manuel Bañón 234 (altura 234–236A), en una zona tranquila de San Isidro cerca de Av. Javier Prado Oeste y Camino Real. Es la barra urbana del chef James Berckemeyer, creador también de Cosme.",
+        "Funciona con formato de comida al paso y fuerte foco en pedidos para llevar o delivery por Rappi. Conviene ir fuera del pico de 1:00 p. m. a 2:00 p. m. para recoger sin demoras."
+      ],
+      "bullets": [
+        "Google Maps: Av. Manuel Bañón 234, San Isidro 15073.",
+        "Formato ágil de barra casual y reparto rápido en Lima.",
+        "Ticket individual entre S/ 27.00 y S/ 35.00; packs en S/ 40.00–48.00."
+      ]
+    },
+    {
+      "heading": "Carta y análisis de su Burger Pánguche artesanal (Doble Panburger)",
+      "paragraphs": [
+        "Entre opciones como bondiola, pavo o Philly Steak de asado de tira cocido 24 horas, la reina burger es la Doble Panburger artesanal (S/ 32.00 sola, S/ 48.00 en pack).",
+        "Destaca por evitar excesos de vegetales fríos: combina doble disco jugoso, salsa cheddar sedosa que envuelve la carne y mayonesa especiada con acidez equilibrada. Pedir extra de rocoto (S/ 3.00) y camotes en rejilla (S/ 17.00) redondea la visita."
+      ]
+    },
+    {
+      "heading": "Cómo replicar la Burger Pánguche artesanal paso a paso en casa",
+      "paragraphs": [
+        "Mezcla 60 % aguja o bife ancho con 40 % pecho o asado de tira (80/20) en dos bolas de 85 g y usa pan brioche o de papa tostado en mantequilla.",
+        "Prepara la salsa cheddar fundiendo 15 g de mantequilla con 10 g de harina, 120 ml de leche tibia y 100 g de cheddar rallado hasta lograr crema lisa. Mezcla 60 g de mayonesa con mostaza, ajo en polvo, páprika y pepinillo picado fino."
+      ],
+      "callout": {
+        "label": "Clave de Barra",
+        "text": "Mantén la salsa cheddar tibia sin hervirla para evitar que la grasa se separe y pierda textura sedosa."
+      }
+    },
+    {
+      "heading": "Sellado en plancha, camotes en rejilla y toque final de rocoto",
+      "paragraphs": [
+        "Calienta tu plancha Lodge LDP3 a 235 °C. Sella los discos de 85 g durante 90 segundos por lado tras aplastarlos suave, apílalos sobre el pan con mayonesa especiada, baña con cheddar tibio y suma unas gotas de rocoto.",
+        "Para los camotes en rejilla, corta con mandolina y fríe en dos tiempos (150 °C y luego 185 °C) para lograr crocante seco."
+      ],
+      "table": {
+        "caption": "Estructura exacta para replicar la Burger Pánguche en casa",
+        "headers": [
+          "Capa",
+          "Proporción",
+          "Función"
+        ],
+        "rows": [
+          [
+            "Pan brioche / papa",
+            "1 unidad (~75 g)",
+            "Base suave tostada"
+          ],
+          [
+            "Doble disco 80/20",
+            "2 x 85 g",
+            "Costra salada y mordida jugosa"
+          ],
+          [
+            "Salsa cheddar tibia",
+            "45 g",
+            "Cremosidad continua"
+          ],
+          [
+            "Mayo especiada + rocoto",
+            "25 g + toque",
+            "Acidez y carácter limeño"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué pedir además de la hamburguesa si vas en grupo",
+      "paragraphs": [
+        "El Philly Steak en ciabatta (S/ 33.00) sorprende por su asado de tira deshilachado con champiñones, y el Pollo Crispy cajún (S/ 28.00) mantiene buen crujiente.",
+        "De postre, los frascos de Pot Pie de Limón o Alfajor (S/ 20.00) viajan intactos si pides para compartir en oficina o casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para sanguchería artesanal en casa",
+    "paragraphs": [
+      "Una plancha pesada como la Lodge LDP3 garantiza dorado parejo sin perder calor al contacto, y la espátula Mercer M18290 recupera intacta la costra al voltear.",
+      "Un biberón de cocina facilita dosificar limpiamente la mayonesa especiada y el rocoto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda Pánguche en San Isidro?",
+      "answer": "En Av. Manuel Bañón 234 (234–236A), San Isidro, Lima, cerca de Javier Prado Oeste."
+    },
+    {
+      "question": "¿Cuánto cuesta la hamburguesa de Pánguche?",
+      "answer": "La Doble Panburger individual cuesta S/ 32.00 y el pack con camotes o complemento ronda los S/ 48.00."
+    },
+    {
+      "question": "¿Quién es el chef detrás de Pánguche?",
+      "answer": "James Berckemeyer, chef peruano creador también del restaurante Cosme en San Isidro."
+    },
+    {
+      "question": "¿Hacen delivery por aplicaciones?",
+      "answer": "Sí, además de atención al paso en barra operan por aplicaciones como Rappi."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

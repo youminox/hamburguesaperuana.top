@@ -1,0 +1,164 @@
+{
+  "id": 51,
+  "slug": "receta-hamburguesa-quinua-negra-blanca-andina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Quinua Negra y Blanca que No se Desarma",
+  "metaDescription": "Prepara receta hamburguesa de quinua peruana con pesos en gramos y técnica paso a paso: Técnica de hidratación y sellado para una veggie andina crocante por fuera. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de quinua peruana",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de quinua peruana",
+    "receta hamburguesa de quinua peruana casera",
+    "receta hamburguesa de quinua peruana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de quinua peruana: Técnica de hidratación y sellado para una veggie andina crocante por fuera",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1114,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "recipeMeta": {
+    "prepMinutes": 35,
+    "cookMinutes": 16,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (veggie andina firme)",
+    "ingredients": [
+      "100 g de quinua blanca perlada cruda",
+      "80 g de quinua negra andina cruda",
+      "290 ml de caldo concentrado de verduras",
+      "150 g de champiñones portobello o crimini picados finos",
+      "80 g de queso fresco serrano o queso paria rallado",
+      "55 g de huevo entero (1 unidad tamaño L)",
+      "45 g de harina de quinua tostada o panko",
+      "40 g de cebolla roja en brunoise",
+      "20 g de pasta de ají amarillo",
+      "160 g de palta fuerte en láminas",
+      "30 ml de aceite vegetal alto oleico",
+      "4 panes brioche o integrales de 75 g",
+      "6 g de sal, 2 g de comino molido y 1 g de orégano seco"
+    ]
+  },
+  "directAnswer": "Para lograr una receta hamburguesa de quinua peruana firme y crocante sin que se desarme en la plancha, cuece 100 g de quinua blanca y 80 g de quinua negra en exactamente 290 ml de caldo (proporción 1:1.6) y sécala al vapor antes de mezclar. Refrigera los discos de 160 g por 30 minutos y séllalos en hierro fundido a 210 °C.",
+  "comparisonTable": {
+    "caption": "Control de humedad y ligado en hamburguesa de quinua bicolor",
+    "headers": ["Fase crítica", "Medida exacta", "Objetivo estructural", "Error que provoca rotura"],
+    "rows": [
+      ["Cocción de quinua", "180 g grano / 290 ml caldo", "Grano suelto sin exceso de agua", "Cocer en agua abundante tipo sopa"],
+      ["Secado previo", "10 min extendida en placa", "Evaporar humedad superficial", "Mezclar caliente y humeante"],
+      ["Reposo en frío", "30 min a 4 °C", "Hidratar harina y fijar almidón", "Cocinar recién formada"],
+      ["Sellado en plancha", "205 – 215 °C + 15 ml aceite", "Costra externa antes del volteo", "Mover antes de 3 minutos"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Costra antiadherente natural",
+      "bestFor": "Dorar hamburguesas vegetales sin que se peguen ni rompan",
+      "priceRange": "€28 – €38 / $20 – $30",
+      "keySpecs": [
+        "Superficie de 26 cm precurada de hierro fundido",
+        "Retención térmica alta ideal para sellado con aceite fino",
+        "Base gruesa que evita zonas frías al cargar 4 piezas"
+      ],
+      "pros": [
+        "Forma corteza crocante pareja en granos de quinua negra",
+        "Libera el disco limpio una vez coagulado el exterior",
+        "Admite espátula metálica firme sin dañar recubrimientos"
+      ],
+      "cons": [
+        "Requiere precalentamiento progresivo y algo de aceite",
+        "Sus 2.4 kg limitan el manejo con una sola mano"
+      ],
+      "analysis": "Las hamburguesas vegetales fallan habitualmente por dos motivos en casa: sartenes antiadherentes gastadas que cuecen sin dorar o fondos finos de aluminio que pierden calor en segundos, transformando la mezcla en una pasta blanda pegada al metal. La sartén Lodge L10SK3 resuelve ambos problemas gracias a su elevada masa térmica de hierro fundido precurado. Al precalentarla hasta 210 °C con una cucharada de aceite vegetal alto oleico, sella al instante la capa externa de harina de quinua, huevo y queso paria rallado creando una costra crujiente en poco más de tres minutos. A diferencia de los recubrimientos delicados de teflón, sobre el hierro curado puedes deslizar una espátula rígida de acero bien pegada a la base para despegar cada disco de una sola pieza sin fracturar los bordes. Así consigues granos de quinua negra tostados y crujientes por fuera junto a un corazón jugoso de champiñón salteado y ají amarillo aromático.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet 10.25 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hidratación exacta de la quinua blanca y negra",
+      "paragraphs": [
+        "Combinar 100 g de quinua blanca con 80 g de quinua negra aporta doble textura: la blanca libera almidón blando que une la mezcla y la negra conserva su cáscara crujiente al dorarse.",
+        "Lava los granos frotando 40 segundos para retirar saponinas amargas, escúrrelos bien y cuécelos en 290 ml de caldo de verduras hirviendo tapados a fuego mínimo durante 14 minutos. Deja reposar 5 minutos tapados y luego extiéndelos en una bandeja 10 minutos para evaporar el vapor."
+      ],
+      "bullets": [
+        "Nunca uses quinua escurrida de cocción con agua abundante",
+        "Si el grano luce brillante de humedad, sécalo 2 minutos en sartén seca",
+        "La mezcla base debe estar tibia o fría antes de añadir el huevo"
+      ],
+      "callout": {
+        "label": "Proporción de oro",
+        "text": "Respeta el ratio 1:1.6 (180 g de quinua seca por 290 ml de líquido) para evitar discos blandos que exigen exceso de harina."
+      }
+    },
+    {
+      "heading": "Sofrito de champiñones y ligado sin textura pastosa",
+      "paragraphs": [
+        "Saltea 40 g de cebolla roja en brunoise y 150 g de champiñones picados finos en 10 ml de aceite durante 6 minutos a fuego medio-alto hasta evaporar por completo el agua del hongo.",
+        "Añade 20 g de pasta de ají amarillo, comino y orégano durante 1 minuto. Mezcla en un bol con la quinua fría, 80 g de queso paria rallado, 1 huevo batido, la sal y 45 g de harina de quinua tostada o panko."
+      ]
+    },
+    {
+      "heading": "Formado compacto, reposo frío y sellado en plancha",
+      "paragraphs": [
+        "Forma 4 discos firmes de 160 g presionando bien los bordes para eliminar grietas y refrigera 30 minutos a 4 °C sobre papel encerado.",
+        "Calienta la Lodge L10SK3 a 205–215 °C con 20 ml de aceite. Coloca los discos fríos, asienta 5 segundos con la prensa Cuisinart CSBP-100 sobre papel manteca sin aplastar en exceso y dora 3.5 minutos por cara hasta confirmar 74 °C internos con el termómetro ThermoPro TP19H."
+      ]
+    },
+    {
+      "heading": "Montaje fresco con palta fuerte y pan tostado",
+      "paragraphs": [
+        "Tuesta los 4 panes brioche o integrales en la sartén limpia para aportar contraste seco frente al relleno cremoso.",
+        "Coloca en la base una capa ligera de mayonesa cítrica, el disco crocante de quinua bicolor, 40 g de láminas de palta fuerte con sal y limón, brotes verdes y la tapa superior."
+      ]
+    },
+    {
+      "heading": "Versión vegana y congelado previo sin pérdida de firmeza",
+      "paragraphs": [
+        "Para adaptarla sin huevo ni queso, reemplaza el huevo por 15 g de chía molida hidratada en 45 ml de agua tibia y sustituye el queso por 30 g de levadura nutricional con 20 g de puré espeso de frejol canario.",
+        "Los discos crudos se congelan separados por papel manteca hasta 2 meses; para cocinarlos, descongela en nevera la víspera o sella a 190 °C tapando 2 minutos extra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo para conseguir corteza crujiente en burgers vegetales",
+    "paragraphs": [
+      "Una sartén pesada como la Lodge L10SK3 evita caídas térmicas y sella la capa de harina de quinua antes de que absorba aceite.",
+      "Apoyar el peso plano de la prensa Cuisinart CSBP-100 sobre papel manteca mejora el contacto inicial con la plancha y verificar los 74 °C con el ThermoPro TP19H asegura una cocción interna completa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo prepararla solo con quinua blanca o roja?",
+      "answer": "Sí, aunque la quinua negra aporta mejor crocancia externa. Si empleas únicamente quinua blanca reduce el caldo a 270 ml."
+    },
+    {
+      "question": "¿Por qué se me rompió la burger de quinua al voltearla?",
+      "answer": "Ocurre por exceso de agua al cocer la quinua, omitir el reposo frío de 30 minutos o intentar girarla antes de los 3 minutos iniciales de sellado."
+    },
+    {
+      "question": "¿Qué queso peruano liga mejor esta receta?",
+      "answer": "El queso paria rallado aporta sabor semimaduro y funde ligeramente los granos; el queso fresco prensado da un resultado más suave y liviano."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

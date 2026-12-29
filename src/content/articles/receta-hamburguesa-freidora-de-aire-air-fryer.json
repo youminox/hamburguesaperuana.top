@@ -1,0 +1,209 @@
+{
+  "id": 341,
+  "slug": "receta-hamburguesa-freidora-de-aire-air-fryer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Jugosa en Freidora de Aire (Air Fryer)",
+  "metaDescription": "Prepara receta hamburguesa en freidora de aire con pesos en gramos y técnica paso a paso: Tiempos exactos a 195 °C para medallones caseros rellenos sin ensuciar. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa en freidora de aire",
+  "secondaryKeywords": [
+    "como hacer hamburguesa en freidora de aire",
+    "receta hamburguesa en freidora de aire casera",
+    "receta hamburguesa en freidora de aire paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa en freidora de aire: Tiempos exactos a 195 °C para medallones caseros rellenos sin ensuciar",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 11,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "pattyWeight": "180 g rellenos por unidad (2 tapas de 75 g + 30 g queso)",
+    "ingredients": [
+      "300 g de carne molida de res 80/20 fría (4 bolas de 75 g)",
+      "60 g de queso Cheddar o Edam en cubos para el relleno (30 g por burger)",
+      "2 panes brioche o pan de papa suave (75 g c/u)",
+      "2 láminas extra de queso Cheddar para gratinar arriba (30 g)",
+      "40 g de tocino ahumado precocido picado (opcional)",
+      "40 g de tomate en rodajas y 25 g de lechuga crujiente",
+      "35 g de salsa burger (20 g mayonesa, 10 g ketchup, 5 g mostaza y pepinillo)",
+      "10 g de mantequilla ablandada para el pan",
+      "4 g de sal fina, 2 g de pimienta negra y 2 g de ajo en polvo"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa en freidora de aire sin resecarla forma dos tapas de 75 g con res 80/20, rellena con 30 g de queso Cheddar y sella los bordes creando medallones de 180 g. Precalienta la air fryer 3 minutos a 195 °C, cocina 5 minutos por la primera cara, voltea y hornea 4 a 5 minutos más hasta 70 °C internos.",
+  "comparisonTable": {
+    "caption": "Tiempos exactos en freidora de aire a 195 °C según formato del medallón",
+    "headers": [
+      "Formato de medallón",
+      "Peso total",
+      "Temperatura en Air Fryer",
+      "Tiempo total (volteando a mitad)"
+    ],
+    "rows": [
+      [
+        "Clásico sin relleno (2 cm)",
+        "150 g",
+        "195 °C precalentada",
+        "8 min (4 min + 4 min) hasta 65 °C internos"
+      ],
+      [
+        "Medallón relleno de queso",
+        "180 g (2 x 75 g + 30 g queso)",
+        "195 °C precalentada",
+        "9 – 10 min (5 min + 4/5 min) hasta 70 °C internos"
+      ],
+      [
+        "Medallón congelado comercial",
+        "120 g – 150 g",
+        "190 °C sin descongelar",
+        "11 – 12 min (6 min + 5/6 min) hasta 71 °C internos"
+      ],
+      [
+        "Gratinado con lámina superior",
+        "30 g queso extra",
+        "Calor residual",
+        "45 s finales con cesta cerrada y equipo apagado"
+      ],
+      [
+        "Tostado rápido de pan brioche",
+        "75 g con mantequilla",
+        "180 °C",
+        "90 s en cesta mientras reposa la carne"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Indispensable en Air Fryer",
+      "bestFor": "Evitar sobrecocinar hamburguesas en cesta cerrada midiendo el núcleo en 2 segundos",
+      "priceRange": "18 € – 25 € / $16 – $22",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos sin perder el calor de la cesta",
+        "Pantalla retroiluminada giratoria de alto contraste",
+        "Sonda fina resistente a salpicaduras IP65 con imán trasero"
+      ],
+      "pros": [
+        "Compensa variaciones de potencia entre marcas de freidoras de aire",
+        "Permite retirar el medallón a 70 °C antes de perder jugosidad por convección",
+        "Sirve para carnes, pollo, pescado y control de aceites"
+      ],
+      "cons": [
+        "No debe permanecer dentro de la cesta durante el ciclo",
+        "Funciona con pila AAA incluida"
+      ],
+      "analysis": "Cocinar hamburguesas en freidora de aire plantea un reto claro: al trabajar por aire caliente forzado dentro de una cesta cerrada, la carne pierde humedad muy rápido si se pasa apenas dos minutos del tiempo ideal, y a simple vista resulta imposible saber cuándo el relleno de queso está completamente fundido sin reventar las uniones. El termómetro ThermoPro TP19H elimina las conjeturas y compensa las diferencias de potencia entre distintos modelos: abres la cesta al minuto nueve, pinchas lateralmente hacia el centro sin romper la base y lees la temperatura exacta en dos segundos. Así confirmas que la pieza alcanzó los 70 °C recomendados antes de secarse por convección. Su pantalla giratoria iluminada facilita la lectura bajo cualquier luz de cocina y su cuerpo impermeable IP65 se limpia bajo el grifo al instante. Combinado con tapas niveladas mediante la prensa Cuisinart CSBP-100, consigues medallones rellenos uniformes sin fugas en la rejilla.",
+      "queryES": "ThermoPro TP19H termometro cocina lectura instantanea",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-conveccion-en-hamburguesas",
+      "heading": "Por qué la freidora de aire cocina distinto al hierro fundido",
+      "level": 2,
+      "paragraphs": [
+        "Mientras una sartén Lodge L10SK3 transmite calor por contacto directo logrando costra Maillard marcada, la freidora de aire cocina por convección a 195 °C rodeando la pieza. Por eso conviene carne 80/20 con 20 % de grasa y formato grueso o relleno: una carne magra 90/10 queda seca bajo el aire forzado.",
+        "Precalentar la cesta tres minutos a 195 °C sella la superficie desde el primer segundo y evita que la grasa gotee antes de coagular."
+      ],
+      "bullets": [
+        "Evita papel perforado debajo si quieres dorado parejo sobre la rejilla metálica.",
+        "Deja al menos 2 cm libres alrededor de cada burger para que circule el aire.",
+        "Salpimienta por fuera justo antes de llevar a la cesta."
+      ]
+    },
+    {
+      "id": "paso-1-armado-medallon-relleno",
+      "heading": "Paso 1: Formado del medallón relleno sin fugas de queso",
+      "level": 2,
+      "paragraphs": [
+        "Divide los 300 g de carne fría 80/20 en cuatro bolas de 75 g. Coloca cada una entre papel manteca y aplana con la Cuisinart CSBP-100 hasta lograr cuatro discos uniformes de 10 cm y 7 mm de grosor.",
+        "Pon 30 g de queso Cheddar en el centro de dos discos dejando 1,5 cm de margen libre, cubre con los otros dos discos y pellizca bien todo el borde para sellar."
+      ],
+      "callout": {
+        "label": "Tip anti-fugas",
+        "text": "Llevar los medallones rellenos cinco minutos al congelador mientras se precalienta la air fryer endurece los bordes y evita escapes de queso."
+      }
+    },
+    {
+      "id": "paso-2-coccion-195c-exacta",
+      "heading": "Paso 2: Tiempos exactos a 195 °C y control con sonda",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la freidora a 195 °C por 3 minutos. Espolvorea sal, pimienta y ajo en polvo sobre ambas caras y apoya los medallones en la rejilla ligeramente engrasada.",
+        "Cocina 5 minutos a 195 °C, voltea y hornea 4 a 5 minutos más hasta que el ThermoPro TP19H marque 70 °C – 71 °C junto al relleno. Apaga el equipo, coloca una lámina extra de queso arriba y cierra 45 segundos para gratinar con el calor residual."
+      ]
+    },
+    {
+      "id": "paso-3-tostado-pan-y-ensamblaje",
+      "heading": "Paso 3: Tostado rápido del pan en la misma cesta y montaje",
+      "level": 2,
+      "paragraphs": [
+        "Deja reposar las hamburguesas 3 minutos en un plato tibio mientras tuestas los panes untados con los 10 g de mantequilla durante 90 segundos a 180 °C.",
+        "Mezcla la salsa burger, úntala en ambas tapas tostadas, agrega lechuga y tomate en la base, acomoda el medallón relleno y suma tocino picado si deseas."
+      ],
+      "bullets": [
+        "Usar calor residual con la air fryer apagada evita que el ventilador levante la lámina superior de queso.",
+        "Limpia la cesta tibia con papel absorbente en menos de un minuto."
+      ]
+    },
+    {
+      "id": "comparativa-air-fryer-vs-plancha",
+      "heading": "Cuándo elegir la air fryer frente a la sartén de hierro",
+      "level": 2,
+      "paragraphs": [
+        "La air fryer gana entre semana cuando quieres cero salpicaduras, poco olor y cocción autónoma para piezas gruesas o rellenas de 150 g a 180 g.",
+        "Si buscas bordes crocantes estilo smash burger fino de 80 g, sigue siendo superior la sartén Lodge L10SK3 a 230 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios que elevan el resultado en freidora de aire",
+    "paragraphs": [
+      "Aunque la air fryer simplifica la limpieza, igualar el grosor en frío y medir la temperatura interna define el punto jugoso del plato.",
+      "La prensa Cuisinart CSBP-100 forma tapas idénticas sin fugas y el termómetro ThermoPro TP19H clava los 70 °C exactos sin importar la potencia de tu freidora."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede hacer smash burger finita en freidora de aire?",
+      "answer": "No conviene para discos de 4 mm porque el aire caliente los seca antes de tostar. La air fryer funciona mejor con medallones de 150 g a 180 g."
+    },
+    {
+      "question": "¿Es necesario poner papel perforado en la cesta?",
+      "answer": "No hace falta y reduce el dorado inferior al frenar el aire desde abajo; basta pincelar ligeramente la rejilla con aceite."
+    },
+    {
+      "question": "¿Por qué vuela la lámina de queso dentro de la air fryer?",
+      "answer": "El ventilador superior levanta las láminas livianas. Coloca el queso con el equipo ya apagado usando solo el calor residual por 45 segundos."
+    },
+    {
+      "question": "¿Cuánto tarda con carne de pollo o pavo picado?",
+      "answer": "Suma 15 g de aceite de oliva o mantequilla fría rallada dentro de los 300 g de ave y cocina a 195 °C por 11 a 12 minutos hasta 74 °C internos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

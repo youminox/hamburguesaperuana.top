@@ -1,0 +1,258 @@
+{
+  "id": 120,
+  "slug": "primos-chicken-burger-bar-san-isidro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Primos Chicken & Burger Bar: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Primos Chicken & Burger Bar en San Isidro, Lima: prueba su Primos Double Cheeseburger, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "primos chicken & burger bar carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas san isidro, lima",
+    "primos chicken & burger bar mejores hamburguesas",
+    "como llegar primos chicken & burger bar"
+  ],
+  "searchIntentSummary": "Guía verificada de Primos Chicken & Burger Bar (San Isidro, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Primos Double Cheeseburger en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Primos Chicken & Burger Bar",
+    "city": "Lima",
+    "district": "San Isidro",
+    "address": "Av. Conquistadores 201, San Isidro, Lima",
+    "lat": -12.0998,
+    "lng": -77.0372,
+    "priceRange": "S/ 26 – S/ 45",
+    "signatureBurger": "Primos Double Cheeseburger / Smash Clásica",
+    "styleTag": "Pollería Moderna & Smash Burger Bar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1169,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Primos Chicken & Burger Bar atiende en Av. Conquistadores 201, San Isidro, Lima (domingo a jueves de 12:00 a 22:00 y viernes a sábado hasta las 23:00), combinando pollo a la brasa con hamburguesas smash entre S/ 26.00 y S/ 38.00. Sus imprescindibles son la Smash Clásica (S/ 36.00, pedible doble), la Champismash con papas al hilo (S/ 38.00) y la Primos Crispy (S/ 38.00).",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Primos Chicken & Burger Bar en San Isidro",
+    "headers": [
+      "Plato / Hamburguesa",
+      "Ingredientes principales",
+      "Precio",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Burger Smash Clásica (Double Cheeseburger)",
+        "Carne smash, queso fundido, lechuga, tomate, pickles y salsa Primos",
+        "S/ 36.00",
+        "Perfil diner balanceado"
+      ],
+      [
+        "Burger Smash Clásica + Tocino",
+        "Base smash con queso, tocino crocante, pickles y salsa de la casa",
+        "S/ 38.00",
+        "Toque ahumado y salado"
+      ],
+      [
+        "Burger Champismash",
+        "Smash burger, champiñones, papas al hilo, vegetales y salsa Primos",
+        "S/ 38.00",
+        "Crujiente limeño con umami"
+      ],
+      [
+        "Burger Primos Crispy",
+        "Pollo frito crocante, queso, lechuga, tomate y salsa Primos",
+        "S/ 38.00",
+        "Amantes del pollo crujiente"
+      ],
+      [
+        "Sánguche de Pollo a la Brasa",
+        "Pollo deshilachado a la brasa, papas al hilo y cremas",
+        "S/ 26.00",
+        "ADN clásico de pollería"
+      ],
+      [
+        "Fried Chicken Sandwich",
+        "Pollo frito americano con encurtidos y salsa",
+        "S/ 34.00",
+        "Opción de ave especiada"
+      ],
+      [
+        "Papas fritas / Camotes Rejilla",
+        "Porción grande para compartir",
+        "S/ 20.00 / S/ 26.00",
+        "Guarnición en mesa"
+      ],
+      [
+        "Onion Rings / Piqueo Pollero",
+        "Aros de cebolla / Alitas BBQ, cheese balls y yuquitas",
+        "S/ 24.00 / S/ 38.00",
+        "Entradas compartidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Calor de plancha real",
+      "bestFor": "Sellar discos smash dobles en casa y tostar pan suave sobre dos hornallas",
+      "category": "Plancha hierro fundido",
+      "materialSpec": "Hierro fundido precurado (42,5 × 24 cm)",
+      "originSpec": "EE. UU.",
+      "priceRange": "50 € – 68 € / $39 – $52",
+      "keySpecs": [
+        "Cubre dos fuegos para trabajar zona carne y zona pan",
+        "Cara lisa para costra Maillard y cara acanalada para pollo",
+        "Peso de 4,25 kg con gran estabilidad térmica"
+      ],
+      "pros": [
+        "No cae la temperatura al apoyar carne fría",
+        "Permite ángulo abierto de espátula sin paredes",
+        "Dura décadas con curado simple"
+      ],
+      "cons": [
+        "Exige dos quemadores alineados",
+        "Lavado manual sin lavavajillas"
+      ],
+      "analysis": "Para acercarte en casa a la costra dorada de la Smash Clásica o la Primos Double Cheeseburger, necesitas masa metálica capaz de sostener 235 °C al aplastar bolas frías. La Lodge LDP3 permite sellar cuatro discos de 75 g en la cara lisa mientras tuestas los panes con mantequilla en el otro extremo.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 double play reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula M18290",
+      "badge": "Despegue limpio",
+      "bestFor": "Raspar la costra caramelizada del hierro sin romper el disco",
+      "category": "Espátula rígida",
+      "materialSpec": "Acero japonés con mango hasta 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja biselada rígida de 15 × 12,7 cm",
+        "Mango térmico antideslizante certificado NSF",
+        "Levanta doble carne con queso sin doblarse"
+      ],
+      "pros": [
+        "Corta limpio entre el hierro y la costra",
+        "Rigidez real para voltear dobles",
+        "Resiste uso diario intensivo"
+      ],
+      "cons": [
+        "No apta para sartenes con teflón",
+        "Lavado a mano recomendado"
+      ],
+      "analysis": "La diferencia entre una burger casera gris y una smash de bar está en despegar íntegra la costra pegada a la plancha. La hoja rígida y biselada de la Mercer M18290 entra plana bajo los discos de res y levanta la doble cheeseburger completa en un solo golpe.",
+      "queryES": "Mercer Hell's Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hell's Handle M18290 turner"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Moldeador de Hamburguesas",
+      "badge": "Porcionado parejo",
+      "bestFor": "Formar discos simétricos en frío si prefieres versión parrilla clásica",
+      "category": "Moldeador manual",
+      "materialSpec": "Polímero antiadherente libre de BPA",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "15 € – 22 € / $12 – $18",
+      "keySpecs": [
+        "Moldeado rápido de discos y sliders en frío",
+        "Base expulsora desmontable",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Evita calentar la grasa con las manos",
+        "Acelera tandas iguales para amigos",
+        "Económico y compacto"
+      ],
+      "cons": [
+        "Nunca debe tocar la plancha caliente",
+        "Para smash fino conviene bola suelta y prensa metálica"
+      ],
+      "analysis": "Si quieres preparar hamburguesas clásicas o porcionar rápido antes de encender la plancha, el Cuisinart CSBP-100 uniformiza el peso sin apelmazar en exceso la mezcla 80/20.",
+      "queryES": "Cuisinart CSBP-100 molde hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Identidad de Primos Chicken & Burger Bar: brasa peruana y plancha diner",
+      "paragraphs": [
+        "Primos Chicken & Burger Bar moderniza el concepto de pollería limeña en San Isidro combinando horno de brasas con una barra de smash burgers y sándwiches de pollo ejecutados con precisión.",
+        "Es uno de los pocos locales de la zona donde una mesa puede pedir pollo a la brasa con camotes rejilla y, al mismo tiempo, hamburguesas con costra tostada, pickles crujientes y pan suave."
+      ],
+      "bullets": [
+        "Combina carta de pollería tradicional con burgers estilo americano.",
+        "Funciona muy bien tanto para almuerzo ejecutivo como cena casual."
+      ]
+    },
+    {
+      "heading": "Cómo llegar a San Isidro y horarios recomendados",
+      "paragraphs": [
+        "El local se ubica en Av. Conquistadores 201, San Isidro, a pasos de Av. Paz Soldán y muy cerca del Parque El Olivar. Llegas fácil desde Av. Javier Prado Oeste o Camino Real.",
+        "Atiende de domingo a jueves de 12:00 p.m. a 10:00 p.m. y viernes y sábados hasta las 11:00 p.m. Conviene evitar el pico de oficina entre 1:15 p.m. y 2:15 p.m. o llegar antes de las 8:00 p.m. en fin de semana."
+      ],
+      "callout": {
+        "label": "Ubicación y Reservas",
+        "text": "Av. Conquistadores 201, San Isidro, Lima. Teléfono de pedidos y atención: (01) 680-4049."
+      }
+    },
+    {
+      "heading": "Las mejores burgers de la carta: Smash Clásica, Double y Champismash",
+      "paragraphs": [
+        "La Smash Clásica (S/ 36.00, ideal con doble carne y queso extra al estilo Primos Double Cheeseburger) destaca por el contraste entre bordes crujientes, acidez de pepinillos y salsa cremosa de la casa.",
+        "Si prefieres un guiño limeño directo, la Champismash (S/ 38.00) suma champiñones salteados y papas al hilo crocantes, mientras la Primos Crispy (S/ 38.00) compite en crujiente desde el lado del pollo frito."
+      ]
+    },
+    {
+      "heading": "Cómo replicar su Primos Double Cheeseburger en casa",
+      "paragraphs": [
+        "Mezcla 50 % asado de tira y 50 % aguja (80/20) en bolas frías de 75 g. Precalienta la plancha Lodge LDP3 a 235 °C, tuesta primero el pan de papa con mantequilla y aplasta dos bolas ocho segundos con papel encerado hasta dejarlas en cinco milímetros.",
+        "Sella noventa segundos sin mover, raspa con la espátula Mercer Hell's Handle M18290, voltea, funde queso cheddar treinta segundos y apila sobre salsa tipo Primos (60 g mayo, 20 g ketchup, 12 g mostaza, 15 g pickles picados y pizca de páprika ahumada), lechuga y tomate."
+      ]
+    },
+    {
+      "heading": "Guarniciones, entradas y presupuesto real por persona",
+      "paragraphs": [
+        "Las papas fritas grandes (S/ 20.00) y los camotes rejilla (S/ 26.00) alcanzan fácil para compartir entre dos. En grupos de tres o cuatro, el Piqueo Pollero (S/ 38.00) abre la mesa antes de las burgers. Calcula entre S/ 48.00 y S/ 60.00 por persona con bebida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para tu visita o réplica casera",
+    "paragraphs": [
+      "En Av. Conquistadores 201 ve directo a la Smash Clásica con tocino o versión doble acompañada de camotes rejilla compartidos. Si cocinas en casa, la plancha Lodge LDP3 y la espátula Mercer M18290 replican la textura exacta de su barra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda Primos Chicken & Burger Bar en San Isidro?",
+      "answer": "En Av. Conquistadores 201, San Isidro, Lima, a pocas cuadras del Parque El Olivar y el cruce con Av. Paz Soldán."
+    },
+    {
+      "question": "¿Cuánto cuesta comer una burger en Primos San Isidro?",
+      "answer": "Las hamburguesas smash y crispy están entre S/ 36.00 y S/ 38.00; con guarnición compartida y bebida el ticket ronda S/ 48.00 a S/ 60.00 por persona."
+    },
+    {
+      "question": "¿Qué horario tiene el local?",
+      "answer": "De domingo a jueves de 12:00 p.m. a 10:00 p.m., y viernes y sábados de 12:00 p.m. a 11:00 p.m."
+    },
+    {
+      "question": "¿Qué carne usar en casa para clavar su estilo smash?",
+      "answer": "Blend fresco de res 80/20 (asado de tira y aguja) molido una vez, en bolas frías de 75 g selladas en hierro fundido a 235 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

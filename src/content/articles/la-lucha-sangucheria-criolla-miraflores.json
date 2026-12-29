@@ -1,0 +1,233 @@
+{
+  "id": 38,
+  "slug": "la-lucha-sangucheria-criolla-miraflores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "La Lucha Sanguchería Criolla: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de La Lucha Sanguchería Criolla en Miraflores, Lima: prueba su Hamburguesa La Lucha y papas huayro, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "la lucha sanguchería criolla carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas miraflores, lima",
+    "la lucha sanguchería criolla mejores hamburguesas",
+    "como llegar la lucha sanguchería criolla"
+  ],
+  "searchIntentSummary": "Guía verificada de La Lucha Sanguchería Criolla (Miraflores, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Hamburguesa La Lucha y papas huayro en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "La Lucha Sanguchería Criolla",
+    "city": "Lima",
+    "district": "Miraflores",
+    "address": "Pasaje Champagnat 139, Miraflores, Lima",
+    "lat": -12.1213,
+    "lng": -77.0297,
+    "priceRange": "S/ 22 – S/ 35",
+    "signatureBurger": "Hamburguesa La Lucha & Papas Huayro",
+    "styleTag": "Sanguchería Criolla"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Lucha Sanguchería Criolla Miraflores está ubicada en Pasaje Champagnat 139, frente al Parque Kennedy, Lima, con sánguches y hamburguesas artesanales desde S/ 22.00 hasta S/ 35.00. Su Hamburguesa La Lucha (alrededor de S/ 26.90) combina carne casera a la plancha, queso edam, huevo frito, lechuga y tomate en pan recién horneado, acompañada de sus famosas papas huayro cortadas a mano y salsas peruanas.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de La Lucha Sanguchería Criolla Miraflores",
+    "headers": [
+      "Hamburguesa / Sánguche",
+      "Ingredientes principales",
+      "Precio referencial",
+      "Acompañamiento ideal"
+    ],
+    "rows": [
+      [
+        "Hamburguesa La Lucha",
+        "Carne casera a la plancha, queso edam, huevo frito, lechuga, tomate y pan artesanal",
+        "S/ 26.90",
+        "Papas huayro + salsa de ají amarillo y huacatay"
+      ],
+      [
+        "Hamburguesa Clásica / con Queso",
+        "Carne de res casera sazonada en casa, queso edam opcional, lechuga y tomate",
+        "S/ 22.90 – S/ 24.90",
+        "Jugo natural de fresa con leche o chicha morada"
+      ],
+      [
+        "Hamburguesa Especial / Tocino",
+        "Medallón casero de res, queso edam fundido, tocino dorado y vegetales frescos",
+        "S/ 27.90 – S/ 31.90",
+        "Papas huayro para compartir"
+      ],
+      [
+        "Papas Huayro fritas",
+        "Papas nativas huayro cortadas en bastones gruesos con cáscara, fritas al momento",
+        "S/ 9.90 – S/ 13.90",
+        "Imprescindibles con huacatay, aceituna y ají"
+      ],
+      [
+        "Chicharrón / Lechón a la leña",
+        "Sánguches criollos insignia con camote frito y zarza criolla de cebolla roja",
+        "S/ 24.90 – S/ 28.90",
+        "Para combinar en mesa con una burger"
+      ],
+      [
+        "Jugos naturales y chicha morada",
+        "Chicha morada casera, maracuyá o jugos de fruta peruana en vaso grande",
+        "S/ 10.90 – S/ 15.90",
+        "Limpieza fresca frente a las frituras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido (42,5 x 24 cm)",
+      "badge": "Plancha de sanguchería",
+      "bestFor": "Sellar medallones caseros sazonados mientras doras huevo y pan artesanal",
+      "category": "Plancha de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de alto espesor",
+      "originSpec": "EE. UU.",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa continua de 42,5 x 24,1 cm para dos hornallas",
+        "4,2 kg de retención térmica para sellado rápido sin cocer la carne al vapor",
+        "Reversible entre plancha lisa y parrilla acanalada"
+      ],
+      "pros": [
+        "Permite trabajar carne jugosa, tocino, huevo frito y pan tostado en un solo bloque",
+        "Mantiene calor constante incluso al preparar 3 o 4 hamburguesas seguidas"
+      ],
+      "cons": [
+        "Exige lavado a mano y secado inmediato tras cada uso",
+        "Requiere precalentamiento de unos 8 minutos antes de colocar la carne"
+      ],
+      "analysis": "En La Lucha la carne tiene ese dorado casero de plancha rápida limeña junto a panes crujientes por dentro. La cara lisa de la Lodge LDP3 te da masa térmica para sellar discos de 150 g en 3 minutos mientras tuestas pan artesanal con mantequilla sin que se empape.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Volteo limpio de barra",
+      "bestFor": "Despegar hamburguesas sazonadas y huevos fritos sin que se peguen al hierro",
+      "category": "Espátula profesional",
+      "materialSpec": "Acero inoxidable japonés rígido y mango resistente hasta 232 °C",
+      "originSpec": "Diseño EE. UU.",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida de 10 x 12,7 cm con borde frontal biselado",
+        "Mango antideslizante resistente a temperaturas altas de barra"
+      ],
+      "pros": [
+        "Corta limpio debajo de la costra de carne con queso edam fundido",
+        "Control firme para montar huevos fritos encima sin romper la yema"
+      ],
+      "cons": [
+        "No apta para sartenes con teflón antiadherente",
+        "Lavado manual recomendado"
+      ],
+      "analysis": "Al preparar la Hamburguesa La Lucha en casa, girar el medallón jugoso y montar el huevo frito encima exige una hoja rígida que no ceda. La Mercer M18290 soporta el calor continuo y facilita el traslado limpio al pan.",
+      "queryES": "Mercer Culinary Hells Handle M18290 espatula",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identidad-la-lucha-miraflores",
+      "heading": "La Lucha Sanguchería Criolla: por qué es parada obligatoria en el Parque Kennedy",
+      "level": 2,
+      "paragraphs": [
+        "Pocas esquinas de Lima concentran tanta fila como La Lucha Sanguchería Criolla en Pasaje Champagnat, junto al Parque Kennedy. Aunque brilló primero con chicharrón y lechón, su Hamburguesa La Lucha conquistó rápidamente gracias a su sazón criolla directa.",
+        "Aquí la experiencia gira en torno al pan artesanal horneado a diario, carne casera sazonada, salsas peruanas en mesa y papas nativas huayro."
+      ],
+      "bullets": [
+        "Pan artesanal horneado a diario que aguanta carnes jugosas, huevo frito y salsas.",
+        "Mesa equipada con ají amarillo, salsa de huacatay, aceituna y mayonesa criolla.",
+        "Rotación altísima de clientes que garantiza producto recién salido de plancha y freidora."
+      ]
+    },
+    {
+      "id": "hamburguesa-la-lucha-y-papas-huayro",
+      "heading": "Hamburguesa La Lucha y papas huayro: análisis de la dupla ganadora",
+      "level": 2,
+      "paragraphs": [
+        "La Hamburguesa La Lucha (S/ 26.90 aprox.) reúne carne de res sazonada con especias suaves, queso edam fundido, huevo frito, lechuga y tomate en pan artesanal.",
+        "Sus papas huayro fritas (S/ 9.90 a S/ 13.90) completan el pedido: papa nativa cortada en bastones gruesos con cáscara que logra exterior crocante y centro cremoso perfecto para la salsa de huacatay y ají amarillo."
+      ],
+      "callout": {
+        "label": "Tip para evitar filas en Parque Kennedy",
+        "text": "Pasaje Champagnat suele llenarse entre la 1:30 p. m. y las 3:00 p. m., y nuevamente después de las 8:00 p. m. Si vas en horas punta, pide para llevar y siéntate en las bancas del Parque Kennedy o visita su sede cercana en Av. Diagonal / Larco."
+      }
+    },
+    {
+      "id": "ubicacion-horarios-la-lucha-miraflores",
+      "heading": "Ubicación en Google Maps en Pasaje Champagnat, cómo llegar y horarios",
+      "level": 2,
+      "paragraphs": [
+        "Su sede icónica queda en Pasaje Marcelino Champagnat 139, Miraflores, Lima, entre Av. Larco y Av. Diagonal frente al Parque Kennedy. Llegas caminando o desde la estación Ricardo Palma del Metropolitano.",
+        "Atiende de 8:00 a. m. hasta pasada la medianoche (y hasta las 2:00 o 3:00 a. m. viernes y sábados), siendo un clásico nocturno en Miraflores."
+      ],
+      "bullets": [
+        "Dirección exacta: Pasaje Champagnat 139, Miraflores, Lima (Parque Kennedy).",
+        "Presupuesto estimado: S/ 35 a S/ 50 por persona con hamburguesa, papas huayro y jugo o chicha.",
+        "Más locales en Lima (Centro Histórico, San Isidro, Surco, Aeropuerto) y provincias."
+      ]
+    },
+    {
+      "id": "como-replicar-la-lucha-y-papas-huayro-en-casa",
+      "heading": "Cómo replicar la Hamburguesa La Lucha y las papas huayro en casa",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla carne de res 80/20 con sal, pimienta, pizca de comino y cebolla rallada exprimida. Forma discos de 150 g y séllalos 3 minutos por lado en la plancha Lodge LDP3, cubriendo con queso edam al voltear.",
+        "Para las papas huayro: corta 500 g de papa huayro o amarilla con piel en bastones de 1,5 cm, sécalas bien y fríe 6 minutos a 140 °C; deja enfriar 15 minutos y dora 2 minutos a 185 °C hasta crujir.",
+        "Licúa huacatay fresco, queso fresco, ají amarillo blanqueado, galleta de soda, aceite y sal; arma la burger en pan tostado con lechuga, tomate y huevo frito levantado con la espátula Mercer M18290."
+      ],
+      "bullets": [
+        "La doble fritura en dos temperaturas es el secreto técnico para que las papas huayro no se ablanden.",
+        "Seca siempre las papas con papel absorbente antes de llevarlas al aceite caliente."
+      ]
+    },
+    {
+      "id": "veredicto-la-lucha-miraflores",
+      "heading": "Cuándo elegir La Lucha frente a otras hamburgueserías de Miraflores",
+      "level": 2,
+      "paragraphs": [
+        "La Lucha es ideal cuando buscas variedad para un grupo —donde conviven hamburguesas con huevo, chicharrón criollo y papas huayro con salsas peruanas— a precio accesible y horario extendido.",
+        "Su combinación de pan artesanal, sazón casera limeña y papa nativa crocante la mantiene entre los sabores más representativos del Perú."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde está el local principal de La Lucha en Miraflores?",
+      "answer": "Su local más famoso queda en Pasaje Champagnat 139, Miraflores, Lima, justo frente al Parque Kennedy entre Av. Larco y Av. Diagonal."
+    },
+    {
+      "question": "¿Cuánto cuesta la Hamburguesa La Lucha con papas huayro?",
+      "answer": "La Hamburguesa La Lucha individual cuesta alrededor de S/ 26.90 y la porción de papas huayro entre S/ 9.90 y S/ 13.90, por lo que un pedido completo con bebida ronda entre S/ 38.00 y S/ 50.00."
+    },
+    {
+      "question": "¿Qué tipo de papas usa La Lucha Sanguchería Criolla?",
+      "answer": "Utiliza papa nativa huayro cortada en bastones gruesos con cáscara, frita hasta quedar crocante por fuera y suave por dentro, ideal para acompañar con salsa de huacatay y ají amarillo."
+    },
+    {
+      "question": "¿Hasta qué hora atiende La Lucha de Parque Kennedy?",
+      "answer": "Atiende todos los días desde la mañana (8:00 a. m.) hasta pasada la medianoche, extendiendo su horario hasta las 2:00 a. m. o 3:00 a. m. los fines de semana."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

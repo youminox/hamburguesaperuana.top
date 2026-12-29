@@ -1,0 +1,269 @@
+{
+  "id": 248,
+  "slug": "brava-burger-magdalena-del-mar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Brava Burger Magdalena: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Brava Burger Magdalena en Magdalena del Mar, Lima: prueba su Brava Parrillera con ají ahumado, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "brava burger magdalena carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas magdalena del mar, lima",
+    "brava burger magdalena mejores hamburguesas",
+    "como llegar brava burger magdalena"
+  ],
+  "searchIntentSummary": "Guía verificada de Brava Burger Magdalena (Magdalena del Mar, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Brava Parrillera con ají ahumado en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Brava Burger — Magdalena del Mar",
+    "city": "Lima",
+    "district": "Magdalena del Mar",
+    "address": "Jr. Bolognesi 485, Magdalena del Mar, Lima",
+    "lat": -12.0914,
+    "lng": -77.0698,
+    "priceRange": "S/ 22 – S/ 36",
+    "signatureBurger": "Brava Parrillera con Ají Ahumado",
+    "styleTag": "Artesanal al Carbón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Brava Burger Magdalena del Mar se ubica en Jr. Bolognesi 485, Magdalena del Mar, Lima, y destaca por sus hamburguesas artesanales al carbón con ticket entre S/ 22 y S/ 36. Su opción insignia es la Brava Parrillera con Ají Ahumado, que combina medallón sellado a la brasa, queso fundido, toque parrillero y una crema de ají amarillo ahumado.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) de Brava Burger Magdalena del Mar",
+    "headers": [
+      "Hamburguesa / Combo",
+      "Ingredientes clave",
+      "Precio referencial",
+      "Perfil"
+    ],
+    "rows": [
+      [
+        "Brava Parrillera con Ají Ahumado",
+        "Carne al carbón, queso fundido, tocino o chorizo y crema de ají ahumado",
+        "S/ 28.00 – S/ 33.00",
+        "Insignia de la casa"
+      ],
+      [
+        "Brava Clásica al Carbón",
+        "Medallón artesanal a la brasa, queso cheddar/edam, vegetales y salsa",
+        "S/ 22.00 – S/ 25.00",
+        "Equilibrada y jugosa"
+      ],
+      [
+        "Doble Brasa & Tocino",
+        "Doble carne al carbón, doble queso, tocino y cebolla caramelizada",
+        "S/ 32.00 – S/ 36.00",
+        "Contundente"
+      ],
+      [
+        "Crispy Chicken Brava",
+        "Pollo crocante empanizado, coleslaw y cremas peruanas",
+        "S/ 23.00 – S/ 27.00",
+        "Opción sin res"
+      ],
+      [
+        "Papas Artesanales",
+        "Papas fritas crujientes con sal de maras y cremas de casa",
+        "S/ 9.00 – S/ 14.00",
+        "Acompañamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Sellado en casa",
+      "bestFor": "Lograr costra profunda en medallones parrilleros y tostar pan brioche",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Placa de hierro fundido de 42,5 x 24,1 cm con cara lisa y cara grill",
+        "Alta masa térmica precurada apta para hornalla a gas"
+      ],
+      "pros": [
+        "Marca líneas de parrilla o sella costra pareja a 240 °C",
+        "Cubre dos quemadores para carne y pan en simultáneo"
+      ],
+      "cons": [
+        "Pesa más de 4 kg y exige secado manual",
+        "Requiere 7 minutos de precalentamiento"
+      ],
+      "analysis": "Para acercarte al sellado de Brava Burger en cocina doméstica sin parrilla de carbón, la Lodge LDP3 ofrece masa térmica suficiente para caramelizar carne de 160 g sin hervir jugos y dorar el pan brioche justo al lado.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Kit Prensa y Molde Smash Burger",
+      "badge": "Grosor parejo",
+      "bestFor": "Compactar medallones uniformes de 150–160 g en plancha",
+      "priceRange": "30 € – 45 € / $25 – $38",
+      "keySpecs": [
+        "Prensa de hierro fundido con espátula ancha y papeles antiadherentes",
+        "Ayuda a evitar que la carne se abombe en el centro"
+      ],
+      "pros": [
+        "Contacto térmico uniforme en toda la base del medallón",
+        "Permite formar porciones parejas rápidamente"
+      ],
+      "cons": [
+        "La prensa de hierro no es apta para lavavajillas",
+        "Orientada a discos medianos"
+      ],
+      "analysis": "Dar un prensado breve de dos segundos al apoyar el medallón con la prensa Cuisinart evita que el centro se infle hacia arriba y quede pálido mientras los bordes se resecan.",
+      "queryES": "Cuisinart CSBP-100 smash burger kit",
+      "queryUS": "Cuisinart CSBP-100 smash burger press kit"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle M18290 Espátula",
+      "badge": "Giro limpio",
+      "bestFor": "Levantar medallones gruesos con queso fundido sin partir la costra",
+      "priceRange": "22 € – 32 € / $18 – $26",
+      "keySpecs": [
+        "Hoja rígida biselada de acero inoxidable japonés",
+        "Mango resistente hasta 232 °C con agarre seguro"
+      ],
+      "pros": [
+        "Soporta el peso de burgers dobles sin doblarse",
+        "No se derrite si roza el borde de la plancha caliente"
+      ],
+      "cons": [
+        "Algo rígida para smash ultrafinas muy pegadas",
+        "Tamaño grande para cajones pequeños"
+      ],
+      "analysis": "La Mercer Hell's Handle M18290 recoge un medallón parrillero completo con tocino y queso derretido de un solo movimiento firme, evitando que la costra quede adherida a la plancha.",
+      "queryES": "Mercer Culinary M18290 espatula plancha",
+      "queryUS": "Mercer Culinary Hell's Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Propuesta de Brava Burger en Magdalena: carbón real y ají ahumado",
+      "paragraphs": [
+        "Frente a la ola de smash burgers delgadas, Brava Burger defiende en Magdalena del Mar el medallón artesanal al carbón con buena altura, centro jugoso y aroma directo a brasa.",
+        "Su toque distintivo llega con la crema de ají amarillo ahumado: aporta picor moderado, dulzor tostado y cremosidad criolla que equilibra la grasa de la res y el queso derretido."
+      ],
+      "bullets": [
+        "Estilo: artesanal al carbón con pan suave que aguanta jugos y salsas.",
+        "Reputación local: alrededor de 4,7 estrellas con más de 500 reseñas."
+      ],
+      "callout": {
+        "label": "Recomendación",
+        "text": "Pide la Brava Parrillera con Ají Ahumado al término tres cuartos para lucir el contraste entre brasa jugosa y crema picante."
+      }
+    },
+    {
+      "heading": "Carta, combos y precios referenciales en soles",
+      "paragraphs": [
+        "Los precios referenciales de Brava Burger se mueven entre S/ 22 para las clásicas y S/ 36 para versiones dobles con tocino, un rango muy competitivo frente a locales similares de Miraflores o San Isidro.",
+        "Sumando papas artesanales y bebida, el gasto promedio por persona oscila entre S/ 32 y S/ 46, con demoras de 15 a 22 minutos en noches concurridas por cocción al momento."
+      ],
+      "bullets": [
+        "En delivery conviene pedir la crema de ají aparte para proteger la base del pan.",
+        "La porción individual llena bien sin exigir salto obligatorio a doble."
+      ]
+    },
+    {
+      "heading": "Ubicación exacta en Jr. Bolognesi 485 y cómo llegar",
+      "paragraphs": [
+        "El local queda en Jr. Bolognesi 485, Magdalena del Mar (coordenadas -12.0914, -77.0698), a pocas cuadras de la Av. Brasil y el eje céntrico hacia Av. Sucre.",
+        "Llegar desde Pueblo Libre, Jesús María o San Isidro es directo bajando por Av. Brasil o Javier Prado Oeste. De viernes a sábado conviene ir antes de las 8:00 p. m. para encontrar espacio con calma."
+      ],
+      "bullets": [
+        "Dirección: Jr. Bolognesi 485, Magdalena del Mar, Lima.",
+        "Horario más fluido: martes a jueves entre 7:00 p. m. y 8:30 p. m."
+      ]
+    },
+    {
+      "heading": "Cómo replicar la Brava Parrillera con ají ahumado en casa",
+      "paragraphs": [
+        "Usa carne 75/25 (asado de tira con pecho en molido medio) formando medallones de 160 g sin compactar en exceso. El secreto del ahumado en departamento está en soasar los ajíes amarillos directo sobre la llama antes de licuarlos.",
+        "Sella sobre plancha de hierro a 240 °C durante 3 minutos por lado, funde cheddar o edam tapado y arma sobre brioche tostado con mantequilla."
+      ],
+      "table": {
+        "caption": "Fórmula casera estilo Brava Parrillera (4 unidades)",
+        "headers": [
+          "Ingrediente",
+          "Medida exacta",
+          "Preparación"
+        ],
+        "rows": [
+          [
+            "Carne de res 75/25",
+            "640 g (4x 160 g)",
+            "Salar por fuera justo antes de sellar a 240 °C"
+          ],
+          [
+            "Ají amarillo fresco",
+            "3 unidades (~180 g)",
+            "Soasar piel directo al fuego hasta ennegrecer por zonas"
+          ],
+          [
+            "Crema base",
+            "120 g mayo + 40 g queso fresco",
+            "Licuar con ají asado, 1 ajo asado y 20 ml aceite"
+          ],
+          [
+            "Queso y tocino",
+            "4 cheddar/edam + 4 tiras tocino",
+            "Tocino crocante previo; fundir queso tapado 40 s"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores comunes al imitar burgers al carbón en cocina a gas",
+      "paragraphs": [
+        "El error principal es comprar carne magra 90/10: en plancha doméstica sin humo de brasa queda seca y pierde carácter. El 20–25 % de grasa entreverada es indispensable.",
+        "Evita también el humo líquido artificial en la masa cárnica. Tostar el tocino primero en la plancha y soasar la piel del ají logra un perfil ahumado limpio y natural."
+      ],
+      "bullets": [
+        "No aplastes la burger después del primer minuto o perderás jugos.",
+        "Deja reposar 2 minutos antes de servir para estabilizar la humedad interna."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento recomendado para lograr buen sellado en casa",
+    "paragraphs": [
+      "En cocina de departamento, cambia la sartén antiadherente delgada por una plancha de hierro fundido como la Lodge LDP3, capaz de sostener 240 °C al entrar carne de 160 g sin cocerla al vapor.",
+      "Suma una espátula rígida tipo Mercer M18290 para girar sin destrozar la costra y mide el núcleo a 64–66 °C si buscas término tres cuartos jugoso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde queda exactamente Brava Burger en Magdalena del Mar?",
+      "answer": "Está en Jr. Bolognesi 485, Magdalena del Mar, Lima (coordenadas -12.0914, -77.0698), muy cerca de la Av. Brasil y del centro comercial de Magdalena."
+    },
+    {
+      "question": "¿Cuánto cuestan las hamburguesas en Brava Burger Magdalena?",
+      "answer": "Sus precios referenciales van de S/ 22 a S/ 36 por hamburguesa artesanal al carbón, con un ticket promedio de S/ 32 a S/ 46 sumando papas y bebida."
+    },
+    {
+      "question": "¿Qué hamburguesa pedir por primera vez en Brava Burger?",
+      "answer": "La Brava Parrillera con Ají Ahumado es la recomendada de la casa por combinar carne al carbón, queso fundido y crema ahumada de ají amarillo."
+    },
+    {
+      "question": "¿Cómo hacer la crema de ají ahumado sin parrilla de carbón?",
+      "answer": "Soasa los ajíes amarillos limpios directamente sobre la llama de la hornalla hasta ampollar y chamuscar ligeramente la piel antes de licuarlos."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

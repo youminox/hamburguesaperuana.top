@@ -1,0 +1,207 @@
+{
+  "id": 314,
+  "slug": "acrilamida-costra-maillard-vs-carne-quemada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Costra Maillard Caoba vs Carne Carbonizada: Salud y Sabor Real",
+  "metaDescription": "Guía técnica completa sobre diferencia costra maillard y carne quemada: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "diferencia costra maillard y carne quemada",
+  "secondaryKeywords": [
+    "diferencia costra maillard y carne quemada guia",
+    "diferencia costra maillard y carne quemada peru",
+    "diferencia costra maillard y carne quemada consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo diferencia costra maillard y carne quemada con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia costra maillard y carne quemada radica en la temperatura y la química de superficie: la reacción de Maillard ocurre entre 140 °C y 180 °C formando melanoidinas color caoba con sabor umami y notas tostadas, mientras que superar los 220 °C secos o exponer la carne a llamaradas produce pirólisis carbonizada, sabor amargo y compuestos indeseados como aminas heterocíclicas (HCA) e hidrocarburos policíclicos (HAP).",
+  "comparisonTable": {
+    "caption": "Diferencias químicas, sensoriales y sanitarias entre Maillard y carbonización",
+    "headers": [
+      "Criterio técnico",
+      "Costra Maillard (Objetivo)",
+      "Carne carbonizada (Defecto)"
+    ],
+    "rows": [
+      [
+        "Color visual",
+        "Marrón caoba a avellana uniforme",
+        "Negro mate, ceniciento o quebradizo"
+      ],
+      [
+        "Temperatura en la carne",
+        "140 °C – 180 °C tras evaporar humedad",
+        "Más de 220 °C – 260 °C en superficie seca"
+      ],
+      [
+        "Reacción dominante",
+        "Aminoácidos + azúcares reductores",
+        "Pirólisis térmica de proteínas y grasa"
+      ],
+      [
+        "Perfil aromático",
+        "Umami, nuez tostada, caldo concentrado",
+        "Amargo, acre, hollín y humo rancio"
+      ],
+      [
+        "Subproductos vigilados",
+        "Mínimos en tiempos cortos de plancha",
+        "HCA, HAP por humo y acrilamida en pan/papas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Calor uniforme",
+      "bestFor": "Lograr costra Maillard caoba homogénea sin llamaradas ni zonas quemadas",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa y acanalada de 42,5 x 24,1 cm en hierro fundido",
+        "Distribución pareja del calor sin contacto directo con llama abierta"
+      ],
+      "pros": [
+        "Evita que la grasa gotee al carbón y genere humo con HAP",
+        "Superficie lisa ideal para raspar la costra con espátula biselada"
+      ],
+      "cons": [
+        "Supera los 4 kg de peso al limpiarla",
+        "Exige secarla bien tras el uso para evitar óxido"
+      ],
+      "analysis": "En una parrilla de rejilla abierta, cada gota de grasa 80/20 cae sobre las brasas, se inflama al instante y deposita hollín negro rico en hidrocarburos aromáticos policíclicos sobre la hamburguesa, confundiendo sabor ahumado con carne carbonizada. La cara lisa de la Lodge LDP3 elimina ese problema de raíz porque la cocción ocurre por conducción directa sobre hierro continuo, sin llama abierta ni humo graso que contamine la superficie. Su masa metálica reparte el calor de forma estable entre 220 °C y 245 °C: suficiente para evaporar la humedad superficial en segundos y activar una reacción de Maillard profunda color caoba sin quemar puntos aislados. Además, su superficie amplia permite trabajar hasta cuatro discos a la vez, tostar el pan brioche a temperatura controlada y raspar cualquier resto entre tandas con espátula metálica biselada, evitando que la grasa polimerizada y quemada manche la tanda siguiente.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-maillard-caoba",
+      "heading": "Qué sucede exactamente en la costra Maillard entre 140 °C y 180 °C",
+      "level": 2,
+      "paragraphs": [
+        "La reacción de Maillard enlaza grupos amino de las proteínas cárnicas con azúcares reductores. Mientras queda agua líquida superficial, la carne no supera los 100 °C y solo hierve en tono gris.",
+        "Al evaporarse esa humedad, la cara sube a 140 °C–180 °C y forma melanoidinas color caoba con notas de nuez tostada y umami intenso."
+      ],
+      "bullets": [
+        "Seca el exterior de medallones gruesos o usa plancha ardiente en smash para superar rápido los 100 °C.",
+        "La grasa 80/20 fría transmite el calor por toda la microsuperficie sin quemar puntas."
+      ]
+    },
+    {
+      "id": "pirolisis-acrilamida-hca-hap",
+      "heading": "Carne carbonizada, HCA, HAP y dónde entra realmente la acrilamida",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la superficie seca supera los 220 °C o queda sobre grasa quemada, las proteínas sufren pirólisis generando carbón amargo, aminas heterocíclicas (HCA) e hidrocarburos aromáticos policíclicos (HAP) por humo de brasas.",
+        "La acrilamida, en cambio, se forma sobre todo en alimentos con almidón y asparagina tostados sobre 120 °C–175 °C: panes brioche quemados en negro o papas fritas demasiado oscuras."
+      ],
+      "callout": {
+        "label": "Precisión bromatológica",
+        "text": "La acrilamida se dispara en el pan quemado y las papas fritas oscuras; en la carne carbonizada, los compuestos críticos son HCA y HAP."
+      }
+    },
+    {
+      "id": "error-plancha-sucia",
+      "heading": "Por qué una plancha sin raspar simula Maillard pero sabe a carbón",
+      "level": 2,
+      "paragraphs": [
+        "Si el cocinero no raspa los restos adheridos entre tandas, esa costra vieja sigue calentándose a más de 240 °C hasta carbonizarse y se pega a la siguiente burger.",
+        "Aunque visualmente parezca bien sellada, aporta un amargor áspero de grasa polimerizada que oculta el sabor de la res."
+      ]
+    },
+    {
+      "id": "control-plancha-sin-quemar",
+      "heading": "Cómo controlar temperatura y tiempo para lograr caoba perfecto",
+      "level": 2,
+      "paragraphs": [
+        "En smash burgers de 70–80 g sobre la Lodge LDP3 a 235 °C–250 °C, el sellado dura solo 60 a 75 segundos en la primera cara, logrando costra caoba sin margen de pirólisis.",
+        "En medallones de 160 g, trabaja a 215 °C–225 °C y retira a 63 °C–71 °C con el termómetro ThermoPro TP19H."
+      ],
+      "table": {
+        "headers": [
+          "Elemento de la burger",
+          "Punto ideal",
+          "Señal de alerta"
+        ],
+        "rows": [
+          [
+            "Disco smash 75 g",
+            "Bordes caoba crujientes",
+            "Humo acre azulado y manchas negras"
+          ],
+          [
+            "Medallón grueso 160 g",
+            "Costra avellana, centro 65 °C",
+            "Superficie negra quebradiza"
+          ],
+          [
+            "Pan brioche",
+            "Ámbar dorado en 45 s",
+            "Aro exterior negro amargo"
+          ],
+          [
+            "Papas fritas",
+            "Dorado crocante (175 °C)",
+            "Puntas marrón oscuro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "plancha-vs-parrilla-carbon",
+      "heading": "Plancha de hierro frente a parrilla de carbón en casa o negocio",
+      "level": 2,
+      "paragraphs": [
+        "La parrilla a carbón exige dos zonas: sellar sobre brasa blanca sin llama viva y apartar el medallón si la grasa gotea y levanta fuego.",
+        "En cocinas domésticas o locales urbanos peruanos, la plancha de hierro fundido ofrece mayor regularidad y convierte el contacto metálico en Maillard limpio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo para clavar la costra Maillard sin quemar el lote",
+    "paragraphs": [
+      "Una plancha pesada como la Lodge LDP3 estabiliza la superficie térmica y elimina las llamaradas directas responsables del hollín y los HAP. Acompáñala con una espátula rígida de filo biselado para despegar toda la costra adherida en el volteo y limpiar el hierro entre tandas.",
+      "Complementa el control con el termómetro ThermoPro TP19H para el núcleo de la carne y considera picar cortes frescos con una Bosch ProPower MFW67440 cuando quieras evitar mermas y exceso de humedad superficial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La costra oscura y crujiente de una smash burger es dañina?",
+      "answer": "No si es color marrón caoba fruto de la reacción de Maillard y se cocina en tiempos breves sobre plancha limpia. Solo debes evitar y raspar las partes verdaderamente negras, secas y con sabor amargo a carbón."
+    },
+    {
+      "question": "¿El azúcar o la miel en adobos aumenta el riesgo de quemar la carne?",
+      "answer": "Sí. Los glaseados con azúcar, chancaca o salsa BBQ caramelizan rápido por encima de 160 °C y se carbonizan antes que la proteína. Aplícalos siempre en el último minuto tras el volteo."
+    },
+    {
+      "question": "¿Qué temperatura de aceite evita humo tóxico al sellar el pan o la carne?",
+      "answer": "Trabaja con mantequilla clarificada (ghee) o aceite de palta refinado por encima de 240 °C de punto de humo, y descarta el aceite si empieza a humear espeso y oscuro antes de poner la burger."
+    },
+    {
+      "question": "¿Raspar lo negro de una carne quemada elimina todo el problema?",
+      "answer": "Elimina gran parte de la costra amarga superficial y reduce la ingesta de carbón sólido, aunque los aromas acres impregnados permanecen. Es mejor prevenir controlando el fuego y limpiando la plancha."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

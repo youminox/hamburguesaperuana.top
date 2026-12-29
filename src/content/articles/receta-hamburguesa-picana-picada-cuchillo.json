@@ -1,0 +1,209 @@
+{
+  "id": 326,
+  "slug": "receta-hamburguesa-picana-picada-cuchillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Picaña Picada a Cuchillo con su Grasa",
+  "metaDescription": "Prepara receta hamburguesa de picana con pesos en gramos y técnica paso a paso: Textura rústica de steakhouse usando la tapa de grasa natural de la picaña. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de picana",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de picana",
+    "receta hamburguesa de picana casera",
+    "receta hamburguesa de picana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de picana: Textura rústica de steakhouse usando la tapa de grasa natural de la picaña",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media-Alta",
+    "pattyWeight": "190 g de picaña picada a cuchillo por hamburguesa",
+    "ingredients": [
+      "305 g de carne magra de picaña (tapa de cuadril) limpia de membranas",
+      "75 g de la propia tapa de grasa blanca de la picaña (relación final 80/20)",
+      "2 panes brioche tostados o pan francés artesanal suave (80 g c/u)",
+      "60 g de queso Edam maduro o Cheddar añejo en 2 láminas",
+      "50 g de cebolla roja en aros finos encurtidos brevemente en 15 ml de limón y sal",
+      "20 g de mantequilla sin sal para sellar el pan",
+      "40 g de salsa de ajo rostizado o mayonesa de rocoto suave",
+      "5 g de sal gruesa de Maras y 3 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1182,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La receta hamburguesa de picana picada a cuchillo exige cortar por separado 305 g de músculo magro en cubos de 4 mm y 75 g de su tapa de grasa semicongelada en cubos de 3 mm para mantener proporción 80/20. Forma discos de 190 g sin huevo, séllalos en hierro fundido a 225 °C 3 minutos por lado hasta 59 °C internos y reposa 4 minutos.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre picaña picada a cuchillo y carne molida tradicional",
+    "headers": [
+      "Criterio técnico",
+      "Picaña picada a cuchillo",
+      "Carne pasada por molino",
+      "Ventaja culinaria en boca"
+    ],
+    "rows": [
+      [
+        "Tamaño del corte",
+        "Cubos de 3 mm a 4 mm",
+        "Hilos comprimidos de 4,5 mm",
+        "Mordida de bife jugoso sin sensación pastosa"
+      ],
+      [
+        "Distribución de la tapa de grasa",
+        "20 % pesado con exactitud (75 g)",
+        "Variable según el carnicero",
+        "Garantiza sabor característico a picaña sin exceso graso"
+      ],
+      [
+        "Retención de jugos internos",
+        "Muy alta (fibras intactas)",
+        "Media (fibras desgarradas)",
+        "Cero pérdida de agua al sellar en hierro"
+      ],
+      [
+        "Temperatura ideal al cortar",
+        "Semicongelada 30 min (-2 °C)",
+        "Refrigerada (2 °C – 4 °C)",
+        "Cortes limpios sin aplastar la grasa blanca"
+      ],
+      [
+        "Punto de cocción óptimo",
+        "58 °C – 60 °C (término medio)",
+        "63 °C – 66 °C",
+        "Textura tierna de steakhouse con centro rosado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea Impermeable",
+      "badge": "Control de punto rosado",
+      "bestFor": "Medir la temperatura exacta del centro en medallones gruesos de picaña picada a cuchillo",
+      "priceRange": "18 € – 26 € / $16 – $22",
+      "keySpecs": [
+        "Respuesta en 2 a 3 segundos con precisión de ±0,5 °C",
+        "Sonda fina de acero inoxidable de grado alimentario",
+        "Pantalla LED giratoria y cuerpo IP65 con imán"
+      ],
+      "pros": [
+        "Clava el término medio (59 °C) sin resecar la picaña magra",
+        "Punta fina que entra entre cubos sin abrir el disco",
+        "Útil tanto en sartén de hierro como frente a brasas"
+      ],
+      "cons": [
+        "No debe permanecer insertado en parrilla cerrada",
+        "Exige lavado manual de la sonda tras cada uso"
+      ],
+      "analysis": "Cuando dedicas treinta minutos a picar a cuchillo una picaña para preservar sus fibras intactas, pasarse dos minutos al fuego reseca por completo la mordida. Debido a que los cubos de 4 mm dejan microespacios de aire dentro del disco, el calor viaja más rápido que en una carne molida compacta. El ThermoPro TP19H lee el centro en menos de tres segundos justo al completar la segunda cara sin necesidad de cortar el medallón. Retirando a 58 °C – 59 °C y reposando cuatro minutos sobre rejilla, la tapa de grasa queda fundida entre los cubos magros con un centro rosado impecable.",
+      "queryES": "ThermoPro TP19H termometro cocina lectura instantanea",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-semicongelado-picana",
+      "heading": "El secreto del corte a cuchillo: 30 minutos de congelador antes de picar",
+      "level": 2,
+      "paragraphs": [
+        "La picaña combina un músculo magro firme con una tapa de grasa blanca llena de aroma parrillero. Picarla a temperatura ambiente hace que la grasa resbale bajo el cuchillo.",
+        "Para lograr una receta hamburguesa de picana limpia, pesa 305 g de carne y 75 g de su tapa de grasa (80/20 real) y congélalos 30 minutos en láminas antes de cortar."
+      ],
+      "bullets": [
+        "Usa cuchillo cebollero muy afilado para no desgarrar fibras.",
+        "Corta cubos de 4 mm en la carne y de 3 mm en la grasa.",
+        "Distribuye la grasa picada por toda la mezcla en frío."
+      ]
+    },
+    {
+      "id": "armado-sin-aglutinantes",
+      "heading": "Paso 1: Mezclado en frío y armado del medallón sin huevo ni pan rallado",
+      "level": 2,
+      "paragraphs": [
+        "Para unir los cubos sin huevo ni miga, amasa suavemente la mezcla fría durante 25 segundos con 2 g de sal fina al final.",
+        "Forma dos discos de 190 g (2,2 cm de alto), envuélvelos suavemente en film y refrigera 20 minutos para que las proteínas coagulen en frío."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si notas la mezcla suelta al levantarla, no agregues huevo: refrigera los medallones 30 minutos y séllalos en la Lodge L10SK3 bien caliente sin moverlos los primeros tres minutos."
+      }
+    },
+    {
+      "id": "sellado-hierro-y-control-termico",
+      "heading": "Paso 2: Sellado en hierro fundido y lectura con sonda",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta el pan en la Lodge L10SK3 con 20 g de mantequilla a 170 °C por 50 segundos y reserva. Sube el hierro a 225 °C en seco.",
+        "Sala por fuera y sella 3 minutos sin mover. Voltea con espátula ancha, añade Edam o Cheddar y cocina 2,5 a 3 minutos hasta medir 58 °C – 59 °C con el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Reposa cada medallón 4 minutos sobre rejilla antes de armar.",
+        "Encurte los aros de cebolla roja en limón sutil con pizca de sal.",
+        "Nunca aplastes este disco con prensa durante la cocción."
+      ]
+    },
+    {
+      "id": "montaje-rustico-steakhouse",
+      "heading": "Paso 3: Montaje rústico que respeta el sabor de la picaña",
+      "level": 2,
+      "paragraphs": [
+        "Unta mayonesa de ajo rostizado o rocoto suave en la base del pan tostado para proteger la miga.",
+        "Apoya el medallón reposado con queso fundido, corona con la cebolla roja encurtida para cortar la grasa de la tapa de picaña y cierra."
+      ]
+    },
+    {
+      "id": "diferencias-picana-y-guarniciones",
+      "heading": "Por qué aprovechar la tapa de grasa propia y guarniciones",
+      "level": 2,
+      "paragraphs": [
+        "Usar exactamente los 75 g de su propia cobertura conserva el perfil lácteo y dulce que diferencia a la picaña frente a cortes genéricos.",
+        "Sirve con papas nativas crocantes al romero o yucas fritas doradas y un Carmenère o cerveza Amber Ale."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo imprescindible para hamburguesas picadas a cuchillo",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 cauteriza al instante los cubos inferiores para que el disco no se abra al voltear, mientras el termómetro ThermoPro TP19H detiene el fuego a 59 °C.",
+      "Guarda la prensa Cuisinart CSBP-100 para otros días en que muelas recortes de picaña en versión smash doble delgada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se desarma la hamburguesa de picaña picada a cuchillo si no lleva huevo?",
+      "answer": "No se desarma si cortas cubos pequeños de 3 a 4 mm, refrigueras los medallones formados 20 minutos antes de cocinarlos y evitas moverlos de la sartén muy caliente durante los primeros tres minutos de sellado."
+    },
+    {
+      "question": "¿Cuánta grasa de la tapa de la picaña debo usar exactamente?",
+      "answer": "Calcula un 20 % del peso total: para 380 g de mezcla (dos hamburguesas grandes de 190 g), usa 305 g de carne limpia y 75 g de la tapa de grasa blanca. Si la picaña trae grasa muy gruesa, recorta el sobrante y guárdalo para freír papas."
+    },
+    {
+      "question": "¿Puedo preparar esta receta en parrilla al carbón en lugar de sartén?",
+      "answer": "Sí, pero asegúrate de tener una rejilla limpia, bien aceitada y muy caliente antes de apoyar los medallones, y voltéalos solo una vez cuando la cara inferior esté bien sellada para que no se abran entre los barrotes."
+    },
+    {
+      "question": "¿Qué temperatura interna recomienda un chef para picaña picada en casa?",
+      "answer": "Si cortaste una pieza fresca entera de origen seguro justo antes de cocinar, 58 °C – 60 °C ofrece un término medio jugoso ideal. Para público general o niños, lleva el centro a 70 °C sin superar 72 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

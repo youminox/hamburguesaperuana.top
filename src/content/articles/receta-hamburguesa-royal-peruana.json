@@ -1,0 +1,201 @@
+{
+  "id": 44,
+  "slug": "receta-hamburguesa-royal-peruana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Royal Clásica Estilo Fuente de Soda Limeña",
+  "metaDescription": "Prepara receta hamburguesa royal peruana con pesos en gramos y técnica paso a paso: Queso Edam derretido, huevo frito jugoso, papas al hilo y mayonesa casera. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa royal peruana",
+  "secondaryKeywords": [
+    "como hacer hamburguesa royal peruana",
+    "receta hamburguesa royal peruana casera",
+    "receta hamburguesa royal peruana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa royal peruana: Queso Edam derretido, huevo frito jugoso, papas al hilo y mayonesa casera",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta hamburguesa royal peruana estilo fuente de soda, sella un medallón de 150 g de res 80/20 (aguja y pecho) en hierro fundido a 230 °C hasta medir 65 °C internos. Funde 35 g de queso Edam al vapor y arma en pan brioche tostado con huevo frito de yema blanda, 30 g de papas al hilo crocantes y mayonesa casera al limón.",
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Fácil-Media",
+    "ingredients": [
+      "600 g de carne molida 80/20 (50 % aguja y 50 % pecho en una molienda)",
+      "4 panes brioche o de yema limeño (80 g c/u)",
+      "140 g de queso Edam en lonjas (35 g c/u)",
+      "4 huevos frescos (55 g c/u) y 120 g de papas al hilo crocantes",
+      "120 g de tomate en rodajas de 4 mm y 60 g de lechuga americana seca",
+      "1 huevo + 180 ml de aceite + 15 ml de limón sutil + 5 g de mostaza (mayonesa)",
+      "25 g de mantequilla, 8 g de sal fina y 3 g de pimienta negra"
+    ]
+  },
+  "comparisonTable": {
+    "caption": "Gramajes por porción y puntos térmicos de la hamburguesa royal peruana",
+    "headers": [
+      "Componente",
+      "Peso / unidad",
+      "Punto térmico ideal",
+      "Función en boca"
+    ],
+    "rows": [
+      [
+        "Blend 80/20 (aguja + pecho)",
+        "150 g",
+        "Plancha 230 °C / Centro 65 °C",
+        "Base jugosa y costra Maillard salada"
+      ],
+      [
+        "Queso Edam laminado",
+        "35 g",
+        "Fundido al vapor 45 s",
+        "Untuosidad láctea suave"
+      ],
+      [
+        "Huevo frito limeño",
+        "55 g",
+        "Sartén 155 °C (yema fluida)",
+        "Salsa tibia natural al morder"
+      ],
+      [
+        "Papas al hilo + Mayonesa",
+        "30 g + 25 g",
+        "Ambiente / Fría a 4 °C",
+        "Crujiente seco y acidez limeña"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Sartén ideal",
+      "bestFor": "Sellar medallones de 150 g con costra pareja y freír huevos sin caída térmica",
+      "priceRange": "€28 – €38 / $20 – $30",
+      "keySpecs": [
+        "Diámetro útil de 26 cm con base gruesa de hierro fundido pre-curado",
+        "Paredes de 5 cm que contienen salpicaduras al freír huevos",
+        "Apta para gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Mantiene los 230 °C estables al apoyar dos hamburguesas frías",
+        "Logra reacción de Maillard profunda imposible en aluminio delgado",
+        "Permite tostar pan, sellar carne y freír huevos en el mismo recipiente"
+      ],
+      "cons": [
+        "Pesa 2,4 kg en vacío y exige secado al fuego tras lavar",
+        "Necesita capa fina de aceite para cuidar el curado"
+      ],
+      "analysis": "Para clavar el estilo de fuente de soda limeña en cocina doméstica, la Lodge L10SK3 ofrece el equilibrio exacto entre masa térmica y superficie útil. Cuando colocas un medallón de 150 g frío sobre aluminio fino, la plancha cae de golpe por debajo de 170 °C y la carne termina hirviendo en sus propios jugos sin formar costra. Precalentada cinco minutos a fuego medio-alto, esta sartén de hierro fundido sostiene más de 225 °C y carameliza la superficie de manera uniforme en menos de tres minutos por lado. Su diámetro de 26 cm permite tostar dos panes con mantequilla en tanda previa, sellar dos hamburguesas simultáneas sin amontonarlas y aprovechar la grasa residual caliente para freír los huevos a 155 °C con clara firme y yema líquida sin que se peguen al fondo. Además, su asa auxiliar facilita vaciar o limpiar la pieza tras cada tanda.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-royal-limena",
+      "heading": "Qué define a la hamburguesa royal de fuente de soda limeña",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la cheeseburger americana clásica, la royal limeña nació en las barras de Lima como un sánguche de contraste doble: suavidad tibia arriba y crujiente seco abajo. El queso protagonista en Perú es el Edam, cuyo fundido elástico y nota láctea suave armonizan con el huevo frito sin tapar el sabor de la res.",
+        "El segundo sello está en el cruce entre la mayonesa casera emulsionada con limón sutil y un puñado generoso de papas al hilo, que aportan ligereza crocante sin volver pesado el bocado."
+      ],
+      "bullets": [
+        "Carne jugosa de 150 g en textura suelta, salada solo por fuera.",
+        "Queso Edam cubriendo toda la cara superior del disco.",
+        "Huevo frito de clara firme y yema líquida que actúa como salsa."
+      ]
+    },
+    {
+      "id": "blend-y-moldeado-en-frio",
+      "heading": "Corte peruano 80/20 y formado del medallón sin apelmazar",
+      "level": 2,
+      "paragraphs": [
+        "Olvida la carne molida magra de bandeja estándar: pide en carnicería 50 % aguja y 50 % pecho de res en una sola molienda media (5 mm) para obtener un 20 % de grasa real. Mantén la carne por debajo de 4 °C antes de manipularla.",
+        "Divide los 600 g en cuatro bolas de 150 g y aplana suavemente hasta 11 cm dejando un ligero hoyuelo central para que no se abombe. Si empleas un moldeador en frío como el Cuisinart CSBP-100, úsalo solo sobre la mesa antes de cocinar y nunca lo apoyes sobre la sartén caliente."
+      ],
+      "callout": {
+        "label": "Regla de la sal",
+        "text": "Nunca incorpores sal dentro de la carne cruda: disuelve las proteínas y vuelve gomosa la textura. Sala por fuera 30 segundos antes de planchar."
+      }
+    },
+    {
+      "id": "mayonesa-casera-y-papas-al-hilo",
+      "heading": "Mayonesa limeña al limón y papas al hilo bien secas",
+      "level": 2,
+      "paragraphs": [
+        "En una fuente de soda clásica la mayonesa se prepara fresca con un huevo entero a temperatura ambiente, aceite neutro en hilo, sal, pizca de pimienta blanca, mostaza y jugo de limón sutil peruano. Procesa 25 segundos con batidora de inmersión hasta lograr emulsión firme.",
+        "Si haces las papas al hilo en casa con papa blanca o amarilla, rállalas a 2 mm, lávalas tres veces para retirar el almidón, sécalas muy bien y fríelas a 175 °C durante 2 minutos."
+      ]
+    },
+    {
+      "id": "coccion-paso-a-paso",
+      "heading": "Tiempos y temperaturas exactas en la sartén de hierro",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta primero las caras internas del pan brioche untadas con mantequilla en la Lodge L10SK3 a 170 °C durante 60 segundos. Retira el pan y sube el fuego hasta alcanzar 230 °C en la superficie.",
+        "Sella los medallones 3 minutos sin moverlos, voltea, coloca dos lonjas de queso Edam, agrega una cucharadita de agua a un lado y tapa 45 segundos para fundir al vapor. Verifica 65 °C internos con un termómetro rápido como el ThermoPro TP19H, deja reposar 2 minutos y fríe los huevos a 155 °C."
+      ]
+    },
+    {
+      "id": "armado-antihumedad",
+      "heading": "Orden de armado estratégico para conservar el crujiente",
+      "level": 2,
+      "paragraphs": [
+        "Unta mayonesa casera en ambas tapas del pan tostado. Sobre la base apoya la hoja seca de lechuga americana —que frena el jugo del tomate—, dos rodajas finas de tomate con sal y el medallón tibio con queso Edam fundido.",
+        "Corona con el huevo frito y coloca el nido de papas al hilo justo debajo de la tapa superior para que no reciban vapor directo de la carne y mantengan su chasquido hasta el último bocado."
+      ],
+      "bullets": [
+        "Seca el tomate en papel absorbente antes de montar.",
+        "Agrega las papas al hilo al final antes de cerrar el pan.",
+        "Sirve envuelta en papel manteca estilo sanguchería limeña."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico de Amazon para clavar esta receta en casa",
+    "paragraphs": [
+      "Una sartén pesada como la Lodge L10SK3 sostiene los 230 °C que pide la costra Maillard, mientras un termómetro instantáneo como el ThermoPro TP19H confirma el núcleo a 65 °C sin cortar la carne.",
+      "Si sueles porcionar medallones gruesos o rellenos en frío antes de encender la hornilla, el moldeador Cuisinart CSBP-100 agiliza el armado previo en mesa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué queso sustituye mejor al Edam fuera de Perú?",
+      "answer": "El queso Gouda joven o el queso mantecoso suave ofrecen una elasticidad y salinidad muy similares al Edam limeño."
+    },
+    {
+      "question": "¿Se puede preparar la hamburguesa royal en versión smash burger?",
+      "answer": "Sí: divide los 600 g en ocho bolas de 75 g, aplástalas a 235 °C durante 10 segundos y arma dobles con Edam entre discos."
+    },
+    {
+      "question": "¿Cómo evitar que las papas al hilo se ablanden rápido?",
+      "answer": "Colócalas siempre arriba del huevo justo bajo la tapa superior untada con mayonesa, nunca debajo de la carne caliente."
+    },
+    {
+      "question": "¿Cuánto dura la mayonesa casera con limón en refrigeración?",
+      "answer": "En frasco hermético a 4 °C conserva su emulsión y frescura durante 48 a 72 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "receta-hamburguesa-huachana-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 331,
+  "slug": "receta-hamburguesa-pollo-buffalo-ranch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Pollo Buffalo con Salsa Ranch Casera",
+  "metaDescription": "Prepara receta hamburguesa pollo buffalo ranch con pesos en gramos y técnica paso a paso: Salsa picante de mantequilla y cayena equilibrada con ranch de eneldo. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa pollo buffalo ranch",
+  "secondaryKeywords": [
+    "como hacer hamburguesa pollo buffalo ranch",
+    "receta hamburguesa pollo buffalo ranch casera",
+    "receta hamburguesa pollo buffalo ranch paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa pollo buffalo ranch: Salsa picante de mantequilla y cayena equilibrada con ranch de eneldo",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "150 g de contramuslo crispy por hamburguesa",
+    "ingredients": [
+      "600 g de contramuslos de pollo deshuesados y sin piel (4 piezas de 150 g)",
+      "200 ml de leche entera + 15 ml de vinagre o limón + 6 g de sal para marinar",
+      "180 g de harina de trigo + 45 g de maicena + 6 g de sal + 5 g de ajo en polvo + 4 g de pimentón",
+      "85 ml de salsa picante de cayena y vinagre (estilo Frank's RedHot) + 45 g de mantequilla sin sal fría",
+      "5 g de miel o azúcar rubia + 3 ml de salsa inglesa (Worcestershire) para el Buffalo",
+      "80 g de mayonesa + 50 g de crema agria o yogur griego + 25 ml de leche para la Ranch",
+      "8 g de eneldo fresco picado + 5 g de ciboulette o cebollita china + 2 g de ajo en polvo + 2 g de cebolla en polvo + 8 ml de limón",
+      "4 panes brioche suaves (70 g c/u) + 20 g de mantequilla + 80 g de lechuga iceberg + 40 g de pepinillos",
+      "650 ml de aceite vegetal neutro de alto punto de humo para freír"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta hamburguesa pollo buffalo ranch equilibrada, marina 4 contramuslos de 150 g en buttermilk, empánalos en harina con 20 % de maicena y fríe en hierro a 175 °C hasta 74 °C internos. Emulsiona 85 ml de salsa de cayena con 45 g de mantequilla fría para bañar el pollo caliente y suaviza el picor con salsa Ranch casera de eneldo.",
+  "comparisonTable": {
+    "caption": "Emulsión, temperaturas y balance ácido-graso del combo Buffalo Ranch",
+    "headers": [
+      "Componente clave",
+      "Proporción exacta",
+      "Temperatura / Estado",
+      "Función en la hamburguesa"
+    ],
+    "rows": [
+      [
+        "Salsa Buffalo clásica",
+        "85 ml cayena + 45 g mantequilla fría",
+        "Tibia (50 °C – 60 °C)",
+        "Emulsión brillante que envuelve el pollo sin separarse"
+      ],
+      [
+        "Salsa Ranch casera",
+        "80 g mayo + 50 g crema agria + 8 g eneldo",
+        "Fría de nevera (4 °C)",
+        "Enfría la cayena en boca y aporta frescor herbal"
+      ],
+      [
+        "Empanizado crocante",
+        "180 g harina + 45 g maicena",
+        "Reposo 10 min en rejilla",
+        "Resiste el baño rápido en salsa ácida sin ablandarse"
+      ],
+      [
+        "Fritura en hierro",
+        "650 ml aceite neutro",
+        "175 °C baño / 74 °C centro",
+        "Corteza dorada en 5 – 6 min con centro jugoso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Fritura sin altibajos",
+      "bestFor": "Freír contramuslos rebozados a 175 °C constantes para resistir la salsa Buffalo",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso precurado de 26 cm",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes de 4,8 cm seguras para freír con 650 ml de aceite",
+        "Masa térmica de 2,4 kg que evita caídas bruscas de temperatura",
+        "Doble pico vertedor lateral para vaciar o filtrar el aceite",
+        "Compatible con gas, inducción y vitrocerámica"
+      ],
+      "pros": [
+        "Consigue cortezas secas y crujientes que no absorben aceite",
+        "Mantiene el calor estable entre tandas de fritura",
+        "Sirve antes para tostar los cuatro panes brioche con mantequilla"
+      ],
+      "cons": [
+        "Conviene usar manopla por sus 2,4 kg de peso",
+        "Requiere termómetro de sonda para no pasar de 180 °C"
+      ],
+      "analysis": "Una hamburguesa Buffalo fracasa en cuanto el empanizado absorbe una salsa de vinagre y se vuelve pastoso. La única defensa real es una corteza frita a temperatura alta y constante, sin aceites tibios que empapen la harina. Gracias a sus 2,4 kg de hierro fundido, la Lodge L10SK3 almacena calor suficiente para soportar el ingreso de dos contramuslos fríos manteniendo el baño cerca de 165 °C – 175 °C durante los cinco minutos de cocción. Así obtienes una película exterior crocante capaz de aguantar un baño generoso de mantequilla y cayena hasta el último bocado.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "emulsion-salsa-buffalo-mantequilla-cayena",
+      "heading": "Cómo emulsionar salsa Buffalo sin que se corte la mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "Hervir mantequilla junto a la salsa de cayena rompe la emulsión láctea por encima de 70 °C, dejando grasa amarilla separada que resbala del rebozado.",
+        "Calienta suavemente los 85 ml de salsa de cayena, 5 g de miel y 3 ml de salsa inglesa a fuego mínimo, apaga el fogón e incorpora 45 g de mantequilla fría en cubos batiendo con varillas hasta lograr un glaseado espeso."
+      ],
+      "bullets": [
+        "Usa mantequilla sin sal para controlar el sodio total.",
+        "Mantén la salsa Buffalo tibia cerca de 50 °C – 60 °C hasta bañar el pollo."
+      ]
+    },
+    {
+      "id": "ranch-casero-de-eneldo-equilibrado",
+      "heading": "Paso 1: Salsa Ranch casera de eneldo para equilibrar el picor",
+      "level": 2,
+      "paragraphs": [
+        "Bate en un bol 80 g de mayonesa, 50 g de crema agria o yogur griego y 25 ml de leche hasta conseguir una crema untuosa.",
+        "Integra 8 g de eneldo fresco picado, 5 g de cebollita china o ciboulette, ajo y cebolla en polvo, 8 ml de jugo de limón y pimienta. Refrigera 30 minutos para potenciar el aroma herbal."
+      ],
+      "callout": {
+        "label": "Contraste frío-caliente",
+        "text": "Aplicar la salsa Ranch directamente a 4 °C sobre lechuga iceberg fría amortigua la cayena caliente del pollo sin anular su carácter ácido."
+      }
+    },
+    {
+      "id": "marinado-y-empanizado-con-maicena",
+      "heading": "Paso 2: Marinado en buttermilk y empanizado con maicena",
+      "level": 2,
+      "paragraphs": [
+        "Empareja los 4 contramuslos de 150 g a 1,8 cm de espesor y marínalos de 2 a 8 horas en 200 ml de leche, 15 ml de vinagre o limón y 6 g de sal.",
+        "Mezcla 180 g de harina, 45 g de maicena, sal, ajo en polvo y pimentón. Salpica dos cucharadas del líquido para crear escamas, reboza firme y reposa 10 minutos sobre rejilla."
+      ]
+    },
+    {
+      "id": "fritura-y-bano-buffalo",
+      "heading": "Paso 3: Fritura a 175 °C en hierro y baño rápido",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta primero los panes brioche con mantequilla. Calienta el aceite en la Lodge L10SK3 a 175 °C medidos con el ThermoPro TP19H y fríe dos piezas por tanda durante 5 a 6 minutos hasta 74 °C – 76 °C internos.",
+        "Escurre 60 segundos en rejilla y sumerge o pincela cada contramuslo caliente en la salsa Buffalo tibia justo antes de ensamblar."
+      ]
+    },
+    {
+      "id": "montaje-y-variantes-peruanas",
+      "heading": "Paso 4: Montaje ordenado y guiño peruano opcional",
+      "level": 2,
+      "paragraphs": [
+        "Unta Ranch casera en la base del brioche, coloca los 80 g de lechuga iceberg picada y pepinillos dill como barrera protectora y apoya encima el contramuslo Buffalo.",
+        "Suma Ranch en la tapa superior y cierra. Si buscas un matiz andino sin romper la receta, incorpora 10 g de pasta de rocoto sin venas a la salsa Buffalo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo para pollo Buffalo crujiente sin ablandarse",
+    "paragraphs": [
+      "Evitar frituras tibias y grasosas depende de mantener el calor estable: la sartén Lodge L10SK3 sostiene los 175 °C entre tandas y el termómetro ThermoPro TP19H confirma en tres segundos tanto el aceite como los 74 °C internos del pollo.",
+      "Para sesiones mixtas con hamburguesas de res aplastadas, la prensa Cuisinart CSBP-100 completa el equipo de plancha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta versión Buffalo a la plancha sin freír?",
+      "answer": "Sí. Omite el empanizado de harina, asa los contramuslos marinados a 205 °C hasta 74 °C internos y píntalos con la salsa Buffalo tibia al sacarlos."
+    },
+    {
+      "question": "¿Qué salsa picante reemplaza a Frank's RedHot?",
+      "answer": "Cualquier salsa fermentada de ají cayena y vinagre destilado como Louisiana Hot Sauce o Tabasco Buffalo Style. Evita Sriracha dulce porque cambia el perfil."
+    },
+    {
+      "question": "¿Cuánto dura la salsa Ranch casera en nevera?",
+      "answer": "En frasco hermético entre 2 °C y 4 °C aguanta perfecta de 4 a 5 días."
+    },
+    {
+      "question": "¿Por qué se corta a veces la salsa Buffalo?",
+      "answer": "Por hervirla o usar mantequilla ya derretida en lugar de cubos fríos batidos fuera del fuego. Una cucharadita de agua tibia batida con energía suele recuperar la emulsión."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

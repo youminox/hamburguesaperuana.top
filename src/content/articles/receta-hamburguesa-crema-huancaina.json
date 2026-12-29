@@ -1,0 +1,202 @@
+{
+  "id": 47,
+  "slug": "receta-hamburguesa-crema-huancaina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa con Crema Huancaína y Cebolla Crocante",
+  "metaDescription": "Prepara receta hamburguesa huancaina con pesos en gramos y técnica paso a paso: Ají amarillo soasado, queso fresco serrano y carne sellada a la plancha. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa huancaina",
+  "secondaryKeywords": [
+    "como hacer hamburguesa huancaina",
+    "receta hamburguesa huancaina casera",
+    "receta hamburguesa huancaina paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa huancaina: Ají amarillo soasado, queso fresco serrano y carne sellada a la plancha",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa huancaina espesa que no chorree, soasa 120 g de ají amarillo fresco sin venas con cebolla roja y ajo, y licúa con 160 g de queso fresco serrano, 80 ml de leche evaporada y 30 g de galleta de soda. Sirve sobre discos de res 80/20 de 150 g sellados a 230 °C con aros de cebolla crocante fritos a 180 °C.",
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 15,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "600 g de carne molida 80/20 (aguja y pecho, 4 x 150 g)",
+      "120 g de ají amarillo fresco desvenado + 50 g de cebolla roja + 5 g de ajo",
+      "160 g de queso fresco serrano firme + 80 ml de leche evaporada entera",
+      "45 ml de aceite vegetal + 30 g de galleta de soda sin sal (para la crema)",
+      "160 g de cebolla blanca en aros + 40 g de maicena + 30 g de harina",
+      "120 g de queso Edam o queso fresco laminado (30 g c/u)",
+      "4 panes brioche tostados con 20 g de mantequilla",
+      "80 g de lechuga seca, 8 g de sal fina y 3 g de pimienta negra"
+    ]
+  },
+  "comparisonTable": {
+    "caption": "Proporciones exactas para huancaína napante y montaje en hamburguesa",
+    "headers": [
+      "Componente",
+      "Cantidad (4 u.)",
+      "Temperatura / Textura",
+      "Rol en la hamburguesa"
+    ],
+    "rows": [
+      [
+        "Crema huancaína espesa",
+        "480 g (120 g/u.)",
+        "Fría (10 °C), textura densa",
+        "Salsa dorada aterciopelada"
+      ],
+      [
+        "Medallón de res 80/20",
+        "600 g (150 g/u.)",
+        "Plancha 230 °C / Centro 65 °C",
+        "Base cárnica jugosa"
+      ],
+      [
+        "Aros de cebolla crocante",
+        "160 g crudos",
+        "Aceite a 180 °C (90 s)",
+        "Crujiente seco que corta la crema"
+      ],
+      [
+        "Queso Edam o fresco",
+        "120 g (30 g/u.)",
+        "Fundido suave sobre la res",
+        "Refuerza el perfil lácteo serrano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Multiuso clave",
+      "bestFor": "Soasar los ajíes en seco, freír aros de cebolla a 180 °C y sellar la carne a 230 °C",
+      "priceRange": "€28 – €38 / $20 – $30",
+      "keySpecs": [
+        "Hierro fundido de 26 cm con irradiación de calor seco uniforme",
+        "Paredes de 5 cm aptas tanto para sellar carne como para fritura rápida",
+        "Compatible con gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Permite soasar ají amarillo en seco logrando notas dulces tostadas",
+        "Su fondo grueso mantiene los 180 °C del aceite al echar la cebolla",
+        "Entrega costra Maillard uniforme en medallones de 150 g"
+      ],
+      "cons": [
+        "Exige pasar papel entre el soasado de ajíes y el sellado final",
+        "Pesa 2,4 kg, conviene sujetarla por ambas asas al vaciar aceite"
+      ],
+      "analysis": "En la hamburguesa con crema huancaína, la Lodge L10SK3 resuelve tres etapas térmicas distintas antes de llevar el plato a la mesa. Primero sirve para soasar en seco los trozos de ají amarillo fresco junto a la cebolla roja y el ajo con apenas unas gotas de aceite, caramelizando los bordes del ají sin cocerlo al vapor. Luego, aprovechando su pared alta de 5 cm y su fondo de 4,5 mm, mantiene estables los 180 °C del aceite al freír los aros de cebolla enharinados sin desplomes bruscos de calor. Por último, ya limpia con una película mínima de grasa, sella cuatro medallones de 150 g a 230 °C formando una costra seca capaz de sostener la crema huancaína fría sin reblandecer la superficie de la carne ni alterar el punto interior.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "huancaina-para-burger-sin-chorrear",
+      "heading": "Cómo espesar la crema huancaína para hamburguesa sin que escurra",
+      "level": 2,
+      "paragraphs": [
+        "La huancaína clásica para papa sancochada lleva más leche para correr por el plato. Dentro de un pan brioche, esa fluidez termina empapando la miga inferior al primer mordisco.",
+        "Ajusta la proporción usando 160 g de queso fresco serrano compacto y 30 g de galleta de soda frente a solo 80 ml de leche evaporada, añadiendo el aceite vegetal en hilo al final para lograr cuerpo de mayonesa densa. Refrigera 20 minutos antes de armar."
+      ],
+      "bullets": [
+        "Desvena y quita todas las pepas del ají amarillo para lograr aroma frutal suave.",
+        "Soasa el ají con cebolla roja y ajo 5 minutos a 185 °C antes de licuar.",
+        "Evita quesos frescos acuosos con exceso de suero."
+      ]
+    },
+    {
+      "id": "cebolla-crocante-seca",
+      "heading": "Aros de cebolla crocante en 90 segundos con rebozado ligero",
+      "level": 2,
+      "paragraphs": [
+        "Corta la cebolla blanca en aros de 2 mm, sepáralos y rebózalos en seco con 40 g de maicena, 30 g de harina y una pizca de sal, sacudiendo el exceso en colador.",
+        "Fríe en tandas cortas en aceite a 180 °C durante 90 segundos —medidos con un termómetro rápido como el ThermoPro TP19H para evitar que absorban grasa o se quemen— y escurre sobre rejilla metálica."
+      ],
+      "callout": {
+        "label": "Dato térmico",
+        "text": "Por debajo de 165 °C el rebozado de cebolla absorbe aceite y queda blando; a 180 °C dora en 90 segundos y permanece crujiente."
+      }
+    },
+    {
+      "id": "carne-sellada-a-la-plancha",
+      "heading": "Sellado de carne 80/20 y opción de queso planchado",
+      "level": 2,
+      "paragraphs": [
+        "Forma cuatro discos de 150 g con mezcla 80/20 de aguja y pecho sin compactar en exceso. Si empleas un moldeador en frío como el Cuisinart CSBP-100 para uniformar diámetros en mesa, retira siempre el molde antes de acercar la carne al fuego.",
+        "Precalienta la Lodge L10SK3 a 230 °C, tuesta primero los panes con mantequilla y sella la carne salpimentada 3 minutos por lado. Añade queso Edam o una lámina de queso fresco dorado en el último minuto hasta alcanzar 65 °C internos."
+      ]
+    },
+    {
+      "id": "tabla-etapas-huancaina",
+      "heading": "Orden de preparación para servir todo caliente y crujiente",
+      "level": 2,
+      "paragraphs": [
+        "Tener la crema huancaína lista y fría en la refrigeradora antes de encender la sartén evita prisas y crea un contraste térmico atractivo frente al medallón recién salido del hierro.",
+        "Luego fríe los aros de cebolla en 3 minutos totales, desecha o cuela el aceite dejando una película mínima en la sartén y sella la carne."
+      ]
+    },
+    {
+      "id": "armado-limpio-huancaina",
+      "heading": "Armado limpio para lucir la salsa dorada y el crujiente",
+      "level": 2,
+      "paragraphs": [
+        "Coloca en la base del pan tostado una hoja de lechuga fresca seca que proteja el pan inferior. Apoya encima el medallón caliente con queso y cubre con dos cucharadas generosas de crema huancaína espesa.",
+        "Corona la crema con un nido alto de cebolla crocante y unta un velo adicional de huancaína en la tapa superior justo antes de cerrar."
+      ],
+      "bullets": [
+        "No calientes la crema huancaína en microondas porque el aceite puede separarse.",
+        "Ubica la cebolla crocante arriba de la salsa fría, nunca bajo la carne.",
+        "Opcional: tres gotas de limón sutil sobre la cebolla antes de tapar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Por qué el hierro fundido y el termómetro facilitan esta receta",
+    "paragraphs": [
+      "Soasar ajíes en seco, freír cebolla en aceite estable y sellar carne a 230 °C se resuelven sin deformaciones en una sartén Lodge L10SK3 de hierro fundido.",
+      "Un termómetro digital como el ThermoPro TP19H aporta control exacto tanto en los 180 °C del aceite como en los 65 °C internos del medallón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pasta de ají amarillo en frasco en lugar de ají fresco?",
+      "answer": "Sí, emplea unos 90 g de pasta comercial sofritos 2 minutos con cebolla y ajo para quitarle la acidez del conservante antes de licuar."
+    },
+    {
+      "question": "¿Cómo corrijo la crema huancaína si quedó muy líquida?",
+      "answer": "Licúa de nuevo añadiendo 10 g adicionales de galleta de soda o queso fresco escurrido y refrigera 20 minutos."
+    },
+    {
+      "question": "¿Qué queso reemplaza al queso fresco serrano fuera de Perú?",
+      "answer": "Un queso latino firme tipo panela o queso fresco mexicano bien escurrido mantiene el sabor lácteo limpio sin acidez."
+    },
+    {
+      "question": "¿Puedo sustituir la cebolla crocante por cebolla caramelizada?",
+      "answer": "Conviene mantener la versión crocante para aportar textura firme frente a una crema tan untuosa como la huancaína."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

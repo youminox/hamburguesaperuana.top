@@ -1,0 +1,203 @@
+{
+  "id": 383,
+  "slug": "receta-mayonesa-trufada-casera-hongos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Mayonesa Trufada Casera con Aceite de Trufa y Hongos",
+  "metaDescription": "Prepara receta mayonesa de trufa casera con pesos en gramos y técnica paso a paso: Cómo dosificar el aceite de trufa negra para aromatizar sin invadir. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta mayonesa de trufa casera",
+  "secondaryKeywords": [
+    "como hacer mayonesa de trufa casera",
+    "receta mayonesa de trufa casera casera",
+    "receta mayonesa de trufa casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta mayonesa de trufa casera: Cómo dosificar el aceite de trufa negra para aromatizar sin invadir",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 12,
+    "servings": 8,
+    "difficulty": "Media",
+    "ingredients": [
+      "180 g de aceite de girasol o aceite neutro refinado",
+      "20 g de yema de huevo fresca a temperatura ambiente (1 yema grande)",
+      "10 g de mostaza Dijon",
+      "8 g de aceite de trufa negra (medido en balanza, máximo 10 g)",
+      "120 g de champiñones crimini o portobello picados muy fino (o 15 g de hongos de Porcón hidratados + 100 g de champiñones)",
+      "15 g de mantequilla sin sal",
+      "12 g de jugo de limón fresco o vinagre de Jerez",
+      "3 g de sal fina y 1 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer la receta de mayonesa de trufa casera sin invadir el paladar, saltea 120 g de hongos crimini en 15 g de mantequilla a 175 °C hasta evaporar toda su humedad y déjalos enfriar bajo 22 °C. Emulsiona 20 g de yema con 10 g de Dijon, 12 g de limón y 180 g de aceite neutro, sumando al final solo 8 g de aceite de trufa negra.",
+  "comparisonTable": {
+    "caption": "Dosificación exacta de aceite de trufa negra sobre 200 g de emulsión base",
+    "headers": [
+      "Intensidad",
+      "Aceite de trufa negra",
+      "Duxelles de hongos",
+      "Resultado en boca"
+    ],
+    "rows": [
+      [
+        "Sutil gastronómica",
+        "5 g – 6 g (3 %)",
+        "120 g reducidos a 45 g",
+        "Realza res madurada sin tapar la carne"
+      ],
+      [
+        "Equilibrada (ideal)",
+        "8 g (4 %)",
+        "120 g + 15 g Porcón",
+        "Aroma terroso profundo para smash y Gruyère"
+      ],
+      [
+        "Intensa para papas",
+        "10 g (límite 5 %)",
+        "80 g secos picados",
+        "Potente como dip de papas amarillas"
+      ],
+      [
+        "Excesiva (error)",
+        "20 g o más",
+        "Hongos húmedos",
+        "Sabor artificial dominante y emulsión débil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Reducción sin vapor",
+      "bestFor": "Dorar la duxelles de hongos hasta evaporar humedad y sellar burgers gourmet",
+      "priceRange": "€35 – €48 / $25 – $35",
+      "keySpecs": [
+        "Fondo plano de hierro fundido de 26 cm",
+        "Precurada y apta para inducción, gas u horno",
+        "Paredes de 4,8 cm que facilitan el salteado"
+      ],
+      "pros": [
+        "Evapora rápido el agua de los champiñones sin cocerlos",
+        "Concentra el umami natural de los hongos mediante dorado",
+        "Sirve después para tostar brioche y sellar discos smash"
+      ],
+      "cons": [
+        "Exige 3 a 4 minutos de precalentamiento",
+        "Peso de 2,4 kg"
+      ],
+      "analysis": "El mayor enemigo de una mayonesa trufada con hongos es el agua oculta en los champiñones: si los salteas en una sartén delgada, la temperatura cae, sueltan líquido y terminan cortando la emulsión. La Lodge L10SK3 mantiene una superficie estable entre 170 °C y 180 °C mientras cocinas la duxelles picada en mantequilla, expulsando toda la humedad en diez minutos hasta dejar una pasta tostada rica en glutamatos que hace brillar esos 8 g de aceite de trufa negra sin recurrir a dosis invasivas.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-aceite-trufa-negra",
+      "heading": "Cómo dosificar el aceite de trufa negra sin invadir la hamburguesa",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las salsas caseras fracasan por exceso: sustituyen buena parte del aceite por aceite de trufa y obtienen un sabor penetrante que borra la carne y el queso. La mayoría de los aceites comerciales están aromatizados con compuestos volátiles muy concentrados y deben tratarse como condimento final.",
+        "La proporción justa en esta receta mayonesa de trufa casera no supera el 4 % o 5 % de la grasa total. Ocho gramos pesados en balanza sobre 180 g de aceite neutro dejan un perfume elegante, mientras los hongos salteados aportan el fondo terroso real."
+      ],
+      "bullets": [
+        "Elige aceite neutro de girasol o canola; el oliva virgen extra amarga al batirse.",
+        "Añade los 8 g de aceite de trufa al final fuera de la batidora para cuidar sus aromas.",
+        "Combina champiñones frescos con hongos secos de Porcón peruanos para multiplicar el umami."
+      ]
+    },
+    {
+      "id": "como-hacer-duxelles-hongos",
+      "heading": "Paso 1: Duxelles seca de hongos en sartén de hierro",
+      "level": 2,
+      "paragraphs": [
+        "Pica 120 g de champiñones crimini o portobello en cubos de 2 mm. Si tienes hongos secos de Porcón, hidrata 15 g en agua tibia 15 minutos, exprímelos muy bien y pícalos igual de finos.",
+        "Calienta la Lodge L10SK3 a 175 °C con 15 g de mantequilla y saltea los hongos con una pizca de sal de 10 a 12 minutos. Estarán listos cuando dejen de soltar vapor, reduzcan a unos 45 g y huelan a nuez tostada. Retira a un plato y deja enfriar bajo 22 °C."
+      ],
+      "callout": {
+        "label": "Por qué enfriar antes",
+        "text": "Los hongos crudos tienen casi 90 % de agua y los hongos tibios ablandan la emulsión de yema. Verifica con el termómetro ThermoPro TP19H que bajaron de 22 °C antes de mezclarlos."
+      }
+    },
+    {
+      "id": "emulsion-mayonesa-trufada-paso-a-paso",
+      "heading": "Paso 2: Cómo hacer mayonesa de trufa casera paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para dominar cómo hacer mayonesa de trufa casera estable, asegúrate de que la yema, la mostaza Dijon y el aceite estén a temperatura ambiente (20 °C a 22 °C).",
+        "Pon en un bol o vaso estrecho 20 g de yema, 10 g de Dijon, 12 g de jugo de limón y 3 g de sal. Bate mientras viertes los 180 g de aceite neutro en hilo muy fino hasta formar picos firmes."
+      ],
+      "bullets": [
+        "Paso 1: Emulsiona la base con el aceite neutro hasta lograr densidad brillante.",
+        "Paso 2: Añade los 8 g de aceite de trufa negra y 1 g de pimienta negra con espátula.",
+        "Paso 3: Incorpora la duxelles fría de hongos mezclando a mano de forma uniforme.",
+        "Paso 4: Reposa 30 minutos tapada a 4 °C para asentar los aromas."
+      ]
+    },
+    {
+      "id": "como-usarla-en-smash-burgers",
+      "heading": "Aplicación en smash burgers y acompañamientos sin perder aroma",
+      "level": 2,
+      "paragraphs": [
+        "El calor directo destruye los volátiles de la trufa. Nunca cocines la salsa sobre la plancha ni la untes sobre carne humeante. Prepara una smash doble prensada con la Cuisinart CSBP-100, funde queso Gruyère o Edam y extiende 25 g de mayonesa trufada en el pan superior tostado.",
+        "También brilla como dip frío junto a papas amarillas tumbay fritas en doble cocción tras sacar tu burger a 63 °C internos medidos con el ThermoPro TP19H."
+      ]
+    },
+    {
+      "id": "ajustes-rapidos-y-conservacion",
+      "heading": "Rescate de emulsión y conservación en frío",
+      "level": 2,
+      "paragraphs": [
+        "Si la salsa se corta al añadir el aceite muy rápido, coloca 10 g de agua tibia en un recipiente limpio y vierte la mezcla cortada gota a gota batiendo sin parar para reconstruir la emulsión.",
+        "Esta receta mayonesa de trufa casera paso a paso se conserva en frasco hermético entre 2 °C y 4 °C durante 3 a 4 días al llevar yema cruda y hongos salteados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para emulsiones y cocción precisa",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 garantiza que la duxelles pierda toda su agua sin hervirse, mientras la prensa Cuisinart CSBP-100 sella discos smash crujientes que equilibran la textura cremosa.",
+      "Con el termómetro ThermoPro TP19H compruebas en tres segundos el enfriado de los hongos y clavas el punto de la carne."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo preparar esta receta mayonesa de trufa casera con mayonesa de frasco?",
+      "answer": "Sí. Mezcla a mano 200 g de mayonesa espesa de buena calidad con los 45 g de duxelles fría, 5 g de limón y entre 6 g y 8 g de aceite de trufa negra."
+    },
+    {
+      "question": "¿Por qué a veces la mayonesa trufada sabe metálica o amarga?",
+      "answer": "Suele pasar por superar los 10 g de aceite de trufa por cada 200 g de salsa o por licuar aceite de oliva virgen extra a alta velocidad."
+    },
+    {
+      "question": "¿Funciona igual con aceite de trufa blanca?",
+      "answer": "Sí, pero tiene notas más aliáceas y volátiles. Reduce la dosis a 5 g o 6 g y evita añadir ajo para no competir con los hongos."
+    },
+    {
+      "question": "¿Qué cantidad conviene poner por hamburguesa?",
+      "answer": "Entre 20 g y 25 g untados en la corona del brioche son suficientes para perfumar todo el bocado sin saturar."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

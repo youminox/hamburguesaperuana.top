@@ -1,0 +1,208 @@
+{
+  "id": 356,
+  "slug": "receta-hamburguesa-camote-frijoles-negros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Camote Asado y Frijoles Negros",
+  "metaDescription": "Prepara receta hamburguesa de camote con pesos en gramos y técnica paso a paso: Combinación nutritiva y aromática con comino, limón y palta fresca. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa de camote",
+  "secondaryKeywords": [
+    "como hacer hamburguesa de camote",
+    "receta hamburguesa de camote casera",
+    "receta hamburguesa de camote paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa de camote: Combinación nutritiva y aromática con comino, limón y palta fresca",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 40,
+    "cookMinutes": 10,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "130 g por medallón (4 medallones en total)",
+    "ingredients": [
+      "220 g de pulpa de camote anaranjado asado al horno (~300 g crudo)",
+      "240 g de frijoles negros cocidos, escurridos y secados al fuego",
+      "65 g de avena en hojuelas molida o pan rallado panko",
+      "45 g de cebolla roja picada fina y 6 g de ajo picado",
+      "4 g de comino molido, 3 g de páprika ahumada y 5 g de sal marina",
+      "12 g de jugo fresco de limón sutil y 10 g de culantro picado",
+      "140 g de palta (aguacate) Hass madura en láminas o majado grueso",
+      "25 g de aceite neutro para sellar y tostar el pan",
+      "4 panes brioche veganos o de papa (75 g c/u)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de camote y frijoles negros sin textura pastosa, asa 300 g de camote a 200 °C por 35 minutos y seca en sartén 240 g de frijoles cocidos. Machaca el camote con medio lote de frijoles, suma comino, avena y granos enteros, y sella discos de 130 g a 205 °C por 4 minutos cada lado con palta.",
+  "comparisonTable": {
+    "caption": "Guía de gramajes, secado previo y temperaturas de sellado",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura",
+      "Tiempo y técnica clave"
+    ],
+    "rows": [
+      [
+        "Camote asado (sin hervir)",
+        "55 g (de 75 g crudo)",
+        "200 °C en horno",
+        "35 min hasta concentrar azúcares"
+      ],
+      [
+        "Frijoles negros secos al calor",
+        "60 g cocidos",
+        "160 °C en sartén seca",
+        "4 min removiendo para evaporar agua"
+      ],
+      [
+        "Medallón formado",
+        "130 g (2 cm grosor)",
+        "200 °C – 210 °C",
+        "4 min por lado hasta 74 °C internos"
+      ],
+      [
+        "Palta fresca con limón",
+        "35 g + gotas de limón",
+        "En frío",
+        "Machacar grueso con sal justo antes de armar"
+      ],
+      [
+        "Pan brioche o de papa",
+        "75 g",
+        "170 °C",
+        "45 s hasta sellar la cara interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Costra crujiente",
+      "bestFor": "Secar los frijoles en seco y sellar el medallón dulce de camote sin adherencias",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie gruesa de hierro fundido de 26 cm",
+        "Calor estable a 205 °C para caramelizar el camote",
+        "Apta para gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "Forma corteza tostada firme sobre masas vegetales húmedas",
+        "Sirve en el proceso previo para secar frijoles y sofreír especias",
+        "Alberga los 4 medallones de 130 g sin amontonarlos"
+      ],
+      "cons": [
+        "El azúcar del camote exige no superar 215 °C",
+        "Conviene usar espátula metálica fina al voltear"
+      ],
+      "analysis": "Las hamburguesas de legumbres y tubérculos suelen quedarse pálidas o pegarse al metal porque carecen de grasas animales. La sartén de hierro fundido Lodge L10SK3 resuelve ese reto: precalentada a 205 °C con poco aceite, fija la avena exterior al instante y carameliza los azúcares naturales del camote asado en una costra oscura y crujiente, manteniendo el centro suave sin que el disco se rompa al darle la vuelta.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-asar-camote-y-secar-frijol",
+      "heading": "Por qué asar el camote y secar los frijoles define la textura",
+      "level": 2,
+      "paragraphs": [
+        "Hervir el camote en agua para esta receta hamburguesa de camote lo satura de humedad y obliga a añadir demasiada harina. Asar 300 g de camote entero a 200 °C durante 35 minutos concentra sus azúcares y deja 220 g de puré seco y dulce.",
+        "Escurre también los 240 g de frijoles negros cocidos (enjuagados si son de lata) y saltéalos 4 minutos en la sartén Lodge L10SK3 seca a 160 °C hasta evaporar la humedad externa de la piel."
+      ],
+      "bullets": [
+        "Puedes secar los frijoles 10 minutos en el horno a 180 °C mientras asas el camote.",
+        "El camote amarillo o anaranjado peruano ofrece la mejor cremosidad y color."
+      ]
+    },
+    {
+      "id": "especiado-comino-y-formado",
+      "heading": "Paso 1: Masa especiada con comino y doble textura de frijol",
+      "level": 2,
+      "paragraphs": [
+        "Sofríe 45 g de cebolla roja y 6 g de ajo en gotas de aceite por 3 minutos; suma 4 g de comino molido y 3 g de páprika ahumada en los últimos 30 segundos para liberar sus aromas.",
+        "Machaca los 220 g de camote tibio con la mitad (120 g) de los frijoles secos. Agrega el sofrito, los 120 g de frijoles enteros restantes, 65 g de avena molida, 10 g de culantro, 5 g de jugo de limón y 5 g de sal. Forma 4 discos de 130 g y refrigera 15 minutos."
+      ],
+      "callout": {
+        "label": "Reposo estratégico",
+        "text": "Enfriar los medallones 15 minutos asienta el almidón del camote con la avena para que no se abran al tocar la plancha."
+      }
+    },
+    {
+      "id": "sellado-en-hierro-fundido",
+      "heading": "Paso 2: Sellado dorado en hierro fundido sin resecar el centro",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 a 200 °C – 210 °C con 20 g de aceite neutro. Apoya los cuatro discos y asienta suavemente la prensa Cuisinart CSBP-100 con papel manteca 10 segundos para nivelar los granos enteros.",
+        "Dora 4 minutos por lado sin moverlos hasta que despeguen limpios, y confirma con el termómetro ThermoPro TP19H que el núcleo llegue a 74 °C."
+      ],
+      "bullets": [
+        "No muevas los medallones durante los primeros 3 minutos para sellar la avena.",
+        "Reduce un punto el fuego si los bordes oscurecen rápido por el dulzor del camote."
+      ]
+    },
+    {
+      "id": "guarnicion-palta-limon-y-montaje",
+      "heading": "Paso 3: Palta fresca con limón sutil y ensamblaje equilibrado",
+      "level": 2,
+      "paragraphs": [
+        "Maja de forma gruesa 140 g de palta Hass madura con los otros 7 g de jugo de limón sutil, pizca de sal y opcionalmente aros finos de cebolla roja lavada.",
+        "Tuesta los panes 45 segundos con 5 g de aceite. Unta un poco de palta en la base, apoya el medallón caliente, suma más palta encima, añade rúcula o lechuga y cierra."
+      ]
+    },
+    {
+      "id": "variaciones-y-salsas-peruanas",
+      "heading": "Toque criollo con ají peruano y alternativa al horno",
+      "level": 2,
+      "paragraphs": [
+        "Para darle mayor intensidad a esta receta hamburguesa de camote paso a paso, mezcla 10 g de pasta de ají amarillo en la palta o sirve con crema de rocoto en la corona.",
+        "También puedes hornear los medallones aceitados a 205 °C durante 20 minutos (10 por cara), logrando un resultado más ligero aunque menos crujiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento clave para sellar hamburguesas de legumbres",
+    "paragraphs": [
+      "Las mezclas de camote y frijol negro necesitan calor estable para caramelizar sin adherirse. La sartén Lodge L10SK3 ofrece la inercia térmica perfecta para secar los granos al inicio y dorar los discos al final.",
+      "Combinarla con un toque suave de la prensa Cuisinart CSBP-100 y comprobar los 74 °C internos con el ThermoPro TP19H asegura resultados parejos en cada tanda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Esta hamburguesa de camote y frijoles negros es 100 % vegana?",
+      "answer": "Sí, usando pan de papa o brioche vegano sin mantequilla ni huevo. El almidón del camote asado y la avena molida aglutinan la masa por sí solos."
+    },
+    {
+      "question": "¿Puedo hacerla con camote hervido si tengo poco tiempo?",
+      "answer": "Sí, pero escúrrelo muy bien y evapora su humedad 5 minutos en la olla caliente; probablemente necesites sumar 15 g a 25 g extra de avena molida."
+    },
+    {
+      "question": "¿Por qué dejar la mitad de los frijoles enteros sin triturar?",
+      "answer": "Evita una textura uniforme tipo pasta frita y entrega una mordida más firme y agradable en cada bocado."
+    },
+    {
+      "question": "¿Se pueden guardar o congelar los medallones ya armados?",
+      "answer": "Sí. Crudos aguantan 3 días en refrigeración o 2 meses congelados separados con papel manteca; congélalos sin palta y cocínalos directos a 200 °C unos 22 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

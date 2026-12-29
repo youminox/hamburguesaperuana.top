@@ -1,0 +1,206 @@
+{
+  "id": 333,
+  "slug": "receta-hamburguesa-pulled-pork-bbq-mixta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Mixta de Res Smash y Pulled Pork BBQ",
+  "metaDescription": "Prepara receta hamburguesa pulled pork bbq con pesos en gramos y técnica paso a paso: Combinación irresistible de costra smash, cerdo deshilachado y coleslaw. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa pulled pork bbq",
+  "secondaryKeywords": [
+    "como hacer hamburguesa pulled pork bbq",
+    "receta hamburguesa pulled pork bbq casera",
+    "receta hamburguesa pulled pork bbq paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa pulled pork bbq: Combinación irresistible de costra smash, cerdo deshilachado y coleslaw",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "100 g de res smash 80/20 + 90 g de pulled pork BBQ por hamburguesa",
+    "ingredients": [
+      "200 g de carne molida de res 80/20 (aguja o asado de tira) en 2 bolas de 100 g",
+      "180 g de pulled pork de bondiola cocido a baja temperatura y deshilachado en hebras largas",
+      "60 g de salsa BBQ ahumada espesa para glasear el cerdo",
+      "2 panes brioche firmes o pan de papa tostado (aprox. 80 g c/u)",
+      "60 g de queso cheddar maduro en 2 láminas gruesas",
+      "90 g de coleslaw casero (55 g de col blanca y morada en juliana fina, 20 g de zanahoria rallada, 15 g de aderezo cremoso de yogur, mayo y vinagre de manzana)",
+      "30 g de pepinillos agridulces en rodajas crocantes",
+      "20 g de mantequilla sin sal para sellar los panes",
+      "3 g de sal marina fina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa mixta con pulled pork BBQ combina un disco smash de res 80/20 de 100 g prensado a 235 °C con 90 g de cerdo deshilachado caliente glaseado en 30 g de salsa BBQ por ración. Funde 30 g de cheddar maduro sobre la costra de res, suma 45 g de coleslaw crujiente bien escurrido y pepinillos ácidos sobre pan brioche tostado con mantequilla.",
+  "comparisonTable": {
+    "caption": "Control de gramajes, temperaturas y tiempos para la hamburguesa mixta",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura clave",
+      "Tiempo y textura buscada"
+    ],
+    "rows": [
+      [
+        "Patty smash de res 80/20",
+        "100 g (1 bola suelta)",
+        "235 °C – 245 °C en hierro",
+        "90 s cara 1 + 45 s cara 2 (costra encaje)"
+      ],
+      [
+        "Pulled pork deshilachado",
+        "90 g + 30 g salsa BBQ",
+        "70 °C – 75 °C regenerado",
+        "3 min en sartén hasta calentar sin secar"
+      ],
+      [
+        "Queso cheddar maduro",
+        "30 g (1 lámina)",
+        "Calor residual",
+        "40 s sobre la carne recién volteada"
+      ],
+      [
+        "Coleslaw crujiente",
+        "45 g bien escurrido",
+        "4 °C – 6 °C refrigerado",
+        "Contraste frío, ácido y crocante al instante"
+      ],
+      [
+        "Pan brioche o papa",
+        "80 g",
+        "170 °C con mantequilla",
+        "45 s hasta crear barrera impermeable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido para Smash Burger",
+      "badge": "Costra uniforme",
+      "bestFor": "Aplastar bolas de res 80/20 hasta lograr bordes crocantes sin que se peguen",
+      "priceRange": "22 € – 32 € / $18 – $28",
+      "keySpecs": [
+        "Base plana de hierro fundido de 16 cm de diámetro",
+        "Peso equilibrado superior a 1,1 kg",
+        "Mango largo remachado que reduce transferencia térmica"
+      ],
+      "pros": [
+        "Distribuye presión uniforme en bolas de 100 g",
+        "Minimiza bolsas de aire entre la carne y la sartén",
+        "Fácil limpieza tras curarla con aceite"
+      ],
+      "cons": [
+        "Conviene interponer papel manteca si la carne está húmeda",
+        "No incluye tapa de vaporización"
+      ],
+      "analysis": "En una hamburguesa doble textura con pulled pork, el patty de res no debe quedar grueso ni esponjoso, porque competiría con la fibra melosa del cerdo deshilachado. La prensa de hierro fundido Cuisinart CSBP-100 permite aplastar cada bola de 100 g en un único movimiento firme de 10 segundos sobre la sartén ardiente, generando un disco delgado de bordes tipo encaje con intenso sabor Maillard que contrasta con el dulzor ahumado de la salsa BBQ. Su peso superior a 1,1 kg elimina la necesidad de ejercer fuerza excesiva con la muñeca, mientras su base lisa de 16 cm cubre por completo el perímetro de la carne evitando que el centro se abombe durante la cocción. Frente a prensas ligeras de aluminio o acero delgado, el hierro fundido conserva mejor el contacto uniforme. Solo conviene interponer papel manteca para despegar limpio sin romper la costra recién formada.",
+      "queryES": "Cuisinart CSBP-100 prensa smash burger hierro fundido",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "contraste-texturas-smash-y-pulled-pork",
+      "heading": "La lógica de combinar res smash crujiente con pulled pork meloso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos locales sirven hamburguesas de pulled pork sin res o sobre un medallón grueso de 180 g que termina resultando pesado e incómodo al morder.",
+        "La proporción ganadora usa 100 g de res 80/20 aplastada al estilo smash para generar costra mineralizada, coronada por 90 g de cerdo deshilachado tierno y coleslaw frío que aporta frescor inmediato."
+      ],
+      "bullets": [
+        "Patty smash de 100 g para aportar mordida crujiente y sabor cárnico intenso.",
+        "Pulled pork tibio sin exceso de salsa líquida que deshaga la base del pan.",
+        "Coleslaw preparado con al menos 20 minutos de reposo y escurrido antes de montar."
+      ]
+    },
+    {
+      "id": "preparacion-coleslaw-y-regeneracion-cerdo",
+      "heading": "Paso 1: Coleslaw crujiente y regeneración del pulled pork BBQ",
+      "level": 2,
+      "paragraphs": [
+        "Corta la col blanca y la col morada en tiras muy finas, mézclalas con zanahoria rallada, un toque de sal y el aderezo de mayonesa, yogur natural, vinagre de manzana y pimienta. Escurre el líquido sobrante justo antes de armar.",
+        "Si partes de pulled pork previamente horneado o ahumado a baja temperatura (bondiola cocinada hasta 93 °C internos), calienta los 180 g en sartén a fuego suave con 60 g de salsa BBQ espesa hasta alcanzar 72 °C."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Añade una cucharadita de pasta de ají panca o ají limo picado al coleslaw si quieres dar un giro peruano sutil que corte el dulzor de la BBQ."
+      }
+    },
+    {
+      "id": "tecnica-smash-con-costra-real",
+      "heading": "Paso 2: Técnica smash a 240 °C y fundido del cheddar",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la sartén Lodge L10SK3 en seco durante 4 minutos hasta que alcance entre 235 °C y 245 °C. No uses aceite abundante: la grasa de la carne 80/20 es suficiente para sellar.",
+        "Apoya las dos bolas de 100 g bien frías, cubre con un cuadro de papel manteca y presiona 10 segundos con la prensa Cuisinart CSBP-100 haciendo un leve movimiento circular en los bordes para afinar el perímetro."
+      ],
+      "bullets": [
+        "Salpimienta la cara superior justo después de retirar la prensa.",
+        "Voltea a los 90 segundos raspando con espátula rígida para levantar toda la costra.",
+        "Coloca el cheddar maduro de inmediato y cocina 45 segundos más hasta fundir."
+      ]
+    },
+    {
+      "id": "control-temperatura-y-sellado-pan",
+      "heading": "Paso 3: Sellado del pan y control térmico antes del montaje",
+      "level": 2,
+      "paragraphs": [
+        "El pulled pork libera humedad y salsa, por lo que el sellado del pan brioche o de papa es obligatorio. Unta 10 g de mantequilla por pan y dora 45 segundos en la sartén limpia a 170 °C.",
+        "Comprueba con el termómetro ThermoPro TP19H que el cerdo deshilachado esté por encima de 70 °C al momento de coronar el queso fundido, evitando choques fríos."
+      ]
+    },
+    {
+      "id": "arquitectura-del-montaje",
+      "heading": "Paso 4: Orden de capas para que la hamburguesa no colapse",
+      "level": 2,
+      "paragraphs": [
+        "Dispón los pepinillos en rodajas directamente sobre la base tostada para crear una primera barrera aromática, seguida por el disco smash con cheddar fundido hacia arriba.",
+        "Acomoda los 90 g de pulled pork BBQ formando un nido estable sobre el queso caliente, corona con 45 g de coleslaw frío y cierra con la tapa superior ligeramente presionada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo imprescindible para hamburguesas smash con toppings húmedos",
+    "paragraphs": [
+      "Combinar carne prensada y cerdo en salsa exige una superficie que recupere calor rápido como la Lodge L10SK3 y una prensa sólida como la Cuisinart CSBP-100 para lograr discos delgados con bordes crocantes.",
+      "Completar el set con el termómetro ThermoPro TP19H te permite validar tanto los 93 °C del deshilachado lento previo como la temperatura de servicio del relleno sin adivinar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué corte de cerdo es mejor para hacer pulled pork casero?",
+      "answer": "La bondiola o aguja de cerdo con hueso o sin hueso es el corte ideal por su equilibrio de músculo y veta grasa, que al cocinarse lento hasta 92 °C – 94 °C se deshilacha con dos tenedores sin quedar estoposo."
+    },
+    {
+      "question": "¿Por qué usar un solo disco smash de 100 g en lugar de dos?",
+      "answer": "Al sumar 90 g de pulled pork BBQ y 45 g de coleslaw, ya tienes más de 235 g de relleno total. Un solo disco de 100 g bien aplastado aporta sabor tostado y estructura sin hacer imposible el bocado."
+    },
+    {
+      "question": "¿Cómo evitar que la salsa BBQ ablande el pan inferior?",
+      "answer": "Tuesta bien la miga en mantequilla hasta formar una costra fina, coloca los pepinillos y el disco de res con queso abajo como escudo y mantén el pulled pork arriba con salsa espesa, nunca aguada."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

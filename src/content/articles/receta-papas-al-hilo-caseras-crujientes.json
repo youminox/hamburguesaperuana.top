@@ -1,0 +1,202 @@
+{
+  "id": 390,
+  "slug": "receta-papas-al-hilo-caseras-crujientes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Papas al Hilo Caseras Ultra Crocantes para Burgers Peruanas",
+  "metaDescription": "Prepara receta papas al hilo caseras con pesos en gramos y técnica paso a paso: Lavado de almidón, secado total y fritura rápida para coronar tu Royal. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta papas al hilo caseras",
+  "secondaryKeywords": [
+    "como hacer papas al hilo caseras",
+    "receta papas al hilo caseras casera",
+    "receta papas al hilo caseras paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta papas al hilo caseras: Lavado de almidón, secado total y fritura rápida para coronar tu Royal",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 12,
+    "servings": 6,
+    "difficulty": "Media",
+    "ingredients": [
+      "500 g de papa blanca firme o papa canchán pelada (o Russet)",
+      "1,5 litros de agua helada con hielo",
+      "10 ml de vinagre blanco para firmeza",
+      "700 ml de aceite vegetal neutro (girasol o canola)",
+      "6 g de sal marina fina"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1044,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar esta receta de papas al hilo caseras ultra crocantes, corta 500 g de papa blanca o canchán en tiras de 2 mm con mandolina, lávalas tres veces en agua helada hasta salir cristalina, sécalas por completo con paños limpios y fríelas por puñados a 175 °C durante 2 a 3 minutos sin sobrecargar la sartén.",
+  "comparisonTable": {
+    "caption": "Comparativa de tipos de papa para papas al hilo a 175 °C",
+    "headers": [
+      "Variedad de papa",
+      "Materia seca",
+      "Comportamiento en fritura",
+      "Resultado en burger"
+    ],
+    "rows": [
+      [
+        "Papa canchán / blanca firme",
+        "20 – 22 %",
+        "Entera sin deshacerse ni quemar puntas",
+        "Hilos firmes y muy crocantes para Royal"
+      ],
+      [
+        "Papa única / Russet",
+        "22 – 24 %",
+        "Expulsa agua rápido y dora parejo",
+        "Máximo crujido seco y liviano"
+      ],
+      [
+        "Papa amarilla peruana",
+        "Alta pero frágil",
+        "Se quiebra al lavar y tuesta muy rápido",
+        "No recomendada para corte hilo"
+      ],
+      [
+        "Papa cerosa de ensalada",
+        "15 – 17 %",
+        "Demora en secar y absorbe grasa",
+        "Se ablanda rápido con salsas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Fritura estable",
+      "bestFor": "Freír tandas rápidas a 175 °C sin desplomar la temperatura del aceite",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido precurado de 26 cm y 4,8 cm de alto",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes altas de 4,8 cm para aceite caliente",
+        "Retención térmica muy superior al aluminio fino",
+        "Doble vertedor para filtrar el aceite frío",
+        "Apta para gas, inducción y horno"
+      ],
+      "pros": [
+        "Evita que los hilos fríos absorban grasa al entrar",
+        "Dora de forma pareja en menos de tres minutos",
+        "Sirve después para sellar carne y tostar pan"
+      ],
+      "cons": [
+        "Pesa 2,4 kg vacía",
+        "Requiere espumadera ancha para sacar toda la tanda"
+      ],
+      "analysis": "Las papas al hilo caseras fracasan casi siempre por la misma falla térmica: al echar un puñado de papa fría cortada a 2 mm en una sartén delgada, la temperatura del aceite cae en picada y las tiras se sancochan en grasa blanda en lugar de volverse crujientes. La Lodge L10SK3 de hierro fundido grueso funciona como un acumulador estable que sostiene el baño cerca de 175 °C incluso en tandas sucesivas sin enfriarse. Si controlas el aceite con el termómetro ThermoPro TP19H antes de sumergir cada puñado, sabes el segundo exacto en que puedes echar el siguiente lote sin adivinar por burbujas ni quemar los extremos más finos. El resultado son hilos secos, dorados y muy sonoros al morder, ideales para coronar una hamburguesa Royal o carretillera recién prensada con la Cuisinart CSBP-100 sobre la misma sartén de hierro una vez decantado, filtrado y bien limpio todo el aceite utilizado.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "papel-de-las-papas-al-hilo-en-la-burger-peruana",
+      "heading": "Por qué las papas al hilo son clave en la burger sanguchera peruana",
+      "level": 2,
+      "paragraphs": [
+        "En las sangucherías limeñas, las papas al hilo aportan el contraste mecánico que rompe la suavidad del pan, la yema de la Royal y cremas como tártara, ají amarillo o golf.",
+        "Hacerlas en casa garantiza aceite limpio, cero sabor rancio de bolsa industrial y un calibre firme capaz de resistir el vapor de la carne."
+      ],
+      "bullets": [
+        "Corte uniforme de 2 mm para cocción simultánea sin puntas quemadas.",
+        "Triple lavado helado para retirar el almidón pegajoso superficial.",
+        "Secado completo previo para evitar salpicaduras y blandura."
+      ]
+    },
+    {
+      "id": "corte-en-mandolina-y-lavado-de-almidon",
+      "heading": "Paso 1: Corte en juliana fina de 2 mm y triple lavado helado",
+      "level": 2,
+      "paragraphs": [
+        "Pela los 500 g de papa blanca o canchán y córtalos en juliana de 2 mm usando mandolina —o lamina a 2 mm y filetea fino a cuchillo—.",
+        "Sumerge las tiras en 1,5 litros de agua con hielo y 10 ml de vinagre blanco, remueve para soltar el almidón turbio, escurre y repite dos veces más hasta obtener agua cristalina."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "El almidón libre hace que los hilos se peguen en madejas dentro del aceite y se quemen por fuera quedando crudos en el centro."
+      }
+    },
+    {
+      "id": "secado-total-antes-de-freir",
+      "heading": "Paso 2: Escurrido y secado absoluto en paños limpios",
+      "level": 2,
+      "paragraphs": [
+        "Escurre en colador o centrifugadora 2 minutos. Extiende en una sola capa sobre un paño de algodón limpio y presiona con otro paño seco hasta retirar todo brillo húmedo.",
+        "Deja orear 5 minutos mientras calientas el aceite; cualquier humedad libre chisporrotea a 175 °C y alarga la fritura."
+      ]
+    },
+    {
+      "id": "fritura-rapida-y-sazonado",
+      "heading": "Paso 3: Fritura por puñados a 175 °C y reposo en rejilla",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 700 ml de aceite neutro en tu Lodge L10SK3 hasta marcar 175 °C en el ThermoPro TP19H. Echa puñados de unos 90 g en lluvia para evitar que se apelmacen.",
+        "Mueve 2 a 3 minutos con espumadera hasta que baje el burbujeo fuerte y tomen dorado claro. Pasa a rejilla metálica, sala de inmediato con sal fina y espera 45 segundos antes de la siguiente tanda."
+      ],
+      "bullets": [
+        "No sales las papas crudas porque la sal atrae humedad interna.",
+        "Coloca un nido generoso sobre tu hamburguesa Royal hecha con la prensa Cuisinart CSBP-100 justo antes de cerrar."
+      ]
+    },
+    {
+      "id": "solucion-de-fallos-y-variantes",
+      "heading": "Cómo evitar papas quemadas o aceitosas y variantes con sabor",
+      "level": 2,
+      "paragraphs": [
+        "Si salen oscuras y blandas por dentro, el aceite superó los 185 °C; si quedan aceitosas, echaste demasiada papa fría junta.",
+        "Ya secas sobre la rejilla puedes sumar 1 g de ajo en polvo o páprika ahumada junto a la sal para dar otro matiz a burgers BBQ."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo imprescindible para papas al hilo y burgers peruanas en casa",
+    "paragraphs": [
+      "La sartén de hierro Lodge L10SK3 combinada con el termómetro ThermoPro TP19H mantiene los 175 °C constantes para frituras secas y sellados perfectos.",
+      "Completa la estación con la prensa Cuisinart CSBP-100 para lograr discos dobles de bordes crocantes que armonicen con tus papas al hilo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden hacer sin mandolina solo con cuchillo?",
+      "answer": "Sí: corta láminas de 2 mm, apílalas de a tres y corta bastones finos de 2 mm, aunque una mandolina con protector ahorra tiempo y unifica calibres."
+    },
+    {
+      "question": "¿Para qué sirve el chorrito de vinagre en el agua?",
+      "answer": "Refuerza la pectina superficial de la papa para que los hilos resistan el movimiento en el aceite sin quebrarse."
+    },
+    {
+      "question": "¿Cuánto duran crocantes después de freír?",
+      "answer": "Enfriadas por completo y guardadas en envase hermético seco a temperatura ambiente conservan su crujido 3 a 4 días."
+    },
+    {
+      "question": "¿En qué burgers peruanas funcionan mejor?",
+      "answer": "Son esenciales en la hamburguesa Royal clásica, la carretillera con rocoto y tártara, y como capa extra sobre la hamburguesa a lo pobre."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

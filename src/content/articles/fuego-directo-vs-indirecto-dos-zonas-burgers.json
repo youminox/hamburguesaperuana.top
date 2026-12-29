@@ -1,0 +1,224 @@
+{
+  "id": 271,
+  "slug": "fuego-directo-vs-indirecto-dos-zonas-burgers",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "ciencia-cortes-y-tecnica-burger",
+  "title": "Técnica de 2 Zonas en Parrilla para Hamburguesas Gruesas Jugosas",
+  "metaDescription": "Guía técnica completa sobre fuego directo e indirecto hamburguesas parrilla: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "fuego directo e indirecto hamburguesas parrilla",
+  "secondaryKeywords": [
+    "fuego directo e indirecto hamburguesas parrilla guia",
+    "fuego directo e indirecto hamburguesas parrilla peru",
+    "fuego directo e indirecto hamburguesas parrilla consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo fuego directo e indirecto hamburguesas parrilla con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1029,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica de fuego directo e indirecto (dos zonas) en parrilla consiste en agrupar el carbón o los quemadores encendidos en una mitad para sellar el exterior a más de 260 °C, dejando la otra mitad sin fuego directo (135 °C – 165 °C) para cocinar el centro de hamburguesas gruesas de 170–220 g y fundir el queso sin quemar la superficie.",
+  "comparisonTable": {
+    "caption": "Parámetros de cocción a dos zonas según peso de hamburguesa",
+    "headers": [
+      "Peso y grosor",
+      "Orden recomendado",
+      "Fuego directo (~270 °C)",
+      "Zona indirecta (~150 °C)"
+    ],
+    "rows": [
+      [
+        "140 g – 160 g (1,8 cm)",
+        "Directo primero, indirecto final",
+        "90 – 120 s por cara",
+        "2 – 3 min con queso hasta 63 °C"
+      ],
+      [
+        "180 g – 200 g (2,5 cm)",
+        "Sellado inverso (indirecto primero)",
+        "60 – 75 s por cara al final",
+        "10 – 13 min hasta 54 °C previos"
+      ],
+      [
+        "220 g – 250 g rellena (3 cm)",
+        "Sellado inverso obligatorio",
+        "60 s por cara para costra",
+        "14 – 18 min hasta 55 °C con tapa"
+      ],
+      [
+        "Smash (70 – 90 g)",
+        "Solo directo en plancha lisa",
+        "60 – 90 s por cara",
+        "Solo para tostar pan brioche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de núcleo",
+      "bestFor": "Saber el instante exacto de pasar de zona fría a fuego directo",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3–4 segundos con precisión ±0,5 °C",
+        "Rango hasta 300 °C y cuerpo IP65"
+      ],
+      "pros": [
+        "Clave en sellado inverso para mover la carne a 54 °C",
+        "Sonda fina que conserva los jugos"
+      ],
+      "cons": [
+        "No queda fijo dentro durante la cocción",
+        "Usa pila AAA"
+      ],
+      "analysis": "En medallones de 200 g el reloj engaña según el viento o la brasa. El ThermoPro TP19H indica cuándo el núcleo llega a 54 °C en zona indirecta para pasar al golpe final de calor directo.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Sellado sin llamas",
+      "bestFor": "Rematar costra uniforme sobre el lado caliente sin goteo",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Hierro fundido de 42,5 x 24,1 cm con dos caras",
+        "Soporta fuego directo de carbón o gas"
+      ],
+      "pros": [
+        "Frena llamaradas al contener la grasa 80/20",
+        "Logra costra Maillard pareja tras la fase indirecta"
+      ],
+      "cons": [
+        "Ocupa media parrilla de 57 cm",
+        "Pesa más de 4 kg"
+      ],
+      "analysis": "Apoyar la Lodge LDP3 sobre el lado de brasas crea una estación híbrida: primero cocinas suave con humo en la rejilla fría y luego sellas 60 segundos sobre hierro ardiente.",
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    },
+    {
+      "name": "Bosch ProPower MFW67440 Picadora de Carne 2000 W",
+      "badge": "Molido grueso 8 mm",
+      "bestFor": "Picar a 8 mm para hamburguesas gruesas más tiernas",
+      "priceRange": "135 € – 175 € / $145 – $185",
+      "keySpecs": [
+        "Motor 2000 W con discos de 3 mm, 4,8 mm y 8 mm",
+        "Hasta 3,5 kg/min con función reversa"
+      ],
+      "pros": [
+        "El disco de 8 mm retiene más aire y jugos en cocción lenta",
+        "Higiene controlada para puntos medios jugosos"
+      ],
+      "cons": [
+        "Picar carne siempre bien fría",
+        "Lavado manual"
+      ],
+      "analysis": "Una carne molida fina queda compacta tras 15 minutos en fuego indirecto. Usar el disco de 8 mm en la Bosch MFW67440 con asado de tira y pecho deja textura suelta y muy jugosa.",
+      "queryES": "Bosch ProPower MFW67440 picadora carne",
+      "queryUS": "Bosch MFW67440 meat grinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-las-hamburguesas-gruesas",
+      "heading": "Por qué las hamburguesas gruesas se queman por fuera en fuego único",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas un medallón de 200 g y 2,5 cm sobre carbón repartido por toda la parrilla, el exterior se carboniza antes de que el centro supere los 40 °C, mientras el goteo de grasa 80/20 dispara llamaradas amargas.",
+        "Dividir la rejilla en fuego directo e indirecto (dos zonas) separa el dorado superficial de la cocción interna suave."
+      ],
+      "bullets": [
+        "Zona directa (50 %): carbón concentrado o quemadores al máximo (>260 °C).",
+        "Zona indirecta (50 %): sin brasa debajo o quemadores apagados (135 °C – 165 °C).",
+        "Sirve de refugio inmediato ante cualquier llamarada."
+      ]
+    },
+    {
+      "id": "como-configurar-dos-zonas",
+      "heading": "Cómo montar 2 zonas en parrilla de carbón, gas o parrilla peruana",
+      "level": 2,
+      "paragraphs": [
+        "En barbacoa de carbón, amontona las brasas encendidas en una mitad en capa doble y deja la otra vacía con una bandeja de aluminio debajo para recoger grasa. En gas, enciende solo un lado al máximo y apaga el opuesto.",
+        "Baja la tapa colocando la ventilación superior sobre la carne en zona fría para forzar el paso de aire caliente y humo por convección."
+      ],
+      "callout": {
+        "label": "Tiro de aire",
+        "text": "Sitúa el respiradero superior encima de la zona indirecta para envolver las hamburguesas con calor circulante uniforme."
+      }
+    },
+    {
+      "id": "directo-primero-vs-sellado-inverso",
+      "heading": "Sellado tradicional vs sellado inverso (reverse sear)",
+      "level": 2,
+      "paragraphs": [
+        "En piezas de 140–160 g funciona sellar 2 minutos por lado en fuego directo y rematar 3 minutos en indirecto con queso hasta 63 °C.",
+        "En medallones de 180–250 g destaca el sellado inverso: empieza 10–14 minutos en zona indirecta a 145 °C hasta marcar 54 °C en el ThermoPro TP19H, y pasa 60 segundos por lado al fuego directo o plancha Lodge LDP3 para lograr costra pareja sin banda gris reseca."
+      ],
+      "bullets": [
+        "Elimina el anillo sobrecocido bajo la superficie.",
+        "Tuesta el pan 40 segundos en la zona suave al final."
+      ]
+    },
+    {
+      "id": "punto-interno-y-reposo",
+      "heading": "Temperaturas internas objetivo y por qué nunca aplastar en rejilla",
+      "level": 2,
+      "paragraphs": [
+        "Presionar una hamburguesa gruesa con la espátula sobre la parrilla solo exprime sus jugos hacia el fuego y aviva las llamas. Deja que la convección actúe sin tocar.",
+        "Retira a 60 °C para término jugoso (subirá a 63 °C en 3 minutos de reposo) o a 68 °C para punto cocido."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-parrilla",
+      "heading": "Errores comunes en parrillas abiertas sin tapa",
+      "level": 2,
+      "paragraphs": [
+        "En parrillas peruanas abiertas sin tapa, aparta más carbón hacia un costado y cubre temporalmente la carne del lado suave con un bowl metálico invertido para concentrar calor y fundir el queso.",
+        "Evita también poner carbón negro sin prender bajo la zona directa, ya que impregna la carne de humo acre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas que mejoran la cocción a 2 zonas",
+    "paragraphs": [
+      "Un termómetro instantáneo ThermoPro TP19H aporta más precisión que cualquier accesorio caro al indicarte el grado exacto para cambiar de zona. Sumar la plancha Lodge LDP3 en el lado caliente permite sellar costra completa sin llamaradas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la temperatura ideal de la zona indirecta?",
+      "answer": "Entre 135 °C y 165 °C con la tapa cerrada para cocinar parejo sin resecar."
+    },
+    {
+      "question": "¿Puedo hacer 2 zonas en una parrilla sin tapa?",
+      "answer": "Sí, agrupando brasas a un lado y tapando las burgers del lado suave con una campana o bowl de acero."
+    },
+    {
+      "question": "¿Dónde se funde el queso: en directo o indirecto?",
+      "answer": "Siempre en zona indirecta durante los últimos 60–90 segundos para evitar quemar la base."
+    },
+    {
+      "question": "¿Sirve esta técnica para smash burgers?",
+      "answer": "La carne se hace solo en plancha directa ardiente, pero el lado suave sirve para tostar panes y mantener piezas tibias."
+    }
+  ],
+  "relatedSlugs": [
+    "cortes-carne-peru-para-hamburguesas",
+    "proporcion-grasa-80-20-hamburguesas",
+    "ciencia-reaccion-maillard-smash-burger",
+    "mejores-prensas-smash-burger"
+  ]
+}

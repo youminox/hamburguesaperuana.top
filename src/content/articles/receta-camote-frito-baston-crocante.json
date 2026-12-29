@@ -1,0 +1,203 @@
+{
+  "id": 391,
+  "slug": "receta-camote-frito-baston-crocante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Camote Frito Bastón Crocante (Truco de la Maicena)",
+  "metaDescription": "Prepara receta camote frito crocante con pesos en gramos y técnica paso a paso: Por qué el camote suele quedar blando y cómo lograrlo crujiente al instante. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta camote frito crocante",
+  "secondaryKeywords": [
+    "como hacer camote frito crocante",
+    "receta camote frito crocante casera",
+    "receta camote frito crocante paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta camote frito crocante: Por qué el camote suele quedar blando y cómo lograrlo crujiente al instante",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 40,
+    "cookMinutes": 10,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "600 g de camote amarillo o naranja firme en bastones de 8 mm x 8 mm",
+      "35 g de maicena (fécula de maíz) tamizada",
+      "1,5 litros de agua fría para remojo",
+      "700 ml de aceite neutro (girasol alto oleico o canola)",
+      "6 g de sal marina fina",
+      "2 g de pimentón ahumado y 1 g de orégano seco molido (opcional)"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1061,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr esta receta de camote frito crocante en bastones sin que quede blando, corta 600 g de camote firme en tiras de 8 mm, remójalos 30 minutos en agua fría, sécalos por completo y rebózalos en una capa fina de 35 g de maicena sacudiendo el exceso. Aplica doble fritura a 160 °C y luego a 185 °C, salando al retirar.",
+  "comparisonTable": {
+    "caption": "Por qué falla el camote frito tradicional frente al método con maicena",
+    "headers": [
+      "Técnica aplicada",
+      "Temperatura",
+      "Recubrimiento",
+      "Textura tras 10 minutos"
+    ],
+    "rows": [
+      [
+        "Remojo + maicena + doble fritura",
+        "160 °C (3 min) + 185 °C (90 s)",
+        "Capa delgada de maicena tamizada",
+        "Exterior vitrificado crujiente y centro cremoso"
+      ],
+      [
+        "Fritura única sin maicena",
+        "175 °C por 4 – 5 min",
+        "Sin recubrimiento seco",
+        "Puntas quemadas y bastón blando al enfriar"
+      ],
+      [
+        "Freidora de aire con maicena",
+        "200 °C por 18 – 22 min (15 ml aceite)",
+        "Maicena con spray ligero",
+        "Crujiente moderado y mucho más ligero"
+      ],
+      [
+        "Bastones gruesos sin remojo",
+        "170 °C tanda única",
+        "Azúcares libres en superficie",
+        "Se doblan al sujetarlos con la mano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Doble fritura precisa",
+      "bestFor": "Alternar entre los 160 °C del confitado inicial y los 185 °C del golpe crujiente",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm y 4,8 cm de alto",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Paredes altas de 4,8 cm seguras para fritura",
+        "Base plana de alta masa térmica",
+        "Doble pico vertedor lateral",
+        "Compatible con gas, inducción y horno"
+      ],
+      "pros": [
+        "Sostiene 185 °C en el golpe final sin enfriarse",
+        "Vitrifica la maicena sin empapar el interior",
+        "Multiusos para sellar smash burgers después"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, exige apoyarla firme en el quemador",
+        "Conviene medir el aceite con termómetro"
+      ],
+      "analysis": "El camote contiene mucha más humedad libre y azúcares simples que la papa blanca, por lo que sufre de inmediato cuando una sartén delgada pierde temperatura. Si el baño cae de 160 °C a 135 °C al entrar los bastones fríos, la cobertura de maicena absorbe grasa antes de sellar el vapor interno y el exterior queda blando. Con la Lodge L10SK3 de hierro fundido logras la inercia térmica que exige la doble fritura profesional: primero pochas suavemente a 160 °C para cocinar el corazón y luego subes sin oscilaciones a 185 °C para cristalizar la película de maicena en noventa segundos. Controlada cada fase térmica con el termómetro digital ThermoPro TP19H, cada tanda sale seca, firme y sin puntas amargas quemadas. Mientras reposa el camote entre ambas frituras sobre rejilla abierta, aprovechas para sellar discos 80/20 prensados con la Cuisinart CSBP-100 y servir hamburguesa y guarnición calientes al mismo tiempo.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-camote-suele-quedar-blando",
+      "heading": "Por qué el camote frito suele quedar blando en casa",
+      "level": 2,
+      "paragraphs": [
+        "Quien fríe camote igual que papa blanca suele obtener bastones suaves que se doblan o puntas negras antes de cocinar el centro.",
+        "La causa es química: el camote tiene menos almidón estructural y mucha mayor concentración de agua y azúcares libres que caramelizan rápido y reblandecen la corteza al salir."
+      ],
+      "bullets": [
+        "Bastones mayores a 10 mm atrapan vapor en el núcleo.",
+        "Omitir el remojo deja azúcares libres que se queman pronto.",
+        "Sin una película seca externa no se forma costra rígida."
+      ]
+    },
+    {
+      "id": "corte-remojo-y-truco-de-la-maicena",
+      "heading": "Paso 1: Corte de 8 mm, remojo frío y el truco de la maicena",
+      "level": 2,
+      "paragraphs": [
+        "Pela 600 g de camote firme y corta bastones parejos de 8 mm x 8 mm. Remoja 30 minutos en 1,5 litros de agua fría para lavar azúcares superficiales.",
+        "Seca a conciencia con paños limpios sin humedad y mezcla con 35 g de maicena tamizada, sacudiendo en colador todo polvo suelto hasta dejar una capa casi invisible."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si quedan grumos blancos espesos de fécula sobre el camote, sacúdelos antes de freír para obtener una cáscara delgada y quebradiza en vez de costra harinosa."
+      }
+    },
+    {
+      "id": "doble-fritura-a-160-y-185-grados",
+      "heading": "Paso 2: Doble fritura controlada a 160 °C y golpe final a 185 °C",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 700 ml de aceite neutro en tu Lodge L10SK3 hasta 160 °C en el ThermoPro TP19H y pocha en tres tandas durante 3 minutos para ablandar el interior sin dorar.",
+        "Escurre 5 minutos sobre rejilla metálica para disipar vapor. Sube el aceite a 185 °C y devuelve los bastones por tandas de 60 a 90 segundos hasta vitrificar la cubierta."
+      ],
+      "bullets": [
+        "El reposo intermedio permite escapar la humedad antes del golpe crujiente.",
+        "Escurre siempre en rejilla abierta, nunca apilados."
+      ]
+    },
+    {
+      "id": "sazonado-y-acompanamiento-peruano",
+      "heading": "Paso 3: Sazonado final y maridaje con hamburguesas peruanas",
+      "level": 2,
+      "paragraphs": [
+        "Al salir de la segunda fritura, sala con 6 g de sal fina más pimentón u orégano; nunca sales en crudo porque atrae agua.",
+        "Su dulzor crocante equilibra smash burgers intensas hechas en la Lodge L10SK3 con prensa Cuisinart CSBP-100, queso paria dorado o crema de rocoto."
+      ]
+    },
+    {
+      "id": "alternativa-en-freidora-de-aire-y-errores",
+      "heading": "Versión en freidora de aire y errores que debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar inmersión, rocía los bastones enharinados con maicena usando 15 ml de aceite en spray y cocina a 200 °C durante 18 a 22 minutos en una sola capa, agitando cada 6 minutos.",
+        "Sirve dentro de los diez minutos siguientes y nunca tapes el camote caliente en recipientes cerrados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para controlar la doble fritura y tus smash burgers",
+    "paragraphs": [
+      "Pasar con estabilidad de 160 °C a 185 °C requiere el hierro fundido de la Lodge L10SK3 junto con la lectura veloz del ThermoPro TP19H para proteger los azúcares del camote.",
+      "Mientras reposan los bastones entre tandas, prensa discos 80/20 con la Cuisinart CSBP-100 y lleva ambos platos crocantes a la mesa al mismo tiempo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar harina de trigo en vez de maicena?",
+      "answer": "La harina forma una capa más densa y oscura por el gluten; la maicena crea una película mucho más fina, ligera y crocante."
+    },
+    {
+      "question": "¿Qué camote es mejor para bastones fritos?",
+      "answer": "El camote amarillo firme o naranja de piel lisa sin zonas blandas mantiene mejor la forma y dora sin amargar."
+    },
+    {
+      "question": "¿Se puede adelantar la primera fritura?",
+      "answer": "Sí: pocha a 160 °C con dos horas de antelación, enfría en bandeja y da solo el golpe de 90 segundos a 185 °C al momento de servir."
+    },
+    {
+      "question": "¿Con qué salsa peruana combina mejor?",
+      "answer": "Brilla junto a crema de rocoto picante, salsa acevichada o mayonesa de ají amarillo y limón sutil."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

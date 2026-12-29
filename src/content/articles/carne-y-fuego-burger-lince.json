@@ -1,0 +1,231 @@
+{
+  "id": 260,
+  "slug": "carne-y-fuego-burger-lince",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "peru-spot",
+  "cluster": "donde-comer-hamburguesas-peru",
+  "title": "Carne & Fuego Smash Lince: Carta, Precios, Mejores Burgers y Cómo Replicarla",
+  "metaDescription": "Guía completa de Carne & Fuego Smash Lince en Lince, Lima: prueba su Lince Smash Doble Cheddar, precios en soles, ubicación exacta en Google Maps y trucos para recrear su estilo en casa.",
+  "primaryKeyword": "carne & fuego smash lince carta precios ubicacion",
+  "secondaryKeywords": [
+    "hamburguesas lince, lima",
+    "carne & fuego smash lince mejores hamburguesas",
+    "como llegar carne & fuego smash lince"
+  ],
+  "searchIntentSummary": "Guía verificada de Carne & Fuego Smash Lince (Lince, Lima): carta, precios en soles, dirección Google Maps y cómo replicar su Lince Smash Doble Cheddar en casa",
+  "amazonBrandsModels": [
+    "Cuisinart CSBP-100",
+    "Lodge LDP3",
+    "Mercer Hell's Handle M18290"
+  ],
+  "spotMeta": {
+    "name": "Carne & Fuego Smash Lince",
+    "city": "Lima",
+    "district": "Lince",
+    "address": "Eje gastronómico Av. Arenales / Av. César Canevaro / Risso, Lince, Lima",
+    "lat": -12.0846,
+    "lng": -77.0357,
+    "priceRange": "S/ 21 – S/ 36",
+    "signatureBurger": "Lince Smash Doble Cheddar",
+    "styleTag": "Smash Doble & Cheddar Lince"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Carne & Fuego Smash Lince representa el formato de hamburguesería smash en el eje gastronómico de Lince (Av. Arenales, Risso y Av. César Canevaro), con discos aplastados crocantes, doble cheddar fundido y precios referenciales entre S/ 21.00 y S/ 36.00. Su insignia es la Lince Smash Doble Cheddar en pan brioche tostado con papas fritas.",
+  "comparisonTable": {
+    "caption": "Carta referencial y precios en soles (S/) estilo Carne & Fuego Smash en Lince",
+    "headers": [
+      "Hamburguesa / Combo",
+      "Ingredientes principales",
+      "Precio sola",
+      "Precio en combo"
+    ],
+    "rows": [
+      [
+        "Lince Smash Doble Cheddar",
+        "Doble disco smash (85 g c/u), doble cheddar, cebolla grillada, pepinillos y salsa de casa",
+        "S/ 25.00 – S/ 28.00",
+        "S/ 32.00 – S/ 35.00"
+      ],
+      [
+        "Clásica Smash Simple",
+        "Disco smash (90 g), cheddar, lechuga, tomate y mayonesa casera",
+        "S/ 19.00 – S/ 22.00",
+        "S/ 26.00 – S/ 29.00"
+      ],
+      [
+        "Fuego Crispy Bacon",
+        "Doble smash, tocino ahumado crocante, doble cheddar, cebolla crispy y BBQ",
+        "S/ 27.00 – S/ 30.00",
+        "S/ 34.00 – S/ 36.00"
+      ],
+      [
+        "Lince A lo Pobre Smash",
+        "Doble smash, queso edam o cheddar, huevo frito, plátano maduro y ají de casa",
+        "S/ 26.00 – S/ 29.00",
+        "S/ 33.00 – S/ 36.00"
+      ],
+      [
+        "Papas Cheddar & Tocino",
+        "Papas crocantes con salsa de queso y tocino picado",
+        "S/ 15.00 – S/ 18.00",
+        "—"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Doble Reversible de Hierro Fundido",
+      "badge": "Calor estable",
+      "bestFor": "Lograr bordes encaje oscuros sobre dos hornillas caseras",
+      "priceRange": "45 € – 65 € / $39 – $50",
+      "keySpecs": [
+        "Superficie lisa precurada de 42,5 x 24,1 cm",
+        "Resiste 245 °C – 260 °C para sellar dos discos a la vez"
+      ],
+      "pros": [
+        "Espacio para carne en un lado y pan brioche en el otro",
+        "Aguanta raspado firme con espátula de acero"
+      ],
+      "cons": [
+        "Pesa 4,2 kg y exige secado al calor",
+        "Sin bordes altos contra salpicaduras"
+      ],
+      "analysis": "La esencia de la Lince Smash Doble Cheddar está en la costra fina caramelizada. La Lodge LDP3 retiene el calor suficiente a 245 °C al aplastar bolas frías de res 80/20, evitando que la carne se cueza en vapor.",
+      "queryES": "Lodge LDP3 plancha hierro fundido reversible",
+      "queryUS": "Lodge LDP3 cast iron reversible griddle"
+    },
+    {
+      "name": "Cuisinart CSBP-100 Molde Prensa 3 en 1 para Hamburguesas",
+      "badge": "Alternativa gruesa",
+      "bestFor": "Formar medallones clásicos en frío si alternas estilos de parrilla",
+      "priceRange": "15 € – 24 € / $12 – $20",
+      "keySpecs": [
+        "Molde libre de BPA para sliders, clásicas o rellenas",
+        "Uso exclusivo en frío sobre tabla"
+      ],
+      "pros": [
+        "Porcionado idéntico para burgers rellenas",
+        "Apto para lavavajillas"
+      ],
+      "cons": [
+        "No soporta plancha caliente",
+        "Para smash fino necesitas prensa metálica"
+      ],
+      "analysis": "Útil en casa para estandarizar medallones gruesos o rellenos de cheddar antes de asar. Recuerda nunca usarlo sobre calor: para aplastar la Lince Smash Doble Cheddar en la plancha emplea espátula rígida o prensa de acero.",
+      "queryES": "Cuisinart CSBP-100 prensa molde hamburguesas",
+      "queryUS": "Cuisinart CSBP-100 burger press"
+    },
+    {
+      "name": "Mercer Culinary Hell's Handle Espátula Biselada M18290",
+      "badge": "Despegue limpio",
+      "bestFor": "Raspar intacta la costra Maillard sin romper el queso fundido",
+      "priceRange": "20 € – 30 € / $18 – $26",
+      "keySpecs": [
+        "Hoja biselada rígida de acero japonés de 10 x 12,7 cm",
+        "Mango resistente hasta 232 °C con certificación NSF"
+      ],
+      "pros": [
+        "Levanta el 100 % de la costra dorada de un golpe",
+        "Rigidez ideal para apilar dobles burgers con precisión"
+      ],
+      "cons": [
+        "No apta para sartenes con teflón",
+        "Lavado manual recomendado"
+      ],
+      "analysis": "Una espátula blanda deja medio sabor pegado en el hierro. La Mercer Hell's Handle M18290 corta al ras entre el metal y el encaje de carne para levantar tu doble smash íntegra.",
+      "queryES": "Mercer Culinary Hells Handle espatula biselada",
+      "queryUS": "Mercer Culinary Hells Handle M18290 turner"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La movida smash en Lince: tradición sanguchera y barras nocturnas",
+      "paragraphs": [
+        "Lince conecta el centro de Lima con San Isidro y Miraflores mediante un corredor activo entre Av. Arenales, Risso y Av. César Canevaro, donde conviven fuentes de soda históricas y nuevas cocinas enfocadas en smash burgers.",
+        "Propuestas como Carne & Fuego Smash Lince apuntan a oficinistas, estudiantes y pedidos nocturnos que buscan discos sellados al instante y precios accesibles frente a distritos turísticos."
+      ],
+      "bullets": [
+        "Demanda alta entre 19:00 y 23:30 en salón, recojo y delivery.",
+        "Combos completos entre S/ 26.00 y S/ 36.00 según número de carnes."
+      ]
+    },
+    {
+      "heading": "Lince Smash Doble Cheddar y favoritas de la carta",
+      "paragraphs": [
+        "La Lince Smash Doble Cheddar combina dos discos finos de bordes tostados con doble lámina de cheddar americano, cebolla grillada, pepinillos y salsa de la casa en pan brioche suave.",
+        "Para quienes prefieren un guiño local o más contundencia destacan las versiones con tocino crocante o estilo A lo Pobre con huevo frito y plátano maduro."
+      ],
+      "callout": {
+        "label": "Tip de pedido",
+        "text": "Si pides por app de delivery, solicita las cremas en envase aparte para mantener el pan tostado y crujiente hasta llegar a mesa."
+      }
+    },
+    {
+      "heading": "Ubicación en Lince, transporte y cómo confirmar horarios",
+      "paragraphs": [
+        "El núcleo hamburguesero del distrito se ubica en torno a Av. Arenales, Jr. Bernardo Alcedo, Risso y Av. César Canevaro, con acceso directo mediante el Corredor Azul y las estaciones Canadá o Javier Prado del Metropolitano.",
+        "Antes de acercarte, verifica el pin exacto en Google Maps y disponibilidad vigente en Rappi o PedidosYa para confirmar si atiende en salón o en modalidad dark kitchen de recojo."
+      ]
+    },
+    {
+      "heading": "Cómo replicar la Lince Smash Doble Cheddar en casa",
+      "paragraphs": [
+        "Prepara dos bolas sueltas de 85 g con carne molida 80/20 fría de pecho y asado de tira. Calienta la plancha Lodge LDP3 a 245 °C casi en seco y aplasta cada bola 10 segundos bajo papel manteca hasta dejarlas de 6 mm.",
+        "Salpimienta, espera 50 segundos a que burbujee la grasa y raspa firme con la espátula Mercer Hell's Handle M18290. Voltea, cubre con cheddar americano, apila y monta en pan brioche tostado con cebolla grillada, pepinillos y salsa de mayonesa, kétchup y mostaza."
+      ],
+      "bullets": [
+        "No presiones el disco tras voltear o expulsarás el jugo sellado.",
+        "Usa cheddar en láminas tipo americano para fundido sedoso en 20 segundos."
+      ]
+    },
+    {
+      "heading": "Cuándo elegir este estilo frente a otras barras de Lima",
+      "paragraphs": [
+        "El formato de Carne & Fuego Smash Lince destaca cuando buscas costra intensa, ración justa con doble queso y precio competitivo en el corazón de Lima.",
+        "Replicarla en casa con hierro fundido y espátula biselada lleva menos de diez minutos y reproduce exactamente la mordida de barra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para smash burgers estilo Lince en casa",
+    "paragraphs": [
+      "Una plancha lisa de hierro fundido Lodge LDP3 junto a la espátula rígida Mercer M18290 resuelve la transferencia térmica y el raspado limpio.",
+      "Si en casa alternan con hamburguesas gruesas rellenas a la parrilla, el molde Cuisinart CSBP-100 completa el conjunto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta un combo smash doble en Lince?",
+      "answer": "En la zona Arenales–Risso una doble cheddar sola ronda S/ 25.00 – S/ 28.00 y el combo con papas se ubica entre S/ 32.00 y S/ 36.00."
+    },
+    {
+      "question": "¿Cómo llegar en transporte público a la zona de Lince?",
+      "answer": "Con el Corredor Azul por Av. Arequipa (paraderos Risso o Canevaro) o caminando desde las estaciones Canadá o Javier Prado del Metropolitano."
+    },
+    {
+      "question": "¿Es mejor revisar si atiende en mesa o solo delivery?",
+      "answer": "Sí; muchas barras smash modernas combinan barra pequeña y despacho por Rappi o PedidosYa, por lo que conviene confirmar el horario en Google Maps."
+    },
+    {
+      "question": "¿Qué carne peruana pedir para replicar la doble cheddar?",
+      "answer": "Pide 70 % pecho (tapapecho) y 30 % asado de tira con grasa blanca firme, molido una sola vez en disco medio para mantener proporción 80/20."
+    }
+  ],
+  "relatedSlugs": [
+    "burger-boy-lima-miraflores",
+    "boycott-burgers-miraflores",
+    "blast-smash-burgers-miraflores",
+    "mejores-prensas-smash-burger"
+  ]
+}

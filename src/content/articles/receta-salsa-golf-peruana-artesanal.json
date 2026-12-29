@@ -1,0 +1,197 @@
+{
+  "id": 379,
+  "slug": "receta-salsa-golf-peruana-artesanal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Salsa Golf Peruana Artesanal para Hamburguesas Royal",
+  "metaDescription": "Prepara receta salsa golf peruana con pesos en gramos y técnica paso a paso: Mejorada con gotas de salsa inglesa, limón sutil y toque de pisco o brandy. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta salsa golf peruana",
+  "secondaryKeywords": [
+    "como hacer salsa golf peruana",
+    "receta salsa golf peruana casera",
+    "receta salsa golf peruana paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta salsa golf peruana: Mejorada con gotas de salsa inglesa, limón sutil y toque de pisco o brandy",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "servings": 8,
+    "difficulty": "Fácil",
+    "ingredients": [
+      "180 g de mayonesa espesa de buena calidad",
+      "95 g de kétchup concentrado",
+      "12 g de salsa inglesa (Worcestershire)",
+      "10 g de zumo de limón sutil recién exprimido",
+      "10 g de pisco quebranta o brandy seco",
+      "8 g de mostaza Dijon o amarilla suave",
+      "2 g de salsa de ají limo o tabasco (opcional)",
+      "2 g de sal fina y 1 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta salsa golf peruana artesanal superior a la mezcla clásica, combina 180 g de mayonesa firme con 95 g de kétchup concentrado (proporción cercana a 2:1), 12 g de salsa inglesa, 10 g de zumo de limón sutil, 10 g de pisco quebranta o brandy y 8 g de mostaza. Bate en frío hasta lograr brillo satinado y refrigera 20 minutos a 4 °C.",
+  "comparisonTable": {
+    "caption": "Balance exacto de ingredientes para una salsa golf peruana de sanguchería",
+    "headers": [
+      "Componente",
+      "Peso",
+      "Proporción",
+      "Función gastronómica"
+    ],
+    "rows": [
+      [
+        "Mayonesa firme",
+        "180 g",
+        "56,6 %",
+        "Estructura grasa que adhiere al pan y carne"
+      ],
+      [
+        "Kétchup concentrado",
+        "95 g",
+        "29,9 %",
+        "Tomate maduro, dulzor medido y color coral"
+      ],
+      [
+        "Salsa inglesa",
+        "12 g",
+        "3,8 %",
+        "Umami fermentado y profundidad especiada"
+      ],
+      [
+        "Limón sutil y mostaza",
+        "10 g + 8 g",
+        "5,7 %",
+        "Acidez fresca frente al huevo y queso"
+      ],
+      [
+        "Pisco o brandy",
+        "10 g",
+        "3,1 %",
+        "Perfume frutal clásico de fuente de soda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuisinart CSBP-100 Prensa de Hierro Fundido para Smash Burger",
+      "badge": "Costra rápida",
+      "bestFor": "Prensar discos finos de carne Royal cuya costra salada equilibre el dulzor de la salsa golf",
+      "priceRange": "22 € – 32 € / $20 – $28",
+      "keySpecs": [
+        "Base plana de hierro fundido de 16,5 cm",
+        "Peso de 1,3 kg para prensar de una sola vez",
+        "Mango remachado con agarre ergonómico"
+      ],
+      "pros": [
+        "Aplasta bolas de 80 g en 10 segundos creando bordes crujientes",
+        "Elimina bolsas de aire que curvan el disco",
+        "Encaja con holgura en la sartén Lodge L10SK3"
+      ],
+      "cons": [
+        "Exige papel manteca o precalentado limpio para no pegar",
+        "No apta para lavavajillas"
+      ],
+      "analysis": "Una salsa golf peruana bien afinada equilibra el dulzor del tomate con la acidez cítrica del limón sutil y el fondo umami de la salsa inglesa, por eso necesita debajo una hamburguesa con costra muy tostada y bien salada para que el bocado no resulte pesado. La prensa Cuisinart CSBP-100 permite transformar una bola fría de carne 80/20 en un disco fino con bordes encaje en apenas diez segundos sobre hierro caliente. Sus 1,3 kg de masa sólida distribuyen la fuerza de manera uniforme sin forzar la muñeca, y sus 16,5 cm de diámetro trabajan cómodamente dentro de una sartén Lodge L10SK3 de 26 cm sin chocar contra las paredes laterales. Al duplicar la superficie caramelizada por reacción de Maillard respecto a una hamburguesa gruesa tradicional, cada disco aporta notas tostadas intensas que dialogan con el pisco quebranta y la pimienta negra de tu salsa golf artesanal en cada mordisco.",
+      "queryES": "Cuisinart CSBP-100 prensa hierro fundido hamburguesa",
+      "queryUS": "Cuisinart CSBP-100 cast iron smash burger press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Más allá de mezclar mayonesa y kétchup a partes iguales",
+      "paragraphs": [
+        "El error más repetido al hacer salsa golf en casa es mezclar mayonesa y kétchup 1:1 sin corregir acidez ni salinidad, obteniendo una crema excesivamente dulce y plana.",
+        "En las sangucherías limeñas la proporción ideal ronda dos partes de mayonesa por una de kétchup concentrado, realzada con salsa inglesa, limón sutil y gotas de pisco."
+      ],
+      "bullets": [
+        "Proporción 180 g de mayonesa por 95 g de kétchup espeso.",
+        "Salsa inglesa para sumar umami cárnico.",
+        "Pisco quebranta o brandy en dosis sutil para redondear el retrogusto."
+      ]
+    },
+    {
+      "heading": "Paso 1: Selección y pesaje de bases densas sin exceso de agua",
+      "paragraphs": [
+        "Para dominar cómo hacer salsa golf peruana que mantenga cuerpo en el pan, pesa primero 180 g de mayonesa firme, luego 95 g de kétchup denso y 8 g de mostaza en un bol frío a 4 °C – 8 °C.",
+        "Trabajar en frío evita que la acidez del tomate debilite la emulsión de la mayonesa."
+      ],
+      "callout": {
+        "label": "Consejo de Experto",
+        "text": "Si quieres un tono coral más intenso sin subir el azúcar, cambia 10 g de kétchup por 10 g de pasta doble concentrada de tomate."
+      }
+    },
+    {
+      "heading": "Paso 2: Incorporación de salsa inglesa, limón sutil y pisco",
+      "paragraphs": [
+        "Bate las tres bases con varillas hasta lograr color parejo. Añade 12 g de salsa inglesa, 10 g de zumo de limón sutil colado y 10 g de pisco quebranta o brandy.",
+        "Para versión sin alcohol, reemplaza el pisco por 5 g de vinagre de manzana suave y una pizca de ralladura de limón."
+      ],
+      "bullets": [
+        "Suma 2 g de ají limo o tabasco si buscas toque picante discreto.",
+        "Finaliza con 2 g de sal y 1 g de pimienta negra molida."
+      ]
+    },
+    {
+      "heading": "Paso 3: Reposo térmico y ajuste final antes de servir",
+      "paragraphs": [
+        "Tapa el bol y refrigera a 4 °C durante 20 minutos para que los azúcares, especias de la salsa inglesa y aceites del limón se integren.",
+        "Prueba con pan tostado antes de pasar a biberón: la acidez debe sentirse limpia al inicio."
+      ]
+    },
+    {
+      "heading": "Maridaje perfecto con la Hamburguesa Royal Peruana",
+      "paragraphs": [
+        "Brilla en la Hamburguesa Royal con discos sellados en la Lodge L10SK3 usando la Cuisinart CSBP-100, queso Edam, jamón dorado, huevo frito y lechuga crocante.",
+        "Asegura 64 °C internos en la carne con el ThermoPro TP19H, unta 20 g en la base y 15 g sobre el huevo. Dura hasta 6 días refrigerada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para equilibrar dulzor de salsa y costra salada",
+    "paragraphs": [
+      "La prensa Cuisinart CSBP-100 junto a la sartén Lodge L10SK3 entregan la costra caramelizada necesaria para equilibrar una salsa rosada compleja.",
+      "Verifica 64 °C internos con el ThermoPro TP19H para servir discos jugosos bajo el huevo frito y el queso Edam."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El pisco se siente alcohólico en la salsa golf peruana?",
+      "answer": "No; 10 g repartidos en más de 300 g de salsa solo dejan un aroma frutal sutil que potencia el tomate y la salsa inglesa."
+    },
+    {
+      "question": "¿Qué diferencia hay entre salsa golf y salsa mil islas?",
+      "answer": "La mil islas lleva pepinillos, cebolla y huevo picado; la salsa golf peruana es totalmente lisa, más cítrica y con nota marcada de salsa inglesa."
+    },
+    {
+      "question": "¿Puedo prepararla con mayonesa casera?",
+      "answer": "Sí, queda muy cremosa si parte de una emulsión firme, consumiéndola en un plazo máximo de 48 a 72 horas a 4 °C."
+    },
+    {
+      "question": "¿Con qué otras burgers combina bien?",
+      "answer": "Además de la Royal, funciona excelente en burgers de pollo crujiente, versiones clásicas con papas al hilo y dobles con tocino."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

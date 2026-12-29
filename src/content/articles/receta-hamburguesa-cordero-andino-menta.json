@@ -1,0 +1,233 @@
+{
+  "id": 190,
+  "slug": "receta-hamburguesa-cordero-andino-menta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Cordero Andino con Rocoto Dulce y Menta",
+  "metaDescription": "Prepara receta hamburguesa cordero andino con pesos en gramos y técnica paso a paso: Cordero de sierra molido grueso con mermelada suave de rocoto y queso fresco. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa cordero andino",
+  "secondaryKeywords": [
+    "como hacer hamburguesa cordero andino",
+    "receta hamburguesa cordero andino casera",
+    "receta hamburguesa cordero andino paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa cordero andino: Cordero de sierra molido grueso con mermelada suave de rocoto y queso fresco",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 14,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "170 g (1 medallón de molido grueso) por hamburguesa",
+    "ingredients": [
+      "340 g de cordero andino molido grueso (70 % paleta o pierna y 30 % falda con grasa)",
+      "2 panes brioche o campesinos suaves (80 g c/u)",
+      "70 g de queso fresco serrano o paria en 2 láminas de 8 mm",
+      "60 g de mermelada suave de rocoto (rocoto rojo sin venas cocido con 25 g azúcar rubia y 15 ml vinagre)",
+      "12 g de menta fresca o muña picada al momento",
+      "50 g de yogur griego con 15 ml de limón sutil y 5 g de ajo confitado",
+      "40 g de cebolla roja encurtida en limón",
+      "15 g de mantequilla sin sal para el pan",
+      "4 g de sal de Maras, 2 g de comino tostado y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta de hamburguesa de cordero andino necesitas 170 g por ración de paleta y falda de cordero en molido grueso con 20 % de grasa, sazonada con comino y sal de Maras. Sella en hierro a 220 °C hasta alcanzar 62 °C internos y equilibra con mermelada suave de rocoto, menta fresca, queso fresco dorado y salsa de yogur.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de gramajes, temperaturas y tiempos por componente",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura",
+      "Tiempo y punto óptimo"
+    ],
+    "rows": [
+      [
+        "Cordero molido grueso 80/20",
+        "170 g",
+        "220 °C en hierro",
+        "3 min por lado hasta 60 °C – 63 °C internos"
+      ],
+      [
+        "Queso fresco / paria",
+        "35 g (lámina 8 mm)",
+        "190 °C en sartén",
+        "45 s por cara hasta dorar bordes"
+      ],
+      [
+        "Mermelada de rocoto",
+        "30 g",
+        "95 °C fuego bajo",
+        "12 min de reducción brillante"
+      ],
+      [
+        "Salsa yogur y menta",
+        "35 g",
+        "En frío (4 °C)",
+        "Mezclar justo antes de armar"
+      ],
+      [
+        "Pan brioche tostado",
+        "80 g",
+        "170 °C con mantequilla",
+        "45 – 60 s hasta sellar miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Sellado cordero",
+      "bestFor": "Caramelizar el cordero andino y dorar el queso paria en la misma base",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Hierro fundido grueso de 26 cm con gran retención térmica",
+        "Apta para gas, inducción, horno y brasas",
+        "Precurada de fábrica sin antiadherentes sintéticos"
+      ],
+      "pros": [
+        "Mantiene 220 °C al apoyar medallones gruesos de 170 g",
+        "Dora las láminas de queso paria o fresco sin pegarlas",
+        "Retiene el calor durante todo el servicio"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige manopla seca",
+        "Debe secarse al fuego tras cada lavado"
+      ],
+      "analysis": "El cordero molido grueso suelta grasa aromática en los primeros minutos; en sartenes finas la temperatura cae de golpe y la carne se cuece en su jugo en vez de dorarse. La Lodge L10SK3 conserva el calor estable de 220 °C para sellar ambos medallones de 170 g al mismo tiempo y deja espacio lateral para dorar el queso serrano o paria sin romperlo.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Punto exacto",
+      "bestFor": "Clavar los 62 °C internos del cordero para mantenerlo jugoso",
+      "priceRange": "18 € – 26 € / $15 – $22",
+      "keySpecs": [
+        "Lectura en 3 a 4 segundos con sonda fina inoxidable",
+        "Pantalla giratoria impermeable IP65",
+        "Rango de -50 °C a 300 °C con bloqueo"
+      ],
+      "pros": [
+        "Evita sobrecocer medallones gruesos de cordero",
+        "Lectura clara incluso con poca luz",
+        "Imán trasero práctico"
+      ],
+      "cons": [
+        "Usa pila AAA incluida",
+        "No debe quedar dentro del horno cerrado"
+      ],
+      "analysis": "Entre 62 °C y 74 °C el cordero pierde jugosidad rápidamente y acentúa notas grasas densas. El ThermoPro TP19H mide el centro exacto en tres segundos sin pinchar de más ni perder jugos internos antes del reposo.",
+      "queryES": "ThermoPro TP19H termometro digital carne",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seleccion-del-cordero-y-molido-grueso",
+      "heading": "Elección del corte andino y por qué usar molido grueso 80/20",
+      "level": 2,
+      "paragraphs": [
+        "El cordero criado en altura aporta un sabor limpio y herbáceo, pero exige molido grueso de 6 a 8 mm para conservar mordida jugosa en lugar de quedar pastoso al asarse.",
+        "Combinar 70 % de paleta o pierna magra con 30 % de falda garantiza ese 20 % aproximado de grasa natural que protege la carne del fuego intenso y potencia el comino tostado."
+      ],
+      "bullets": [
+        "Trabaja el cordero frío a 3 °C hasta formar los discos.",
+        "Sala y añade comino solo por fuera justo antes de sellar.",
+        "Toque serrano opcional: cambia un tercio de menta por muña fresca."
+      ]
+    },
+    {
+      "id": "mermelada-suave-de-rocoto-y-salsa-menta",
+      "heading": "Paso 1: Mermelada suave de rocoto y crema de yogur con menta",
+      "level": 2,
+      "paragraphs": [
+        "Limpia los rocotos retirando venas y pepas con guantes, y blanquea dos veces en agua hirviendo durante dos minutos para domar el picor.",
+        "Pica fino y reduce 12 minutos a fuego bajo con 25 g de azúcar rubia y 15 ml de vinagre de manzana. Mezcla aparte yogur griego, limón sutil, ajo confitado y menta picada."
+      ],
+      "callout": {
+        "label": "Equilibrio Criollo",
+        "text": "Blanquear el rocoto en dos aguas con un chorrito de vinagre suaviza el ardor y deja brillar su dulzor frutal frente al cordero."
+      }
+    },
+    {
+      "id": "sellado-en-hierro-y-queso-paria-dorado",
+      "heading": "Paso 2: Sellado en sartén de hierro, punto interno y queso dorado",
+      "level": 2,
+      "paragraphs": [
+        "Forma dos medallones de 170 g sin apretar en exceso usando la Cuisinart CSBP-100 en frío. Tuesta los panes con 15 g de mantequilla en la Lodge L10SK3 a 170 °C durante 50 segundos.",
+        "Sube a 220 °C, sazona el exterior con sal de Maras, comino y pimienta, y sella tres minutos por cara sin aplastar. Dora el queso fresco o paria 45 segundos por lado junto a la carne y confirma 60 °C – 63 °C internos con el ThermoPro TP19H."
+      ],
+      "bullets": [
+        "Reposa los discos tres minutos sobre rejilla antes de montar.",
+        "Nunca presiones el medallón durante la cocción.",
+        "El queso paria arequipeño dora firme sin derretirse en exceso."
+      ]
+    },
+    {
+      "id": "montaje-ordenado-para-equilibrar-calor-y-frescor",
+      "heading": "Paso 3: Montaje correcto de la hamburguesa de cordero andino",
+      "level": 2,
+      "paragraphs": [
+        "Unta una capa generosa de crema fría de yogur y menta sobre la base tostada para recibir la carne caliente sin empapar la miga inferior.",
+        "Apoya el medallón recién reposado, suma el queso paria dorado, dos cucharadas de mermelada suave de rocoto, aros finos de cebolla roja encurtida en limón sutil y cierra con la corona superior untada."
+      ]
+    },
+    {
+      "id": "maridaje-y-guarniciones-peruanas",
+      "heading": "Guarniciones peruanas y maridaje recomendado",
+      "level": 2,
+      "paragraphs": [
+        "Sirve con bastones crujientes de papa nativa huayro o camote amarillo en doble fritura para equilibrar la nota dulce y cálida del rocoto.",
+        "Acompaña muy bien con una cerveza Pale Ale cítrica, chicha morada casera con limón sutil o un vino tinto joven de cuerpo medio servido ligeramente fresco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para clavar el punto del cordero molido",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 garantiza dorado parejo a 220 °C sin perder temperatura, y el termómetro ThermoPro TP19H asegura esos 62 °C jugosos en cuestión de segundos.",
+      "Pre-forma los discos de 170 g treinta minutos antes con el molde Cuisinart CSBP-100 en frío y mantenlos refrigerados hasta el momento de llevarlos al hierro caliente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo evitar que el cordero tenga sabor demasiado fuerte?",
+      "answer": "Usa paleta o pierna joven limpiando grasas duras, cocina entre 60 °C y 63 °C internos y equilibra con menta, limón y yogur."
+    },
+    {
+      "question": "¿Qué queso peruano queda mejor con cordero y rocoto?",
+      "answer": "El queso paria o un queso fresco prensado firme doran por fuera sin deshacerse y aportan salinidad limpia."
+    },
+    {
+      "question": "¿Se puede hacer en versión smash fina de 85 g?",
+      "answer": "Sí, en dos discos de 85 g aplastados a 240 °C, aunque el medallón de 170 g en molido grueso preserva mejor los jugos."
+    },
+    {
+      "question": "¿Pica mucho la mermelada de rocoto?",
+      "answer": "Al limpiar venas y pepas y blanquear dos veces antes de cocer con azúcar rubia, queda dulce y cálida para todo público."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

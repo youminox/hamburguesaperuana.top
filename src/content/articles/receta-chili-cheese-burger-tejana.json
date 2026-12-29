@@ -1,0 +1,205 @@
+{
+  "id": 315,
+  "slug": "receta-chili-cheese-burger-tejana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Chili Cheese Burger Tejana con Chili con Carne Casero",
+  "metaDescription": "Prepara receta chili cheese burger con pesos en gramos y técnica paso a paso: Medallón parrillero cubierto con chili especiado, cheddar rallado y cebolla. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta chili cheese burger",
+  "secondaryKeywords": [
+    "como hacer chili cheese burger",
+    "receta chili cheese burger casera",
+    "receta chili cheese burger paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta chili cheese burger: Medallón parrillero cubierto con chili especiado, cheddar rallado y cebolla",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 45,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "150 g por burger (medallón 80/20)",
+    "ingredients": [
+      "300 g de carne molida de res 80/20 en 2 medallones fríos de 150 g",
+      "240 g de carne molida de res 85/15 para el chili tejano",
+      "120 g de tomate triturado sin semillas y 15 g de pasta de tomate",
+      "15 g de pasta de chile ancho o ají panca tostado sin venas",
+      "4 g de comino molido, 3 g de pimentón ahumado, 2 g de orégano seco y 5 g de ajo picado",
+      "160 ml de caldo de res concentrado sin exceso de sal",
+      "80 g de queso cheddar maduro rallado en hebras gruesas",
+      "50 g de cebolla blanca picada en cubitos finos de 4 mm",
+      "20 g de mostaza amarilla americana y 20 g de jalapeños en rodajas opcionales",
+      "2 panes brioche firmes de 80 g + 15 g de mantequilla para tostar",
+      "6 g de sal fina y 2 g de pimienta negra"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1217,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta chili cheese burger tejana, cocina un chili espeso sin frejoles con 240 g de res, especias tostadas, tomate y caldo reducido durante 30 minutos. Sella dos medallones de 150 g en hierro fundido a 235 °C hasta 65 °C internos, cubre con chili caliente, funde 80 g de cheddar rallado y remata con cebolla blanca cruda y mostaza.",
+  "comparisonTable": {
+    "caption": "Gramajes y temperaturas de la Chili Cheese Burger estilo Texas",
+    "headers": [
+      "Elemento",
+      "Cantidad por burger",
+      "Temperatura / Punto",
+      "Función estructural"
+    ],
+    "rows": [
+      [
+        "Chili tejano reducido",
+        "90 g ya cocido",
+        "80 °C al servir",
+        "Salsa cárnica densa que no escurre agua"
+      ],
+      [
+        "Medallón parrillero 80/20",
+        "150 g en crudo",
+        "65 °C centro interno",
+        "Base firme para soportar chili y queso"
+      ],
+      [
+        "Cheddar maduro rallado",
+        "40 g",
+        "Fundido bajo tapa 40 s",
+        "Cubre el chili y sella los bordes"
+      ],
+      [
+        "Cebolla blanca cruda + mostaza",
+        "25 g cebolla + 10 g mostaza",
+        "Fresca de ambiente",
+        "Corta la densidad grasa con acidez y crujido"
+      ],
+      [
+        "Pan brioche de 80 g",
+        "1 unidad",
+        "Tostado a 175 °C con mantequilla",
+        "Resiste humedad sin romperse al comer"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Doble uso real",
+      "bestFor": "Reducir el chili especiado a fuego bajo y sellar medallones de 150 g a 235 °C",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Sartén de hierro fundido de 26 cm con paredes de 5 cm de alto",
+        "Retención térmica apta para guisos cortos y sellado intenso"
+      ],
+      "pros": [
+        "Sus paredes altas contienen el chup-chup del chili sin salpicaduras",
+        "Pasa de cocción lenta a sellado fuerte sin perder planitud"
+      ],
+      "cons": [
+        "Requiere limpiarla entre la cocción del chili y el sellado del pan",
+        "Pesa 2,4 kg en vacío"
+      ],
+      "analysis": "Un chili tejano bien hecho exige dorar primero la carne molida hasta evaporar sus jugos acuosos, tostar el comino y la pasta de chile en esa grasa y luego reducir el caldo durante media hora sin que el tomate se pegue al fondo. La Lodge L10SK3 funciona como cacerola ancha y sartén de plancha a la vez: su base gruesa reparte el fuego mínimo de forma pareja durante la reducción lenta del chili y, una vez reservado el guiso en un tazón térmico, la limpias rápido con papel, la llevas a 235 °C y sellas dos medallones de 150 g con costra Maillard bien marcada. Sus paredes altas de hierro fundido contienen salpicaduras, retienen el calor uniforme bajo carga fría y permiten tapar la sartén cuarenta segundos al final para fundir el cheddar rallado sobre el chili caliente sin resecar el núcleo jugoso de la carne.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chili-tejano-sin-frejoles",
+      "heading": "Por qué el chili tejano para hamburguesas no lleva frejoles",
+      "level": 2,
+      "paragraphs": [
+        "En la tradición tejana para burgers y hot dogs, el chili prescinde de menestras porque los frejoles sueltos ruedan fuera del pan y diluyen la densidad cárnica.",
+        "El objetivo es un ragú especiado y brillante donde el caldo se reduzca por completo sin soltar agua sobre el bollo."
+      ],
+      "bullets": [
+        "Usa carne 85/15 en el chili para concentrar sabor sin exceso de grasa líquida.",
+        "Tuesta las especias antes de hidratar para liberar aceites aromáticos.",
+        "Funde cheddar rallado grueso encima para sellar toda la cobertura."
+      ]
+    },
+    {
+      "id": "paso-1-chili-especiado",
+      "heading": "Paso 1: Cocción lenta y reducción del chili tejano casero",
+      "level": 2,
+      "paragraphs": [
+        "Dora los 240 g de carne 85/15 en la Lodge L10SK3 a fuego medio-alto durante 6 minutos hasta evaporar toda el agua. Suma el ajo, la pasta de chile o ají panca, la pasta de tomate, comino, pimentón ahumado y orégano y cocina 2 minutos.",
+        "Añade tomate triturado y 160 ml de caldo de res; cocina a fuego mínimo destapado durante 25 a 30 minutos removiendo seguido hasta lograr textura espesa y reserva caliente."
+      ],
+      "callout": {
+        "label": "Prueba de la cuchara",
+        "text": "Si al inclinar la sartén corre líquido rojo libre por el fondo, reduce 5 minutos más antes de servir sobre la carne."
+      }
+    },
+    {
+      "id": "paso-2-medallon-150g",
+      "heading": "Paso 2: Sellado del medallón parrillero de 150 g y fundido de cheddar",
+      "level": 2,
+      "paragraphs": [
+        "Moldea dos medallones de 150 g con res 80/20 fría usando el Cuisinart CSBP-100 y refrigéralos 10 minutos. Limpia la sartén, precaliéntala a 235 °C, salpimienta y sella 3 minutos por la primera cara.",
+        "Voltea, cocina 2 minutos y medio hasta 62 °C internos, cubre con 90 g de chili caliente y 40 g de cheddar rallado por pieza, tapa 40 segundos para fundir y retira a 65 °C."
+      ]
+    },
+    {
+      "id": "paso-3-montaje-tejana",
+      "heading": "Paso 3: Blindaje del pan, cebolla cruda y mostaza amarilla",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los dos panes brioche de 80 g con 15 g de mantequilla a 175 °C hasta lograr una costra dorada firme que resista humedad.",
+        "Unta 10 g de mostaza amarilla en la base, acomoda el medallón con el chili fundido, reparte cebolla blanca cruda picada fina y suma rodajas de jalapeño encurtido."
+      ]
+    },
+    {
+      "id": "guiño-peruano-chili",
+      "heading": "Toque peruano en el chili: ají panca y chicha de jora",
+      "level": 2,
+      "paragraphs": [
+        "En Perú, la pasta fresca de ají panca tostado replica con fidelidad las notas de fruta seca y humo suave del chile ancho sin exceso de picante.",
+        "Sustituir 40 ml del caldo por chicha de jora seca para desglasar las especias aporta una acidez sutil que aligera el guiso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Utensilios clave para cocinar chili y sellar burgers en orden",
+    "paragraphs": [
+      "La sartén Lodge L10SK3 te evita ensuciar dos ollas gracias a su profundidad suficiente para reducir el chili y su masa térmica ideal para medallones de 150 g. Complementarla con el moldeador Cuisinart CSBP-100 garantiza discos planos que soportan el peso del guiso sin desarmarse.",
+      "Antes de retirar la burger bajo la tapa de fundido, valida 65 °C con el ThermoPro TP19H para conservar el centro jugoso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer el chili con carne el día anterior?",
+      "answer": "Sí, y es incluso recomendable. Al enfriarse y recalentarse suavemente al día siguiente, el colágeno de la carne y las especias espesan de forma natural logrando una cobertura mucho más estable."
+    },
+    {
+      "question": "¿Sirve el queso cheddar en lonjas o es mejor rallado?",
+      "answer": "El cheddar rallado en bloque (sin antiaglomerantes de bolsa) funde envolviendo los gránulos del chili y actúa como una red que mantiene todo unido sobre el medallón."
+    },
+    {
+      "question": "¿Por qué lleva cebolla blanca cruda si el chili ya tiene condimentos?",
+      "answer": "La cebolla cruda finamente picada aporta crocancia fresca y un golpe sulfuroso limpio que despierta el paladar entre el sabor denso del chili, la carne y el cheddar."
+    },
+    {
+      "question": "¿Se puede preparar en versión smash doble en vez de medallón de 150 g?",
+      "answer": "Sí, usando dos discos de 75 g con queso entre ambos y el chili arriba, aunque un medallón grueso de 150 g resiste mejor el peso húmedo del guiso sin doblarse."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

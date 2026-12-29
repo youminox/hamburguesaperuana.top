@@ -1,0 +1,221 @@
+{
+  "id": 317,
+  "slug": "receta-pastrami-burger-estilo-utah",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Pastrami Burger Estilo Utah con Mostaza Antigua",
+  "metaDescription": "Prepara receta pastrami burger con pesos en gramos y técnica paso a paso: Res a la plancha coronada con finas lonjas de pastrami caliente y queso suizo. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta pastrami burger",
+  "secondaryKeywords": [
+    "como hacer pastrami burger",
+    "receta pastrami burger casera",
+    "receta pastrami burger paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta pastrami burger: Res a la plancha coronada con finas lonjas de pastrami caliente y queso suizo",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "160 g (2 discos de 80 g) + 75 g de pastrami por hamburguesa",
+    "ingredients": [
+      "320 g de carne molida de res 80/20 (mitad asado de tira y mitad aguja)",
+      "150 g de pastrami de res curado y ahumado en lonjas muy finas (1,5 mm)",
+      "2 panes brioche o pan con ajonjolí tostado (aprox. 80 g c/u)",
+      "80 g de queso Suizo (Emmental o Gruyère) en 4 lonjas finas",
+      "60 g de salsa fry sauce estilo Utah (40 g mayonesa, 15 g kétchup, 5 g salmuera de pepinillos)",
+      "30 g de mostaza antigua en grano (whole grain mustard)",
+      "40 g de pepinillos encurtidos al eneldo en rodajas finas",
+      "35 g de lechuga iceberg picada en juliana fina y 2 rodajas de tomate firme (60 g)",
+      "25 g de mantequilla sin sal para sellar los panes",
+      "3 g de sal fina marina y 2 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una auténtica receta pastrami burger estilo Utah necesitas 160 g de carne molida 80/20 por persona (dos discos smash de 80 g), 75 g de pastrami en lonjas finas calentadas al vapor sobre la plancha, 40 g de queso suizo fundido, mostaza antigua y fry sauce. Sella la carne en hierro fundido a 225 °C hasta 64 °C internos y corona con el pastrami jugoso.",
+  "comparisonTable": {
+    "caption": "Guía técnica de gramajes, temperaturas y tiempos para la Pastrami Burger",
+    "headers": [
+      "Componente",
+      "Gramaje por ración",
+      "Temperatura de trabajo",
+      "Tiempo y textura objetivo"
+    ],
+    "rows": [
+      [
+        "Carne de res 80/20",
+        "160 g (2 x 80 g)",
+        "225 °C – 240 °C en plancha",
+        "90 s primer lado + 40 s con queso (64 °C internos)"
+      ],
+      [
+        "Pastrami en lonjas finas",
+        "75 g",
+        "165 °C con 15 ml de agua y tapa",
+        "45 – 60 s al vapor rápido sin resecar bordes"
+      ],
+      [
+        "Queso Suizo / Emmental",
+        "40 g (2 lonjas)",
+        "Calor residual cubierto",
+        "35 – 40 s entre discos y bajo el pastrami"
+      ],
+      [
+        "Pan brioche o ajonjolí",
+        "80 g",
+        "170 °C con mantequilla",
+        "45 s hasta obtener costra dorada impermeable"
+      ],
+      [
+        "Mostaza antigua + fry sauce",
+        "15 g + 30 g",
+        "En frío (10 °C – 18 °C)",
+        "Aplicar en tapas para equilibrar grasa y ahumado"
+      ],
+      [
+        "Vegetales y pepinillos",
+        "68 g totales",
+        "En frío y bien escurridos",
+        "Aportan crocante ácido frente al pastrami"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Retención térmica",
+      "bestFor": "Sellar discos smash de res 80/20 y vaporizar el pastrami en la misma superficie",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido de 26 cm precurado con aceite vegetal",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Superficie útil amplia de 26 cm para dos discos smash simultáneos",
+        "Paredes altas que retienen el vapor al tapar el pastrami",
+        "Excelente inercia térmica sin caídas bruscas de temperatura",
+        "Compatible con gas, inducción, horno y parrilla"
+      ],
+      "pros": [
+        "Genera costra Maillard crujiente en 90 segundos",
+        "Permite calentar el pastrami con unas gotas de agua sin hervir la carne",
+        "Construcción indestructible de por vida"
+      ],
+      "cons": [
+        "Su peso de 2,4 kg exige agarre firme",
+        "Requiere secado inmediato tras lavar para cuidar el curado"
+      ],
+      "analysis": "El mayor riesgo en una pastrami burger es obtener pastrami seco por exceso de sartén o carne hervida por falta de potencia térmica. La Lodge L10SK3 elimina ambos fallos: su base gruesa mantiene 230 °C estables para sellar dos discos de 80 g prensados con la Cuisinart CSBP-100 y, al bajar apenas el fuego, permite soltar una cucharada de agua junto al pastrami tapado para devolverle su jugosidad en menos de un minuto.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-pastrami-burger-utah",
+      "heading": "Qué hace única a la receta pastrami burger estilo Utah",
+      "level": 2,
+      "paragraphs": [
+        "Popularizada en Salt Lake City en los años setenta, la pastrami burger une carne de res a la plancha con un montículo de pastrami curado con pimienta negra y cilantro.",
+        "El equilibrio perfecto llega al sumar mostaza antigua en grano, queso suizo avellanado y fry sauce de Utah sobre vegetales frescos."
+      ],
+      "bullets": [
+        "Corte de pastrami muy fino (1,5 mm) para evitar hebras difíciles de morder.",
+        "Carne molida 80/20 sin aliños internos, sazonada solo al llegar a la plancha.",
+        "Doble salsa: fry sauce cremosa en la base y mostaza antigua en la corona."
+      ]
+    },
+    {
+      "id": "como-hacer-pastrami-burger-preparacion",
+      "heading": "Cómo hacer pastrami burger: alistamiento de salsas y gramajes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encender la hornilla, mezcla 40 g de mayonesa densa, 15 g de kétchup y 5 g de líquido de pepinillos hasta lograr una fry sauce homogénea. Reserva en frío junto con 30 g de mostaza antigua.",
+        "Divide 320 g de res 80/20 bien fría en cuatro porciones de 80 g sin amasar. Separa los 150 g de pastrami en dos nidos aireados de 75 g; nunca los apiles en bloque compacto para que el vapor penetre entre cada lámina."
+      ],
+      "callout": {
+        "label": "Consejo de textura",
+        "text": "Salpimienta la carne únicamente con 3 g de sal y 2 g de pimienta repartidos sobre las bolas ya en la sartén; el pastrami ya aporta sodio y especias."
+      }
+    },
+    {
+      "id": "paso-a-paso-plancha-y-vapor",
+      "heading": "Receta pastrami burger paso a paso: plancha, queso y vaporización",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la sartén Lodge L10SK3 durante 4 minutos a fuego medio-bajo (170 °C), unta mantequilla en los panes y tuéstalos 45 segundos hasta sellar la miga. Retira y sube la potencia hasta alcanzar 225 °C – 235 °C.",
+        "Apoya dos bolas de carne, coloca papel manteca encima y aplástalas 10 segundos con la prensa Cuisinart CSBP-100 hasta dejar discos de 5 mm. Dora 90 segundos, voltea raspando bien la costra con espátula rígida, agrega el queso suizo y cubre 35 segundos. Verifica 64 °C internos con el termómetro ThermoPro TP19H."
+      ],
+      "bullets": [
+        "En un lado libre de la Lodge L10SK3 a 165 °C, coloca el nido de 75 g de pastrami, vierte 15 ml de agua al borde y tapa 45 segundos.",
+        "El vapor rápido funde el colágeno superficial del pastrami y libera el aroma de la pimienta sin secar las puntas.",
+        "Monta el pastrami humeante directamente sobre la segunda lonja de queso suizo."
+      ]
+    },
+    {
+      "id": "arquitectura-ensamblaje-sin-deslizamientos",
+      "heading": "Orden de ensamblaje para que la hamburguesa mantenga su estructura",
+      "level": 2,
+      "paragraphs": [
+        "Una torre con doble carne y pastrami resbala si la salsa toca el queso caliente. Unta 30 g de fry sauce en la base del pan tostado y acomoda encima la lechuga, el tomate seco con papel y los pepinillos.",
+        "Asienta el doble smash con queso suizo y el pastrami caliente; reparte 15 g de mostaza antigua en la corona y presiona suavemente."
+      ]
+    },
+    {
+      "id": "toque-peruano-y-maridajes",
+      "heading": "Guiños criollos opcionales y acompañamientos ideales",
+      "level": 2,
+      "paragraphs": [
+        "Para un matiz peruano en esta receta pastrami burger casera sin perder su identidad de Utah, cambia la mitad del kétchup por pasta de rocoto sin venas o suma cebolla encurtida en limón sutil.",
+        "Sirve con papas amarillas crocantes, fry sauce extra y una cerveza ámbar tostada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para dominar el calor y el punto interno",
+    "paragraphs": [
+      "Combinar la sartén de hierro Lodge L10SK3 con la prensa de acero Cuisinart CSBP-100 asegura discos finos con bordes crujientes que sostienen el peso del pastrami sin humedecerse.",
+      "El termómetro instantáneo ThermoPro TP19H evita sobrecocer la carne mientras controlas la temperatura del pastrami caliente en menos de tres segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pastrami de pechuga o de cuadril en esta receta?",
+      "answer": "Sí. El pastrami de pecho (brisket) aporta más grasa infiltrada y melosidad, aunque un corte de cuadril en láminas de 1,5 mm funciona muy bien tras hidratarlo brevemente al vapor."
+    },
+    {
+      "question": "¿Por qué no debo saltear el pastrami mucho tiempo en aceite?",
+      "answer": "El pastrami ya viene cocido, curado y ahumado; freírlo demasiado tiempo extrae su humedad y lo vuelve duro y salado. Un golpe de vapor de 45 segundos a 165 °C lo calienta conservando su terneza."
+    },
+    {
+      "question": "¿Qué queso reemplaza bien al queso suizo si no lo consigo?",
+      "answer": "El Emmental y el Gruyère son las opciones más fieles por su fundido elástico y sabor suave. Como alternativa local en Perú, un queso tipo Gouda joven o Edam semimaduro ofrece buena cremosidad sin tapar las especias del pastrami."
+    },
+    {
+      "question": "¿Cómo preparo una fry sauce casera equilibrada?",
+      "answer": "Mezcla dos partes de mayonesa con una parte de kétchup y un chorrito de salmuera de pepinillos o vinagre de manzana; esa acidez limpia el paladar entre bocados de res y pastrami."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

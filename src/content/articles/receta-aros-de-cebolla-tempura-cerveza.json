@@ -1,0 +1,237 @@
+{
+  "id": 392,
+  "slug": "receta-aros-de-cebolla-tempura-cerveza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Aros de Cebolla en Tempura de Cerveza Helada Crocantes",
+  "metaDescription": "Prepara receta aros de cebolla cerveza con pesos en gramos y técnica paso a paso: Rebozado ligero que no se despega al morder para acompañar BBQ burgers. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta aros de cebolla cerveza",
+  "secondaryKeywords": [
+    "como hacer aros de cebolla cerveza",
+    "receta aros de cebolla cerveza casera",
+    "receta aros de cebolla cerveza paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta aros de cebolla cerveza: Rebozado ligero que no se despega al morder para acompañar BBQ burgers",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "400 g de cebolla blanca dulce en aros de 1,5 cm",
+      "140 g de harina de trigo + 40 g extra para enharinar en seco",
+      "45 g de maicena (fécula de maíz)",
+      "240 ml de cerveza rubia tipo lager bien helada (2 °C)",
+      "6 g de polvo de hornear",
+      "5 g de sal fina + 3 g extra al salir del aceite",
+      "2 g de pimentón dulce + 1,5 g de ajo en polvo",
+      "900 ml de aceite vegetal neutro de alto punto de humo"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1178,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una receta de aros de cebolla en cerveza que no se despegue al morder, corta cebolla blanca en aros de 1,5 cm, retira la membrana interior transparente y sécalos con harina antes de sumergirlos en una tempura helada a 2 °C de harina, maicena, polvo de hornear y cerveza rubia. Fríe a 185 °C durante 2,5 minutos y escurre sobre rejilla.",
+  "comparisonTable": {
+    "caption": "Proporciones exactas y control térmico de la tempura de cerveza",
+    "headers": [
+      "Elemento",
+      "Cantidad",
+      "Temperatura",
+      "Función"
+    ],
+    "rows": [
+      [
+        "Cebolla blanca dulce",
+        "400 g (1,5 cm)",
+        "Ambiente, seca",
+        "Interior tierno sin vapor excesivo"
+      ],
+      [
+        "Harina + maicena",
+        "140 g + 45 g",
+        "Tamizada",
+        "Corteza aireada y crocante"
+      ],
+      [
+        "Cerveza rubia lager",
+        "240 ml",
+        "2 °C (helada)",
+        "Choque térmico y burbujas"
+      ],
+      [
+        "Polvo hornear y sal",
+        "6 g + 5 g",
+        "Mezcla final",
+        "Expansión pareja y sazón"
+      ],
+      [
+        "Aceite neutro",
+        "900 ml",
+        "185 °C",
+        "Sellado rápido sin absorber grasa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Control de fritura",
+      "bestFor": "Medir los 185 °C exactos del aceite entre tandas de tempura",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos con sonda de acero inoxidable",
+        "Rango térmico de -50 °C a 300 °C apto para aceite",
+        "Cuerpo IP65 resistente a salpicaduras e imán trasero"
+      ],
+      "pros": [
+        "Evita freír bajo 175 °C, causa directa de masas aceitosas",
+        "Detecta si el aceite pasa de 195 °C y quema la tempura",
+        "Sirve igual para aceite de fritura y centro de smash burgers"
+      ],
+      "cons": [
+        "No debe dejarse apoyado de forma fija en la olla",
+        "Requiere pila AAA incluida"
+      ],
+      "analysis": "La tempura de cerveza depende de un choque térmico agresivo: masa helada a 2 °C contra aceite estabilizado a 185 °C. Calcular la temperatura a ojo con un palillo o miga de pan suele fallar tras la primera tanda, cuando el aceite cae a 160 °C y el rebozado bebe grasa hasta desprenderse de la cebolla. Con el ThermoPro TP19H verificas en apenas dos segundos cuándo el baño recupera exactamente los 185 °C antes de sumergir cuatro aros nuevos. Su sonda fina mantiene los dedos alejados del vapor y ofrece una precisión de ±0,5 °C en todo el rango de fritura. Además, su pantalla retroiluminada giratoria y carcasa lavable IP65 aguantan salpicaduras de aceite sin problemas, convirtiéndose en el mismo termómetro fiable que usarás minutos después para comprobar el punto jugoso de tus hamburguesas BBQ y costillas.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H waterproof digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El truco real para que el rebozado no se salga entero al morder",
+      "paragraphs": [
+        "Cuando muerdes un aro casero y sale la tira entera de cebolla dejando un tubo vacío, la culpa rara vez es de la masa. El problema es la película traslúcida que recubre la cara interna de cada capa de cebolla: esa membrana resbaladiza impide que la tempura se adhiera.",
+        "Corta dos cebollas blancas dulces en rodajas de 1,5 cm, separa los aros y retira con la uña o un cuchillo puntilla esa membrana interior. Seca bien con papel y pásalos por 40 g de harina seca sacudiendo el exceso para crear un anclaje firme."
+      ],
+      "bullets": [
+        "Usa cebolla blanca dulce; la roja resulta más picante frente a salsas BBQ.",
+        "Nunca remojes la cebolla en agua antes de enharinar."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Quitar la membrana interna y enharinar en seco antes del baño líquido resuelve casi todos los desprendimientos."
+      }
+    },
+    {
+      "heading": "Fórmula de la tempura con cerveza helada y maicena",
+      "paragraphs": [
+        "Combinar 140 g de harina de trigo con 45 g de maicena reduce el gluten y produce una corteza fina y vidriosa en lugar de un rebozado pesado tipo pan frito.",
+        "Mezcla harina, maicena, 6 g de polvo de hornear, 5 g de sal, 2 g de pimentón y 1,5 g de ajo en polvo. Justo antes de freír, vierte 240 ml de cerveza rubia lager a 2 °C y remueve suave con varillas dejando pequeños grumos sin batir en exceso."
+      ],
+      "bullets": [
+        "Prefiere cerveza lager ligera bien fría; las negras amargas oscurecen demasiado.",
+        "Si hace calor en la cocina, apoya el bol sobre un baño con hielo."
+      ]
+    },
+    {
+      "heading": "Control del aceite a 185 °C y fritura por tandas",
+      "paragraphs": [
+        "Calienta 900 ml de aceite vegetal en una olla honda o sartén gruesa como la Lodge L10SK3 hasta marcar 185 °C en el ThermoPro TP19H. Sumerge cuatro aros en la masa, escurre dos segundos y deposítalos con pinzas sin amontonarlos."
+      ],
+      "table": {
+        "headers": [
+          "Fase",
+          "Tiempo",
+          "Aceite",
+          "Señal visual"
+        ],
+        "rows": [
+          [
+            "Inmersión",
+            "0–30 s",
+            "185 °C a 178 °C",
+            "Suben a flote con burbujeo vivo"
+          ],
+          [
+            "Dorado inicial",
+            "30–75 s",
+            "178 °C a 182 °C",
+            "Bordes amarillo pálido"
+          ],
+          [
+            "Sellado final",
+            "75–150 s",
+            "182 °C a 185 °C",
+            "Ámbar parejo y sonido hueco"
+          ],
+          [
+            "Entre tandas",
+            "45 s",
+            "Volver a 185 °C",
+            "Retirar migas con espumadera"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Escurrido sobre rejilla y maridaje con BBQ burgers",
+      "paragraphs": [
+        "No apiles los aros sobre servilletas porque el vapor atrapado abajo los ablanda en tres minutos. Pásalos a una rejilla metálica elevada y espolvorea los 3 g de sal restantes en los primeros diez segundos.",
+        "Sírvelos al momento acompañando smash burgers con salsa BBQ ahumada, tocino y cheddar, o mete dos aros medianos directamente sobre la carne antes de cerrar el pan."
+      ],
+      "callout": {
+        "label": "Tip de montaje",
+        "text": "Para meterlos dentro de una Western BBQ Burger, elige los aros de 6 a 7 cm de diámetro."
+      }
+    },
+    {
+      "heading": "Errores comunes que ablandan la tempura de cerveza",
+      "paragraphs": [
+        "Preparar la masa con media hora de antelación hace que la cerveza pierda su gas y el polvo de hornear agote su empuje, dejando una capa chata.",
+        "Meter diez aros juntos baja el aceite por debajo de 155 °C, pega las piezas entre sí y duplica la absorción de grasa."
+      ],
+      "bullets": [
+        "Cuela las gotas sueltas entre tandas para que no amarguen el aceite.",
+        "Si espesa al final, añade una cucharada de cerveza helada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo ideal para frituras limpias y burgers BBQ",
+    "paragraphs": [
+      "Un termómetro instantáneo ThermoPro TP19H asegura tandas a 185 °C reales, mientras una sartén Lodge L10SK3 amortigua la caída de calor al sumergir aros fríos.",
+      "Para completar la cena, prensa tus discos de carne con el kit Cuisinart CSBP-100 en un minuto mientras los aros esperan sobre la rejilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar cerveza sin alcohol en esta receta?",
+      "answer": "Sí, siempre que sea rubia con gas carbónico y esté bien helada a 2 °C. El alcohol se evapora al freír; lo clave es el CO2 frío."
+    },
+    {
+      "question": "¿Por qué se me despega el rebozado al morder el aro?",
+      "answer": "Por no quitar la membrana interior transparente de la cebolla o saltar el enharinado seco previo que crea agarre."
+    },
+    {
+      "question": "¿Puedo recalentar los aros si sobran?",
+      "answer": "Evita el microondas. Dales 3 a 4 minutos en freidora de aire precalentada a 195 °C para devolverles el crujido."
+    },
+    {
+      "question": "¿Qué salsa combina mejor con aros de cebolla a la cerveza?",
+      "answer": "Salsa BBQ ahumada, ranch casero o mayonesa de ají amarillo con un punto cítrico de limón."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

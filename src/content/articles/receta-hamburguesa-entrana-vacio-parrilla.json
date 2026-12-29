@@ -1,0 +1,208 @@
+{
+  "id": 327,
+  "slug": "receta-hamburguesa-entrana-vacio-parrilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Entraña y Vacío a la Parrilla de Carbón",
+  "metaDescription": "Prepara receta hamburguesa entrana y vacio con pesos en gramos y técnica paso a paso: Sabor potente de corte parrillero con sellado fuerte y chimichurri suave. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa entrana y vacio",
+  "secondaryKeywords": [
+    "como hacer hamburguesa entrana y vacio",
+    "receta hamburguesa entrana y vacio casera",
+    "receta hamburguesa entrana y vacio paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa entrana y vacio: Sabor potente de corte parrillero con sellado fuerte y chimichurri suave",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "180 g (blend 50 % entraña y 50 % vacío) por hamburguesa",
+    "ingredients": [
+      "360 g de entraña fina limpia (sin membrana externa gruesa, conservando grasa infiltrada)",
+      "360 g de vacío de res con su capa de grasa natural (20 % a 22 % de grasa total)",
+      "4 panes brioche artesanales o de papa (75 g c/u)",
+      "120 g de queso provolone madurado o Edam en 4 láminas de 4 mm",
+      "40 g de perejil fresco picado fino a cuchillo (para chimichurri suave)",
+      "6 g de orégano seco molido hidratado en 20 ml de agua tibia",
+      "8 g de ajo confitado o escaldado 10 s para suavizar el picor",
+      "65 ml de aceite de oliva virgen extra y 20 ml de vinagre de vino tinto",
+      "4 g de ají panca molido + 2 g de ají limo picado sin venas (opcional)",
+      "20 g de mantequilla sin sal para tostar el pan",
+      "10 g de sal marina fina y 3 g de pimienta negra recién molida"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1245,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta hamburguesa entrana y vacio a la parrilla de carbón, pica en molido grueso (disco de 6 mm) 360 g de entraña y 360 g de vacío bien fríos para armar cuatro medallones de 180 g con 20 % de grasa. Séllalos a 240 °C durante 3 minutos por lado hasta alcanzar 60 °C – 63 °C internos, funde provolone y sirve con chimichurri suave.",
+  "comparisonTable": {
+    "caption": "Parámetros de molienda, brasa y punto interno para hamburguesa de entraña y vacío",
+    "headers": [
+      "Etapa de cocción",
+      "Proporción / Gramaje",
+      "Temperatura clave",
+      "Tiempo y objetivo sensorial"
+    ],
+    "rows": [
+      [
+        "Blend entraña + vacío",
+        "50 % entraña + 50 % vacío (180 g/unidad)",
+        "0 °C – 3 °C al moler",
+        "Un solo pase en disco de 6 mm para textura fibrosa y jugosa"
+      ],
+      [
+        "Chimichurri suave",
+        "40 g perejil + 65 ml AOVE + 20 ml vinagre",
+        "Reposo 2 h a 18 °C",
+        "Acidez equilibrada sin ajo crudo agresivo que tape la carne"
+      ],
+      [
+        "Sellado sobre carbón",
+        "Brasa blanca de algarrobo o quebracho",
+        "240 °C – 260 °C en parrilla",
+        "3 min por cara; costra tostada sin llamaradas amargas"
+      ],
+      [
+        "Fundido y reposo",
+        "30 g provolone por medallón",
+        "60 °C – 63 °C internos",
+        "45 s con campana + 2 min de reposo sobre rejilla tibia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Apta para brasas",
+      "bestFor": "Sellar medallones de entraña y vacío sobre parrilla de carbón sin perder jugos",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso precurado de 26 cm",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Resiste brasa directa de carbón y leña sin deformarse",
+        "Sostiene 240 °C para reacción de Maillard rápida y pareja",
+        "Paredes de 4,8 cm que evitan goteo de grasa al carbón",
+        "Compatible con gas, inducción y horno"
+      ],
+      "pros": [
+        "Captura los jugos de la entraña evitando llamaradas de hollín",
+        "Permite fundir provolone tapando al final de la cocción",
+        "Dora los panes brioche en la grasa residual al instante"
+      ],
+      "cons": [
+        "Su peso de 2,4 kg requiere guante térmico junto a las brasas",
+        "Caben dos medallones de 180 g por tanda"
+      ],
+      "analysis": "Al picar entraña y vacío, cocinarlos directos sobre rejilla abierta provoca goteo al carbón y llamaradas con humo amargo. Apoyar la Lodge L10SK3 sobre la parrilla conserva el aroma a brasa mientras su superficie continua sella cada medallón de 180 g de forma uniforme. Sus 2,4 kg de hierro evitan caídas térmicas al apoyar carne fría, logrando costra crujiente en tres minutos y centro rosado. Al terminar, tuesta los panes brioche en segundos.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-combinar-entrana-y-vacio",
+      "heading": "Por qué el 50/50 de entraña y vacío supera a un corte único",
+      "level": 2,
+      "paragraphs": [
+        "La entraña aporta una intensidad férrica inconfundible en la parrilla sudamericana, pero picada sola resulta demasiado fibrosa si se pasa un minuto de fuego. El vacío equilibra el blend con su tejido graso más blando y mayor retención de jugo.",
+        "Mezclar 360 g de cada corte con un 20 % de grasa total y pasarlos una vez por disco de 6 mm produce medallones sueltos que mantienen mordida parrillera sin desarmarse."
+      ],
+      "bullets": [
+        "Retira la membrana gruesa externa de la entraña conservando su grasa veteada.",
+        "Enfría los cubos de carne 25 minutos en congelador antes de moler para que la grasa no se funda por fricción."
+      ]
+    },
+    {
+      "id": "chimichurri-suave-paso-a-paso",
+      "heading": "Paso 1: Chimichurri suave que realza sin ocultar la carne",
+      "level": 2,
+      "paragraphs": [
+        "Para no tapar la entraña con ajo crudo picante, hidrata 6 g de orégano seco en 20 ml de agua tibia y utiliza ajo confitado o escaldado 10 segundos en agua hirviendo.",
+        "Pica 40 g de perejil fresco a cuchillo e intégralo con 65 ml de aceite de oliva virgen extra, 20 ml de vinagre de vino tinto, 4 g de ají panca y 2 g de ají limo sin venas. Reposar dos horas redondea la acidez."
+      ],
+      "callout": {
+        "label": "Guiño criollo en la parrilla",
+        "text": "Cambiar el ají molido común por ají panca y ají limo sin venas suma un matiz frutal ahumado que combina muy bien con brasas de algarrobo."
+      }
+    },
+    {
+      "id": "armado-medallones-y-brasa",
+      "heading": "Paso 2: Formado de medallones de 180 g y punto de brasa",
+      "level": 2,
+      "paragraphs": [
+        "Divide los 720 g fríos en cuatro porciones de 180 g. Moldea discos de 11 cm de ancho y 2 cm de alto usando la prensa Cuisinart CSBP-100 con papel manteca sin apretar demasiado el centro.",
+        "Enciende carbón hasta tener brasas cubiertas de ceniza blanca a 240 °C – 260 °C y precalienta la sartén Lodge L10SK3 cinco minutos sobre la rejilla."
+      ]
+    },
+    {
+      "id": "sellado-fuerte-y-punto-interno",
+      "heading": "Paso 3: Sellado fuerte, provolone fundido y control con sonda",
+      "level": 2,
+      "paragraphs": [
+        "Salpimienta por fuera justo al apoyar en el hierro caliente. Sella 3 minutos sin mover la carne hasta obtener costra oscura; voltea, suma 30 g de provolone por unidad y cocina 2,5 minutos más tapando los últimos 45 segundos.",
+        "Comprueba el núcleo con el termómetro ThermoPro TP19H hasta marcar 60 °C – 63 °C y reposa 2 minutos sobre rejilla antes de montar."
+      ],
+      "bullets": [
+        "No aplastes los medallones de 180 g durante la cocción o perderás la grasa del vacío.",
+        "Tuesta las caras internas del pan brioche con 20 g de mantequilla durante 45 segundos."
+      ]
+    },
+    {
+      "id": "montaje-y-acompanamientos-parrilleros",
+      "heading": "Paso 4: Montaje limpio y guarniciones recomendadas",
+      "level": 2,
+      "paragraphs": [
+        "Pincela la base tostada con un hilo del aceite del chimichurri para proteger la miga, coloca el medallón con provolone derretido, agrega dos cucharadas de chimichurri suave y cierra con la tapa superior.",
+        "Sirve de inmediato sin lechugas acuosas que enfríen el corte, acompañado de papas nativas crocantes o choclo a la brasa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo clave para hamburguesas parrilleras consistentes",
+    "paragraphs": [
+      "Apoyar la sartén Lodge L10SK3 sobre el carbón evita perder grasa por la rejilla y logra una costra uniforme, mientras la prensa Cuisinart CSBP-100 calibra discos de 180 g parejos antes de cocinarlos.",
+      "El termómetro rápido ThermoPro TP19H elimina errores junto al humo y asegura retirar cada burger en 60 °C – 63 °C con jugosidad estable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo preparar esta hamburguesa de entraña y vacío en cocina de gas?",
+      "answer": "Sí. Precalienta la Lodge L10SK3 a 235 °C con extractor encendido, usa 5 ml de aceite neutro y sella 3 minutos por lado; añade 2 g de pimentón ahumado al chimichurri para evocar la brasa."
+    },
+    {
+      "question": "¿Cómo pedir la molienda al carnicero?",
+      "answer": "Pide un único pase por disco grueso de 6 mm u 8 mm con ambos cortes bien fríos. Una doble molienda fina vuelve la carne compacta y seca."
+    },
+    {
+      "question": "¿Qué queso sustituye bien al provolone?",
+      "answer": "El queso Edam o un queso paria semiduro en láminas finas de 3 mm funden muy bien sin opacar el sabor de la entraña."
+    },
+    {
+      "question": "¿Por qué reposar dos minutos tras retirar del fuego?",
+      "answer": "La temperatura sube unos 2 °C por inercia térmica y las fibras relajadas retienen los jugos dentro del medallón en lugar de derramarlos sobre el pan."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

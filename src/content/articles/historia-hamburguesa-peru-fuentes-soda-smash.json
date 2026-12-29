@@ -1,0 +1,192 @@
+{
+  "id": 78,
+  "slug": "historia-hamburguesa-peru-fuentes-soda-smash",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "guide",
+  "cluster": "negocio-y-tendencias-burger",
+  "title": "Historia de la Hamburguesa en el Perú: De Fuentes de Soda al Smash",
+  "metaDescription": "Guía técnica completa sobre historia de la hamburguesa en el peru: datos verificados, tablas prácticas, errores comunes y consejos aplicables en casa o negocio.",
+  "primaryKeyword": "historia de la hamburguesa en el peru",
+  "secondaryKeywords": [
+    "historia de la hamburguesa en el peru guia",
+    "historia de la hamburguesa en el peru peru",
+    "historia de la hamburguesa en el peru consejos"
+  ],
+  "searchIntentSummary": "Guía educativa en tendencia Google Trends respondiendo historia de la hamburguesa en el peru con datos técnicos y tablas",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge LDP3",
+    "Bosch ProPower MFW67440"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La historia de la hamburguesa en el Perú inició en los años cincuenta con las fuentes de soda limeñas inspiradas en el diner estadounidense —como Tip Top en 1954—, que crearon la emblemática Hamburguesa Royal con queso edam y huevo frito. Tras el auge parrillero de Bembos desde 1988 y el circuito gourmet de los 2010, el formato evolucionó hacia las actuales smash burgers.",
+  "comparisonTable": {
+    "caption": "Evolución histórica y culinaria de la hamburguesa en el Perú",
+    "headers": [
+      "Etapa histórica",
+      "Década",
+      "Cocción y carne",
+      "Sellos peruanos y referentes"
+    ],
+    "rows": [
+      [
+        "Fuentes de soda clásicas",
+        "1950 – 1970",
+        "Disco 150 g a la plancha",
+        "Queso edam, huevo frito (Royal), Tip Top (1954)"
+      ],
+      [
+        "Cadenas locales y carretillas",
+        "1980 – 2000",
+        "Parrilla al carbón o plancha",
+        "Papas al hilo, plátano (A lo Pobre), ajíes, Bembos (1988)"
+      ],
+      [
+        "Ola gourmet artesanal",
+        "2010 – 2018",
+        "Medallón 200 g término medio",
+        "Pan brioche, asado de tira, quesos andinos, Papacho's"
+      ],
+      [
+        "Era Smash y Dark Kitchens",
+        "2019 – Hoy",
+        "Bolas 85 g prensadas a 240 °C",
+        "Pan de papa, cheddar americano, bordes crocantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "badge": "Plancha histórica y smash",
+      "bestFor": "Replicar la fuente de soda limeña de 1954 y el sellado ultra caliente smash",
+      "priceRange": "45 € – 65 € / $35 – $50",
+      "keySpecs": [
+        "Superficie lisa continua de 42,5 x 24,1 cm en hierro fundido precurado",
+        "Peso de 4,2 kg con alta retención calorífica sin caídas bruscas",
+        "Doble cara (plana y acanalada) compatible con dos hornallas"
+      ],
+      "pros": [
+        "Permite cocinar la carne junto al huevo frito de la clásica Royal",
+        "Alcanza 240 °C estables para lograr encaje caramelizado en smash burgers",
+        "Tuesta el pan en mantequilla de forma uniforme sin quemarlo"
+      ],
+      "cons": [
+        "Necesita 8 minutos de precalentamiento parejo antes de empezar",
+        "Requiere secado al fuego y película fina de aceite tras lavarla"
+      ],
+      "analysis": "La tradición hamburguesera peruana nació literalmente sobre una plancha plana antes de pasar al carbón parrillero de los años ochenta. En las fuentes de soda limeñas de mediados del siglo XX, el secreto estaba en esa gran placa metálica continua donde convivían la carne sazonada, el huevo frito de la Hamburguesa Royal y el pan dorado en mantequilla. La cara lisa de la Lodge LDP3 traslada con fidelidad ese mismo flujo de trabajo a cualquier cocina doméstica o barra compacta. Su robusta masa térmica de 4,2 kg en hierro fundido precurado evita que la superficie se enfríe al contacto con ingredientes refrigerados: puedes trabajar a 180 °C para preparar una Royal nostálgica con yema jugosa sin quemar el huevo, o llevarla a 240 °C sobre dos quemadores para aplastar bolas de 85 gramos y lograr el encaje caramelizado por reacción de Maillard que define al movimiento smash actual en Lima y provincias.",
+      "queryES": "Lodge LDP3 plancha hierro fundido",
+      "queryUS": "Lodge LDP3 cast iron griddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fuentes-de-soda-1950",
+      "heading": "Años 50: las fuentes de soda limeñas y el nacimiento de la Royal",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros países de la región, en Lima la hamburguesa arraigó tres décadas antes de las franquicias globales gracias a las fuentes de soda de avenidas como Arenales, Arequipa y Larco. El hito fundacional llegó en 1954 con Tip Top y su servicio al auto.",
+        "De aquellas barras con milkshakes de lúcuma surgió el aporte más duradero del recetario nacional: la Hamburguesa Royal, coronada con queso edam fundido, huevo frito al momento, tomate, lechuga picada y mayonesa casera."
+      ],
+      "bullets": [
+        "El servicio 'drive-in' limeño permitía comer dentro del automóvil en bandejas acopladas.",
+        "El queso edam reemplazó al cheddar estadounidense por sabor y disponibilidad local."
+      ]
+    },
+    {
+      "id": "bembos-y-carretillas-1988",
+      "heading": "De Bembos (1988) a las carretillas nocturnas: carbón y cremas criollas",
+      "level": 2,
+      "paragraphs": [
+        "En 1988 nació Bembos en Miraflores apostando por carne cocida al carbón y combinaciones peruanas audaces como 'A lo Pobre' (con huevo y plátano frito). Cuando las cadenas multinacionales ingresaron al país en los noventa, ya existía una identidad local muy marcada.",
+        "Al mismo tiempo, sangucherías de barrio y carretillas consolidaron panes generosos rellenos de carne condimentada, papas al hilo crocantes y dispensadores libres de ají pollero, rocoto y salsa golf."
+      ],
+      "callout": {
+        "label": "Identidad Propia",
+        "text": "Perú destaca en Latinoamérica por el peso cultural de sus marcas locales y cremas de ají, que transformaron un sándwich estadounidense en un formato criollo nocturno insustituible."
+      }
+    },
+    {
+      "id": "revolucion-gourmet-2010",
+      "heading": "La década de 2010: cortes nobles, término medio y pan brioche",
+      "level": 2,
+      "paragraphs": [
+        "Con el auge de la gastronomía peruana, hacia 2010 emergieron hamburgueserías de autor enfocadas en la calidad cárnica pura. Se dejaron atrás los rellenos condimentados con pan rallado para moler cortes sin aditivos como asado de tira, bife ancho y pecho.",
+        "Este ciclo popularizó el medallón grueso de 180 a 220 gramos servido al término medio (60 °C) sobre pan brioche de mantequilla, acompañado de quesos madurados andinos o cecina amazónica."
+      ],
+      "bullets": [
+        "Paso del disco fino bien cocido al medallón jugoso de dos centímetros de alto.",
+        "Consolidación de bares cerveceros y locales especializados en Miraflores y Barranco."
+      ]
+    },
+    {
+      "id": "fiebre-smash-burgers-actual",
+      "heading": "El presente: por qué la smash burger conquistó Lima y provincias",
+      "level": 2,
+      "paragraphs": [
+        "Desde 2019 y con fuerza pospandemia, la tendencia regresó a la plancha ardiente. La smash burger —dos bolas de 80 a 90 gramos aplastadas sobre acero a más de 235 °C— entrega bordes crujientes de encaje y se adapta mucho mejor al delivery sin perder punto.",
+        "Hoy conviven las fuentes de soda de 1954, las carretillas nocturnas y barras smash especializadas en distritos limeños, Arequipa, Trujillo, Huancayo y Cusco."
+      ],
+      "bullets": [
+        "El pan de papa esponjoso desplazó al brioche pesado en propuestas smash.",
+        "Minimalismo en toppings: doble cheddar americano, pickles y emulsiones suaves."
+      ]
+    },
+    {
+      "id": "legado-en-cocina-actual",
+      "heading": "Cómo conviven hoy estos tres estilos en tu propia plancha",
+      "level": 2,
+      "paragraphs": [
+        "Cada etapa dejó técnicas valiosas que puedes aplicar en casa según el antojo. Para una Royal nostálgica basta un disco de 150 g cocido a temperatura media junto a un huevo frito y queso edam.",
+        "Si buscas textura crocante moderna, muele aguja y pecho 80/20, prensa con fuerza durante diez segundos sobre hierro fundido muy caliente y remata con una pizca de ají amarillo emulsionado."
+      ],
+      "bullets": [
+        "Nunca agregues huevo ni pan rallado dentro de la carne si buscas sabor limpio a res.",
+        "Acompaña con papa amarilla o Yungay peruana en doble fritura crujiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para recrear la historia burger peruana en casa",
+    "paragraphs": [
+      "Tanto si quieres homenajear la plancha limeña de los años cincuenta como dominar el smash contemporáneo, necesitas tres elementos: una plancha gruesa de hierro o acero al carbono, una espátula biselada rígida y carne recién molida con 20 % a 25 % de grasa.",
+      "Evita las sartenes finas antiadherentes: no resisten el prensado directo ni transfieren el calor necesario para caramelizar los jugos de la res."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál fue la primera gran fuente de soda hamburguesera del Perú?",
+      "answer": "Tip Top, fundada en 1954 en Lima, es reconocida como la gran pionera que introdujo la cultura de la hamburguesa a la plancha, los milkshakes clásicos y la célebre Hamburguesa Royal."
+    },
+    {
+      "question": "¿Por qué se llama Hamburguesa Royal en Perú?",
+      "answer": "Así bautizaron las fuentes de soda limeñas del siglo XX a la hamburguesa clásica coronada con queso fundido y un huevo frito a la plancha, nombre que se volvió estándar nacional."
+    },
+    {
+      "question": "¿Qué diferencia a una hamburguesa peruana tradicional de una smash burger?",
+      "answer": "La tradicional usa discos de 130 a 150 g cocidos a calor medio y cremas abundantes o huevo; la smash burger aplasta bolas de 80–90 g a 240 °C para formar costra crocante con pan de papa y cheddar."
+    },
+    {
+      "question": "¿Qué ingredientes peruanos definieron la identidad local de la hamburguesa?",
+      "answer": "Destacan el huevo frito de la Royal, el plátano maduro frito ('A lo Pobre'), las papas al hilo crocantes y las cremas de ají pollero, rocoto y ají amarillo."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-cuesta-abrir-dark-kitchen-hamburguesas-peru",
+    "como-calcular-food-cost-hamburguesa-peru",
+    "packaging-delivery-hamburguesas-anti-humedad",
+    "mejores-prensas-smash-burger"
+  ]
+}

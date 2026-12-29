@@ -1,0 +1,220 @@
+{
+  "id": 367,
+  "slug": "receta-hamburguesa-espinaca-ricotta-limon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Vegetariana de Espinaca, Ricotta y Limón",
+  "metaDescription": "Prepara receta hamburguesa espinaca y ricotta con pesos en gramos y técnica paso a paso: Ligera, cremosa por dentro y con costra dorada de panko por fuera. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa espinaca y ricotta",
+  "secondaryKeywords": [
+    "como hacer hamburguesa espinaca y ricotta",
+    "receta hamburguesa espinaca y ricotta casera",
+    "receta hamburguesa espinaca y ricotta paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa espinaca y ricotta: Ligera, cremosa por dentro y con costra dorada de panko por fuera",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 10,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "135 g por hamburguesa",
+    "ingredients": [
+      "250 g de espinaca fresca (140 g tras blanquear y exprimir)",
+      "220 g de ricotta fresca escurrida 30 minutos",
+      "50 g de parmesano rallado fino",
+      "65 g de panko japonés (40 g mezcla, 25 g rebozado)",
+      "1 huevo mediano (55 g)",
+      "10 g de ralladura de limón + 10 ml de jugo",
+      "6 g de ajo rallado y 30 g de cebolla blanca picada",
+      "4 g de sal, 2 g de pimienta negra y 1 g de nuez moscada",
+      "25 ml de aceite de oliva virgen extra",
+      "4 panes brioche (75 g c/u) con 20 g de mantequilla",
+      "80 g de yogur griego con limón, 10 g de eneldo y 40 g de rúcula"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la receta hamburguesa espinaca y ricotta cremosa por dentro y crujiente por fuera, drena 220 g de ricotta 30 minutos y exprime 250 g de espinaca blanqueada hasta lograr 140 g secos. Mezcla con parmesano, limón, huevo y 40 g de panko; reboza discos de 135 g en panko y séllalos en hierro a 195 °C por 3 minutos por lado hasta 72 °C internos.",
+  "comparisonTable": {
+    "caption": "Guía técnica de humedad, gramajes y temperaturas",
+    "headers": [
+      "Componente",
+      "Gramaje (4 raciones)",
+      "Temperatura",
+      "Tiempo y objetivo"
+    ],
+    "rows": [
+      [
+        "Espinaca blanqueada",
+        "250 g -> 140 g seca",
+        "100 °C + baño frío",
+        "45 s hervor y prensado total"
+      ],
+      [
+        "Ricotta escurrida",
+        "220 g netos",
+        "4 °C en nevera",
+        "30 min drenando suero en colador"
+      ],
+      [
+        "Medallón formado",
+        "4 x 135 g",
+        "4 °C reposo",
+        "20 min para hidratar panko"
+      ],
+      [
+        "Sellado en hierro",
+        "25 ml aceite oliva",
+        "190 °C – 200 °C",
+        "3 min/lado hasta 72 °C internos"
+      ],
+      [
+        "Pan brioche",
+        "4 x 75 g + 20 g mantequilla",
+        "170 °C",
+        "45 s hasta sellar la miga"
+      ],
+      [
+        "Salsa yogur-limón",
+        "95 g totales",
+        "4 °C – 8 °C",
+        "Untar en frío para aportar frescor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 26 cm (10.25\")",
+      "badge": "Dorado uniforme",
+      "bestFor": "Sellar medallones vegetales con costra de panko sin desarmarlos ni absorber aceite",
+      "category": "Sartén de hierro fundido",
+      "materialSpec": "Hierro fundido grueso de 26 cm precurado",
+      "originSpec": "Fabricada en EE. UU.",
+      "priceRange": "35 € – 48 € / $25 – $35",
+      "keySpecs": [
+        "Diámetro de 26 cm para 3 o 4 discos juntos",
+        "Retención térmica estable que evita humedad atrapada",
+        "Compatible con gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "Dora el panko en 3 minutos de manera pareja",
+        "No pierde calor al apoyar discos fríos",
+        "Tuesta los panes con mantequilla justo antes"
+      ],
+      "cons": [
+        "Pesa 2,4 kg, conviene usar protector de mango",
+        "Debe secarse al fuego tras lavarla"
+      ],
+      "analysis": "Los medallones vegetarianos con queso blando suelen fracasar en sartenes antiadherentes finas porque el vapor de la ricotta y la espinaca enfría la superficie y ablanda el empanizado antes de dorarlo. Con la sartén Lodge L10SK3 precalentada cuatro minutos a fuego medio, su gruesa masa de hierro fundido mantiene una temperatura estable cercana a 195 °C incluso cuando apoyas varios discos fríos de 135 gramos al mismo tiempo. Ese golpe de calor constante deshidrata al instante la capa superficial de panko japonés, creando una costra crujiente de tono avellana sin necesidad de sumergir la hamburguesa en fritura profunda. Además, su superficie precurada y aceitada facilita deslizar una espátula ancha por debajo sin quebrar el interior cremoso de ricotta y queso parmesano, y sirve previamente para sellar las caras internas de los cuatro panes brioche con mantequilla, logrando una textura limpia, dorada y libre de adherencias molestas durante todo el servicio en casa.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 10.25 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-controlar-humedad-espinaca-ricotta",
+      "heading": "Control de humedad: el secreto de la hamburguesa de espinaca y ricotta",
+      "level": 2,
+      "paragraphs": [
+        "El error más común en una receta hamburguesa espinaca y ricotta casera es incorporar la espinaca picada en crudo o usar ricotta recién sacada del envase. Ambos superan el 80 % de agua, ablandando la masa al tocar el calor.",
+        "Drenar la ricotta en colador fino con gasa durante 30 minutos y exprimir la espinaca blanqueada hasta reducir 250 g crudos a 140 g secos garantiza un centro cremoso que conserva su forma."
+      ],
+      "bullets": [
+        "Blanquea las hojas 45 segundos en agua hirviendo y enfría en agua con hielo.",
+        "Estruja la espinaca en un paño limpio hasta que no caiga una gota.",
+        "Pesa 220 g netos de ricotta firme y sin suero."
+      ]
+    },
+    {
+      "id": "paso-1-masa-aromatica-y-reposo",
+      "heading": "Paso 1: Mezcla aromática con limón, parmesano y reposo en frío",
+      "level": 2,
+      "paragraphs": [
+        "Pica la espinaca exprimida y únela con los 220 g de ricotta escurrida, 50 g de parmesano rallado, 30 g de cebolla blanca salteada dos minutos, 6 g de ajo rallado y la ralladura más jugo de limón.",
+        "Agrega el huevo batido, sal, pimienta, nuez moscada y 40 g de panko japonés. Mezcla sin aplastar y refrigera 20 minutos para hidratar el panko."
+      ],
+      "callout": {
+        "label": "Nota cítrica",
+        "text": "Ralla solo la parte superficial de la cáscara sin llegar a la capa blanca amarga; el limón sutil aporta un aroma vivo frente a la ricotta."
+      }
+    },
+    {
+      "id": "paso-2-formado-y-costra-de-panko",
+      "heading": "Paso 2: Formado uniforme y empanizado crujiente en panko",
+      "level": 2,
+      "paragraphs": [
+        "Divide la masa fría en cuatro discos de 135 g y unos 2 cm de grosor. Para lograr altura pareja, coloca cada porción entre papel manteca y presiona suavemente en frío con la prensa Cuisinart CSBP-100.",
+        "Reboza ambas caras y bordes con los 25 g restantes de panko seco para crear una corteza aireada."
+      ],
+      "bullets": [
+        "Nunca aplastes este disco en la sartén caliente como una smash burger de res.",
+        "El panko absorbe menos aceite que el pan molido fino."
+      ]
+    },
+    {
+      "id": "paso-3-sellado-en-hierro-y-temperatura",
+      "heading": "Paso 3: Sellado en sartén de hierro a 195 °C y punto seguro",
+      "level": 2,
+      "paragraphs": [
+        "Tuesta los panes en la Lodge L10SK3 con 20 g de mantequilla por 45 segundos y resérvalos. Añade 25 ml de aceite de oliva y estabiliza a 195 °C.",
+        "Cocina los discos 3 minutos por lado sin moverlos y confirma con el termómetro ThermoPro TP19H que el centro alcance 72 °C para cuajar el huevo interno."
+      ]
+    },
+    {
+      "id": "paso-4-salsa-yogur-y-montaje",
+      "heading": "Paso 4: Salsa ligera de yogur y montaje equilibrado",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla 80 g de yogur griego con 5 ml de jugo de limón, 10 g de eneldo o culantro picado, sal y pimienta negra.",
+        "Unta la base del pan tostado, agrega rúcula fresca para aportar un contraste ligeramente picante, apoya el medallón dorado y cierra con la corona untada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para dorar hamburguesas vegetarianas sin romperlas",
+    "paragraphs": [
+      "La masa de hierro de la Lodge L10SK3 evita caídas de calor y dora el panko con rapidez, mientras la prensa Cuisinart CSBP-100 en frío uniforma el grosor de los cuatro medallones.",
+      "Medir 72 °C en el centro con el ThermoPro TP19H evita abrir la hamburguesa para revisar su cocción."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta hamburguesa de espinaca y ricotta en horno o freidora de aire?",
+      "answer": "Sí. Rocía los discos rebozados con aceite en aerosol y cocina a 200 °C por 16 minutos en horno o a 190 °C por 12 minutos en freidora de aire hasta lograr 72 °C internos."
+    },
+    {
+      "question": "¿Cómo evitar que quede demasiado blanda al morderla?",
+      "answer": "Drena la ricotta 30 minutos, exprime la espinaca hasta pesar 140 g secos y respeta los 20 minutos de reposo en nevera antes de formar los discos."
+    },
+    {
+      "question": "¿Se pueden congelar los medallones ya formados?",
+      "answer": "Sí, congela los discos rebozados separados por papel manteca hasta 2 meses y cocínalos directo a 175 °C unos 5 minutos por lado."
+    },
+    {
+      "question": "¿Qué sustituye al panko japonés?",
+      "answer": "Pan blanco seco triturado en trozos gruesos o copos de avena molidos gruesos dentro de la mezcla."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

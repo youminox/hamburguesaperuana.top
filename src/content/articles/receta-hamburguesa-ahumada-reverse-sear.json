@@ -1,0 +1,233 @@
+{
+  "id": 342,
+  "slug": "receta-hamburguesa-ahumada-reverse-sear",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Ahumada Low & Slow (Técnica Reverse Sear)",
+  "metaDescription": "Prepara receta hamburguesa ahumada reverse sear con pesos en gramos y técnica paso a paso: Ahumado suave a 110 °C hasta 57 °C internos y sellado final feroz. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa ahumada reverse sear",
+  "secondaryKeywords": [
+    "como hacer hamburguesa ahumada reverse sear",
+    "receta hamburguesa ahumada reverse sear casera",
+    "receta hamburguesa ahumada reverse sear paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa ahumada reverse sear: Ahumado suave a 110 °C hasta 57 °C internos y sellado final feroz",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "servings": 2,
+    "difficulty": "Media",
+    "pattyWeight": "200 g por medallón grueso (400 g totales)",
+    "ingredients": [
+      "400 g de carne molida 80/20 (240 g de aguja y 160 g de asado de tira)",
+      "2 panes brioche artesanales de 85 g cada uno",
+      "6 g de sal gruesa parrillera + 3 g de pimienta negra recién molida",
+      "2 g de ajo granulado + 1,5 g de pimentón ahumado dulce",
+      "2 láminas (40 g) de queso cheddar maduro o gouda curado",
+      "60 g de cebolla blanca en aros finos + 15 g de mantequilla sin sal",
+      "30 g de salsa BBQ ahumada artesanal o mayonesa con ají limo",
+      "80 g de astillas o chunks de madera de nogal, manzano o algarrobo"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar esta receta hamburguesa ahumada reverse sear necesitas medallones gruesos de 200 g con proporción grasa 80/20, ahumados indirectamente a 110 °C hasta alcanzar 57 °C internos con sonda rápida. Tras un reposo breve de 5 minutos, se sellan en hierro fundido a 260 °C durante 45 segundos por cara para obtener costra Maillard intensa y centro rosado uniforme.",
+  "comparisonTable": {
+    "caption": "Fases térmicas, gramajes y metas de cocción para el método reverse sear",
+    "headers": [
+      "Fase / Elemento",
+      "Cantidad / Peso",
+      "Temperatura objetivo",
+      "Tiempo y efecto buscado"
+    ],
+    "rows": [
+      [
+        "Blend 80/20 grueso",
+        "2 medallones de 200 g",
+        "4 °C al entrar al humo",
+        "3,5 cm de grosor para evitar sobrecocción"
+      ],
+      [
+        "Ahumado indirecto",
+        "80 g de madera seca",
+        "105–115 °C en cámara",
+        "35–45 min hasta 57 °C internos"
+      ],
+      [
+        "Reposo intermedio",
+        "Tabla sin cubrir",
+        "Descenso superficial breve",
+        "5 min mientras calienta la sartén"
+      ],
+      [
+        "Sellado feroz",
+        "Sartén hierro fundido",
+        "255–270 °C en superficie",
+        "45 s por cara + 20 s fundido de queso"
+      ],
+      [
+        "Pan brioche",
+        "2 piezas de 85 g",
+        "170 °C en mantequilla",
+        "35 s para barrera contra jugos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "badge": "Precisión térmica",
+      "bestFor": "Detectar el corte exacto a 57 °C internos durante el ahumado inverso",
+      "priceRange": "18 € – 26 € / $16 – $23",
+      "keySpecs": [
+        "Lectura en 2 a 3 segundos con precisión de ±0,5 °C",
+        "Sonda plegable de acero inoxidable con punta fina de 11 cm",
+        "Pantalla retroiluminada giratoria de 180° y cuerpo impermeable IP65"
+      ],
+      "pros": [
+        "Evita que el medallón pase de 57 °C antes del sellado final",
+        "Imán trasero para tenerlo pegado a la parrilla o campana",
+        "Calibrable en casa con agua y hielo para uso prolongado"
+      ],
+      "cons": [
+        "No está diseñado para quedar dentro del ahumador cerrado",
+        "Requiere abrir la tapa un segundo para tomar la lectura"
+      ],
+      "analysis": "En una hamburguesa ahumada reverse sear, calcular el tiempo a ojo arruina todo el trabajo previo: basta un exceso de cinco minutos en el humo para pasar de un punto jugoso a un medallón seco tras el sellado final. El ThermoPro TP19H resuelve ese margen estrecho gracias a su punta delgada que pincha el centro lateral sin abrir grietas por donde escape el jugo. En dos segundos sabes si la carne está en 55 °C, 57 °C o lista para bajar de la rejilla, con pantalla retroiluminada visible frente al humo nocturno.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué funciona el reverse sear en hamburguesas gruesas",
+      "paragraphs": [
+        "El método inverso nace en cortes gruesos de res, pero transforma una hamburguesa artesanal de 200 gramos. Al cocinar primero a baja temperatura, la proteína se contrae de forma gradual y retiene mucha más humedad que bajo fuego directo.",
+        "Además, la superficie llega seca al sellado final. Sin agua superficial que hierva, la reacción de Maillard arranca enseguida en hierro fundido, creando costra crujiente sin banda gris."
+      ],
+      "bullets": [
+        "Nunca apliques esta técnica en bolas smash de 80 g; necesitas al menos 3,5 cm de espesor.",
+        "La carne fría absorbe mejor los compuestos aromáticos del humo en los primeros 20 minutos."
+      ],
+      "callout": {
+        "label": "Regla del 80/20",
+        "text": "Combina 60 % de aguja con 40 % de asado de tira molido una sola vez en disco grueso de 6 mm para mantener textura aireada."
+      }
+    },
+    {
+      "heading": "Formado del medallón y sazonado seco previo",
+      "paragraphs": [
+        "Divide los 400 g de carne fría en dos porciones de 200 g. Forma discos de 10 cm de diámetro por 3,5 cm de alto compactando solo los bordes externos para que no se abran en la rejilla.",
+        "Mezcla sal gruesa, pimienta negra, ajo granulado y pimentón ahumado. Espolvorea sobre ambas caras y refrigera 15 minutos mientras estabilizas la parrilla."
+      ],
+      "bullets": [
+        "No mezcles la sal dentro de la carne picada; desnaturaliza proteínas y endurece el centro.",
+        "Presiona suave el centro con dos dedos creando una leve depresión de 3 mm."
+      ]
+    },
+    {
+      "heading": "Ahumado suave a 110 °C hasta los 57 °C internos",
+      "paragraphs": [
+        "Configura tu parrilla con tapa en dos zonas: brasas a un extremo y rejilla en el opuesto. Añade 80 g de madera de manzano, nogal o algarrobo para humo azul fino.",
+        "Coloca la carne en zona indirecta a 110 °C constantes. A los 30 minutos mide por el costado con el ThermoPro TP19H y retira cuando el núcleo marque 57 °C."
+      ],
+      "table": {
+        "headers": [
+          "Punto deseado al servir",
+          "Retiro del humo",
+          "Temperatura tras sellado",
+          "Textura interna"
+        ],
+        "rows": [
+          [
+            "Término medio jugoso",
+            "54 °C",
+            "60–62 °C",
+            "Centro rojo cálido y muy tierno"
+          ],
+          [
+            "Tres cuartos equilibrado",
+            "57 °C",
+            "63–65 °C",
+            "Centro rosado jugoso, grasa fundida"
+          ],
+          [
+            "Bien cocida sin secar",
+            "63 °C",
+            "69–71 °C",
+            "Sin centro rojo pero con humedad"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reposo de 5 minutos y sellado feroz en hierro fundido",
+      "paragraphs": [
+        "Mientras la carne reposa cinco minutos sobre tabla limpia, precalienta una sartén Lodge L10SK3 a 260 °C sobre hornilla o brasas. Unta apenas 5 ml de aceite de alto punto de humo.",
+        "Apoya los medallones y presiona un instante con la pala Cuisinart CSBP-100 para asegurar contacto sin exprimir jugos. Sella 45 segundos, voltea, pon el cheddar y retira tras 45 segundos."
+      ],
+      "callout": {
+        "label": "Seguridad con carne molida",
+        "text": "Si usas carne molida comercial en lugar de cortes enteros molidos en casa al momento, retira del humo a 63 °C para terminar cerca de 71 °C."
+      }
+    },
+    {
+      "heading": "Tostado del brioche y montaje equilibrado",
+      "paragraphs": [
+        "Aprovecha el calor residual bajando el fuego y derrite 15 g de mantequilla para dorar el brioche durante 35 segundos. El sabor ahumado pide acompañamientos sobrios que respeten la madera.",
+        "Unta 15 g de BBQ ahumada o mayonesa de ají limo en la base, apoya el medallón con cheddar, suma cebolla blanca y cierra con la tapa tibia."
+      ],
+      "bullets": [
+        "Evita exceso de tomate o lechuga acuosa; diluyen el aroma del ahumado.",
+        "Sirve tras 2 minutos de asentamiento para que la costra siga firme."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas clave para dominar el ahumado inverso",
+    "paragraphs": [
+      "El éxito del reverse sear depende del control térmico preciso. Sin un termómetro rápido como el ThermoPro TP19H es fácil pasarse de los 57 °C y secar el centro durante el sellado.",
+      "Para la costra final, la sartén Lodge L10SK3 entrega calor uniforme superior a cualquier rejilla abierta, mientras la pala Cuisinart CSBP-100 manipula discos gruesos sin romper la corteza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta hamburguesa ahumada reverse sear sin ahumador profesional?",
+      "answer": "Sí. En cualquier parrilla de carbón con tapa, agrupa las brasas a un lado, pon la carne en el opuesto y coloca dos trozos de madera sobre el carbón."
+    },
+    {
+      "question": "¿Por qué se retira del humo a 57 °C si luego vuelve al fuego?",
+      "answer": "Durante los 90 segundos totales en hierro fundido a 260 °C, la temperatura del núcleo sube entre 5 °C y 7 °C adicionales por conducción residual, terminando en 63–65 °C."
+    },
+    {
+      "question": "¿Qué madera combina mejor con la carne de res molida?",
+      "answer": "El nogal americano y el roble dan notas intensas clásicas, mientras que el algarrobo peruano o el manzano aportan un dulzor amable sin amargar la grasa."
+    },
+    {
+      "question": "¿Sirve usar carne 90/10 baja en grasa para este método?",
+      "answer": "No es recomendable. Una cocción lenta de 40 minutos necesita al menos un 20 % de grasa intramuscular para mantener la mordida jugosa."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

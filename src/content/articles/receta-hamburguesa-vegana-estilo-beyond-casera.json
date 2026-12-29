@@ -1,0 +1,234 @@
+{
+  "id": 359,
+  "slug": "receta-hamburguesa-vegana-estilo-beyond-casera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Vegana Estilo Beyond Casera Jugosa",
+  "metaDescription": "Prepara receta hamburguesa vegana estilo beyond casera con pesos en gramos y técnica paso a paso: Proteína vegetal, remolacha, aceite de coco sólido y levadura nutricional. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa vegana estilo beyond casera",
+  "secondaryKeywords": [
+    "como hacer hamburguesa vegana estilo beyond casera",
+    "receta hamburguesa vegana estilo beyond casera casera",
+    "receta hamburguesa vegana estilo beyond casera paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa vegana estilo beyond casera: Proteína vegetal, remolacha, aceite de coco sólido y levadura nutricional",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 8,
+    "servings": 4,
+    "difficulty": "Media",
+    "pattyWeight": "130 g por hamburguesa",
+    "ingredients": [
+      "120 g de proteína vegetal texturizada fina (arveja o soya)",
+      "220 ml de caldo de hongos caliente + 20 ml de sillao oscuro",
+      "65 g de remolacha (betarraga) cruda rallada muy fina",
+      "45 g de aceite de coco refinado sólido bien frío",
+      "22 g de levadura nutricional en copos",
+      "28 g de almidón de papa o fécula de maíz",
+      "12 g de cáscara de psyllium molida (o 15 g de linaza molida)",
+      "10 ml de aceite neutro para hidratar + 10 ml para sellar",
+      "4 g de cebolla en polvo + 4 g de ajo en polvo + 3 ml de humo líquido + 5 g de sal"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para replicar una receta de hamburguesa vegana estilo Beyond casera, hidrata 120 g de proteína texturizada en caldo con sillao y humo líquido, mezcla con 65 g de remolacha cruda rallada, 22 g de levadura nutricional, 28 g de almidón de papa, 12 g de psyllium y 45 g de aceite de coco sólido en cubos fríos antes de sellar a 215 °C.",
+  "comparisonTable": {
+    "caption": "Ingeniería de ingredientes para replicar jugosidad, color y marmoleo",
+    "headers": [
+      "Componente",
+      "Peso exacto",
+      "Temperatura",
+      "Efecto que replica"
+    ],
+    "rows": [
+      [
+        "Proteína texturizada",
+        "120 g seca (~320 g húmeda)",
+        "Hidratada a 80 °C, luego fría",
+        "Fibra granular firme al morder"
+      ],
+      [
+        "Aceite de coco sólido",
+        "45 g picado a 4 mm",
+        "Frío a 4 °C hasta sartén",
+        "Grasa marmolada que funde al calor"
+      ],
+      [
+        "Remolacha rallada",
+        "65 g cruda fina",
+        "Pasa de rojo a marrón a 215 °C",
+        "Aspecto visual de carne sellada"
+      ],
+      [
+        "Levadura y sillao",
+        "22 g + 20 ml",
+        "Integrados en base tibia",
+        "Fondo umami y notas tostadas"
+      ],
+      [
+        "Psyllium + almidón",
+        "12 g + 28 g",
+        "Reposo frío 30 min",
+        "Retiene jugos sin huevo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido Precurada de 30,5 cm",
+      "badge": "Marmoleo perfecto",
+      "bestFor": "Sellar discos con aceite de coco sólido sin hervir la remolacha",
+      "priceRange": "38 € – 52 € / $25 – $35",
+      "keySpecs": [
+        "Base de hierro fundido de 30,5 cm con alta retención calórica",
+        "Paredes de 5 cm que contienen salpicaduras del coco fundido",
+        "Superficie apta para espátula metálica rígida"
+      ],
+      "pros": [
+        "Oxida el rojo de la remolacha a marrón tostado en 3 minutos",
+        "Sostiene 215 °C cuando el aceite de coco empieza a fundirse",
+        "Acomoda cuatro discos de 130 g con espacio libre"
+      ],
+      "cons": [
+        "Produce humo si rebasas los 230 °C con el aceite de coco",
+        "Pesa 3,6 kg y exige manejo a dos manos"
+      ],
+      "analysis": "Una hamburguesa estilo Beyond casera depende de un choque térmico rápido y controlado: los cubitos fríos de aceite de coco sólido deben fundirse de forma progresiva por dentro mientras la superficie exterior sella al instante. En sartenes livianas de aluminio, la masa fría recién salida del refrigerador desploma la temperatura y la remolacha rallada queda cocida con tono rosado opaco en lugar de marrón tostado. La Lodge L10SK3 sostiene los 215 °C estables desde el primer contacto, activa el almidón de papa y el psyllium para retener la jugosidad interna y genera una costra oscura y crocante en tres minutos por cara, con espacio sobrado para sellar cuatro discos de 130 gramos sin acumulación de vapor.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hidratación umami de la proteína vegetal sin exceso de agua",
+      "paragraphs": [
+        "Para dominar cómo hacer hamburguesa vegana estilo Beyond casera con mordida elástica, hidrata 120 g de proteína vegetal texturizada fina en 220 ml de caldo de hongos caliente con 20 ml de sillao oscuro, 10 ml de aceite neutro y 3 ml de humo líquido.",
+        "Tapa 12 minutos hasta absorber todo el líquido y deja enfriar por completo. Si sobra caldo en el fondo, presiona suave en colador para no aguar la mezcla."
+      ],
+      "bullets": [
+        "Elige texturizado fino (2 a 4 mm) para imitar la carne molida.",
+        "Usa aceite de coco refinado sin aroma; evita el coco virgen."
+      ],
+      "callout": {
+        "label": "Clave sensorial",
+        "text": "Enfriar la proteína antes de mezclar el aceite de coco evita que la grasa se derrita antes de entrar a la plancha."
+      }
+    },
+    {
+      "heading": "El truco del aceite de coco sólido y la remolacha rallada",
+      "paragraphs": [
+        "Ralla 65 g de remolacha cruda por el lado fino del rallador para aportar color rojo que cambiará a marrón al sellar. Pica aparte 45 g de aceite de coco refinado muy frío en cubos de 4 mm.",
+        "Mezcla la proteína fría con la remolacha, 22 g de levadura nutricional, 28 g de almidón de papa, 12 g de psyllium, 4 g de ajo en polvo, 4 g de cebolla en polvo y 5 g de sal. Al final integra los cubitos de coco sin calentarlos con las manos."
+      ],
+      "bullets": [
+        "Psyllium y almidón gelifican los jugos imitando colágeno fundido.",
+        "Si reemplazas el psyllium por 15 g de linaza molida, reposa 10 minutos extra."
+      ]
+    },
+    {
+      "heading": "Prensado en frío y sellado a 215 °C en hierro fundido",
+      "paragraphs": [
+        "Divide la masa en cuatro discos de 130 g entre papel manteca y presiona con la prensa Cuisinart CSBP-100 hasta lograr 1,8 cm de espesor. Refrigera 30 minutos para endurecer el coco.",
+        "Calienta la Lodge L10SK3 a 215 °C con 10 ml de aceite neutro. Sella 3 minutos y medio sin mover, voltea con espátula metálica y cocina 3 minutos más."
+      ],
+      "table": {
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "Duración",
+          "Señal visual"
+        ],
+        "rows": [
+          [
+            "Reposo previo",
+            "4 °C en nevera",
+            "30 min",
+            "Cubos de coco duros y disco firme"
+          ],
+          [
+            "Cara inferior",
+            "215 °C en Lodge",
+            "3 min 30 s",
+            "Borde marrón con grasa fundida"
+          ],
+          [
+            "Cara superior",
+            "215 °C en Lodge",
+            "3 min",
+            "Costra crujiente y centro a 73 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Verificación térmica con sonda y montaje clásico",
+      "paragraphs": [
+        "Las mezclas con almidón de papa y psyllium precisan calor interno completo para activar su textura firme. Inserta el termómetro ThermoPro TP19H de costado y retira al alcanzar entre 72 °C y 74 °C.",
+        "Reposa 2 minutos sobre rejilla antes de montar en pan tostado con lechuga, tomate, pepinillos y salsa burger cremosa para no humedecer la base."
+      ],
+      "callout": {
+        "label": "Control de humo",
+        "text": "Enciende el extractor antes de sellar: el sillao y el aceite de coco crean humo aromático intenso."
+      }
+    },
+    {
+      "heading": "Errores que arruinan la textura y cómo corregirlos",
+      "paragraphs": [
+        "Un error frecuente en esta receta paso a paso es aplastar el disco cuando ya está caliente en la sartén: expulsarás el aceite de coco fundido dejando un medallón seco.",
+        "Tampoco uses remolacha cocida en vez de cruda, pues vuelve la pasta blanda y excesivamente dulce."
+      ],
+      "bullets": [
+        "Prensa solo en frío antes de cocinar o los primeros 5 segundos.",
+        "Congela en crudo entre papel manteca hasta 3 meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para lograr el sellado tipo carne en casa",
+    "paragraphs": [
+      "El contraste entre corteza dorada y centro jugoso depende del equipo. La sartén Lodge L10SK3 aporta masa térmica para dorar proteína texturizada al instante, y la prensa Cuisinart CSBP-100 iguala los discos en frío.",
+      "El termómetro ThermoPro TP19H confirma los 73 °C internos exactos para activar el ligante sin resecar el aceite."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Esta hamburguesa vegana estilo Beyond sabe a remolacha o coco?",
+      "answer": "No, usando aceite de coco refinado (neutro) y solo 65 g de remolacha rallada fina; el sillao, el humo líquido y la levadura dominan con perfil umami."
+    },
+    {
+      "question": "¿Con qué reemplazo la cáscara de psyllium?",
+      "answer": "Usa 15 g de linaza dorada molida o 18 g de harina de avena extra, aunque el psyllium logra mejor elasticidad al morder."
+    },
+    {
+      "question": "¿Cuánta proteína aporta cada disco de 130 g?",
+      "answer": "Cada unidad aporta entre 18 y 20 g de proteína vegetal según la marca de proteína texturizada empleada."
+    },
+    {
+      "question": "¿Se puede cocinar en freidora de aire?",
+      "answer": "Sí, 11 minutos a 195 °C volteando a mitad de ciclo, aunque en hierro fundido consigue mejor caramelización."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

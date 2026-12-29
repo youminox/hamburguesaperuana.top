@@ -1,0 +1,230 @@
+{
+  "id": 360,
+  "slug": "receta-hamburguesa-arroz-integral-champinones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa de Arroz Integral y Champiñones Salteados",
+  "metaDescription": "Prepara receta hamburguesa arroz integral champinones con pesos en gramos y técnica paso a paso: Mordida satisfactoria con hongos dorados, nueces y salsa inglesa vegana. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa arroz integral champinones",
+  "secondaryKeywords": [
+    "como hacer hamburguesa arroz integral champinones",
+    "receta hamburguesa arroz integral champinones casera",
+    "receta hamburguesa arroz integral champinones paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa arroz integral champinones: Mordida satisfactoria con hongos dorados, nueces y salsa inglesa vegana",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "recipeMeta": {
+    "prepMinutes": 25,
+    "cookMinutes": 16,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "pattyWeight": "135 g por hamburguesa",
+    "ingredients": [
+      "240 g de arroz integral cocido y bien seco",
+      "250 g de champiñones portobello o crimini frescos picados",
+      "60 g de nueces tostadas picadas a cuchillo",
+      "80 g de cebolla blanca picada fina",
+      "35 g de harina de avena o pan rallado fino",
+      "18 ml de salsa inglesa vegana (sin anchoas)",
+      "10 g de linaza molida en 30 ml de agua tibia",
+      "15 ml de aceite de oliva + 10 ml para sellar",
+      "3 g de tomillo seco + 4 g de ajo picado + 5 g de sal + 2 g de pimienta"
+    ]
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta de hamburguesa de arroz integral y champiñones con mordida firme, saltea 250 g de champiñones hasta evaporar su agua, machaca solo el 40% de los 240 g de arroz integral cocido para liberar almidón ligante, une con 60 g de nueces tostadas, salsa inglesa vegana y linaza hidratada, refrigera 20 minutos y sella a 205 °C.",
+  "comparisonTable": {
+    "caption": "Balance de humedad, granulometría y temperaturas en hongos y arroz",
+    "headers": [
+      "Componente",
+      "Peso exacto",
+      "Preparación",
+      "Aporte a la textura"
+    ],
+    "rows": [
+      [
+        "Champiñones dorados",
+        "250 g crudos (110 g listos)",
+        "8 min a fuego alto",
+        "Concentra umami sin soltar agua"
+      ],
+      [
+        "Arroz integral",
+        "240 g cocido",
+        "40% pisado + 60% entero",
+        "Liga la masa con granos firmes"
+      ],
+      [
+        "Nueces tostadas",
+        "60 g picadas a 3 mm",
+        "Tostado seco 3 min",
+        "Grasa noble y punto crocante"
+      ],
+      [
+        "Salsa inglesa vegana",
+        "18 ml",
+        "Desglasado en sartén",
+        "Notas profundas de especias"
+      ],
+      [
+        "Linaza y avena",
+        "10 g + 35 g",
+        "Reposo frío 20 min",
+        "Permite voltear sin fracturas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo de Cocina",
+      "badge": "Lectura en 3 s",
+      "bestFor": "Comprobar los 74 °C internos en hamburguesas oscuras sin pasarse",
+      "priceRange": "18 € – 26 € / $16 – $22",
+      "keySpecs": [
+        "Sonda fina de acero inoxidable con lectura en 3 a 4 segundos",
+        "Pantalla retroiluminada giratoria de 180 grados",
+        "Cuerpo resistente a salpicaduras con imán integrado"
+      ],
+      "pros": [
+        "Confirma cuándo cuajan el gel de linaza y la harina de avena",
+        "Evita quemar las nueces superficiales por cocción excesiva",
+        "Punta delgada que no rompe discos de arroz al medir"
+      ],
+      "cons": [
+        "No debe dejarse dentro del horno ni sobre la sartén",
+        "Usa una pila AAA que conviene revisar al año"
+      ],
+      "analysis": "En hamburguesas de arroz integral y champiñones salteados el color exterior engaña con facilidad: los hongos dorados y la salsa inglesa vegana ya aportan un tono oscuro desde el minuto uno, haciendo parecer listas piezas que todavía siguen tibias en su núcleo. Si las retiras antes de tiempo de la sartén, el gel de linaza y la harina de avena no terminan de cuajar y el medallón se quiebra al primer bocado dentro del pan. El ThermoPro TP19H ofrece una lectura digital precisa en tres segundos gracias a su sonda delgada de acero inoxidable, que perfora discos vegetales densos sin fracturarlos para confirmar los 74 °C internos exactos sin quemar las nueces superficiales.",
+      "queryES": "ThermoPro TP19H termometro cocina digital",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Deshidratar los champiñones para multiplicar su sabor umami",
+      "paragraphs": [
+        "Al resolver cómo hacer hamburguesa de arroz integral y champiñones, el mayor reto es el agua oculta en los hongos. Si entran poco salteados, sueltan líquido y ablandan la mezcla.",
+        "Calienta la sartén Lodge L10SK3 con 15 ml de aceite y saltea 250 g de champiñones picados con 80 g de cebolla blanca por 8 minutos a fuego medio-alto hasta evaporar todo líquido. Al final suma 4 g de ajo, 3 g de tomillo y 18 ml de salsa inglesa vegana."
+      ],
+      "bullets": [
+        "Los hongos crimini o portobello tienen menos agua que los blancos comunes.",
+        "Revisa en la etiqueta que la salsa inglesa no contenga anchoas."
+      ],
+      "callout": {
+        "label": "Tip de grano",
+        "text": "Cuece el arroz integral con 10% menos agua de lo normal y extiéndelo 10 minutos para que quede suelto y seco."
+      }
+    },
+    {
+      "heading": "La regla 40/60 del arroz integral y las nueces tostadas",
+      "paragraphs": [
+        "Tuesta 60 g de nueces de Castilla o pecanas en sartén seca 3 minutos y pícalas a 3 mm. Hidrata 10 g de linaza molida en 30 ml de agua tibia por 5 minutos.",
+        "Pisa con tenedor solo el 40% de los 240 g de arroz integral cocido dejando el 60% entero. Integra con los champiñones tibios, nueces, 35 g de harina de avena, el gel de linaza, 5 g de sal y 2 g de pimienta."
+      ],
+      "bullets": [
+        "El arroz pisado libera almidón natural que cohesiona sin hacer puré.",
+        "Las nueces dan mordida crocante frente al arroz y los hongos."
+      ]
+    },
+    {
+      "heading": "Formado con prensa, reposo y sellado a 205 °C",
+      "paragraphs": [
+        "Forma cuatro bolas de 135 g y aplástalas entre papel manteca con la prensa Cuisinart CSBP-100 hasta lograr discos de 10,5 cm y 1,8 cm de alto. Refrigera 20 minutos.",
+        "Calienta la Lodge L10SK3 a 205 °C con 10 ml de aceite de oliva. Dora 4 minutos sin mover hasta crear base firme, voltea y cocina 3 minutos y medio más."
+      ],
+      "table": {
+        "headers": [
+          "Fase",
+          "Tiempo / temperatura",
+          "Señal de control"
+        ],
+        "rows": [
+          [
+            "Salteado",
+            "8 min fuego medio-alto",
+            "Sartén seca y hongos dorados"
+          ],
+          [
+            "Reposo frío",
+            "20 min a 4 °C",
+            "Disco firme manipulable"
+          ],
+          [
+            "Sellado",
+            "4 min + 3,5 min a 205 °C",
+            "Costra firme y centro a 74 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Control térmico exacto y montaje equilibrado",
+      "paragraphs": [
+        "Comprueba con el termómetro ThermoPro TP19H que el núcleo marque 74 °C antes de retirarlas, asegurando que la harina de avena haya cocido y compactado bien.",
+        "Sirve en pan artesanal tostado con cebolla caramelizada, rúcula fresca y crema ácida de anacardos o queso vegano curado."
+      ],
+      "callout": {
+        "label": "Guiño peruano",
+        "text": "Agrega una cucharadita de pasta de ají amarillo a la mayonesa vegetal y acompaña con láminas finas de palta."
+      }
+    },
+    {
+      "heading": "Errores frecuentes y conservación de la receta",
+      "paragraphs": [
+        "Un fallo habitual en esta receta paso a paso es procesar toda la mezcla en licuadora: destruye los granos y las nueces creando una pasta blanda. Mezcla siempre en bol.",
+        "Crudas aguantan 3 días en nevera o 2 meses congeladas entre papel manteca; directo del congelador sella a 185 °C durante 5 minutos por lado."
+      ],
+      "bullets": [
+        "No voltees antes de los 4 minutos iniciales para evitar grietas.",
+        "Si el arroz estaba húmedo, añade 10 g extra de harina de avena."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para hamburguesas de granos y hongos",
+    "paragraphs": [
+      "Las mezclas de arroz y champiñones piden calor estable para dorar sin pegarse. La sartén Lodge L10SK3 ofrece gran retención calórica, mientras la prensa Cuisinart CSBP-100 compacta el grano de manera uniforme.",
+      "Apóyate en el termómetro ThermoPro TP19H para confirmar los 74 °C internos cuando el color oscuro del hongo impide juzgar a ojo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar arroz blanco en lugar de arroz integral?",
+      "answer": "Sí, aunque el arroz integral retiene menos agua y ofrece una mordida más firme y terrosa que combina mejor con champiñones."
+    },
+    {
+      "question": "¿Con qué sustituyo las nueces?",
+      "answer": "Reemplaza los 60 g de nueces por semillas de girasol o pepitas de zapallo tostadas y picadas; mantienen el toque crocante."
+    },
+    {
+      "question": "¿Por qué quedan blandas por dentro?",
+      "answer": "Por no evaporar del todo el líquido de los champiñones al saltearlos o por usar arroz recién cocido aún húmedo."
+    },
+    {
+      "question": "¿Se pueden recalentar después de cocidas?",
+      "answer": "Duran 4 días refrigeradas y recuperan textura en 4 minutos dentro de sartén seca o air fryer a 180 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}

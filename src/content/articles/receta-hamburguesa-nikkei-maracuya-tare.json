@@ -1,0 +1,221 @@
+{
+  "id": 217,
+  "slug": "receta-hamburguesa-nikkei-maracuya-tare",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "contentFormat": "recipe",
+  "cluster": "recetas-de-hamburguesas",
+  "title": "Receta de Hamburguesa Nikkei con Glaseado Tare-Maracuyá y Kyuri",
+  "metaDescription": "Prepara receta hamburguesa nikkei maracuya con pesos en gramos y técnica paso a paso: Salsa tare cítrica de maracuyá, pepino japonés encurtido y mayo wasabi. Incluye tabla de ingredientes, tiempos y equipo ideal.",
+  "primaryKeyword": "receta hamburguesa nikkei maracuya",
+  "secondaryKeywords": [
+    "como hacer hamburguesa nikkei maracuya",
+    "receta hamburguesa nikkei maracuya casera",
+    "receta hamburguesa nikkei maracuya paso a paso"
+  ],
+  "searchIntentSummary": "Receta detallada con gramajes exactos y temperaturas para preparar receta hamburguesa nikkei maracuya: Salsa tare cítrica de maracuyá, pepino japonés encurtido y mayo wasabi",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Cuisinart CSBP-100",
+    "ThermoPro TP19H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una receta hamburguesa nikkei maracuya equilibrada, sella medallones de 150 g de res 80/20 en hierro a 230 °C y glasea al final con una reducción tare de 60 ml de sillao, 45 ml de mirin y 50 ml de pulpa de maracuyá colada. Completa con láminas de pepino kyuri encurtido en vinagre de arroz, queso Edam fundido y mayo wasabi sobre brioche tostado.",
+  "recipeMeta": {
+    "prepMinutes": 30,
+    "cookMinutes": 14,
+    "servings": 4,
+    "difficulty": "Media",
+    "ingredients": [
+      "600 g de res molida 80/20 (300 g asado de tira + 300 g aguja)",
+      "60 ml de sillao + 45 ml de mirin + 30 ml de sake o pisco quebranta",
+      "50 ml de pulpa de maracuyá colada + 25 g de azúcar rubia + 6 g de kion rallado",
+      "180 g de pepino kyuri en láminas de 2 mm",
+      "45 ml de vinagre de arroz + 12 g de azúcar blanca + 4 g de sal",
+      "80 g de mayonesa + 10 g de pasta de wasabi + 8 ml de limón sutil",
+      "140 g de queso Edam en láminas (35 g por burger) + 8 g de ajonjolí tostado",
+      "4 panes brioche (80 g c/u) + 20 g de mantequilla + 8 g de sal fina + 3 g de pimienta"
+    ]
+  },
+  "comparisonTable": {
+    "caption": "Gramajes, temperaturas críticas y balance sensorial (4 porciones)",
+    "headers": [
+      "Componente",
+      "Peso / Volumen",
+      "Temperatura clave",
+      "Función en boca"
+    ],
+    "rows": [
+      [
+        "Medallón 80/20",
+        "4 x 150 g",
+        "Hierro 230 °C / Centro 63 °C",
+        "Base jugosa para la acidez"
+      ],
+      [
+        "Tare-maracuyá",
+        "140 g reducidos",
+        "Hervor suave hasta 104 °C",
+        "Brillo umami y nota cítrica"
+      ],
+      [
+        "Kyuri encurtido",
+        "180 g escurridos",
+        "Frío 4 °C (20 min)",
+        "Crujido limpio y frescor"
+      ],
+      [
+        "Mayo wasabi",
+        "98 g totales",
+        "Servicio en frío",
+        "Cremosidad con picor breve"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 26 cm",
+      "badge": "Sartén recomendada",
+      "bestFor": "Sellar medallones gruesos y caramelizar el tare sin perder calor",
+      "priceRange": "32 € – 45 € / $20 – $30",
+      "keySpecs": [
+        "Diámetro útil de 26 cm con hierro precurado de 4,5 mm",
+        "Compatible con gas, inducción, horno y brasas"
+      ],
+      "pros": [
+        "Alta masa térmica al recibir carne fría de 150 g",
+        "Permite glasear al final sin deformarse ni perder temperatura"
+      ],
+      "cons": [
+        "Pesa 2,4 kg y exige secar al fuego tras lavar",
+        "La acidez del maracuyá requiere limpieza rápida para cuidar el curado"
+      ],
+      "analysis": "La Lodge L10SK3 de 26 cm ofrece la retención de calor exacta para sellar carne 80/20 a 230 °C sin hervir sus jugos. Su base gruesa crea una costra uniforme en tres minutos por cara y tolera el glaseado final con tare sin quemar la salsa si controlas el fuego.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido",
+      "queryUS": "Lodge L10SK3 cast iron skillet"
+    },
+    {
+      "name": "ThermoPro TP19H Termómetro Digital Instantáneo",
+      "badge": "Control de punto",
+      "bestFor": "Retirar la carne exactamente a 63 °C internos tras pincelar",
+      "priceRange": "18 € – 24 € / $16 – $20",
+      "keySpecs": [
+        "Lectura en 2–3 segundos con pantalla giratoria IP65",
+        "Precisión de ±0,5 °C en sonda fina de acero inoxidable"
+      ],
+      "pros": [
+        "Evita sobrecocer el medallón mientras funde el queso Edam",
+        "Lavable bajo el grifo y con imán trasero"
+      ],
+      "cons": [
+        "Usa pila AAA en lugar de batería USB-C",
+        "Requiere inserción lateral en discos delgados"
+      ],
+      "analysis": "Al trabajar con glaseados dulces como el tare de maracuyá es fácil pasarse de cocción mirando el brillo exterior. El ThermoPro TP19H mide el centro en tres segundos para que cubras con queso Edam a los 58 °C y retires la pieza en 63 °C finales.",
+      "queryES": "ThermoPro TP19H termometro digital",
+      "queryUS": "ThermoPro TP19H meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El equilibrio Nikkei entre tare, maracuyá y carne 80/20",
+      "paragraphs": [
+        "Esta hamburguesa cruza la precisión del tare japonés —una reducción brillante de sillao, mirin y azúcar— con la acidez punzante del maracuyá peruano. El glutamato del sillao amplifica el sabor a res asada mientras la fruta corta la untuosidad de la grasa.",
+        "Para sostener ese contraste intenso, elige una mezcla molida 80/20 de mitad asado de tira y mitad aguja. Moldear discos de 150 g sin apretarlos preserva canales internos de jugo que equilibran cada bocado."
+      ],
+      "bullets": [
+        "Cuela bien la pulpa fresca de maracuyá; evita concentrados con espesantes.",
+        "No sales la carne antes de formar los discos para no volver gomoso el interior."
+      ],
+      "callout": {
+        "label": "Dato técnico de cocción",
+        "text": "Los azúcares del mirin y del maracuyá se queman arriba de 165 °C. Pincela la salsa tare solo en los últimos 30 segundos o ya fuera del fuego directo."
+      }
+    },
+    {
+      "heading": "Paso 1: Reducción tare de maracuyá y encurtido de kyuri",
+      "paragraphs": [
+        "Hierve 60 ml de sillao, 45 ml de mirin, 30 ml de sake o pisco quebranta, 25 g de azúcar rubia y 6 g de kion rallado durante 4 minutos. Cuela el kion, suma 50 ml de pulpa de maracuyá y reduce 2 minutos más hasta lograr jarabe ligero.",
+        "Disuelve 12 g de azúcar y 4 g de sal en 45 ml de vinagre de arroz tibio; sumerge 180 g de kyuri en láminas de 2 mm y refrigera 20 minutos. Mezcla 80 g de mayonesa, 10 g de wasabi y 8 ml de limón sutil."
+      ],
+      "bullets": [
+        "Sustituye el kyuri por pepino persa o pepinillo sin semillas.",
+        "Retira el tare aún fluido porque espesa al enfriarse."
+      ]
+    },
+    {
+      "heading": "Paso 2: Sellado en sartén de hierro a 230 °C y fundido de Edam",
+      "paragraphs": [
+        "Forma cuatro discos de 150 g y 2 cm de espesor, marca una leve depresión central y salpimienta al instante. Calienta la sartén de hierro a 230 °C con mínimo aceite neutro y sella dos piezas 3 minutos sin moverlas.",
+        "Voltea cuando dore la base, pon 35 g de queso Edam sobre cada carne y pincela con tare de maracuyá. Tapa 30 segundos hasta que funda y el centro alcance 63 °C."
+      ],
+      "bullets": [
+        "No aplastes medallones de 150 g tras voltear.",
+        "Reposa 2 minutos sobre rejilla antes de armar."
+      ]
+    },
+    {
+      "heading": "Paso 3: Tostado del brioche y armado sin exceso de humedad",
+      "paragraphs": [
+        "Tuesta los panes brioche untados con 20 g de mantequilla en la misma sartén hasta lograr una costra dorada que bloquee la humedad. Escurre el kyuri encurtido y sécalo suavemente sobre papel absorbente para que el vinagre no corte la mayonesa.",
+        "Unta 15 g de mayo wasabi en la base, acomoda el pepino encurtido, apoya el medallón con Edam, añade una segunda pincelada de tare con ajonjolí tostado y cierra con el resto de mayo wasabi en la tapa."
+      ],
+      "bullets": [
+        "Un toque de cebollita china picada suma aroma fresco sobre el queso.",
+        "Sirve de inmediato para disfrutar el contraste térmico."
+      ]
+    },
+    {
+      "heading": "Errores comunes al preparar hamburguesa nikkei en casa",
+      "paragraphs": [
+        "El fallo principal es glasear la carne cruda antes de sellar: la fructosa del maracuyá se quema contra el hierro a 230 °C.",
+        "También evita excederte con sal directa si usas un sillao tradicional muy concentrado; prueba la salsa tare ya reducida y calibra la sal del medallón al final."
+      ],
+      "bullets": [
+        "Reduce la sal de la carne a 5 g totales si tu sillao es intenso.",
+        "Para formato smash, usa bolas de 75 g y pincela el tare solo tras voltear."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para clavar esta receta en casa",
+    "paragraphs": [
+      "Una sartén pesada de hierro como la Lodge L10SK3 garantiza el choque térmico inicial para dorar sin cocer al vapor, mientras que el termómetro ThermoPro TP19H evita secar el medallón durante el glaseado final.",
+      "Si prefieres hacerla en versión smash doble, incorpora una prensa de base lisa como la Cuisinart CSBP-100 o una prensa de acero inoxidable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta hamburguesa nikkei en versión smash burger?",
+      "answer": "Sí. Divide los 600 g en 8 bolas de 75 g, aplasta 10 segundos en plancha a 245 °C y pincela el tare justo tras voltear antes de fundir el Edam."
+    },
+    {
+      "question": "¿Con qué sustituyo el mirin y el kyuri?",
+      "answer": "Sustituye el mirin por 35 ml de vino blanco dulce o pisco acholado más 10 g de azúcar rubia. El kyuri se reemplaza por pepinillo holandés o pepino criollo sin semillas."
+    },
+    {
+      "question": "¿Cuánto dura el tare de maracuyá en refrigeración?",
+      "answer": "En frasco de vidrio hermético a 4 °C se conserva hasta 10 días y sirve también para glasear alitas o salmón."
+    },
+    {
+      "question": "¿Qué queso combina mejor con el maracuyá?",
+      "answer": "El Edam o Gouda joven funden cremosos y respetan el perfil cítrico sin tapar el wasabi."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-hamburguesa-a-lo-pobre-peruana",
+    "receta-hamburguesa-royal-peruana",
+    "receta-hamburguesa-anticuchera-peruana",
+    "mejores-prensas-smash-burger"
+  ]
+}
