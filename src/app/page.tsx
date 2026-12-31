@@ -3,6 +3,8 @@ import Link from "next/link";
 import EmberBurgerScrollStory from "@/components/home/EmberBurgerScrollStory";
 import PeruBurgerMapExplorer from "@/components/home/PeruBurgerMapExplorer";
 import BurgerBlendCalculator from "@/components/BurgerBlendCalculator";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
+import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
 import {
   getFeaturedByFormat,
   getFeaturedTransactionalArticlesWithImages,
@@ -183,6 +185,32 @@ export default function HomePage() {
           </div>
         </section>
       )}
+
+      {/* 3B. COMMERCIAL AMAZON SHOWCASE CONNECTED TO FEATURED_AMAZON_CATALOG */}
+      <section
+        id="vitrina-amazon-smash"
+        className="relative z-10 scroll-mt-20 border-t border-[#E3B23C]/20 bg-[#120E09] py-16 text-[#F6EEDC] sm:py-24"
+      >
+        <div className="wrap">
+          <div className="mb-8 max-w-3xl">
+            <span className="inline-flex rounded-full border border-[#E3B23C]/40 bg-[#E3B23C]/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.15em] text-[#E3B23C]">
+              Estación Smash Pro · Vitrina Comercial Amazon
+            </span>
+            <h2 className="font-display mt-4 text-3xl uppercase sm:text-5xl">
+              Equipo esencial para smash burgers y blend 80/20
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#F6EEDC]/76 sm:text-base">
+              Prensas smash, planchas y sartenes de hierro fundido Lodge, picadoras Bosch ProPower y
+              termómetros digitales instantáneos seleccionados por masa térmica y durabilidad real.
+            </p>
+          </div>
+          <AmazonLiveComparisonBlock
+            products={FEATURED_AMAZON_CATALOG}
+            articleSlug="home-vitrina-smash"
+            defaultView="table"
+          />
+        </div>
+      </section>
 
       {/* 4. INTERACTIVE BURGER BLEND 80/20 & PARTY CALCULATOR */}
       <BurgerBlendCalculator publishedSlugs={publishedSlugs} />

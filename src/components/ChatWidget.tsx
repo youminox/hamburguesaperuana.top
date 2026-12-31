@@ -2,10 +2,32 @@
 
 import { useState, useEffect, useRef } from "react";
 import { CHAT_ENDPOINT, OPEN_CHAT_EVENT } from "@/lib/chat-constants";
+import {
+  detectUserAmazonRegion,
+  type AmazonStoreRegion,
+} from "@/lib/amazon";
+
+interface ChatProductCard {
+  id: string;
+  asin: string | null;
+  badge: string;
+  title: string;
+  subtitle: string;
+  imageUrl: string | null;
+  priceDisplay: string | null;
+  listPriceDisplay: string | null;
+  savingsPercentage: number | null;
+  inStock: boolean | null;
+  isOutOfStock: boolean | null;
+  urlES: string;
+  urlUS: string;
+  live: boolean;
+}
 
 interface ChatMessage {
   role: "user" | "assistant";
   content: string;
+  recommended_products?: ChatProductCard[];
 }
 
 const DEFAULT_WELCOME =
@@ -19,6 +41,7 @@ const QUICK_PROMPTS = [
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
+  const [region, setRegion] = useState<AmazonStoreRegion>("US");
   const [messages, setMessages] = useState<ChatMessage[]>([
     { role: "assistant", content: DEFAULT_WELCOME },
   ]);
@@ -26,6 +49,10 @@ export default function ChatWidget() {
   const [loading, setLoading] = useState(false);
   const [suggestions, setSuggestions] = useState<string[]>(QUICK_PROMPTS);
   const listRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+  }, []);
 
   useEffect(() => {
     const onOpen = (ev: Event) => {
@@ -65,6 +92,9 @@ export default function ChatWidget() {
 
     try {
       const visitorId = getOrCreateVisitorId();
+      const detectedRegion = detectUserAmazonRegion();
+      setRegion(detectedRegion);
+
       let sessionId: string | null = null;
       try {
         sessionId = window.localStorage.getItem("hp_session_id");
@@ -80,6 +110,7 @@ export default function ChatWidget() {
           visitor_id: visitorId,
           session_id: sessionId,
           page_url: window.location.href,
+          region: detectedRegion,
           message: text,
         }),
       });
@@ -88,6 +119,7 @@ export default function ChatWidget() {
         session_id?: string;
         reply?: string;
         suggested_options?: string[];
+        recommended_products?: ChatProductCard[];
       };
 
       if (data.session_id) {
@@ -109,6 +141,9 @@ export default function ChatWidget() {
           content:
             data.reply ||
             "Usa nuestra Guía Interactiva con Google Maps arriba o la Calculadora Blend 80/20 para encontrar tu burger ideal.",
+          recommended_products: Array.isArray(data.recommended_products)
+            ? data.recommended_products
+            : [],
         },
       ]);
     } catch {
@@ -124,6 +159,8 @@ export default function ChatWidget() {
       setLoading(false);
     }
   }
+
+  const storeLabel = region === "ES" ? "Amazon.es" : "Amazon.com";
 
   return (
     <>
@@ -151,12 +188,12 @@ export default function ChatWidget() {
       </button>
 
       {open && (
-        <div className="fixed bottom-24 right-4 z-50 flex h-[500px] w-[calc(100vw-2rem)] max-w-[390px] flex-col overflow-hidden rounded-3xl border border-[#E3B23C]/40 bg-[#14100A] text-[#F6EEDC] shadow-2xl">
+        <div className="fixed bottom-24 right-4 z-50 flex h-[540px] w-[calc(100vw-2rem)] max-w-[400px] flex-col overflow-hidden rounded-3xl border border-[#E3B23C]/40 bg-[#14100A] text-[#F6EEDC] shadow-2xl">
           <div className="flex items-center justify-between border-b border-[#E3B23C]/20 bg-[#1B150E] px-5 py-3.5">
             <div>
               <p className="font-display text-base text-[#E3B23C]">Asesor Burger Perú IA</p>
               <p className="text-[11px] text-[#F6EEDC]/65">
-                Rutas en Perú · Recetas Smash · Equipo Amazon
+                Rutas en Perú · Recetas Smash · Equipo {storeLabel}
               </p>
             </div>
             <button
@@ -170,15 +207,111 @@ export default function ChatWidget() {
 
           <div ref={listRef} className="flex-1 space-y-3 overflow-y-auto p-4 text-xs leading-relaxed">
             {messages.map((m, idx) => (
-              <div
-                key={idx}
-                className={`max-w-[88%] rounded-2xl px-3.5 py-2.5 whitespace-pre-wrap ${
-                  m.role === "user"
-                    ? "ml-auto bg-[#E3B23C] font-medium text-[#110E09]"
-                    : "bg-[#211A11] text-[#F6EEDC]/92 border border-[#F6EEDC]/10"
-                }`}
-              >
-                {m.content}
+              <div key={idx} className="space-y-2">
+                <div
+                  className={`max-w-[88%] rounded-2xl px-3.5 py-2.5 whitespace-pre-wrap ${
+                    m.role === "user"
+                      ? "ml-auto bg-[#E3B23C] font-medium text-[#110E09]"
+                      : "bg-[#211A11] text-[#F6EEDC]/92 border border-[#F6EEDC]/10"
+                  }`}
+                >
+                  {m.content}
+                </div>
+
+                {m.role === "assistant" &&
+                  Array.isArray(m.recommended_products) &&
+                  m.recommended_products.length > 0 && (
+                    <div className="space-y-2 pr-2">
+                      {m.recommended_products.map((prod, pIdx) => {
+                        const showLivePrice =
+                          region === "ES" &&
+                          Boolean(prod.live) &&
+                          Boolean(prod.priceDisplay) &&
+                          !prod.isOutOfStock;
+                        const href = region === "ES" ? prod.urlES : prod.urlUS;
+
+                        return (
+                          <div
+                            key={`${prod.id}-${pIdx}`}
+                            className="flex items-start gap-2.5 rounded-2xl border border-[#E3B23C]/30 bg-[#1B150E] p-2.5 shadow-md"
+                          >
+                            {prod.imageUrl && (
+                              <a
+                                href={href}
+                                target="_blank"
+                                rel="nofollow sponsored noopener noreferrer"
+                                data-article-slug="chat-ia"
+                                className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-white p-1.5"
+                              >
+                                <img
+                                  src={prod.imageUrl}
+                                  alt={prod.title}
+                                  loading="lazy"
+                                  className="max-h-full max-w-full object-contain"
+                                />
+                              </a>
+                            )}
+
+                            <div className="min-w-0 flex-1 space-y-1">
+                              {prod.badge && (
+                                <span className="inline-block rounded-full border border-[#E3B23C]/40 bg-[#E3B23C]/12 px-2 py-0.5 text-[9.5px] font-bold uppercase tracking-wider text-[#E3B23C]">
+                                  {prod.badge}
+                                </span>
+                              )}
+                              <p className="line-clamp-2 text-[11.5px] font-semibold leading-snug text-[#F6EEDC]">
+                                {prod.title}
+                              </p>
+
+                              {/* Price + Discount + Stock ONLY for ES Live */}
+                              {region === "ES" && prod.live && (
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                  {showLivePrice && (
+                                    <span className="text-xs font-extrabold text-[#E3B23C]">
+                                      {prod.priceDisplay}
+                                    </span>
+                                  )}
+                                  {showLivePrice &&
+                                    prod.listPriceDisplay &&
+                                    prod.listPriceDisplay !== prod.priceDisplay && (
+                                      <span className="text-[10px] text-[#F6EEDC]/45 line-through">
+                                        {prod.listPriceDisplay}
+                                      </span>
+                                    )}
+                                  {showLivePrice &&
+                                    typeof prod.savingsPercentage === "number" &&
+                                    prod.savingsPercentage > 0 && (
+                                      <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[9.5px] font-bold text-white">
+                                        -{prod.savingsPercentage}%
+                                      </span>
+                                    )}
+                                  {prod.isOutOfStock ? (
+                                    <span className="text-[10px] font-semibold text-amber-300">
+                                      Sin stock
+                                    </span>
+                                  ) : prod.inStock ? (
+                                    <span className="text-[10px] font-semibold text-emerald-400">
+                                      ✓ En stock
+                                    </span>
+                                  ) : null}
+                                </div>
+                              )}
+
+                              <a
+                                href={href}
+                                target="_blank"
+                                rel="nofollow sponsored noopener noreferrer"
+                                data-article-slug="chat-ia"
+                                className="mt-1 inline-flex items-center gap-1 rounded-full bg-[#E3B23C] px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-[#110E09] transition hover:bg-[#f2c652]"
+                              >
+                                <span>Ver en {storeLabel}</span>
+                                <span>↗</span>
+                              </a>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
               </div>
             ))}
             {loading && (

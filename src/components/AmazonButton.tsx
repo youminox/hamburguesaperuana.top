@@ -45,7 +45,7 @@ export default function AmazonButton({
     <a
       href={href}
       target="_blank"
-      rel="nofollow sponsored"
+      rel="nofollow sponsored noopener noreferrer"
       data-article-slug={articleSlug}
       className={`${styles} ${className}`}
     >

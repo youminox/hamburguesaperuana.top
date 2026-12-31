@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
 import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_URL } from "@/lib/site";
 import { buildGoogleMapsDirectionsUrl, buildGoogleMapsEmbedUrl } from "@/lib/geo";
 import { getSpotBySlug } from "@/data/peru-burger-spots";
@@ -364,22 +365,17 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             </section>
           )}
 
-          {/* Featured Amazon Products Section (Transactional lead OR Contextual card in Informational) */}
+          {/* Featured Amazon Products Section (Transactional lead with live ES cards/table toggle) */}
           {article.type === "transactional" &&
             article.products &&
             article.products.length > 0 && (
-              <section className="mt-10 space-y-6">
-                <h2 className="font-display text-2xl text-[#F6EEDC] sm:text-3xl">
-                  Análisis en Profundidad y Modelos Recomendados en Amazon
-                </h2>
-                {article.products.map((prod, idx) => (
-                  <AmazonProductCard
-                    key={`${prod.name}-${idx}`}
-                    product={prod}
-                    rank={article.products!.length > 1 ? idx + 1 : undefined}
-                    articleSlug={article.slug}
-                  />
-                ))}
+              <section className="mt-10">
+                <AmazonLiveComparisonBlock
+                  products={article.products}
+                  articleSlug={article.slug}
+                  title="Análisis en Profundidad y Modelos Recomendados en Amazon"
+                  subtitle="Cambia entre vista en tarjetas detalladas o tabla comparativa rápida."
+                />
               </section>
             )}
 
