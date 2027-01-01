@@ -40,6 +40,7 @@ body {
   font-family: var(--font-castoro), Georgia, serif;
 }
 
+@layer components {
 .wrap {
   width: 100%;
   max-width: 1280px;
@@ -48,12 +49,15 @@ body {
   padding-left: 1.25rem;
   padding-right: 1.25rem;
 }
+}
 
+@layer components {
 @media (min-width: 640px) {
   .wrap {
     padding-left: 2rem;
     padding-right: 2rem;
   }
+}
 }
 
 /* ==================== EMBER & BUN CINEMA STORY STYLES ==================== */

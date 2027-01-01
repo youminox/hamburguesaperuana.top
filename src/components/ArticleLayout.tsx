@@ -234,7 +234,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
           {/* Peru Burger Spot Map & Info Box (when article is one of the 55 Peru Spots) */}
           {spotInfo && (
             <section className="mt-8 grid overflow-hidden rounded-3xl border border-[#E3B23C]/30 bg-[#1A150E] lg:grid-cols-12">
-              <div className="min-h-[260px] lg:col-span-7">
+              <div className="min-w-0 min-h-[260px] lg:col-span-7">
                 <iframe
                   title={`Mapa de ${spotInfo.name}`}
                   src={buildGoogleMapsEmbedUrl(spotInfo.lat, spotInfo.lng, 16)}
@@ -243,7 +243,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                   referrerPolicy="no-referrer-when-downgrade"
                 />
               </div>
-              <div className="flex flex-col justify-between p-6 lg:col-span-5">
+              <div className="min-w-0 flex flex-col justify-between p-6 lg:col-span-5">
                 <div className="space-y-2.5 text-xs">
                   <span className="inline-flex rounded-full bg-[#C83E2B] px-3 py-1 text-[11px] font-bold uppercase text-white">
                     Ficha Verificada · {spotInfo.city}
