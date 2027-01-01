@@ -39,7 +39,7 @@ export default function AmazonProductCard({
   variationDimensions: externalDimensions,
   skipAutoFetch = false,
 }: AmazonProductCardProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [fetchedItem, setFetchedItem] = useState<AmazonLiveItem | null>(null);
   const [fetchedAlts, setFetchedAlts] = useState<AmazonLiveItem[]>([]);
   const [fetchedVariations, setFetchedVariations] = useState<AmazonLiveVariation[]>([]);

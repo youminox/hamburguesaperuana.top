@@ -25,7 +25,7 @@ export default function AmazonButton({
   variant = "primary",
   className = "",
 }: AmazonButtonProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());

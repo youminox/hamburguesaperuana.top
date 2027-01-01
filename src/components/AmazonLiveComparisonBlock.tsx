@@ -40,7 +40,7 @@ export default function AmazonLiveComparisonBlock({
   subtitle,
   defaultView = "cards",
 }: AmazonLiveComparisonBlockProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [view, setView] = useState<"cards" | "table">(defaultView);
   const [rowsData, setRowsData] = useState<Record<number, ResolvedRowData>>({});
   const [selectedVarByRow, setSelectedVarByRow] = useState<Record<number, string>>({});

@@ -41,7 +41,7 @@ const QUICK_PROMPTS = [
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [messages, setMessages] = useState<ChatMessage[]>([
     { role: "assistant", content: DEFAULT_WELCOME },
   ]);
